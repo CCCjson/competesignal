@@ -1,0 +1,100 @@
+{
+ "key": "b331aa11576b3b76f63b9e393edf5737cacbda905f027e5e122c5672d2a9944d",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ce8e3a08dc064ff63d3130b18218e28cbf50c0e342d447433f866978c1297647",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "f1b851e5c09a"
+ },
+ "created_at": "2026-12-19T09:34:56+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":19600,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Victoria Harbour Mutual\",\"insurer_name_en\":\"Victoria Harbour Mutual\",\"insured_name_raw\":\"Evergreen Pharma Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":19600,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-02\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 19600.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Evergreen Pharma Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 19600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4226,
+  "cached_input_tokens": 0,
+  "output_tokens": 1033,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArd25m6bDRzZx2HP73F",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":19600,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Victoria Harbour Mutual\",\"insurer_name_en\":\"Victoria Harbour Mutual\",\"insured_name_raw\":\"Evergreen Pharma Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":19600,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-02\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 4226,
+   "output_tokens": 1033,
+   "output_tokens_details": {
+    "thinking_tokens": 711
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

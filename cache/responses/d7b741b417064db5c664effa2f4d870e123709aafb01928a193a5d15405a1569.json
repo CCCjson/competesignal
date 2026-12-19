@@ -1,0 +1,428 @@
+{
+ "key": "d7b741b417064db5c664effa2f4d870e123709aafb01928a193a5d15405a1569",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "15bdda476b4966a6c3e274075834420c69de732bcb308f7c611534a301101650",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "8895d227dd66"
+ },
+ "created_at": "2026-12-19T10:04:51+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 42600,\n  \"tax_amount_printed\": 4260,\n  \"previous_policy_number\": \"POL-AU-235644-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 42600.0,
+  "tax_amount_printed": 4260.0,
+  "previous_policy_number": "POL-AU-235644-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Jade Logistics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 14900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Jade Logistics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Jade Logistics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 7900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Jade Logistics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 13400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2722,
+  "cached_input_tokens": 0,
+  "output_tokens": 1039,
+  "cache_write_tokens": 2719
+ },
+ "raw": {
+  "id": "resp_09bd7c8c117753e7016b2656be290887d0be974d26c3ed59ea",
+  "access_programs": null,
+  "created_at": 1797674686.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_09bd7c8c117753e7016b2656bf82b487d084b19d5e6d1a8d01",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla_oXzGRQHVn8BYGYlfXOExCxggDs4-s5z0gneDCcr0Zfc4I-XKgtPikjI63W1KQWxLP8q7v0euHjZidpfF04RnXE_rsljmk9Ma3GGwmaPCqFwV_iOR4N8oMg-eL7t03tW5T7B8E2uwu3dCqeCNYbBWic9ha9FSYXHCotAMnFOgLC9o8GaFsfxXEVGYsBfqXXYlQ-1CzHM6QxWfMpmFqm_4JuvhlsgVXI7sSl--KjNkB8Y3wMVRzVbzzQa95mbuKpSkd-eY5SLU25Slo2OZlt0kcJ9kQVwAcQmSZbfYV2ALYQLIGFRhUTwDqM5yymliPYjjE9z5EtJm8PzW2u77waKwkpf-mYJyKFxrm7WBxmGSUSEVWsXj9CkvHR1p0I8y36vF-E0PK9IeWSBweGAvdRpl2995uTwlFkO6y4SDjqWu0Fd3hnOUV-Jb3gj-tFQ1f4XTXHAUIJpuVxsj0SnTMaIGdk3UkJqRj9ho9TEMFr-Gb-avFrMEg7ay-2bKvKmbIHnSxHYNHKYa9c0bwJS1PrfUHKd0UGNJJrmZuuX_NXKq4hx7to9TFZaAYGPJBFNo5Hj6hJcRm436CXZFDnVkwEnSveYbu9fxp_VjWcGiXcd8D12PNA83wpmSBt8_NOiB5tfr0NdO2EKhU3CMh3PEZ7BSJbiC7SApNT4mqge6uKlxTgBODKqK2yfnfwZ-tgK7OruwSar-GlBCEazC9g85qi7Ym1cpr8MuRrOnTOlpd61hT8S4-TGjQwUwYiGBZghn9DRAemPgiNYT44PCjl42tMu2AOwlfSSIYFu2HSKS7Pij37pyy30YqAUKHx5hSebP-Ul52FDj11tb93aXCwxREXap6Y64B-aROmfG_A8qImk18Yi7lV3-eU-7WrTdd3NDNHx60592Fjg-puhCVBtZ4KIupWfm2LeQC9fVxdQ0_q0IfKoi_pGVlX4Sc8W3yCHeQyeKTnjz8Bs876zostQqFnvnWKbhdcgNoP7KhJ5g7CcAVTS38eCn3E_dtvj3tVnBJEJpfMR9e5Eb46oj_LIqlDrq0iHqOdTP2nZPPU7uHfJ4txicll81fSVM9kjST3kDkYYQ6CvnbB2WG2oCwVQLv-joew2qeXNgAU7iWWAHDs4Kfr1CKXkIZdYUSck3GhIsUUBrIx-9Gp4YsnW35jWBozM_TRJvc6-YhL8XRFvVOUmeirS1zptKg9ZexmGeCdPWRQDjcjBPHaTiVPXzkwcyZOyf-0ebHCmhi8bbforYuv5QsbnQmudr5bFnBIEojsQopoXkCi8WqUd2cAFLOwtL3tvPity_5_mjD8v20ONQ4Od2XxWHJ-svkihKDwvIyRIUXMcrN8QhqJLO4PgPaCDAsEwg-ps1RJP9vzJ36HSS6rAU6fhjKzM5GSncFcLZMxGERSo3BZvNrWLtSHffxP15udH6xl8IUAq6T0FpOoLbf0xzwFfT3CIJRsNx-pl7VLJwf1qBQUkFPaLkZ1HSG3-Y5m0ngIOlAlDVbJFSCXrbK-WO4RKyEdIlx37JrrMyoIYXi2FrMlW4lddaZlwHnza6CrGe48IYvYAV_GDgQMGcAZFKqo4eubsI9YoW_zJgvCKGbt0e2WTfYubeZhk9-j73K1Wyyozf6ImCNqGk546DmDT7Ctx1zaFZHbT7bpRt24vSzinAEggZWxw4YKdZh8-9gPOLp4u_3XR3UCqWEGwk5QzKY3IvtaO8TdOylVmWNVYrVQhQNfXJGVlop0lufCpMh-hnlQObY0zN6GbXBbK3jIQdAw-j52EsA6_rN5Hw4GGfVmzQRS3hWkMVjzHCX8HzEzIFutvpLuHst0tjb8UlpwIuELzK_9HBktC2sfASX1wXCVKmvvxBMSMzRGyd2SZsaDuU_9uhIZEina7A9Oz4UTvu6wq3DVN4YwODsSBwKDDpMbKM-UxlQ9s8HuTQNzg7cwY9g18FoH5lvBhGac28kusp-YI6RhfGJCy1QGmI4rp3foUdHQlQCZWyt0LSEgGybSfzLPJ_z_Vygc797-OmLtfIX2jtk8XfwFZWql-NJtKgWIkvxt305kOBcXquudbknPMYgnzqUh0wtQ1CN-kpD5pAOa8YAl55DPLGelih1ZKOZyxDzmvijqq951--zw2iBU6EUwqJyCLOc8Tk51fcxcn1csr5Tj6SLpaEetGydWwOY98QM4MmvsBYPrxj1kt53wXJrLJV_2allC4WS2toIO97_jwo7hFfgRD4Hu2E-lSpHXGIsKYB7ut9PIXg3AVdO3HchDioV3MQNjHCgkqt19AlyvX9jo3o_Dh3gGqRaiR1TrNtdJ322Z9xEqE_p7coXnCsNPJZS_b_ZvJ6iMrvScaEtlF21-XOH1umSsaBkNMBBD5h156Bh0GuAFsyylSz4ysnwOV7aUXACxbRvr2tkbM5bN6vlmbgMqzQtkBY1Mr7SSHD-hs2M3UZfOc4_g0ZrdlTEWIlN1mBXWkUHb1JJzX64s3z6eGPHGi0HWOAxygManBwVdA27pTRHgfLIkUAIQz6xB0wAqx59_sZo9f4I4TCjYAh-7957rZlKQgaBKKq42FTtyUu7dYRTdB9i6hJ95Rpg9CysvwFun_IfxH0ZE_Deh8u3_EM5Xnoaz_3B3QZFJ4HuN9n1N2AMySPhMpfy1vv2OZX8ZIna2qMjCo6oNZCgcOEDqPoxpV57zQvh6hNQnosg8gcQdcZpGbUO0a-CBuVz5tGQHF2gZF6vVPVAcp7a49uM_BSUN6iKrpGX5VMUVktelIS0lKQUkxep2kPodlkNcLPn_OQoGodJv2b9EtswVDyRpMZ5u3HCE5UIohJJ4KasXsVMF8RrOUIW11GOBsIpstqrx7W2aczJpXDWrGISHDJwjBtx6B1ZgSF4fPvahluljJVjYJQH8xuCjh4U3Vbe4mYWfj5b1ZnG7NgWkmsSLmJDdR40aj_YSDqwFNHmmMw1ZetXPlPOFgFO9sZzyIy_9lJ05o052Ys5ZMLw6W_sV7J0WTVasltDbYzebc-tCXBvo-tdYQsrf9PmXPuANE5GIKYvtf10dKs7Er3F3W9Mpu1_GZMzH-VTP3uT3WE2qwqVwNFtl-Rqod4ZS483PUUxNXSw2kQunRC6EVNeDtVWq7Okzc594Xy-bppcpG97He_WeeRmv0Z7N50NXvDxDYwzPDeRxFkNxZ1x4RwiYUjFnwfdoE0Nk6nfKfJVq_fdTmuYPiikUbpmKQHrrX1-1bd-RVParjvvlOyDkKyhoeOu40yNhpzocPj56dlfad7EBxsMtr3umx8nm1-5q94IXFtGXVF37sQ25Si0jQhohHNR7G5cgSpi3p9QjV6oV9x_450g0FGs7sQ21fuIVL3WU2TZJAZ2Emc5eVzdbv_nTE1Gpnh7xEhUYN67Qht-ffeMizwxN-Hu3g57ONuVK7vXQ1eIZjuohNLdbuBDkTVSm9jKccsViHUm0GIDl0IBQNd1SmN2oMADnohIKubUq00nIFagPLrmIdZZeRPM8e38XH2LmD7XjNFvSdnMc7INf0hHZxT4gBw5k0foIlgPJr7r9NveFDoxU3dQsJ9arTyuqGxHoq8yXwoSKNRQ0g18MTbjKENaWhW9_rWVoBXBlzzITPl-mPZh-wOzegbZ_zhfJzeeIlX9ze-e7V2_gPJ8RpVM4hGi1ZUrucoxZG9nT9S2fZp8HbdUEW0IgJbNMa52NnjVTEhQgTFjlptrx0yvhnNUkhHoul_YPUzh1xm1V1r2-As27bNStscTkHzGyGvcm0tyCvjL_O-FkXdyDTbYf7EAcg2L51TY17fbxGvWk7P6UyZg_-q-FjTGxU4wVo_rhdUpPYknzPSQ5MKKIVycsZ0o9VPbBdM7KJt8_QbGvca-Oi5_VmP5AmTFCoHiXAzhrUM4z3nAdZBPPyv3Fyigox8H_KlPHTa0nFM8gOiwUqSGvcabz5WBGUi4g_toGyBjrS0p6THBw3UyC7RBrRIncp_t4m6U5st1QmZh5__kkDY5hTPM5f5bODE_aRF0uZMFSHm6rUnj2xS9DAOtSCXsR-MpM48ymX-HIhZEB7up0Ndugox5Y6_nVNmHE0w4GHhrVhXtqxMKBhOP9Lvsql_Qz_r6AgGqOjZbwbfUFRSk3WLPOaPj2EJTkbuke1E-kHbxFAuakoxRdjiggxQ7nH-QJy5-RSDs9GXy2X90Jy-ShESak6NQ24-Hoi8aBo2yayP4BTg9mWfkfG-4-ekgt_KuO8XEE7W2iFqQD_v06B_0_TbFmfQE5xeJ9d9gDOBcmAMMDvkjx7cgn4AMOgLUS2HC1TC4MZs_bREcUuCd9tv4_ANPPor5j7R-z7TaGHNBRXKn_XRNV_cXHZy7PsdU3zwIZkJQhIb_HgoShrtPKZNAfwsTyH_vf1LACsCKp0eZVxX6veNAtb5q3YxqvRQCQvkecGbjBG7vwJYkAA6SRffbKQWJHzBJQEaKrKaPvOGiwc6p10mBxzApSk7oRh0gD62VDXipqYjQYGr5vC3-wHyol7jfEzFqoniH9o1RtcqhLhdZu6kv2t5LF3xlKtE4p_jShZfcHQkDCGV8lmJW_tycPbVtlkqkgxYvDWUjDz3QV5eSwkjuLmz2bSAWWpd6-c7Ii_lcVLWfn2Yk5uowrYpq-2RajWL5GLqsd-agEY6L2MKX-aVqNw=",
+    "status": null
+   },
+   {
+    "id": "msg_09bd7c8c117753e7016b2656bfa9d087d0aec13062d215bf55",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 42600,\n  \"tax_amount_printed\": 4260,\n  \"previous_policy_number\": \"POL-AU-235644-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Jade Logistics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674691.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2722,
+   "input_tokens_details": {
+    "cache_write_tokens": 2719,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2719
+    }
+   },
+   "output_tokens": 1039,
+   "output_tokens_details": {
+    "reasoning_tokens": 170
+   },
+   "total_tokens": 3761
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

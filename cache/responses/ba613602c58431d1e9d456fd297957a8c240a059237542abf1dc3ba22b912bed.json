@@ -1,0 +1,142 @@
+{
+ "key": "ba613602c58431d1e9d456fd297957a8c240a059237542abf1dc3ba22b912bed",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0c71d8712b0837a780d46bf33cb0bf7e3ca7c8ec40e714bf978a800bf17adc31",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "comparison_3"
+ },
+ "created_at": "2026-12-19T09:37:30+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92872\",\"RQ-63203\",\"RQ-36764\"],\"rows\":[{\"source_ref\":\"RQ-92872\",\"insurer_name_raw\":\"Nasi Lemak Mutual\",\"insurer_name_en\":\"Nasi Lemak Mutual\",\"insured_name_raw\":\"Southern Cross Builders Holdings Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12700,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-08-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"Healthcare Services\",\"industry_code_printed\":\"1214\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-63203\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"IT & Software Services\",\"industry_code_printed\":\"1204\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-36764\",\"insurer_name_raw\":\"Orangutan Guarantee Co.\",\"insurer_name_en\":\"Orangutan Guarantee Co.\",\"insured_name_raw\":\"Anchor Marine Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":13800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-07-17\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-92872",
+   "RQ-63203",
+   "RQ-36764"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-92872",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Southern Cross Builders Holdings Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 12700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-22",
+    "date_type": "effective",
+    "raw_industry_text": "Healthcare Services",
+    "industry_code_printed": "1214",
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-63203",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "effective",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-36764",
+    "insurer_name_raw": "Orangutan Guarantee Co.",
+    "insurer_name_en": "Orangutan Guarantee Co.",
+    "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 13800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-17",
+    "date_type": "effective",
+    "raw_industry_text": "Logistics & Transport",
+    "industry_code_printed": "3106",
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2664,
+  "cached_input_tokens": 0,
+  "output_tokens": 1533,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArpJtcLaRvaTvDUWgN8",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92872\",\"RQ-63203\",\"RQ-36764\"],\"rows\":[{\"source_ref\":\"RQ-92872\",\"insurer_name_raw\":\"Nasi Lemak Mutual\",\"insurer_name_en\":\"Nasi Lemak Mutual\",\"insured_name_raw\":\"Southern Cross Builders Holdings Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12700,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-08-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"Healthcare Services\",\"industry_code_printed\":\"1214\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-63203\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"IT & Software Services\",\"industry_code_printed\":\"1204\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-36764\",\"insurer_name_raw\":\"Orangutan Guarantee Co.\",\"insurer_name_en\":\"Orangutan Guarantee Co.\",\"insured_name_raw\":\"Anchor Marine Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":13800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-07-17\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2664,
+   "output_tokens": 1533,
+   "output_tokens_details": {
+    "thinking_tokens": 716
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+slice,vendor,tier,model,documents,documents_answered,documents_passing_hard_gates,expected_rows,rows_returned,rows_passing_hard_gates,rows_without_unusual_limit,rows_without_unusual_deductible,rows_without_premium_not_multiple_of_100,rows_without_premium_to_limit_ratio,rows_without_insured_not_in_master,diagnostics_passed,diagnostics_possible,cost_usd
+real_images,anthropic,low_cost,claude-haiku-5-5,29,29,29,43,43,43,43,43,43,43,43,215,215,0.020674
+real_images,openai,flagship,gpt-6.3-astra,29,29,29,43,43,43,43,43,43,43,43,215,215,0.661438
+real_images,google,low_cost,gemini-3.5-flash-lite,29,29,29,43,43,43,43,43,43,43,43,215,215,0.046781

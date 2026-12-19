@@ -1,0 +1,100 @@
+{
+ "key": "b45a0c294c1a57fb73b31409d9af5c389719c02fef28c62e976a027b2cb565be",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "fbb4f2896fbb369db1588de5d054ee5b006ae5e0a431d409e3724d9b853bfa92",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "e8641bb3c68f"
+ },
+ "created_at": "2026-12-19T09:36:24+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Southern Cross & Partners Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"general merchandise retail stores\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-26",
+    "date_type": "effective",
+    "raw_industry_text": "general merchandise retail stores",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 784,
+  "cached_input_tokens": 0,
+  "output_tokens": 306,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:36:24Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Southern Cross & Partners Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"general merchandise retail stores\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3szgrG5n3tuA3qRybUh/bZ+sx4isLVssW1Ktww/a+mJczEAbdqgL1LZYYMisGuidAmclm63d7RXV+aQFkQJK5lpNBO2zQ/w0np9SiuPwf25sbEym1MXcqdx2wE/j/KzBooefsXnzqwbpyPVkMzvXzu8cBHGiHy8pakzmFKr4WJrDSiSvAa9iILqMteUM/YnpS2apF7zlTYRchjof0o=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Southern Cross & Partners Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"general merchandise retail stores\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:36:24Z",
+  "usage": {
+   "initial_input_tokens": 784,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 784
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 784,
+   "total_output_tokens": 306,
+   "total_thought_tokens": 0,
+   "total_tokens": 1090,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

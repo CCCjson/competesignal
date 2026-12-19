@@ -1,0 +1,7 @@
+country,unit,insurers_tested,observations,smallest_insurer_sample,kruskal_wallis_h,p_value
+AU,offer,8,168,5,7.96409425,0.3357706956
+HK,offer,8,125,10,7.869800443,0.3442147716
+MY,offer,5,70,6,3.648932757,0.455596867
+AU,document,7,73,6,8.705794021,0.1908125374
+HK,document,7,60,7,5.113441522,0.5293480182
+MY,document,4,25,5,1.631648352,0.6522352481

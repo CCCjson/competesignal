@@ -1,0 +1,100 @@
+{
+ "key": "57594456b671e606be811f0b5aa61080d0f4cfbf33a1841be433c176f2bbca9c",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "48f3a002df85376bc5f598a1699645f3f4eda9f3a498aea1a3365a0c0b4c5cac",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "handwriting_833e658044a5"
+ },
+ "created_at": "2026-12-19T09:37:17+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Cascade & Sons Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-22",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2921,
+  "cached_input_tokens": 0,
+  "output_tokens": 740,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAroTBQ74dXQNgKHcCxx",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Cascade & Sons Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2921,
+   "output_tokens": 740,
+   "output_tokens_details": {
+    "thinking_tokens": 440
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

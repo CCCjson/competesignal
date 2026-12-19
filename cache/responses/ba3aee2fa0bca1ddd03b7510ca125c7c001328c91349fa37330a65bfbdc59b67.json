@@ -1,0 +1,100 @@
+{
+ "key": "ba3aee2fa0bca1ddd03b7510ca125c7c001328c91349fa37330a65bfbdc59b67",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7447a745d4e758ceec94f0209381e0ea13152bdf339b940f2b1ba864d0ab3c29",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "c15adfc1ceb7"
+ },
+ "created_at": "2026-12-19T09:35:50+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Silver Pine Apparel Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-07-08\",\"date_type\":\"effective\",\"raw_industry_text\":\"corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Silver Pine Apparel Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-08",
+    "date_type": "effective",
+    "raw_industry_text": "corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2462,
+  "cached_input_tokens": 0,
+  "output_tokens": 815,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArh3HJr8aYPqHUHvS5q",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Silver Pine Apparel Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-07-08\",\"date_type\":\"effective\",\"raw_industry_text\":\"corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2462,
+   "output_tokens": 815,
+   "output_tokens_details": {
+    "thinking_tokens": 517
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

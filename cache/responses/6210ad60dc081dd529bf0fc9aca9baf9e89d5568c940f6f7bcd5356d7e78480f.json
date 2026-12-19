@@ -1,0 +1,100 @@
+{
+ "key": "6210ad60dc081dd529bf0fc9aca9baf9e89d5568c940f6f7bcd5356d7e78480f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0a5107eda9e99d7f4676564e727f5ca7fab734feb18aa21875835bab4058c9fc",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "24fdfa36aeb9"
+ },
+ "created_at": "2026-12-19T09:53:06+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"熊貓保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Silver Foods Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-05-16\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營連鎖餐廳業務\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "熊貓保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Silver Foods Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-16",
+    "date_type": "effective",
+    "raw_industry_text": "經營連鎖餐廳業務",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2903,
+  "cached_input_tokens": 0,
+  "output_tokens": 639,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1RzupyZepPfNGDL6r",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"熊貓保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Silver Foods Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-05-16\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營連鎖餐廳業務\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2903,
+   "output_tokens": 639,
+   "output_tokens_details": {
+    "thinking_tokens": 356
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

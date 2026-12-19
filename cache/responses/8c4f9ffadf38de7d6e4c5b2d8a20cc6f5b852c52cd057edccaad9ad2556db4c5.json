@@ -1,0 +1,147 @@
+{
+ "key": "8c4f9ffadf38de7d6e4c5b2d8a20cc6f5b852c52cd057edccaad9ad2556db4c5",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "5cf4486d5c48225a3a961555484a99717564ab741f3902c512fcd743d65ca5ff",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "comparison_2"
+ },
+ "created_at": "2026-12-19T09:38:24+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-81615\",\n    \"RQ-76773\",\n    \"RQ-91228\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-81615\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Pioneer Apparel Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-10\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-76773\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91228\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-81615",
+   "RQ-76773",
+   "RQ-91228"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-81615",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Pioneer Apparel Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 14500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-10",
+    "date_type": "effective",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-76773",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Diamond Contractors Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-18",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-91228",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Highland and Brothers Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-09-26",
+    "date_type": "effective",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1676,
+  "cached_input_tokens": 0,
+  "output_tokens": 833,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:38:24Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-81615\",\n    \"RQ-76773\",\n    \"RQ-91228\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-81615\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Pioneer Apparel Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-10\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-76773\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91228\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3vHoFAGRQEUz8qdGD4WuvkfLP/5QKcFW8fXl00orjk3bpKMtWEWHmA+zBsgfFYePSnY1S0lt3D1rWaOULAKiCzMxCmRabx/YdVZFZvnQ9JK09CENFdf9K9gcaYgfsE03NV9YuF6ALsqQW+3xjMbxCzoIAIMFsUXxi9NxNRuwGSXcH4oD/w31IdtkgdB1ScsXjRMhxAe17fsZgLWgIo=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-81615\",\n    \"RQ-76773\",\n    \"RQ-91228\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-81615\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Pioneer Apparel Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-10\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-76773\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91228\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-26\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:38:24Z",
+  "usage": {
+   "initial_input_tokens": 1676,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 676
+    },
+    {
+     "modality": "image",
+     "tokens": 1000
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1676,
+   "total_output_tokens": 833,
+   "total_thought_tokens": 0,
+   "total_tokens": 2509,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

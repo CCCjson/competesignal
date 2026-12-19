@@ -1,0 +1,100 @@
+{
+ "key": "41ed25260b47b0319881709f186598eec343c21beb1bcdafdb46c695af8d24f4",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ad9b8a536924632fd1bf26442cf5bda5c51e2e85309ef5ff43b78378d8ada1a0",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "03e5fa2c36be"
+ },
+ "created_at": "2026-12-19T09:53:15+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"Kinabalu Peak Mutual\",\"insured_name_raw\":\"Prime Contractors Trading Sdn. Bhd.\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":4400,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"31/07/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menjalankan perniagaan runcit pelbagai cawangan / Operates a multi-outlet retail business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kinabalu Peak Mutual",
+    "insurer_name_en": "Kinabalu Peak Mutual",
+    "insured_name_raw": "Prime Contractors Trading Sdn. Bhd.",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 4400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "31/07/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Menjalankan perniagaan runcit pelbagai cawangan / Operates a multi-outlet retail business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2813,
+  "cached_input_tokens": 0,
+  "output_tokens": 749,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt25VQGRbeyTThYHCDw",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"Kinabalu Peak Mutual\",\"insured_name_raw\":\"Prime Contractors Trading Sdn. Bhd.\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":4400,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"31/07/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menjalankan perniagaan runcit pelbagai cawangan / Operates a multi-outlet retail business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2813,
+   "output_tokens": 749,
+   "output_tokens_details": {
+    "thinking_tokens": 419
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+country,product_line,industry_label,support_rows,weakly_supported,reference_premium
+AU,Burglary,Construction,2,True,8228.74058
+AU,Burglary,Financial Services,3,False,5312.716253
+AU,Burglary,Food & Beverage Service,5,False,6479.925715
+AU,Burglary,Food Manufacturing,3,False,7196.834937
+AU,Burglary,Healthcare Services,2,True,6735.943805
+AU,Burglary,IT & Software Services,3,False,5059.302001
+AU,Burglary,Logistics & Transport,4,False,7458.595424
+AU,Burglary,Retail Trade,3,False,6068.99156
+AU,Business Interruption,Construction,5,False,15938.53489
+AU,Business Interruption,Financial Services,3,False,10290.38558
+AU,Business Interruption,Food & Beverage Service,3,False,12551.19433
+AU,Business Interruption,Food Manufacturing,4,False,13939.80083
+AU,Business Interruption,Healthcare Services,0,True,13047.0847
+AU,Business Interruption,IT & Software Services,0,True,9799.538664
+AU,Business Interruption,Logistics & Transport,5,False,14446.81385
+AU,Business Interruption,Retail Trade,1,True,11755.24162
+AU,Property / Fire,Construction,14,False,24056.38066
+AU,Property / Fire,Financial Services,10,False,15531.50489
+AU,Property / Fire,Food & Beverage Service,8,False,18943.79318
+AU,Property / Fire,Food Manufacturing,13,False,21039.64746
+AU,Property / Fire,Healthcare Services,5,False,19692.25141
+AU,Property / Fire,IT & Software Services,9,False,14790.65887
+AU,Property / Fire,Logistics & Transport,10,False,21804.89335
+AU,Property / Fire,Retail Trade,7,False,17742.44428
+AU,Public Liability,Construction,3,False,11899.67272
+AU,Public Liability,Financial Services,3,False,7682.777707
+AU,Public Liability,Food & Beverage Service,4,False,9370.692213
+AU,Public Liability,Food Manufacturing,2,True,10407.42256
+AU,Public Liability,Healthcare Services,1,True,9740.922804
+AU,Public Liability,IT & Software Services,5,False,7316.312556
+AU,Public Liability,Logistics & Transport,1,True,10785.9573
+AU,Public Liability,Retail Trade,2,True,8776.435789
+AU,Workmen's Compensation,Construction,3,False,17448.35508
+AU,Workmen's Compensation,Financial Services,2,True,11265.16977
+AU,Workmen's Compensation,Food & Beverage Service,2,True,13740.13965
+AU,Workmen's Compensation,Food Manufacturing,4,False,15260.2856
+AU,Workmen's Compensation,Healthcare Services,1,True,14283.00457
+AU,Workmen's Compensation,IT & Software Services,6,False,10727.82607
+AU,Workmen's Compensation,Logistics & Transport,6,False,15815.32679
+AU,Workmen's Compensation,Retail Trade,1,True,12868.7882
+HK,Burglary,Construction,1,True,8242.481214
+HK,Burglary,Financial Services,2,True,5321.587609
+HK,Burglary,Food & Beverage Service,5,False,6490.746117
+HK,Burglary,Food Manufacturing,2,True,7208.852459
+HK,Burglary,Healthcare Services,2,True,6747.191715
+HK,Burglary,IT & Software Services,6,False,5067.750197
+HK,Burglary,Logistics & Transport,3,False,7471.050043
+HK,Burglary,Retail Trade,2,True,6079.12577
+HK,Business Interruption,Construction,2,True,15965.1496
+HK,Business Interruption,Financial Services,3,False,10307.56881
+HK,Business Interruption,Food & Beverage Service,1,True,12572.15274
+HK,Business Interruption,Food Manufacturing,0,True,13963.07798
+HK,Business Interruption,Healthcare Services,5,False,13068.87117
+HK,Business Interruption,IT & Software Services,1,True,9815.902269
+HK,Business Interruption,Logistics & Transport,2,True,14470.93764
+HK,Business Interruption,Retail Trade,4,False,11774.87092
+HK,Property / Fire,Construction,4,False,24096.55083
+HK,Property / Fire,Financial Services,6,False,15557.43993
+HK,Property / Fire,Food & Beverage Service,8,False,18975.42617
+HK,Property / Fire,Food Manufacturing,6,False,21074.78018
+HK,Property / Fire,Healthcare Services,4,False,19725.13421
+HK,Property / Fire,IT & Software Services,5,False,14815.35682
+HK,Property / Fire,Logistics & Transport,7,False,21841.30391
+HK,Property / Fire,Retail Trade,9,False,17772.07122
+HK,Public Liability,Construction,2,True,11919.54321
+HK,Public Liability,Financial Services,3,False,7695.606673
+HK,Public Liability,Food & Beverage Service,1,True,9386.339716
+HK,Public Liability,Food Manufacturing,5,False,10424.80124
+HK,Public Liability,Healthcare Services,0,True,9757.188531
+HK,Public Liability,IT & Software Services,2,True,7328.529585
+HK,Public Liability,Logistics & Transport,4,False,10803.96806
+HK,Public Liability,Retail Trade,1,True,8791.090982
+HK,Workmen's Compensation,Construction,1,True,17477.49094
+HK,Workmen's Compensation,Financial Services,3,False,11283.98073
+HK,Workmen's Compensation,Food & Beverage Service,5,False,13763.08341
+HK,Workmen's Compensation,Food Manufacturing,1,True,15285.76775
+HK,Workmen's Compensation,Healthcare Services,1,True,14306.85482
+HK,Workmen's Compensation,IT & Software Services,2,True,10745.73977
+HK,Workmen's Compensation,Logistics & Transport,3,False,15841.73576
+HK,Workmen's Compensation,Retail Trade,3,False,12890.27694
+MY,Burglary,Construction,2,True,6825.232604
+MY,Burglary,Financial Services,0,True,4406.570341
+MY,Burglary,Food & Beverage Service,0,True,5374.698573
+MY,Burglary,Food Manufacturing,1,True,5969.33054
+MY,Burglary,Healthcare Services,0,True,5587.049783
+MY,Burglary,IT & Software Services,2,True,4196.378854
+MY,Burglary,Logistics & Transport,1,True,6186.444714
+MY,Burglary,Retail Trade,1,True,5033.854046
+MY,Business Interruption,Construction,3,False,13220.0313
+MY,Business Interruption,Financial Services,0,True,8535.239925
+MY,Business Interruption,Food & Beverage Service,0,True,10410.44129
+MY,Business Interruption,Food Manufacturing,3,False,11562.20471
+MY,Business Interruption,Healthcare Services,0,True,10821.75177
+MY,Business Interruption,IT & Software Services,1,True,8128.112697
+MY,Business Interruption,Logistics & Transport,2,True,11982.74073
+MY,Business Interruption,Retail Trade,1,True,9750.247631
+MY,Property / Fire,Construction,6,False,19953.2835
+MY,Property / Fire,Financial Services,2,True,12882.42502
+MY,Property / Fire,Food & Beverage Service,4,False,15712.70762
+MY,Property / Fire,Food Manufacturing,6,False,17451.08943
+MY,Property / Fire,Healthcare Services,1,True,16333.50755
+MY,Property / Fire,IT & Software Services,5,False,12267.93896
+MY,Property / Fire,Logistics & Transport,4,False,18085.81368
+MY,Property / Fire,Retail Trade,4,False,14716.26283
+MY,Public Liability,Construction,3,False,9870.044323
+MY,Public Liability,Financial Services,1,True,6372.390086
+MY,Public Liability,Food & Beverage Service,1,True,7772.411025
+MY,Public Liability,Food Manufacturing,2,True,8632.314887
+MY,Public Liability,Healthcare Services,0,True,8079.494457
+MY,Public Liability,IT & Software Services,3,False,6068.429853
+MY,Public Liability,Logistics & Transport,0,True,8946.286094
+MY,Public Liability,Retail Trade,2,True,7279.511986
+MY,Workmen's Compensation,Construction,3,False,14472.33398
+MY,Workmen's Compensation,Financial Services,0,True,9343.763268
+MY,Workmen's Compensation,Food & Beverage Service,0,True,11396.59808
+MY,Workmen's Compensation,Food Manufacturing,2,True,12657.46536
+MY,Workmen's Compensation,Healthcare Services,0,True,11846.87104
+MY,Workmen's Compensation,IT & Software Services,3,False,8898.069828
+MY,Workmen's Compensation,Logistics & Transport,4,False,13117.83778
+MY,Workmen's Compensation,Retail Trade,3,False,10673.86582

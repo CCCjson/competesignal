@@ -1,0 +1,100 @@
+{
+ "key": "4b4b526d1268638b7d1bf28e9bf414c18c2889ab4190a6c73ef2fbe20da6de76",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "10c1a43e605f0fd25bcccdd1f02ef7a6ef74a21980af654a73a5ff0334c2d42c",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "chinese_form_5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T09:37:10+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"承辦住宅及商業樓宇建築工程\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Builders Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "30 Jun 2026",
+    "date_type": "effective",
+    "raw_industry_text": "承辦住宅及商業樓宇建築工程",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2885,
+  "cached_input_tokens": 0,
+  "output_tokens": 802,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArnxAticgA999wyzNA9",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"承辦住宅及商業樓宇建築工程\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2885,
+   "output_tokens": 802,
+   "output_tokens_details": {
+    "thinking_tokens": 490
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "templates": 154,
+  "template_rows": 350,
+  "five_section_templates": 8,
+  "templates_where_sections_sum_to_base_premium": 154,
+  "single_documents": 17,
+  "single_rows": 17,
+  "single_rows_with_every_field": 17,
+  "rows_with_parsed_date": 367,
+  "documents_without_document_failures": 171,
+  "rows_with_industry_label": 367,
+  "rows_without_industry_label": 0,
+  "rows_by_industry_label": {
+    "Construction": 55,
+    "Financial Services": 44,
+    "Food & Beverage Service": 45,
+    "Food Manufacturing": 51,
+    "Healthcare Services": 20,
+    "IT & Software Services": 50,
+    "Logistics & Transport": 56,
+    "Retail Trade": 46
+  }
+}

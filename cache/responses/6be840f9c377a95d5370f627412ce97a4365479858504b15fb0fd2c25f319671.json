@@ -1,0 +1,100 @@
+{
+ "key": "6be840f9c377a95d5370f627412ce97a4365479858504b15fb0fd2c25f319671",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "4773f07fe09e7e31ab1f8eee9186e287f3bcecda816d44be36314c29831e2596",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "chinese_form_37f5f3f87775"
+ },
+ "created_at": "2026-12-19T09:37:02+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"金獅保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"26 Sep 2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "金獅保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Highland and Brothers Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "26 Sep 2026",
+    "date_type": "effective",
+    "raw_industry_text": "提供軟件開發及資訊科技服務",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2885,
+  "cached_input_tokens": 0,
+  "output_tokens": 672,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArnSEaD8jjpg65zvjb9",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"金獅保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"26 Sep 2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2885,
+   "output_tokens": 672,
+   "output_tokens_details": {
+    "thinking_tokens": 379
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

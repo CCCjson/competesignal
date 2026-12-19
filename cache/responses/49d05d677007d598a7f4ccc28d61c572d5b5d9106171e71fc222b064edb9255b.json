@@ -1,0 +1,386 @@
+{
+ "key": "49d05d677007d598a7f4ccc28d61c572d5b5d9106171e71fc222b064edb9255b",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f282abb789e34d8ad98e96591c1a1fcaa743ffc0c7bb2b5d70bf9b03c202eea8",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "d268a0acd190"
+ },
+ "created_at": "2026-12-19T10:05:45+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 29500,\n  \"tax_amount_printed\": 1770,\n  \"previous_policy_number\": \"POL-MY-514901-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Sunrise Agro Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Sunrise Agro Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 29500.0,
+  "tax_amount_printed": 1770.0,
+  "previous_policy_number": "POL-MY-514901-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Sunrise Agro Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 15900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Sunrise Agro Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 13600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2489,
+  "cached_input_tokens": 0,
+  "output_tokens": 741,
+  "cache_write_tokens": 2486
+ },
+ "raw": {
+  "id": "resp_0dcb3f6a041cd224016b2656f5ace487d0abe3d12d4e363ba8",
+  "access_programs": null,
+  "created_at": 1797674741.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0dcb3f6a041cd224016b2656f77dcc87d0b907594e33c5ee66",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb3-nWJXfrn-6hn9AziajzWT-raqP2YOw8gV2s2NbbnK1169hzg3vc-aPZIq6kTE_B3KgHotRVWuPw7lCUnPGewhDljydO_uYEWKOh6T8CkgxJvGwPCCVApN-qTowxG7XYzffVgQ2cs5119VnqrlPtfTeS5FR_DE24YgB3NhzIjORCsL04D9jcq5zCpwKt3h2Rt_O9UzUEKxeIQIf8EpFZ7ymVgCrwUUGD1L6WXklxPyw_ng3o8A3PHzOkrfj1F8bOt46OU93Ff8ev1nbCvwhEEVATvml4p8gxBkmDYqe_VdYaGOf6f0DI1-0mNzH8PoILvGBjzr5XXWiX_lf3JC3ubwO1z95pQvhmKiN9vMRIbtkI8qQY1AIsyGU9EDS_ACRCWz-lb2EburH0WBDYCFPgNmJTmK2rNJYpg7wTVcnj4eVoLXu5bRQgrU0iPXuBv5SA5SLc7cfQPvK24KrRL5SXWPzvt5r5YKHc9o2lXozqcGO9yu1AT_4LkK5eS6630V1H37lOLt0GFDvW3PzTLRJKrmCBkGi3zqIf7VkBNbAXW6ItzzG6zBcHoOXNQ7tx_xwYPhgG4qdg1sMwyvfAAVBlLXtevjm9Tip7hPeMiNbxZhfnuLjp3JUymFt-ulwiWVS_a86tCipS_dzSz4MpEFaQxqt9pj2-GsBX-XIn5mO7r-_yhP7fp_aJt0nLL0W51RK8SAJYOinFZn9SlRZfm5pLhdrSfo8EfROFv_ZJTeuEuf4zGigfdA1r651wpFQqAlNn3bTL17V-OAYO3s3lYOrF72DVAOdkCzz738hOCzHiKr3x0OomXPS4wvlK7wTxRZORrlrwQRmt87K4fYVG2mp4C3UYVXWrFqpc0_A6JUwR64etkw_vyPAQpdpA69iUexIQBLCDIqm02SyWaIXrNHpkxRVx0laSTt1yqJ6fpUVfvtG8otJJVQ96yJ1-APnXFimAJB8MoMdWmc6Eis-lDPMvSBZ86edLVRkMToYyBUaTbYjV9g33ebDmPvXIv3CBK89aSz8Cb78hGJHJaZNFS4ahDUHolXZZAB4FyQoEeh1vAM7NH4O5IZ-nOJOYEN7fGGht35cGT1iwugaCazPJU4skNywNf5IJcppiYWuh9DAcq1JOGGEcEPGvckdIiCOd-lmZ3bl5S7DUueM2VKHK-550CKGazt71C5ZGlIXqded7oxQX62GIpZaS2-Dbs0WS8or43rWWPDuwkelQ2icAhvJZGWtAhryukVFE1WN60AnFELkv-iQITaO1rPkTj8JoCfYwUceo-c19v8AlA4xaGFXKOS0coFL62XOaTQy5FRmN6HpNBFEnEWhHdh6U3ZmYvqp4hDFSV6n6vioY3fzRRuSFq6o058ygi7VAZd_87iZ4KQqa9YW_Er0-JkQyR7AwLnzJV22G0SbCEtpB5wsLLXrL5UhIPREmdKJk-_Swx3Xv5Bbr3v2gZwAWUST4Yi7qynLSf7vDlybAa38IFvHkTX2DAoWw7uEPavbhQh6ZyyPKkWodFJDfDaY8zemGJAl7ch-bNLd34p-c1JhB0Spe2S021I211CKHL3ukvJUwyKYcw43UciyCrqyCHt0S4-MCpvB6pTLbOZmdcFPJE7_8g3D_SwcHTe3sc5heP-TpVB_i6-NhgWrS3CViHUudhA2hIzL-AFakxcXtAp604EOv6H54V_UvmQHjxErXIGVYGbOonphgXpztZNGtnJrt-WguJ7eqeIkq8VlGUKBhOmfzH8MyiJwImSMIReoVrKIl4JwTzDtu5RL9xER1t6YTpU18Xrl1yEVAbOVqEeqDOFxiVFNk1Ox7y1dBJ7M3G2gAIPgQmCre-hf0YNhuB-vnCMEr4Skw9y3FG55Rw_WcQV1Yt5QCGl0cQmxq8_mrg02xeHB9OSpHIdMAMQakfoK08-8ltbxkjziSS5A4-6dpMT8QclOnQNNCgyCHLdOCWReTNACVzFlWzktjHazTkgXFfOcjCCyrWIiaNvsX_hj_08ZgE4TNZcpdlenjtKoyXn7HGXoow7V-luUpDvvqj58D5FjUCoiUNQnCRnKNLZjx8ZKdfGHFjubohv6awNBrMiVX8p55VIgf8nodMNZ3qwkPNtfr2STq4MnM8U8009gEKAL3Z6_M07z2zZBajX_JcTgHEzp7LLYZUiHb8O4EepAuMDw3esLA4kVh1y5_nMVUl3SnKS1pBK0wv9XOAYt7thRD7x0IstdZvy19J9CmfhML_w_lBeN5YooNaAhWRKFCdpuUOzTT8gbeQ6T1vMekdNE8_zrn90Sb6DNp2rDpzxb8AUdX7Ruumlw7tawa96j7r6GAhxLPrHNyK-XXTbTB6mH-zzmf-E5TnJ0Qljs67PchV9k0hiKMu4W53FsO_3cvHf62G2sL4OfKGTVSFsJW3OmE_MykA0bS88QFuijjQ6jBFIxHq4u6IEI4iwBXWcgmlc0z3wJNaS2GdkFINMEqMlv71eVGFZbHCAYhDujcGbw2ZV5nUFwhhla5fHnTG8QrM9xG4YqHp_kQ54c3jo0bQtm1vP86N-SQeD-r8LBAFi6Bo2SESeO_KVpRE8iPyMn-QcOP6pf1JFysTqhmmmEpoCgIpKxQqNtEYHjw0_5nl-OKahlwUMLKatG8IC_HSqofQ5DHeHGkTM23TcXXLeMpktrWyYVbEfezfZLpjWvpucbFO9gvJN0Zp1wLjG2m59Rp5OgX9WOYqjshdIjgb5Pj2-RO14TDJ8UelpvyPR7Nhy0lzuyKeZvG0lZq7PuSZ5dH7oai6TgxSaAwxdkKd9mOca3EWQ-1Ac_tzlkMgy9rMkr2O2K1nYDJzT6Ympptuos8Vc8aTiIg_TQxgEdRHOC13-ZnSwSiy_nWhEloW4fQiHWTYh7xhDUnZEWT1hMYPiEtN_rLoipSouZxwLqonWnvCDa3Mn24Pg80cIbJwU3rK7A_pcwzMDNSV4a10oouq0B6mCf_elkd0bVScyiaED50o0kJmtcQIaspUUcIZAzHfPwkmnH1-cJf19xnk49Wvv_USN71Kkr0Ok7uqJhUmJwL4kp0FYRgEir_7W1YcbpWqiyHSxHg_CS0raAg4DXtwtHC7DMOfIl7v3hU39YGKjpqtRR6aNDUNw06ADGbvD8FDIWaYAshd3V-K5axwJpcLTUnB2nn8qO3HJyopo7Nm_VV54p3wajgDEWrgPNkK8Zu-UMQz_o6-HVG4FfhsK-siy1RSTMvhHSCRUWc4gp0RzDO981lW5pfNuqJ0cZrRnHPXtWm7k0LGu_pYhcRjo2uw3s71sknIZc7_HE59kH1Bs48PR09TQmbr2b-nkQTBLheFwWlrNhNbebvyrkWfVBXZqXY49aJT0mmreo_qb-jh5hASu1jSIYTQjMbBgjE1UAzK2ZoPgJxtvKSlBKEa0WvlWdJJhSJY8tKJmJzxd8m-xd-DOhAb0xjX52zI2jYoEvVfJwQVvprpwNAi6JDMQ7nB_zg38EydRsKTT5vAC2RDsVPda8kE4BXtvLNTNt0EJPD1JBHk_vbVH2ZQdUesvLe_bFxMzXaUD1Jktu5LI_4Va2SRzGBKZvXGeDquVjIk7B7AnPdk-ykwb7FRblfiAVZ8-jtfZYR7CrLNzhOHcwYQQtUAVb-she2uFMpd_05X91C5GhRsnr4L-VGKZeoVUZZQGhWCfca6YpZo4n5IUTQHnNyn6tzD7nQtZXxJlVz1jIskyPChcy9bm9-vxEcJCFZUNWTaaS8HNw1_Kr2l9u9YgZwOJam7LHKBMQkdn5aZ3lCvsfDe9FWRFtm6NIozHXqp_0XCgao1YDMXHdL7FVsZp4_0khEmhydJy3JBHIdFOct76QDPaKMuUpOz89hOnG5_RqAbOyX8z_bLh8FrHvQ4cI1Mpu8LPTFF7CiW406hxY1XYzs1D4vDYwVTaYjNXrkRchUbmKQ-zp-LgY6e5OMc1FOAKNWh3rtMb5_jxQewqbpRV1Wn_mvaAxWKjgCKStDA6VCFtYTkfkxB9L_1zkCiW3VQPrhYHtfSf2Un1xnliLCbG7_fNF71uL8gazELnnm0mMhte4miuAKLEUMeN_s6GzmlXfcJ4NqIQBue-ujNamPYqtrsQH6sELiu__tPXs8pvJjPg3hQiBMS0GZLTQeFAZAlREv7T0RsVWUyZ3hh2o04oAcsIMomzF9XD03lElPeDRVhkgPppB92g68tfgfSJkHAkUF9QUG0t4zM9F_B2W3FSZmfSjpkAh49g9jjaDJCHPpZUrOTwGid_zsTjIPNkI5FBDN6y8sbkG1EjyaVpUfi2Cqy1Q3hBdgkacq_PHzE08CR1Xf02bfd149ZaXL4RB6CNsgSpcj3aOv5WzGwbB9l46GPovgNv4_qhxFFS7kuo1F3eDgMlHy6rk47v0OvHq-ENwKCPpoNqGBtLE-0qSotxYXrkhJXW5GWR-bM9TIMQq-836d7YsELKTYZ15JrP4oynfhA0dbWr91DD0TofhHvBwmr3Vwk9QVLgrZwKUmpInvEPFRg3bVAlfj-L8se_w8mWg6YVsDpajFDNI1s3Q1sh5mtvldpP4zwUQif_Eaq_NYh0o0RFU7ySRX2vjJiUm6M8wZsg8LTrSXyPKgnnHQLQR0jU3gnPUSjiNzovmCV0igozOL_8rYkcFEVunx2Shfnm9ae1_l_z5d-iVzCAgMrQfCWg4dKJK06smNIMX1YxJ9-y0VY-KWpg_olLoInobj82Rop3TJLh45uPEs0KmTCMN5fd-31047p2CAJqoiRAMq4LcO1rWAAxphfNkmA2fhuBRO2adURZOLLmwPL9E2SjV9X_dZSKzidI_a0r_1_iFUO9Lo6tiSp2a26L4W6ao-jpRJAEHWqGpLPMcnRUyHr3WBbpqF1QMJgXytr5purtVvSMVG5SibDv4W8SlQ-XTkXkdnDZhIIZlpPIyL98aqWy-VGDcZDtNS-FDzzu03wffpsEjKhv7projYr8Wn7OLwski1h-zFGtUPqR42MEppkhQ_P9rtUkqmfHgICbrYXBGdl6s5_FEuTczxf3k3IbdHPFfwmFUV6WESby0snKi0QuPIklruKvuQM6R_WPi5hRqJUeMhbffdjOjOUhfNj8w8DS1DdXOR0zy2BYUezI-hhz989lSgoyzXTU2ltIJCt9ufcRjh97swoPINCobl3SXixbNQZoMWdRVH-i9GR5griyHjT20lhUt4-AGUpFU0psUuooXtdtuN56B9T0XyBwwLO3vG1VH7U3z6m-wmbJ6kr_oxLHp02KyWfZsdru9FoYiSMBk5oota9WetasTQg6ZV8rdMdxmxuab4eNgLyIeziCIHeNI8C5xN_",
+    "status": null
+   },
+   {
+    "id": "msg_0dcb3f6a041cd224016b2656f79ffc87d0a2dac53c8b73f8df",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 29500,\n  \"tax_amount_printed\": 1770,\n  \"previous_policy_number\": \"POL-MY-514901-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Sunrise Agro Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Sunrise Agro Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674745.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2489,
+   "input_tokens_details": {
+    "cache_write_tokens": 2486,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2486
+    }
+   },
+   "output_tokens": 741,
+   "output_tokens_details": {
+    "reasoning_tokens": 232
+   },
+   "total_tokens": 3230
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

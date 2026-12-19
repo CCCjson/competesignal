@@ -1,0 +1,407 @@
+{
+ "key": "8a38f908076cb7d8a354979e158d17474a10fc36ced697ff24dce21fcdc81e4f",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ae84bb4fba38c5069ec9a0a83e105a480bd57065077c42cfca14275c2faa4f34",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "fcf3b42ae832"
+ },
+ "created_at": "2026-12-19T10:05:22+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":39500,\"tax_amount_printed\":null,\"previous_policy_number\":\"POL-HK-139198-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":18300,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9300,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":11900,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 39500.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-139198-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Cascade & Brothers Co. Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 18300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Cascade & Brothers Co. Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 9300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-09-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Cascade & Brothers Co. Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 11900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2654,
+  "cached_input_tokens": 0,
+  "output_tokens": 697,
+  "cache_write_tokens": 2651
+ },
+ "raw": {
+  "id": "resp_01bc8a76d7645579016b2656df72dc87d0b4db9c28f865a631",
+  "access_programs": null,
+  "created_at": 1797674719.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_01bc8a76d7645579016b2656e0f6d487d09210733856c5f2f3",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbgwJ-y5Yww88jK-Z6ZsP2tKclkLGrFyZjncLo8JENs0zLS0ZN_z1DhOiqYA5b644FvtZzmQpSMnL9Fkvo84LsL_67trZYeqnbvgM4dQ1s7Il_RTcMke7_YpfE7GzXABp7cQ3kUz2otWI3whOwc6OtwwVpvBvNHR8lsuPwYKv1F-8ULEMU7tsPEvL8AeHjpn2tZxs7HON4mU8wH3Xtd0cYr8mIXqw8wtGzAJNnoh6tHhL9PP_ZqzrsG0Amfy1-44f1MjfiHi7s7U9I65AaOy6xJ5NcUKWmj-cjnY-MSznNmQeD9s97seT2wV8KfpQf6sSc6sB7LWNtS34X2HvuTpvG1rDYHhzkz-fofTy-RV61iGNTf_ibyFn12ogezfy34RSlR00B_MKwVLo04hbRz3AxQnNubbJPH0XrYSxZgdc2Ok66b8S-fP9OKqk7G7wYMDvvucCVDQgIlR2B6tE_5AIwSuulajtXCH95SsP3ZTdBGj-KEQ9oRt7KyQqgahS84wXAMQEU0vEis1RPyFnrwj5U2NFZRyJpvS_x84c3R9NqBKY4ZHtTol0X8yLoYAxIKUoMHRkDG8_tVtzgvzhrX8PuZ60Sz4sOoWQcUkhoUF8S0Ux3UTeDaduNtYOStErG-Xz2Gdx5u0Cg-iMftIa3m4lsZaxscDV8-5Ky4DPimw0Nbb3cu8QzfRRLoL67xh8aXQhvXOck8RL4mBBQm-XZFda9nPItnPfL4w0taGwbMRVwoliphAglSFxRfQlKo8N33K_N8TWMLlabfIFDS_l-Czruf-jOANX1Bk-oNKS1Wn8ti0rD0uQn716P5HMULxCerDCDsOoU634Km3Y3wfwbc2VqJNFfcazi28mxYTbCWLz7ZediWAKwv3vBQRLRcfcejEnGa0rmF1ZR6dea_etZZDXB1PAVcNTp4S9Vn-TAHhWZzWIk66OMbspsK7VGYpz0URMKrRsNKsB3OR9cmyx4FER9Q8NEew2QqamdimW0A9vhtepH0L8G3S9q85h7GGNgl4ECGDVlyx0VHkw-Ng-Rp3qm3Kblqo-4s81LC33Pi7vhUzb-KddgUhG9DtSEMk0E7NkTjELtrSu_WG-_yAIJVJYa4WdK1NGjbDwwuoykkcqs7XCT3rxJbEV4a9Gqebf1nQeLMc6AdEsTY1YgbKDONiZ64xioUsNYuFi5HTOm6m_N_r-cgeANKzUxbxm2daLzYKyx9ZKh50hF_2eoQiaJ3P9tzJob9h4kzBoL6LFxhkMv9NBm-MurhoS-RHnLCi60UPHcl7jb7SKyeWo8CUE5SZZVS3fAd6zhegm7WIz922hpbFy1R_XXC3cXip1NpGn51rVnnx_AND-IlrA4rEs1wla-glU7t46ljLOwykJHabrTpiKoXr-8Tm65vmhpN-3dIrmv7Po1aCX8KWAwttCwiNncIks88OvSXZvfcNb0AM9EqFbk7_ZryeVvKlyv0EhBmKhjdtjbXyDoNx3DGTXCbKVoo3aTOl88_mV8l4n2CJoV83ELi4WwLYeHbiibI1YLatj1eQgmupoWSFB2bdu96FIx-L8vAgZpQ3qkkiTxms-iAbp_UYSYjSJapbdN7Ta8_Y20sXu0T0fN3-HXeZp_UJN6LSgd9IE47rNNCyDxOB6YgVWnBj675dhY-yMi-9gVA53lV60A2hoYz-j7ObHDiag1Fixrz2HkeBpckMX00SR5FpoE8xhUhU_TvpHRt_0iweqPg4fvZgGVfgcIipCY6jxZuy9Uf_W6mGDNkaIx2nk9zXK-d2bLSvNaV9EHuh9TqDCSm_6x5m7IepjsOtGIGiWbtFe0Hqa8hhs_VE2abnUD9zZa4DhsXxrjQz61k1LOn6JyUVlqwwIvvg0FJH9tB51sYeZnj7s5PSZYx7AcvUWRPfJAlBTM_WaTK4v2fNg2VhpR3YqHJHxcdfRrJCoRv6NSIWbXLBu4ZVbJNvPuyoMAPVyH5C8CMhg6v-h3BfqggHyv2LIC1PuqIAbM6AsluzeLVEbWMA7Cc7cwQlfkqSn9pU18dg7jkqyGqy_vP45sBUg1KS45HZtDl_uF_scs369cbSr7BaLkLkiRYnK9Jlyr319vucCCR20kiIrIIe9hI1DLJivkICkFbmH0LQKdzTDGGZXxJHaDwBDGNoDezLX0A2ULFC4tVAmJ2AUIxQTmW0W4auNWDHGzPGvf2Ts-7XG_Bz9u6BmwcpCHR9Y0Mjw7WT6jALmOJ59Ym8iupTWv2QotZGi7xnnECLUHEfCIEykeVquuKVhtiPW4fshrxn1jxE7X1pKKZdc5A032YIG5lYH426zu0JfXJDoRdD5rSts2R9ICHgwH29zzRTeF6qCQkjJG7EDey4eb-_STTiIFmC7mwlxdMBGD-0IE_dNDB84_RE90r6ucdhFMGEG2JMFzzm2DYS4DDZCDw1Mo3lz1BHtpK1aIwuVwVbAZNT4eyO-c3XrbB7W_sBK_OzZfyxi1mZ25UMppoYyswtLi6o7qVCaNi-U1kox-VbuuQHWlvT6hsb-G11MKSxHYTY3Xlke3oOMtPZnGvG9s2_ytYDhmjLGrkH5aHH4Sgux0u3wlE1tKZYntKR5wbcTsKWyVlWiR1r56tAFzp8zJtAZczS5GoJ70vGNT4p4czur0oL8PN__Td8-ICVFTzh4nuu59uoHX-4DnM4-yDoPQpIcbsUlLcR_os9S4QkmGwTk4L33IjMV61i1l1jW8FwgAvKj_NvqGKi4Z95t0vTzoNifXAMyUIu5hDeBW4nP0AD26CtdyfBMmxKJaYIOx1gDbpfsWqF3QzTi56j9EEUKkKbFaMY1LCKiPXaVoqXoD3a5tdoFVU8rFUDZWeb-BsTDUzjKc_YT-OI_FmX9se0pe8ywq6zagQ3wixae5wKhtvEiIClMt8EkpvaR__SH2C4cINqXj3iidtqj0rwvGYKKyGNFQ6d9ZxcSBus0NF1zgv0VWBtbzN-FfrRuZOdadSfUr3HMEsbBypOWrekFIxxt2OXJHrjMfAEzgnboSKJjhj3K7aU2CJkEivDHtheHpBsTp12RbZt0o1ON_jz3-UO0UqMwSQodmB6LPj6Qb4I-3M8e-9FmE692NsBXleqxDhZQ-lmM0_5sCBcImapjVzG1VsIdtKJAwBZ7AFAg0Jt7Kqcsg82lqsbp_IdXubabvAwE2vJGi_0aLUqNr8iyUkAyxtRwdIQSE0SITVGaAh4o-TGJ7E9dHzEGwiNQJOxE7WsqXHAijWuTNlnunYCp-J6UxUGSH-2Poy0Ui4Fbb1reDtv3zr-bfpy1N4KQFftqPPpM-xj3x9VBy8K1wGaNq53D_x7HHzKrC6x5VTxZzEmTPUCfASUHe4BKJThLb1IC_C6A214dVaGOJS-m_zxgGp81xZCP96gBkOSV55Ldx9M9yB2CXK1kofl9U_9S_EGvk9AqgCXssEJRw7h5Avxv6EcelGuVbSLzET-xUVzT8HZpbUk7IIiwTY02_eP7hk7Ki01GKDegYRB9fvNCFTlXxWWi1BxabGV0LzfwSHwhH012VuEuzOA9v9BzzYvxEcwPBxkc4CtxpeNYpPzJjmT2DkUpULyU60ufvUERpMRUPd2XNuyaYtO_ExlJSiqqZezwRgcqnd2gY_S5wtXg7mr-RJHqr4-L1iuy6TAvTPrswQfvL0kmpab6Sj2eX5OYqtL0gmWz_57e7bUN9fbiCy_iK4D6ocmyLpd7x9sNj4obyDM2wPrTVRF8rRNwGDvlvevbzQw_-hH8fAUtK8oLTBpf4EP1ce-Sa7MuTXw6u4r3bX89V7pyP49IfZGSvs4zmmtUiUS-57sZ_qSnXcPKN84xa8bCpOHu7Bf4niBc-iP8fN3f8Kmd80d-3bIs78pzKTe5iQSkB2n0zOVvTuwGovtQKHzQwHzzyZliHzZKsHCFawJ1TRUfyeIDzxT_lOFWDQPo_xm2dCYWg6SOiyZct2uGSAs0UX5t5CFgNG6Ti6Z_Vast050u-MNldh_f6h5QqGy1YVQ0QvrmDuWh0DA4lZP6c7vE8V0Wdu9qrLV6rNtNZWPwfRAFq538rjDpwmRNgTlIJ6n50ymKPCwrGHKW2Ql8ADzCv5NE5j_ktS9OfSoTtgCpv96B2xv9XrcCN8PhKC7FAMXgP-ezwAZg72z5_TnCPCYNGmc13Px5R0brZi92ApAJtY8225W0o--9OkpKl6okRHCY74CJ881-R4urne0ndJEr6U5yJFEmRhs2qlWsXf8IKmh9P0Yy0vIv2qZpqXuWQZQ_qOl1iSq5gPbic7HbF2EP8AlmFHeDlLxVCMpRqJ4xl4Mj_9eDegyrEse7scI8CySLxiNHPSe9oLddxNqUJRTlnXt4DuujGZxWNSiN74zrNUElRHZW3IAuAE0wSNPpEKZYff-ZW4Q-EYve1lOhaYLuFGtCc4YwiAQKFeXGzo_3hv98cdijiSbwDVigT2ibA01HrOf6jcFrmHPxrUp9f98yI1vjlmZZRrB1g0N5CfNdUfSwfrYa9v11c9u1LIzG2yxYQCZw2q949bThRho-PpIbYQviMFRk951q7iDuQz55Pg67NwRpbfVmpgJDe5FpDWZVg1hy9MrsSbLB5kBbLkscex-tOhnUmIpeHST5nM8ldqI8hzPwUOiIfXUipROYitc3Z_YoDUu32HrZpx15bCCRaoe-HXLUTsOFNZGHi_1TqALl4vEyQ7sWCSi4k39OHK4TFwPOSda5TLO4WasAKYVpAsmrWvWD4LHRMrMsP5ETv2w5gV10rvnCjOskZJUIXjK-4cahH9UKopfOctHEkl0hq4IK3RUBrpswqHK4mCpw_1VkD35tmmI9IYpCaEG8tRum6c55xH1uCmiB_8Ucg0H8K7Kw2_OiQtb9w1zfgc-mnXrB4pozPGB4bQ7JVZsSQm2-cdIN4FLmhQn5tfqG45T4tW7tZValvAjNeuloml4GoK7xYIvHdQtPj7DOypYKjWFYoz5aFiaHpUMiGuXdo8gw7lPuyP0uuF2iBKSwZLwRcJDQuptsybjitKAD5d1suCBh-6QE_i_0DJIETj0VZoCfB_bIQHpxY3QpNMIiqnFP5Qbgvx7hkAEhjld57t1LaFL5s61vfUouP_Hrc=",
+    "status": null
+   },
+   {
+    "id": "msg_01bc8a76d7645579016b2656e107b887d093ba652734b2ac88",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":39500,\"tax_amount_printed\":null,\"previous_policy_number\":\"POL-HK-139198-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":18300,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9300,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Cascade & Brothers Co. Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":11900,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-09-15\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674722.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2654,
+   "input_tokens_details": {
+    "cache_write_tokens": 2651,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2651
+    }
+   },
+   "output_tokens": 697,
+   "output_tokens_details": {
+    "reasoning_tokens": 215
+   },
+   "total_tokens": 3351
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

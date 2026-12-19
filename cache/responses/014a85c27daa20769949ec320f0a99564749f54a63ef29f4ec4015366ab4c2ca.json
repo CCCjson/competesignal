@@ -1,0 +1,184 @@
+{
+ "key": "014a85c27daa20769949ec320f0a99564749f54a63ef29f4ec4015366ab4c2ca",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "42c50e9824892d3fa92d9eee98093a904d1cc056759e9a6001012ce272270d20",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "30f9486c0380"
+ },
+ "created_at": "2026-12-19T09:05:40+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":81200,\"tax_amount_printed\":8120,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":22200,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":17700,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":19400,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":8900,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 81200.0,
+  "tax_amount_printed": 8120.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 22200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 17700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 19400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 8900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 6120,
+  "cached_input_tokens": 0,
+  "output_tokens": 2349,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiApPGEC7fefkBjp7eu1L",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":81200,\"tax_amount_printed\":8120,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":22200,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":17700,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":19400,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Red Lotus & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":8900,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-12-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 6120,
+   "output_tokens": 2349,
+   "output_tokens_details": {
+    "thinking_tokens": 1064
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "4cf8b8dbeb4924a95df3ec2c87c1658fa08513e188af27538a92f3c14a1b1281",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "d1a778498a5b56a88177efb523b6a8e645a0921a576e9798e43db525017a751a",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "76d68472cde5"
+ },
+ "created_at": "2026-12-19T09:52:58+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Meridian Meal Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11000,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"04 Dec 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Meridian Meal Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "04 Dec 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2813,
+  "cached_input_tokens": 0,
+  "output_tokens": 655,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAsztS7UjXX5dykuWZrh",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Meridian Meal Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11000,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"04 Dec 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2813,
+   "output_tokens": 655,
+   "output_tokens_details": {
+    "thinking_tokens": 346
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

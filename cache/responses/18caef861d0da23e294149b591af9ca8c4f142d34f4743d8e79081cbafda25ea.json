@@ -1,0 +1,105 @@
+{
+ "key": "18caef861d0da23e294149b591af9ca8c4f142d34f4743d8e79081cbafda25ea",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "4773f07fe09e7e31ab1f8eee9186e287f3bcecda816d44be36314c29831e2596",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "chinese_form_37f5f3f87775"
+ },
+ "created_at": "2026-12-19T09:37:45+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"金獅保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"26 Sep 2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "金獅保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Highland and Brothers Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "26 Sep 2026",
+    "date_type": "effective",
+    "raw_industry_text": "提供軟件開發及資訊科技服務",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1726,
+  "cached_input_tokens": 0,
+  "output_tokens": 305,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:37:45Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"金獅保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"26 Sep 2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3u8FKdYeIXDI0JJ82MbNdKW229j9xOP4JGoGQz0XvbAuYufyX9u2jHUcHNc7t2qzw+M3IQ8o8KHhCw0vcZaOh3jmoNQe+pthir5nEZMiQfZuKR5yj9B43S42NX/IPSEV8THWRxxALYkKrMSBzwLyCq5nIP+IQ0dq0PidF3OWITmg2eJToGOdKbp7sq2SB86l9y0mktZFffbjHAGhJA=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"金獅保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Highland and Brothers Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"26 Sep 2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:37:45Z",
+  "usage": {
+   "initial_input_tokens": 1726,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1050
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1726,
+   "total_output_tokens": 305,
+   "total_thought_tokens": 0,
+   "total_tokens": 2031,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

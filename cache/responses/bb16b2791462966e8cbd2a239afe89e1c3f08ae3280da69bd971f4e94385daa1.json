@@ -1,0 +1,202 @@
+{
+ "key": "bb16b2791462966e8cbd2a239afe89e1c3f08ae3280da69bd971f4e94385daa1",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6.3-astra",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_detail": "original"
+  },
+  "payload_sha256": "ec856e79571afb677376f65c30dc339e223c670d31230f83324af6db55f9ce2d",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_13_chinese_form_5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T10:03:16+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"Barrier Reef Mutual Assurance\"},{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"AUD 18,200\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "Barrier Reef Mutual Assurance"
+   },
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "AUD 18,200"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 970,
+  "cached_input_tokens": 0,
+  "output_tokens": 55,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "resp_09d440274931582f016b2656620f2c87d0baf09d3b169e3083",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "created_at": 1797674594.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You check one row of data that was read from the insurance document below. Different readings of the row disagree. For each listed field, decide from the document itself which candidate is right.\n\nRules\n1. Look only at the row or section named as the reference. Do not use values from another row.\n2. For each field return its name, one choice and the evidence. The choice is the letter of a candidate, \"neither\" if the document shows something else, or \"cannot_tell\" if it is unreadable or absent.\n3. The evidence is the exact text you read in the document for that field.\n4. The candidates are in random order. Do not assume that any of them is right.\n5. Candidate names are lower-case with standard spellings: \"and\" for \"&\", \"company\" for \"Co\", \"limited\" for \"Ltd\", no punctuation. Dates are year-month-day. Slash dates in the document are day/month/year. Amounts are plain numbers.\n6. country may be derived from the currency. tax_basis is pre_tax if the document adds tax after the premium, tax_inclusive if it says tax is included, tax_exempt for Hong Kong, otherwise not_stated. industry_label must fit the business description, not the insured's name.\n7. Also return visible_refs: every section number or quote reference you can see in the document, in order, written as \"Section N\" or as printed. If there is a single offer without a reference, return [\"row_1\"].\n\nReference: row_1\nDisputed fields:\n- insurer: A = boomerang insurance group; B = barrier reef mutual assurance\n- premium: A = 18200; B = 18600",
+  "metadata": {},
+  "model": "gpt-6.3-astra",
+  "object": "response",
+  "output": [
+   {
+    "id": "msg_09d440274931582f016b2656641c2c87d0b455bd5739331a29",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"Barrier Reef Mutual Assurance\"},{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"AUD 18,200\"}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 1.0,
+  "background": false,
+  "completed_at": 1797674596.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "AuditAnswer",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "fields": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "field": {
+          "type": "string"
+         },
+         "choice": {
+          "type": "string"
+         },
+         "evidence": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "field",
+         "choice",
+         "evidence"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "visible_refs",
+      "fields"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 970,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 55,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 1025
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

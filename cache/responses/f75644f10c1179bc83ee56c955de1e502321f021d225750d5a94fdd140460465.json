@@ -1,0 +1,91 @@
+{
+ "key": "f75644f10c1179bc83ee56c955de1e502321f021d225750d5a94fdd140460465",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "136bd351086ccbdc5b32f12613cb67073e8699a68f202a7acced05759c7b63ec",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_20_printed_c326fbf4bd26_rotation_noise"
+ },
+ "created_at": "2026-12-19T10:03:06+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"MYR 2,500\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "MYR 1,000,000"
+   },
+   {
+    "field": "deductible",
+    "choice": "B",
+    "evidence": "MYR 2,500"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1455,
+  "cached_input_tokens": 0,
+  "output_tokens": 110,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:03:06Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"MYR 2,500\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3sff9GSmo/Kc4ECQL/vwVAvpn1EjaVyYFV9WrAx3qXO+pQ0dpdsJbnqXZHTcwtNDTTsC/ugwCKFDnVsB7C2UvQlTPFUGS2RE1bi0s7QgqsUuTCQPvfZiDBX6mfuHfHh0Fe0m7oHam8Vrjj6spIzvUcgBW98RKehaVHWRmPXY5tcHyBYylVz2y9bZYMG6WZB5bho4W4yRQ0XJR2+7jg=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"MYR 2,500\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:03:06Z",
+  "usage": {
+   "initial_input_tokens": 1455,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 384
+    },
+    {
+     "modality": "image",
+     "tokens": 1071
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1455,
+   "total_output_tokens": 110,
+   "total_thought_tokens": 0,
+   "total_tokens": 1565,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

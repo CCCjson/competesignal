@@ -1,0 +1,100 @@
+{
+ "key": "50efffd7cf9e98b1d63bdf15651ed5eceb94e9b63156b9ed8ad5f7747a9e3eff",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "smoke",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f32fc52a04aeaa4285df5c7df99800f8035d8924ccf8a34492aabeab9afd6d25",
+  "phase": "smoke",
+  "role": "smoke_vision",
+  "doc_id": "c2e68827c11f"
+ },
+ "created_at": "2026-12-19T08:47:56+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Pioneer & Partners Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7100,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"05 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Pioneer & Partners Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 7100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "05 Nov 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2103,
+  "cached_input_tokens": 0,
+  "output_tokens": 707,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAo2wtTJm9Nda1S5H96n",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Pioneer & Partners Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7100,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"05 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2103,
+   "output_tokens": 707,
+   "output_tokens_details": {
+    "thinking_tokens": 410
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

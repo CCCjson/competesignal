@@ -1,0 +1,366 @@
+{
+ "key": "ad74e111c3c7b03a34682c0af160492260d0f3880d315718b33ae35a1756a7b5",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_detail": "original"
+  },
+  "payload_sha256": "57a59c82be2d3527e8ac19e3cf59458834f526976ff6bc14e77b2f1f8961d98a",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "handwriting_44833b9fba36"
+ },
+ "created_at": "2026-12-19T09:37:32+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"row_1\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Eastern & Partners Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Eastern & Partners Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "effective",
+    "raw_industry_text": "group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1599,
+  "cached_input_tokens": 0,
+  "output_tokens": 422,
+  "cache_write_tokens": 1596
+ },
+ "raw": {
+  "id": "resp_0a38e98db7b962a6016b265059a11087d0ba90333a8ae71872",
+  "access_programs": null,
+  "created_at": 1797673049.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0a38e98db7b962a6016b26505b051087d0a659a09da5f30923",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlBbF_6IAWoql8HET4Nw5PYmtmG-ayqyIChIvOob3tTj4ng3fCu6Xoc6Je0QnNhkWnaS78akVkf34a0fkPkVy4z44qisxF1J90pEpRPl1FtvswbQH05g3Gv-nn4XuSEK2ZWBhP8LX4e6VQDF4OkrSz71qHfSf67WGuTldTi8Rz7XFGz1C_EKvA11nffe4yRfBN3-kBnXaePWBlAxf7J63mewGh6Gx4t14PrpGAZgb2r1Yo-HUQlYN6zzaCB82fcBha3sRxjhWDnukbcPB6dkkgNXi-qcHnFpRu4ZELMuSfZJjboLhQ3_AeVR2Sirbq-vCMSDBdTwfR4FmU4X5cxyed_ZmO1zJlinXG5EvHXgz0io4moKPDtAHhY8bSMMaWn2lFznvGmrW2CHOCs7Xwn72SHii69iU62P5IveMPQzCNR4ucq1pehm7KkH9vljXemeLaH7w9gSeHcQqRyWOQWqvAHcQRQiImJF6IPvjLv-nCclrsVZaSE8zPaEq86fceGet-iDBPEivKxWgH-r4M_Ub1Aynjwe06GXpZ7BeZvAQU0VTmk1GV1qTpX-_lFjlKIbQkkDb4Yn0ZdBZCanfdhkxxklNbrDXMfFgXyYic48uEuKmNybguDY_HIV-m-OiP6yoKLFqrBL8MdUnp5pGFuWgEfotucl8LO9s5YmqGFGTSIgGhH8WxM4p0GKKxJt3c_lCR-TWLIIuq5bouSdV1AV8Q0RuGdhabdG3UegoZucIqzdDsVvXM-H9QVgsNtHZSvHZKkewJ69Oe5HDkwOtfOvWsIePBnXPVVsbTwfnXAbov98guxzDEVLtGauuc3wJWHluKEz_4uWQWUu-b2Isr8mGhNmga4UIxf3vvbRQdGm4KGgx1mf2_HBK4PdJiSl5FmUwUpic_Cc5t8906ex14qx1oENomXqtuSrYqPWLMFzofwUAjAHj8PH1tppr2gtKKgMdYGGAN1suMHEO_wnpxTOmLkDqBIOOI2vi9QlOLHMI431XHe5bN5WEHOihqOtk0ESrLbyRvJf5vOBYwV14ZZj3h8sBH6ZCaCLLT2pujQY0MVPfZaeIE6JXRc_O4vdSFPF9kkcFdVz1HyaUGdSLbQRnsyvuI385tQD-4Jsr57Rz6U6GTjbYu5zePj3VAMVUavxhZYFt6JmEDCZjOHSYGvjYa8HMlUtR8__WI3z5i7DBruSTkqQJMpT1GXn8Wqk-mdnXbhT0QYQOantImXxNOYPR7Dc4Kj0UlfviCPWXpWGTGiMOyj_qVLefzvqPExH_yG2INoA_lPpr8_xJyv3x8Pvv3OefcSKRB4W9GP5EIVoxJ7xW38AO0g_xUy9EYfRncb_tiUxy6Bk57AMx1ImWP6AAtphJ_MOMuDpnNpA9eKV001-gIwE9QxzOYedgb8G8pDeIYjyrzjkE3cvVLX7TjXLs4QhUs8VKK5yL4prRFQRGT0k98UYowxdxknjbLHosMrQa-E3cD19eGgRK0hMeZvBiOtt3--YBB24UpgAqqj_qyVxlZSTf9Bg7zWKm2MyHagEkqX99IF4_XmoQY2wukwWTynvraJB-Rz7nTny5yTWr6CNVyI8ZczagOdtYWpxmtl918gutd-qA_Hp6H0WgjQc-QwcTjKTq8a0roRy8EagOORjN7JIqlW_38-mQa3uMkjig4kPl5KRfn_wcXDzyVimiKI6HA3DJK63v4c93Vmr2I3Y_juwQFlUGVlIbC6cZhk2Jlgj3GpdSeHlIYrMt96zaX709OlgKKuhRzFw9_6xH-RZTzIieStDfcm-LEh3uwqmIYhKDXuCO88ouqY31eimL0SY_IFOYyiepjTKuGC5PLtWK29OOwga62pHR-4b9KTNMKz4aJ7e9M8FVoOXPm3n34BB4bVtVmQiqC6L1vIK5S_PFvmpKnp46Nc2Inr5TiCQpkHuSikTJ1ESe_hjUfzBB6p5njc5OHz3pysQDqgsHsVgPFX_uDZC6oqiYx7a8eCqshwnKevljWWZM6KZGIaPox_W2b_y7IVhqd1axDJ9G8dDd3gNMP4SUeLXmu_UgHPHqlunIs9rgdfSpxERxgNlOHJmFR4XQoIyVASOQtoC53yrJ_nZPKlYsxVM6gn1nMN3-gBxUGrhxiv2vrSBk88LD5F3bnQXm41AXp4VZJhEOjE5BhNsUWKVyXiIDwU7N9LilkFtd4EF_U-OGtSolL-dtCqIFR-NfXNfjToEewmeXHnWCYW07cPYqbgERfjOk2eiXMXAHOxG2OTp9ZBj8Z_LvLYDZlQuZiT1rYh5V6L0jGR99clbRyBQj_N2Rne-VzNgBri-42gvUPjm_OtdTyQdTXZamtqNQlg8hywK5VXKos6nULzmwefYOpiuU-leAKpJNjBsxWbfPIVxpMoefV33gX6s8PZaDvj-swQPp80rfnEFXCmh9yG4GmhmbikM0gqE-QohSvKuojFkmgg8HMaqi-tMmSdgddOsh-FSiuho4ckZNESjd3RAhCdAt7_M_i9A92mbJjIF5xo1mdS1Ws_tLsJG29kTfGL0KtFbIHNqCKlct29GDkoZAgFW-CUxSmwPpf33HwhdL5k3FSJRsjBWKZpVHdROBcpao4Dj-hZickQaaiGgnCS2yrsZxX5yNCL2VjF82883wW6jCFUUQXdbS2hbN3PW3JRPaT17rbUcd62YwtPjrWdV9IwLkqnz6nBW4CQjHOBJhl_SzVZd8myRQ8nGrmcBt4nJntARqmV5KVnb3-BHYrlbJlwoRUwicKK2N9fIC7KBoYS0aKPXYTzl4H8tftSWByrkwHgP6lOglx--NedIpx7FtM4E_DxIv_28irACg9LEJSjdWWRW0Kl_MO8lFEy6whZnSA5Pi_sLlnUUZh3BBuSSJBXETMgQc7MsRCIaJCS7DIbAAJUJCjx1xL2y1MC5iRtLr4EDDnYIgm8OjhFz_qmhTqqMcd9TXfIc7A-MiZ62GCto5wbCzi42zYcHKdcna5kCahSs-kR2Z03Dlsf6wB61Ddk4_y6vHJLkiuEbx6HANn5WmLVmcwbiuu0S3OYyOSV253LLkUlumCBO9Xctu8bJqH1QIerXBZpb51CvvnrEt2Nhnb-8Q0y5-NPjDApUmyztFOdu0nnn9QuAc3v-Unsxh_LZhX7UatIFNEM6H49g27XxXBa4VAA7scdvU-7WNiVRH_NZFTOt-StyFn-LLIGjIFSYh2ugeS7NNuXg8srsL5-PMTtYGCZZuZx_Zj_X2XuNtZiMytHpFOEgHyv-LLYbOFBVdoxtowZ9hqPSm9vBQ-7v-wcJWH2xQs9voX2nypjssP9cu9BJdm9vGWElNpIAeEsL6Zqc8-LgaTJtBTy1VIDiOPXkQBbn9Ntu965qrTYAmHecqAzViLcVpbldTG1KSQETNfxGhm7DN4c00qcEWDpRrmEjb5s7ds6oZqrrv60OCNyerjVQH-ZHf0nJSrW-pFWX6ysrR8qgAIG1yStTiN1K9Xm1B-HgtEa-vsKbHI0zQrECCXO8ycuLeL7Kl_sApsV9-elpPa0Bnk4VX_aqMR1a6E6h_nXdh6yRH3RqJna1-1bdEcusiqYTce4oqLkbIX0TbdfcMOVyZ5i7grF4rGfUPjJ96b3eNb7CmIsC3iL6F7_9zorhtp1N50vmU-V0cOsMwEvZrypYzLuKIgLSHeT_yFFm5PUMwL4FcvwNaq7K-luRPXkSizLH9c3M5IhKFTpGz49O3a5vdmSiEY6sXyWBiUBfrS2nTeyoid15d1iq70dRIC6k3ee56e2SpDQEPk1iwAIH059WlqB47nlTLD2F2YTKgVIb7LIEsHL48aIPk9hXTnRhGszMWorlpAfE6a0Byx2tQRLyElWa_m5lWh-VwmsiGbkNIu4gN3snEmougzNoIylbMa9G3OfFrEea9UTEnRRHDCYanf7Gfzv66VmfBol5cnjb5ppUO9fq7CQrgLUPGHGHRnH7sPjOOAoxY_rFb8vITF9hdKuNboVXjDwHLBbcighxMv8Kq4142j0ShDvv8OAoOOzhgPvGCldSk3k7aJ13-5obhulhOtptFTzPQ-4DOAmryVXPImpNTlEDoOAm_WMCFDd9fuOFfI_NhHyGxfDviGcpHDodAeQqb3OazHFGx-bhJvneuXOUXkSOcZ5VJgNZfOD6jWPr_nTnO5PzHwZk1fvYL6W2ZnG3qJY6dQUNFMU_EDGhHaujdepB0Xi2GYkO2d2viNZVxUNPFRcr8DUyzvoKu8NWiSA-S6pP4Dif0XxazeGE0_kXecEEXfFAobPe2PFpYttE8tJY3Bgulmv_Fr6MR4abb6hLcdp1UlQDSsxw7E_wDqTVAi_G8W8SPHo4j5pHPMqFT3dL6eCwtqBrWB1Dottx4qHBgr5b1IEjTZ5zB8SYiVJ_4TAFIshShIGAT5Lny9ZJeEE7yS7jsEeiEBBOsEuOdw5nM4UDG_C5aDzQlF-GHthgxJLTFOYoF36tEx6UeRJ5QmE3as7x_9zVPOi3U5wmGGETzoL9YspU2dognDLafnDqJPd3zT1ETOzRiZ5unprVzE1n5N8fXKZC1nrg20dCpCsCOtm9ji0VM3_nZW8fz72sa1gIkKcNYorvSevmzubTM0ph_UWHzt5VqDFNKGS2pUCFW92FfOOVEcDlH7coQUqH5RVnsR8I2BqPLTOedFIvGytbgLDzERm2MW9pKpUa",
+    "status": null
+   },
+   {
+    "id": "msg_0a38e98db7b962a6016b26505b28e887d083141b4d82038184",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"row_1\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Eastern & Partners Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797673052.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1599,
+   "input_tokens_details": {
+    "cache_write_tokens": 1596,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1596
+    }
+   },
+   "output_tokens": 422,
+   "output_tokens_details": {
+    "reasoning_tokens": 168
+   },
+   "total_tokens": 2021
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

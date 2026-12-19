@@ -1,0 +1,1833 @@
+{
+ "source_fingerprint": "a64e95bcc8ad4a3c6e16421dc23596e9551386f831dacc0875c4a1bc6b8597ad",
+ "images": [
+  {
+   "id": "handwriting_31dcffe63362",
+   "file": "handwriting_31dcffe63362.png",
+   "sha256": "0d2ae2bb962714262570b92638534e93aca613469629ea98b46556b3bf1600b6",
+   "source_ids": [
+    "31dcffe63362"
+   ],
+   "variant": "handwriting",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Junk Boat Assurance",
+      "insurer_name_en": "Junk Boat Assurance",
+      "insured_name_raw": "Pioneer Apparel Limited",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Business Interruption",
+      "premium": 14500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 10000.0,
+      "date_raw": "10 Nov 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "operates a logistics and distribution network",
+      "industry_code_printed": null,
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_37f5f3f87775",
+   "file": "chinese_form_37f5f3f87775.png",
+   "sha256": "88105106c5620db5796ca4e047b07451abdbc4417674dd844e06219e43f741e4",
+   "source_ids": [
+    "37f5f3f87775"
+   ],
+   "variant": "chinese_form",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "金獅保險有限公司",
+      "insurer_name_en": null,
+      "insured_name_raw": "Highland and Brothers Co. Ltd.",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Workmen's Compensation",
+      "premium": 11300.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 1000.0,
+      "date_raw": "26 Sep 2026",
+      "date_type": "effective",
+      "raw_industry_text": "提供軟件開發及資訊科技服務",
+      "industry_code_printed": null,
+      "industry_label": "IT & Software Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "handwriting_44833b9fba36",
+   "file": "handwriting_44833b9fba36.png",
+   "sha256": "cea7fa6f4c4bf4529c028f859e9f399bd8c6662b0ebf0c2474bedcb2b36aee47",
+   "source_ids": [
+    "44833b9fba36"
+   ],
+   "variant": "handwriting",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Eastern & Partners Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 11800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-05-29",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_4f9b8cbc1cf9",
+   "file": "chinese_form_4f9b8cbc1cf9.png",
+   "sha256": "2ae92a3ae60f28bd4a01752b7991a535d2c17624b61a85ad9e98296fa0304d49",
+   "source_ids": [
+    "4f9b8cbc1cf9"
+   ],
+   "variant": "chinese_form",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "藍鯨保險有限公司",
+      "insurer_name_en": null,
+      "insured_name_raw": "Jade Motors Enterprise",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Public Liability",
+      "premium": 6500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-10-14",
+      "date_type": "effective",
+      "raw_industry_text": "提供軟件開發及資訊科技服務",
+      "industry_code_printed": null,
+      "industry_label": "IT & Software Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_555e6d2b9a4e",
+   "file": "email_555e6d2b9a4e.png",
+   "sha256": "ecbce207ba5b2fd1ae6bec4230630ffe8f4297e99b3de45a14f19934e215aad9",
+   "source_ids": [
+    "555e6d2b9a4e"
+   ],
+   "variant": "email",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_5e2cc60add0f",
+   "file": "chinese_form_5e2cc60add0f.png",
+   "sha256": "5d2613217d3fcbecc4cefe541cf8241d664a8f3388be2b7f2ea3c6e9d690fb36",
+   "source_ids": [
+    "5e2cc60add0f"
+   ],
+   "variant": "chinese_form",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Barrier Reef Mutual Assurance",
+      "insurer_name_en": "Barrier Reef Mutual Assurance",
+      "insured_name_raw": "Sunrise Builders Group Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 18200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 5000.0,
+      "date_raw": "30 Jun 2026",
+      "date_type": "effective",
+      "raw_industry_text": "承辦住宅及商業樓宇建築工程",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_748f5191ae1a",
+   "file": "printed_748f5191ae1a.png",
+   "sha256": "1d38f883541b070719ce22afc0adddd7e443434da7df6f68b11f1f43b3069b4f",
+   "source_ids": [
+    "748f5191ae1a"
+   ],
+   "variant": "printed",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Barrier Reef Mutual Assurance",
+      "insurer_name_en": "Barrier Reef Mutual Assurance",
+      "insured_name_raw": "Northern Produce Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Burglary",
+      "premium": 6900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-19",
+      "date_type": "effective",
+      "raw_industry_text": "runs a chain of general merchandise retail stores",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "handwriting_77a1ac955c6b",
+   "file": "handwriting_77a1ac955c6b.png",
+   "sha256": "0a3cf7d39b7a525be731b38ddf9bbf9ce5e9b4a9c16201f5e53a9fab165ed751",
+   "source_ids": [
+    "77a1ac955c6b"
+   ],
+   "variant": "handwriting",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Nasi Lemak Mutual",
+      "insurer_name_en": "Nasi Lemak Mutual",
+      "insured_name_raw": "Southern Cross Builders Holdings Sdn Bhd",
+      "country_printed": null,
+      "currency": "MYR",
+      "product_line": "Property / Fire",
+      "premium": 12700.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "22/08/2026",
+      "date_type": "effective",
+      "raw_industry_text": "Healthcare Services",
+      "industry_code_printed": "1214",
+      "industry_label": "Healthcare Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "handwriting_833e658044a5",
+   "file": "handwriting_833e658044a5.png",
+   "sha256": "c14238091e5bb35307e754946a2dd658f01d97395070ca275ce87cbf8c8741d1",
+   "source_ids": [
+    "833e658044a5"
+   ],
+   "variant": "handwriting",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 19500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-11-22",
+      "date_type": "effective",
+      "raw_industry_text": "produces and packages food items for retail chains",
+      "industry_code_printed": null,
+      "industry_label": "Food Manufacturing",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_b326c57768ba",
+   "file": "email_b326c57768ba.png",
+   "sha256": "6cdee1171a8080f48e934b13db3206ba5bea9ff2c73cab9504b5ef4d991ad542",
+   "source_ids": [
+    "b326c57768ba"
+   ],
+   "variant": "email",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Ding Ding Tram Insurance",
+      "insurer_name_en": "Ding Ding Tram Insurance",
+      "insured_name_raw": "Diamond Contractors Co. Ltd.",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Burglary",
+      "premium": 6700.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-07-18",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_bad87bd7c12e",
+   "file": "printed_bad87bd7c12e.png",
+   "sha256": "cef78e9ad74399837f23c5afe0ca2951b5ddab38e72d8f206145227236cc17ca",
+   "source_ids": [
+    "bad87bd7c12e"
+   ],
+   "variant": "printed",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_c15adfc1ceb7",
+   "file": "printed_c15adfc1ceb7.png",
+   "sha256": "6cda5b437fb1a385db0e971739afdd4a60b7760120562d1f364fd642ed2cf339",
+   "source_ids": [
+    "c15adfc1ceb7"
+   ],
+   "variant": "printed",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Silver Pine Apparel Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 11200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-07-08",
+      "date_type": "effective",
+      "raw_industry_text": "provides corporate financial and advisory services",
+      "industry_code_printed": null,
+      "industry_label": "Financial Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_c326fbf4bd26",
+   "file": "printed_c326fbf4bd26.png",
+   "sha256": "70198a6f27abd91b07611b809d21146d00992ec1f92c7afcc5bf0ee768c4f40e",
+   "source_ids": [
+    "c326fbf4bd26"
+   ],
+   "variant": "printed",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Orangutan Guarantee Co.",
+      "insurer_name_en": "Orangutan Guarantee Co.",
+      "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+      "country_printed": null,
+      "currency": "MYR",
+      "product_line": "Workmen's Compensation",
+      "premium": 13800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "17/07/2026",
+      "date_type": "effective",
+      "raw_industry_text": "Logistics & Transport",
+      "industry_code_printed": "3106",
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_d973e1c2541f",
+   "file": "email_d973e1c2541f.png",
+   "sha256": "4a90594d807a7af623538f312a08e956e255204928ecdd5fd62f3a9d9effce20",
+   "source_ids": [
+    "d973e1c2541f"
+   ],
+   "variant": "email",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "06 Aug 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_e082d04e246c",
+   "file": "email_e082d04e246c.png",
+   "sha256": "220567db80ae7d5f62e7506882c72e2e0c3b85631285a7dda1bb4bb8f9bd509b",
+   "source_ids": [
+    "e082d04e246c"
+   ],
+   "variant": "email",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "ULURU SUNRISE GUARANTEE CO.",
+      "insurer_name_en": "ULURU SUNRISE GUARANTEE CO.",
+      "insured_name_raw": "Vantage Apparel Group Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 18800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "13/06/2026",
+      "date_type": "effective",
+      "raw_industry_text": "offers financial advisory and wealth management services",
+      "industry_code_printed": null,
+      "industry_label": "Financial Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_e8641bb3c68f",
+   "file": "chinese_form_e8641bb3c68f.png",
+   "sha256": "d585bca157c49719a8e2967b36fcb45e3aa4f1a4ff7efbc3ca77ef755f66ca74",
+   "source_ids": [
+    "e8641bb3c68f"
+   ],
+   "variant": "chinese_form",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Outback Trail Underwriters",
+      "insurer_name_en": "Outback Trail Underwriters",
+      "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 10200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-26",
+      "date_type": "effective",
+      "raw_industry_text": "經營連鎖零售商店",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_f7df5ffb02f9",
+   "file": "chinese_form_f7df5ffb02f9.png",
+   "sha256": "b04da6b4ed28aaa099a052af008f42e672969a1c77c130d329a3037a2b2512a2",
+   "source_ids": [
+    "f7df5ffb02f9"
+   ],
+   "variant": "chinese_form",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Pacific Produce Group Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 18100.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-10-04",
+      "date_type": "effective",
+      "raw_industry_text": "提供財務顧問及理財服務",
+      "industry_code_printed": null,
+      "industry_label": "Financial Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "comparison_1",
+   "file": "comparison_1.png",
+   "sha256": "5b689a67773615e92095503230ce18e16da4992465799d50cb7d7247454b6b73",
+   "source_ids": [
+    "748f5191ae1a",
+    "833e658044a5",
+    "555e6d2b9a4e",
+    "bad87bd7c12e",
+    "d973e1c2541f"
+   ],
+   "variant": "comparison",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "broker_comparison",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "RQ-32315",
+     "RQ-95276",
+     "RQ-58959",
+     "RQ-58233",
+     "RQ-11516"
+    ],
+    "rows": [
+     {
+      "source_ref": "RQ-32315",
+      "insurer_name_raw": "Barrier Reef Mutual Assurance",
+      "insurer_name_en": "Barrier Reef Mutual Assurance",
+      "insured_name_raw": "Northern Produce Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Burglary",
+      "premium": 6900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-19",
+      "date_type": "effective",
+      "raw_industry_text": "runs a chain of general merchandise retail stores",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": "Trident Broking",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-95276",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 19500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-11-22",
+      "date_type": "effective",
+      "raw_industry_text": "produces and packages food items for retail chains",
+      "industry_code_printed": null,
+      "industry_label": "Food Manufacturing",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58959",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58233",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-11516",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-08-06",
+      "date_type": "effective",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": "ABC Brokers",
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "comparison_2",
+   "file": "comparison_2.png",
+   "sha256": "63577ace89d0b8dd6f6d5ca1f5b9a4616a7c39348faa0e39cd9b654a4ed085cc",
+   "source_ids": [
+    "31dcffe63362",
+    "b326c57768ba",
+    "37f5f3f87775"
+   ],
+   "variant": "comparison",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "broker_comparison",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "RQ-81615",
+     "RQ-76773",
+     "RQ-91228"
+    ],
+    "rows": [
+     {
+      "source_ref": "RQ-81615",
+      "insurer_name_raw": "Junk Boat Assurance",
+      "insurer_name_en": "Junk Boat Assurance",
+      "insured_name_raw": "Pioneer Apparel Limited",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Business Interruption",
+      "premium": 14500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-10",
+      "date_type": "effective",
+      "raw_industry_text": "operates a logistics and distribution network",
+      "industry_code_printed": null,
+      "industry_label": "Logistics & Transport",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-76773",
+      "insurer_name_raw": "Ding Ding Tram Insurance",
+      "insurer_name_en": "Ding Ding Tram Insurance",
+      "insured_name_raw": "Diamond Contractors Co. Ltd.",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Burglary",
+      "premium": 6700.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-07-18",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Trident Broking",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-91228",
+      "insurer_name_raw": "Lion Rock Underwriters",
+      "insurer_name_en": "Lion Rock Underwriters",
+      "insured_name_raw": "Highland and Brothers Co. Ltd.",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Workmen's Compensation",
+      "premium": 11300.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 1000.0,
+      "date_raw": "2026-09-26",
+      "date_type": "effective",
+      "raw_industry_text": "builds and maintains enterprise software systems",
+      "industry_code_printed": null,
+      "industry_label": "IT & Software Services",
+      "broker_name": "ABC Brokers",
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "comparison_3",
+   "file": "comparison_3.png",
+   "sha256": "acb88125bc20d0318ad3e4cab63cb6e48dded00c606a01593920f6076b3e53eb",
+   "source_ids": [
+    "77a1ac955c6b",
+    "4f9b8cbc1cf9",
+    "c326fbf4bd26"
+   ],
+   "variant": "comparison",
+   "degradation": "none",
+   "truth": {
+    "doc_type": "broker_comparison",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "RQ-92872",
+     "RQ-63203",
+     "RQ-36764"
+    ],
+    "rows": [
+     {
+      "source_ref": "RQ-92872",
+      "insurer_name_raw": "Nasi Lemak Mutual",
+      "insurer_name_en": "Nasi Lemak Mutual",
+      "insured_name_raw": "Southern Cross Builders Holdings Sdn Bhd",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Property / Fire",
+      "premium": 12700.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-08-22",
+      "date_type": "effective",
+      "raw_industry_text": "Healthcare Services",
+      "industry_code_printed": "1214",
+      "industry_label": "Healthcare Services",
+      "broker_name": "ABC Brokers",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-63203",
+      "insurer_name_raw": "Durian Shield Insurance",
+      "insurer_name_en": "Durian Shield Insurance",
+      "insured_name_raw": "Jade Motors Enterprise",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Public Liability",
+      "premium": 6500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-10-14",
+      "date_type": "effective",
+      "raw_industry_text": "IT & Software Services",
+      "industry_code_printed": "1204",
+      "industry_label": "IT & Software Services",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-36764",
+      "insurer_name_raw": "Orangutan Guarantee Co.",
+      "insurer_name_en": "Orangutan Guarantee Co.",
+      "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Workmen's Compensation",
+      "premium": 13800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-07-17",
+      "date_type": "effective",
+      "raw_industry_text": "Logistics & Transport",
+      "industry_code_printed": "3106",
+      "industry_label": "Logistics & Transport",
+      "broker_name": "Trident Broking",
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_c326fbf4bd26_rotation_noise",
+   "file": "printed_c326fbf4bd26_rotation_noise.png",
+   "sha256": "6dac41adfe77840c5e40193738ee690d1f4d605216999818c1ec8efc371741ad",
+   "source_ids": [
+    "c326fbf4bd26"
+   ],
+   "variant": "printed",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Orangutan Guarantee Co.",
+      "insurer_name_en": "Orangutan Guarantee Co.",
+      "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+      "country_printed": null,
+      "currency": "MYR",
+      "product_line": "Workmen's Compensation",
+      "premium": 13800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "17/07/2026",
+      "date_type": "effective",
+      "raw_industry_text": "Logistics & Transport",
+      "industry_code_printed": "3106",
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_c326fbf4bd26_jpeg_q20",
+   "file": "printed_c326fbf4bd26_jpeg_q20.jpg",
+   "sha256": "adfa7a398e715b3469a82293205099836e6ac33a5993183be5e0ba61f85aa548",
+   "source_ids": [
+    "c326fbf4bd26"
+   ],
+   "variant": "printed",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Orangutan Guarantee Co.",
+      "insurer_name_en": "Orangutan Guarantee Co.",
+      "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+      "country_printed": null,
+      "currency": "MYR",
+      "product_line": "Workmen's Compensation",
+      "premium": 13800.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "17/07/2026",
+      "date_type": "effective",
+      "raw_industry_text": "Logistics & Transport",
+      "industry_code_printed": "3106",
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_4f9b8cbc1cf9_rotation_noise",
+   "file": "chinese_form_4f9b8cbc1cf9_rotation_noise.png",
+   "sha256": "20da7a85ba7b5c867e79fa28fdb16857fd2ae01d85b6ac79de2d88ab420586f5",
+   "source_ids": [
+    "4f9b8cbc1cf9"
+   ],
+   "variant": "chinese_form",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "藍鯨保險有限公司",
+      "insurer_name_en": null,
+      "insured_name_raw": "Jade Motors Enterprise",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Public Liability",
+      "premium": 6500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-10-14",
+      "date_type": "effective",
+      "raw_industry_text": "提供軟件開發及資訊科技服務",
+      "industry_code_printed": null,
+      "industry_label": "IT & Software Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_4f9b8cbc1cf9_jpeg_q20",
+   "file": "chinese_form_4f9b8cbc1cf9_jpeg_q20.jpg",
+   "sha256": "4b1ed613156e824f0176f1efa88faac6a9f6b54fcebeb9787d164b3c0601fafa",
+   "source_ids": [
+    "4f9b8cbc1cf9"
+   ],
+   "variant": "chinese_form",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "藍鯨保險有限公司",
+      "insurer_name_en": null,
+      "insured_name_raw": "Jade Motors Enterprise",
+      "country_printed": "MY",
+      "currency": "MYR",
+      "product_line": "Public Liability",
+      "premium": 6500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-10-14",
+      "date_type": "effective",
+      "raw_industry_text": "提供軟件開發及資訊科技服務",
+      "industry_code_printed": null,
+      "industry_label": "IT & Software Services",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_d973e1c2541f_rotation_noise",
+   "file": "email_d973e1c2541f_rotation_noise.png",
+   "sha256": "9bbb41531a31916cef3bd5c01ba412bdc267b09cafa6221b9bf2485bcb7b2543",
+   "source_ids": [
+    "d973e1c2541f"
+   ],
+   "variant": "email",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "06 Aug 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_d973e1c2541f_jpeg_q20",
+   "file": "email_d973e1c2541f_jpeg_q20.jpg",
+   "sha256": "616f7814f6ea6649d47ec23901d37f70c5f8bc8808363190190b5faac4ae7fe2",
+   "source_ids": [
+    "d973e1c2541f"
+   ],
+   "variant": "email",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "06 Aug 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "comparison_1_rotation_noise",
+   "file": "comparison_1_rotation_noise.png",
+   "sha256": "36db8cc4215ca1aefa55164e2538614d5d3f8644b7034f0e954328a17f68c3a0",
+   "source_ids": [
+    "748f5191ae1a",
+    "833e658044a5",
+    "555e6d2b9a4e",
+    "bad87bd7c12e",
+    "d973e1c2541f"
+   ],
+   "variant": "comparison",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "broker_comparison",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "RQ-32315",
+     "RQ-95276",
+     "RQ-58959",
+     "RQ-58233",
+     "RQ-11516"
+    ],
+    "rows": [
+     {
+      "source_ref": "RQ-32315",
+      "insurer_name_raw": "Barrier Reef Mutual Assurance",
+      "insurer_name_en": "Barrier Reef Mutual Assurance",
+      "insured_name_raw": "Northern Produce Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Burglary",
+      "premium": 6900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-19",
+      "date_type": "effective",
+      "raw_industry_text": "runs a chain of general merchandise retail stores",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": "Trident Broking",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-95276",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 19500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-11-22",
+      "date_type": "effective",
+      "raw_industry_text": "produces and packages food items for retail chains",
+      "industry_code_printed": null,
+      "industry_label": "Food Manufacturing",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58959",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58233",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-11516",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-08-06",
+      "date_type": "effective",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": "ABC Brokers",
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "comparison_1_jpeg_q20",
+   "file": "comparison_1_jpeg_q20.jpg",
+   "sha256": "9d87cb0720b18a04d099dfb452b05cd851ccb723a06d6b276f801e549f4c6562",
+   "source_ids": [
+    "748f5191ae1a",
+    "833e658044a5",
+    "555e6d2b9a4e",
+    "bad87bd7c12e",
+    "d973e1c2541f"
+   ],
+   "variant": "comparison",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "broker_comparison",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "RQ-32315",
+     "RQ-95276",
+     "RQ-58959",
+     "RQ-58233",
+     "RQ-11516"
+    ],
+    "rows": [
+     {
+      "source_ref": "RQ-32315",
+      "insurer_name_raw": "Barrier Reef Mutual Assurance",
+      "insurer_name_en": "Barrier Reef Mutual Assurance",
+      "insured_name_raw": "Northern Produce Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Burglary",
+      "premium": 6900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-19",
+      "date_type": "effective",
+      "raw_industry_text": "runs a chain of general merchandise retail stores",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": "Trident Broking",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-95276",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 19500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 5000.0,
+      "date_raw": "2026-11-22",
+      "date_type": "effective",
+      "raw_industry_text": "produces and packages food items for retail chains",
+      "industry_code_printed": null,
+      "industry_label": "Food Manufacturing",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58959",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-58233",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": "Keystone Risk Partners",
+      "uncertain_fields": []
+     },
+     {
+      "source_ref": "RQ-11516",
+      "insurer_name_raw": "Boomerang Insurance Group",
+      "insurer_name_en": "Boomerang Insurance Group",
+      "insured_name_raw": "Union Agro Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Workmen's Compensation",
+      "premium": 17200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-08-06",
+      "date_type": "effective",
+      "raw_industry_text": "undertakes residential and commercial building construction projects",
+      "industry_code_printed": null,
+      "industry_label": "Construction",
+      "broker_name": "ABC Brokers",
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "handwriting_31dcffe63362_rotation_noise",
+   "file": "handwriting_31dcffe63362_rotation_noise.png",
+   "sha256": "cfbe65d68c45565fdcf6dd9ef3f1b8c38eeaf71733844d418b9f83b70f722440",
+   "source_ids": [
+    "31dcffe63362"
+   ],
+   "variant": "handwriting",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Junk Boat Assurance",
+      "insurer_name_en": "Junk Boat Assurance",
+      "insured_name_raw": "Pioneer Apparel Limited",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Business Interruption",
+      "premium": 14500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 10000.0,
+      "date_raw": "10 Nov 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "operates a logistics and distribution network",
+      "industry_code_printed": null,
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "handwriting_31dcffe63362_jpeg_q20",
+   "file": "handwriting_31dcffe63362_jpeg_q20.jpg",
+   "sha256": "251e41a08c5a289aec8a614772b3600c163229b57cd72d5b760f1eb52fcaf43d",
+   "source_ids": [
+    "31dcffe63362"
+   ],
+   "variant": "handwriting",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Junk Boat Assurance",
+      "insurer_name_en": "Junk Boat Assurance",
+      "insured_name_raw": "Pioneer Apparel Limited",
+      "country_printed": "HK",
+      "currency": "HKD",
+      "product_line": "Business Interruption",
+      "premium": 14500.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 2000000.0,
+      "deductible": 10000.0,
+      "date_raw": "10 Nov 2026",
+      "date_type": "valid_from",
+      "raw_industry_text": "operates a logistics and distribution network",
+      "industry_code_printed": null,
+      "industry_label": "Logistics & Transport",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_bad87bd7c12e_rotation_noise",
+   "file": "printed_bad87bd7c12e_rotation_noise.png",
+   "sha256": "a6b3a82da3a2bbdf850aa60246a3c494e2796352e7458ac33884e55b4e71be2c",
+   "source_ids": [
+    "bad87bd7c12e"
+   ],
+   "variant": "printed",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "printed_bad87bd7c12e_jpeg_q20",
+   "file": "printed_bad87bd7c12e_jpeg_q20.jpg",
+   "sha256": "edce0e92aefb4f0a1fb8b60193f11bb18314a90b73f5eb8985aa009f831de2f2",
+   "source_ids": [
+    "bad87bd7c12e"
+   ],
+   "variant": "printed",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Kangaroo Hop Assurance",
+      "insurer_name_en": "Kangaroo Hop Assurance",
+      "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Property / Fire",
+      "premium": 16900.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 5000000.0,
+      "deductible": 2500.0,
+      "date_raw": "2026-05-15",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_e8641bb3c68f_rotation_noise",
+   "file": "chinese_form_e8641bb3c68f_rotation_noise.png",
+   "sha256": "2728042c0748dfcc5801ea9fd9a469effd470469d2e61110bf759c2651a4a904",
+   "source_ids": [
+    "e8641bb3c68f"
+   ],
+   "variant": "chinese_form",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Outback Trail Underwriters",
+      "insurer_name_en": "Outback Trail Underwriters",
+      "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 10200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-26",
+      "date_type": "effective",
+      "raw_industry_text": "經營連鎖零售商店",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese_form_e8641bb3c68f_jpeg_q20",
+   "file": "chinese_form_e8641bb3c68f_jpeg_q20.jpg",
+   "sha256": "216e7c7d0165a1d2b7bd254dc67ca078c1ea78af30a170c42d94b549c8bbd763",
+   "source_ids": [
+    "e8641bb3c68f"
+   ],
+   "variant": "chinese_form",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Outback Trail Underwriters",
+      "insurer_name_en": "Outback Trail Underwriters",
+      "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 10200.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-09-26",
+      "date_type": "effective",
+      "raw_industry_text": "經營連鎖零售商店",
+      "industry_code_printed": null,
+      "industry_label": "Retail Trade",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_555e6d2b9a4e_rotation_noise",
+   "file": "email_555e6d2b9a4e_rotation_noise.png",
+   "sha256": "3a42535be33ea4e383710954e44eeda0bb34a88126237697c74ea8cf650cf465",
+   "source_ids": [
+    "555e6d2b9a4e"
+   ],
+   "variant": "email",
+   "degradation": "rotation_noise",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "email_555e6d2b9a4e_jpeg_q20",
+   "file": "email_555e6d2b9a4e_jpeg_q20.jpg",
+   "sha256": "9a5c5ff20adccafcabcc07a67f68610d72259ce5742e68d407c6589677c618f0",
+   "source_ids": [
+    "555e6d2b9a4e"
+   ],
+   "variant": "email",
+   "degradation": "jpeg_q20",
+   "truth": {
+    "doc_type": "quotation",
+    "total_base_premium": null,
+    "tax_amount_printed": null,
+    "previous_policy_number": null,
+    "visible_refs": [
+     "row_1"
+    ],
+    "rows": [
+     {
+      "source_ref": "row_1",
+      "insurer_name_raw": "Koala Comfort Insurance",
+      "insurer_name_en": "Koala Comfort Insurance",
+      "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+      "country_printed": "AU",
+      "currency": "AUD",
+      "product_line": "Public Liability",
+      "premium": 9000.0,
+      "tax_basis_printed": "not_stated",
+      "limit": 1000000.0,
+      "deductible": 10000.0,
+      "date_raw": "2026-11-12",
+      "date_type": "effective",
+      "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+      "industry_code_printed": null,
+      "industry_label": "Food & Beverage Service",
+      "broker_name": null,
+      "uncertain_fields": []
+     }
+    ]
+   }
+  }
+ ]
+}

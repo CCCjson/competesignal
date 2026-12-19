@@ -1,0 +1,81 @@
+{
+ "key": "55178204c149e52e5d69e4b50aa46bc36d44c400aa1f7816e07a47f3ae714a43",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "79fa1d2744acd56da975ef8bce6fece102454d741c92f862a28382a068fa5faf",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_03_chinese_form_4f9b8cbc1cf9"
+ },
+ "created_at": "2026-12-19T10:02:48+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：MYR 1,000,000\"},{\"field\":\"deductible\",\"choice\":\"neither\",\"evidence\":\"自負額：MYR 2,500\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "保障限額：MYR 1,000,000"
+   },
+   {
+    "field": "deductible",
+    "choice": "neither",
+    "evidence": "自負額：MYR 2,500"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1420,
+  "cached_input_tokens": 0,
+  "output_tokens": 92,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkRz7zFJf2XhNamqC9",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：MYR 1,000,000\"},{\"field\":\"deductible\",\"choice\":\"neither\",\"evidence\":\"自負額：MYR 2,500\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1420,
+   "output_tokens": 92,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

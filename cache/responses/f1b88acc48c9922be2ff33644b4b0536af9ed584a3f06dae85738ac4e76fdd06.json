@@ -1,0 +1,91 @@
+{
+ "key": "f1b88acc48c9922be2ff33644b4b0536af9ed584a3f06dae85738ac4e76fdd06",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "95d849968b7d030675ec0fde4ab3658369c683f73cf476a3d5ffeed79abbf5f0",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_19_handwriting_77a1ac955c6b"
+ },
+ "created_at": "2026-12-19T10:03:10+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"A\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 5,000\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "A",
+    "evidence": "Nasi Lemak Mutual"
+   },
+   {
+    "field": "deductible",
+    "choice": "A",
+    "evidence": "MYR 5,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1457,
+  "cached_input_tokens": 0,
+  "output_tokens": 103,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:03:10Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"A\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 5,000\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3v3wV25/d4gJVWY4ybhyS1e0eUBEC3OarjUCrPrYxNeQJtc055Bzks92crD5/kybf4V6CAhh884ixdhJbKxe5P1xlTBXT2CTuUK00yiGugULEH8431rLcpGxGopAYE2OptAeNRgc31b5J5LBOsyB7m8TMdRTJa1TS8PYwdc4LuQ2ZXpSFckkLqBku9UfUiQBoxA0ZAzoM8K0QEzgg==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"A\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"MYR 5,000\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:03:10Z",
+  "usage": {
+   "initial_input_tokens": 1457,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1081
+    },
+    {
+     "modality": "text",
+     "tokens": 376
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1457,
+   "total_output_tokens": 103,
+   "total_thought_tokens": 0,
+   "total_tokens": 1560,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

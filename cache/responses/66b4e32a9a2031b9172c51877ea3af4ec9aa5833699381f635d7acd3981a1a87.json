@@ -1,0 +1,102 @@
+{
+ "key": "66b4e32a9a2031b9172c51877ea3af4ec9aa5833699381f635d7acd3981a1a87",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "aac7df448573a67a2504448dd03849322839cd852a75f2ef00fce44264571d24",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "c14f2e49dd10"
+ },
+ "created_at": "2026-12-19T09:52:56+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"BARRIER REEF MUTUAL ASSURANCE\",\"insurer_name_en\":\"BARRIER REEF MUTUAL ASSURANCE\",\"insured_name_raw\":\"Cascade & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"21/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "BARRIER REEF MUTUAL ASSURANCE",
+    "insurer_name_en": "BARRIER REEF MUTUAL ASSURANCE",
+    "insured_name_raw": "Cascade & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 12600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "21/08/2026",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2849,
+  "cached_input_tokens": 0,
+  "output_tokens": 1064,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszdoJ7aYAhpmgVztJ1",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"BARRIER REEF MUTUAL ASSURANCE\",\"insurer_name_en\":\"BARRIER REEF MUTUAL ASSURANCE\",\"insured_name_raw\":\"Cascade & Sons Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"21/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2849,
+   "output_tokens": 1064,
+   "output_tokens_details": {
+    "thinking_tokens": 744
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

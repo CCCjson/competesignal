@@ -1,0 +1,407 @@
+{
+ "key": "cce3bbc4a8ec74e76d5d9d6aada5f99c93110cce6e1e17327bbe4dbe8764c8aa",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3d5a97fce50ea4d4afba4257baa45087ce0d418b41173701dbda6040dc70d76e",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "40846c682e9f"
+ },
+ "created_at": "2026-12-19T10:05:02+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 41100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 41100.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Silver Pine and Brothers Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 21500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-09-13",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Silver Pine and Brothers Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 13000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-09-13",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Silver Pine and Brothers Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-09-13",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2778,
+  "cached_input_tokens": 0,
+  "output_tokens": 944,
+  "cache_write_tokens": 2775
+ },
+ "raw": {
+  "id": "resp_009b242c36f73338016b2656c8d95c87d0a0f428cb85559b25",
+  "access_programs": null,
+  "created_at": 1797674697.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_009b242c36f73338016b2656cae64487d08cb8a4e38e4cffe1",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbK7UqkNtJPk_bjO4o5v8XHPVayMOvWxIW8ZKgofG4nwDQ3XDHBRf6lbzgtkHk4aIfRm2VHgTK91jk_yQ-uMREJ6epgCDFArDagMD-VlhM1Gt6Nvv5pIbkKzwcF43deYob_eAPkRj9WM50k8BR45Bs3x-j8sRvBanCIGnk6cAv4d8-NvvXQEC6RzbChlR2ZwJdaObVRsOrwJu-yXHml2PtR2ZGASTzVNVA2uQwtW8XTaYtqhbrE5GjgyyAg4Ax_kDBd5InuWJk0C3tdcP0kECzsnRLe38N5dDAOxMZTdOS9pU0YspjShRx3TeGGMITqWA1L4cOeFuJZGN2QT9TitWrkVjBlLfXvtZUFvri7uu3_ehq84PTfPxhLS0E7SYE235LJTKC9JDOikPubxpUHOIuqrmGKOAS8edQYCoqP2zHC2AmLv5y07vOTkXsl2ABTHO0MaoatPQMDKxxuP3PAC7w40nRtPEq9KlOreqgUo2gYWiBt0ql9MXp_oP5R3jp2fBHBHLCmsQrlpvFSSEWLnwUqFJv4j8JiZpv_VtVwlRu9orvNbiCQO04vNyKAPjvjwbFmnYYiEX2Cv7gb8MiO4vxniw9AK6DDk7v14RRZIQnRcjhku48vjSotEhZmc-H7nNEd6IUP9_-IASueL90yS3Z-y_kUUy_VwGFBkmwUZUKkcDUW1tm-lp4iSG4Bavq1Eq_9jq2qNyuCQKAlTSmqAZXDBvAorrl9fTu_fTTb0BV1Ogt3BoIBY7BIIlWm58_EoPx25B3EtshpAzN1HqDWNEQtZkxuJrkVXWEWU4zunl_3spPokrFJvmr_Wdhc3Jxl0PLz9rO_52QnTEzPnhSVUzXWQPFqkXVv9HvgsqyB9AlIergGQACA5wDRbMyFNWYn9cbPrIbd57Y_O5doZXi_HNhv2I0gKhQruh8qO5AEAyU1V_a-KJjDYnDftj9xmOxndtKzoWxoIxJry_jaLadEWIdisrVPcHmctH3w3-HvtBDv8oKmP7hbpH0MShpxZD8X9rCMAKQ5Cvq0dn_nxipSkTW1clcjFGZlf8GaN-yothJR-jmhV1fEUs6ELvjwWj7jOUEX5YQBcQyhmOS7Sb2DoCfwNRwHYAi0N7G9Q7E9_RPzpk46q9Ls8OwnoCZNMNnGPjrn3xm07OvnS2B7Yh6_hfzmgfqDm_tFVQ2634h2hWL38mgMRRt4n-UlsrGxHlLNzbdua4qrC2-t1yBAPAPB5i01AZhVh6zSE2zsSjLGeezWTe4KVHl8AjIujldKwqrbpSxe-ifvH6LXF9arzPQ4A0eWp-sU9bX7ho6_zwjiz3t9adBS_9usNF8G5BMcyevfvtHFPex0n3FIVIWMzeqtdnSkWp4etonhmJEZ2708i3jXqIoSclO4qGKUDK3yFmUdhfJriqpk71Lrun6hheRVzP79WhILUCIzDkXLgwDzc53im2mR7mHH_Ai6u8u26rW7rPmRo5zwXq1FkQ2AujjzmPvK4e-rBYpz6ORlP52fxDaUoVcFvyaVhX-QGDchqZnAo6w2UuBxNuMEE-8fR5nKeHzgkW34BhUWEEapte4hUA-lbyK861l2mn2yqYusyppsSmjJjGZ4gOEl_uZVC4m9jzsGgg-I7cZ5IrVU6sLtFuWwkxAcJKtqH3Q4wRQZPkSg1IPa3Po7A9eWqRUlCm_cE-8qSl1SZZrpgVCORz7cZLdnW5A0w9rFsu8ttlQv8bxah4l--QKb65h06GsM632GCJx78oRe0AorpvDzBgPQnJ1Sj4_UtE15bkGtJRe7iLtYhHtO0z02cPOkrC7U2LqX7uAiFxUdMxPkORz-r9v_7nS1aDZL6J_BQ5niCejLihQV31G1O-fb8aNSPyDUNWIIxKs9xtEwJh28mks-QK9OmDNXMSADsZ1-ovi5aacJmx_Wp5y0MC-nWzc80s39GpZ2XiTkk37HlIYwUZzQhTWrJBjlKKu-cW-zH2_dgSwOl2V0qWR_ANKyR2mEpiUOGpOjKE3fUpGfJ3-p2gA8FAWcN-xzoco13M2j8Lwz92Hza6DWHDoFIjGI-6EzA-Lt9_yn_qTYsj-1P3SXgT4BmaqIEVFtN0cDr6e1MK9mkpHlGZb0OGzJqmJHvPswn5N7FO6PLET8Cz92F4AD9ZxojZVJYm7V1MMW_LYscChSjc6CfJIavlVSuRInZiJbiImFfAdm5ga_YDsd0cdmz_t9W23DE0r15sByPx_QFaquAIyZwk_XzYiOQd4gB4n-qfLmxfdGpcYLAJEYaG3BTiHf34TtwPZd2olDeK9s_pwRll-gWVJOU40LAYVfHb6kpcLnLtKiKXR_LVpsCrZseH38JY-UvnTk2WRQgXgSfz2dxSoKPx7H-38bR-7WrY9owDQArz1iJOlNl36MyJNujwhFwBT8XWKg6XMtUuABVTB6xheJEFQT4uOkimPfKzE5zbDmtP7hxVtyBK3kIRs3sgxxtfu9ZFbYNZxDUpbrWMUFyrk-Ow42nTp1Ys9P-M8x3lKprMSM1V4Lk7QLSEpNoWB39m6zTbHifqdnAPaWYl89K3UOH3wh1DJGAlTValhdLEp6WGDmZBX5PvpYyvWAARIl0ri3JKulCjozqepnb7b1pGZSEXfmnspF-ugXYzA3VYqKaHfQPAJEBpRq4iaCBuRkKonLIom9HThEtKdvvKv67xRUDBWJ9Ba40bqiMJZPu1uCbuF8wtKqN1lxfnuDsKNr7uXj203mZtol_xz6bD68gYMb1WHskaTmK_nQwsTL_ZcpYpZBLZXEs35LPExkUhGEMHkEA6qbifUsZrpBoDdSEZp4a4nQpgp_kyAOo__BF4iIO3sPS6yCLGyJ8xwdzFhu17rBJYYmhr3tw7uwv9jmeDbZmTJmXf90-lWQlyyorUfPtI3_0qpeKT9J36gxstaa5H3CAAcZ-GNqiOvq_XMexVWkknZNVY5qOACMe6UCIKNqL6uEC3kdLdFfO1QNJreZRCNKrTKzC33sL70B0SR9GgOkrgGVOObozyoYjgF9xbn3dxkVv2qTRJLzD0gVZ2Mz0qvhjpOmuFXnlJ-vqv5n8nJU6BH4d3cFAEVCNQ6xSao9HXkjpf0t6geoMfN7FbqZcDlFpRdkcN_w1RKbOJLcPrM30bQhiQ1ftPKhtJDrLWOvhzCsz2giNxaldx7XhCLZFDDEaLi1w3J-kOy3nh1QCTfgRE1hPp5bwgTi-lJ-88Zj5FCG17YbrEfHsUxC9hDX8tIievkTFxKKEJeQ7WSjafjDb9Yraom0PsCricwEgCBHD1e_mzDFf4RiPih9LeOksDA6C0zKrnfJrTY13JoS3P00LWJQHWjckITeB_BPuYeVq54QCRU-dTb7YJtAaYfvDkp8OCmFK_M3aV68EEM0A4VEk9mtOSKr7pgY7BZUEHk0zy3DPw_R4c1S4Tat_jaTtCwUPSRSIX_QXADYMXFjI5pBTA4P9gThfPzJk-3FBBBLEZO2Xd8yf1-MSleLaoImbzqvWQWsJDwpy91BEKaPLdi2aO11JOizOIDkVUnp7EGrN1jIWwtOclsQfsMM5Iz4RXzCvIiGK2Mv9Ra0_e29osdfRr7QVRXYu1s5DYlv3r5wzXGiF_MvBmz_pj5DBWhBWbDOCHmQqVov-ZgsxmIFrcXa5p70pc73pfu5ZSCC83BHmE0shFItBgnY9LpfbqJ32is9I6r06SE4APRAMoO3z4u0c0oyoo7yPZTyjL8PNFho5iL6uV94MvcxH4LhCAeeCWCvy0_nOr7BAuZFnqdYBQxvniQCYhjw_F_9UkesVn32G1C6bcTNwkO3k3MhyQFSxM5NrRP7c26SDyvFlwgSnVQbesM6G5fE8Y57mFpj1DHK_AqzXoJgvfEA4Byhpq5nQlPuK-uab3uVLSTZTJxQ3m2IvQgHnVqA1RV5y9QprLJUqa35oU6cQwQwhE2N2gz6wRN15ly8Jq6TRAw8-FTQb_tP7VQ0epAZS6fpz-_ru8Rlfmc4e-S1tTNlGjYEXCYDDfMJREqZJN18Czmjn8Q_VJq71vJ3WmB32jX6FlOqWnWM8tUHuCDg7RZS_PVqUpjiqEgbaonWs7XHoryfRReXx_OktJ3WNTOI-079omCJmwpjuf9KGMgd0dNx-lAIJxiiQmyzVeughSplnNDU6LmNKh4v4oKIxLB3zVxgbZxSBOrN940JoRqlT9tUYDBmFlCXJRpM1qjSVQLNWUsHT7Z0fzH62qFMk5O5oxtAPawo-p9YXkAXi__xmsey08Zi7uBxnnMCpFEUwtLyIo-ZPOc9aHSCcxqPws0NCzeVTfNwgVns7EYDw-WQQFBqWfdzdkqQmMhaZZZqjbmeI5Wpcpt1TOtKOuVVQW4E9lbvJGkVaNV3t6lKLng6smvO7c_l8kKvbwv8VqDn7hxL-sHI_7zZX3CTdmv8damjSCbCWNnDEedwHQkeoRPdBPS0cKbW74jS_Oq5KyXOIpm1Q3yLFDWK5hncc_ehXgtmOt8gljiA_T1POeq2RSU1NPqvkw_lbtXmJAhirBGm_majo62ToRz-kwjg-UPMvH0rkIRRjYOzd-ARUj7P0elwCE_tLVnhoeQaWkiJQJmyAfwTgWFUpGz0Y1_vK54fvatrjwSVoXjNMOr8M_MS5cz5nrgXaGeQwjmLWgGXPlxOg7IJocstcibQWaRjncSltAKXKra23TlR3avzecg26ChUqtu52LlJ4y5xclXBtQpXu1z77dllPOTjRGgCpAIuRgG21XcCDCjTocSjFkdQeF73TQ9S29WiR3wGDFOdrg9STrDjQIdsgTxpSoj3XJELdlsgXYJToIIVcq8ACUFpAuQO5Ne5mmLGG-spbUFpIVrK3Bd4JhhZ1RsAVD46yvkASaHJrhdhXIELgTeDQSdkyPUKOaVhPWMEeORi2Z8YJpHYnATeN5BEp7pvkZ3VBIdqcC-JcCw_0ULGIdNJC23KpSKdf2gVC5XE-dBZ8gONiMedDSM6fu3uvOmch1xRlmyviHHf4gRPp1NQfdd_XLE-y9dNcHEDPRBoWWI8NahbgXRTse7Y7_SW0GKBUVz27kv_01OMHRclxGi0b1XtOH2NrHko-VvH8U7BnCP-hGFiLZoNUaVlqC00Znl7eUCFvtQAZWKfjpkoeImQEdNpGlUQXOzdLTEroxBKaddeAy7Gh_ONnWEOMmIFLgPNjyFQBBUphTOzes4vaVRECPMomx7RG3-C3Af9aE_UlBq8Fm3DuV0kNyp8dTvMH-8ESbhX2bUmnro7CrzrJDvsnuuX8ZG6jdglLhbHUopMFm08CSsfnB7u2VXuekbc8k_CK8pM-R6eKybRqYa51V2UbujJ61SayYwP6BsIZOg56pRaKTEwUty4j2nDsgfm87_yPrP6uE-3hehEKapum3ijud7SrNPKz0ZddObuJQAoM9JAuoRUsCwrX3yNF15qqN2MVQ8ZgMGFpvTIaKgpJHJz6lXORM8LKkGyJkqFdR0xemfqBBC8hIVRfcQPGC3nqHJ4X1mPUMigSw7XHAd47AgUQ_gt7FFsh6wyefanRsU4MJkvr1qCA_ZWnTfz1KsH7pXr_AV7Er9f6ODqaJsIsUa076bqmiyIWCjfa-x1W01dBpFKAEEBy7dZ0bz9SWcnSCIndgG3De5UQVJieq0Hna8AiwEnk9SfA0ZgFZb5g5l9vSMAXdqQHhPMfZysYJ0VTA3o6Mt17wQJZemDqgNZhi3PBCad0nCWhlX7fYEaVNmVbgtYGySoCOc_D9hPqp3XQPWF9Y3ctL0dT7jqzRLTAfkF7MyjEJmvvYYfK8wsRXUR8Or6We6I0mxBzfBKyb2eFG8rvbIo75WRcwsJSfIR8opxGhVeneBKcjHzf0Tc99XnQajcIUbBDjbZwfReq76qygm980ZFke_EI26WP8_VxUiWxRQcIjFKi77J5Px03gFYGS0AYiO7honU0PHZk5jSUOXy5WvM_2LNcmYdKs3GHbJmE6yb4xf7t-LgTnu_JO0XV39hge4C44l-qy-De7Xy8ARJeqz1tcEt_tb7D2jkEKDoSUcY-GuOj1ct_s4XZG_GJaP36IdrcVVPe2yAYVVCO9CR7JjLXIEYHsmonA6ISCsT6udfGIn_tPKe2spGKIEIBxq3Kt6ntVpB39yea5_hKY6VTV5Y2IIdqPrKcWhpibYdwPw4xVaP3SP4oA==",
+    "status": null
+   },
+   {
+    "id": "msg_009b242c36f73338016b2656cb07b887d0aa8aa7e0daa8397d",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 41100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Silver Pine and Brothers Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-13\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674701.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2778,
+   "input_tokens_details": {
+    "cache_write_tokens": 2775,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2775
+    }
+   },
+   "output_tokens": 944,
+   "output_tokens_details": {
+    "reasoning_tokens": 283
+   },
+   "total_tokens": 3722
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

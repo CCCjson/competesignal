@@ -1,0 +1,100 @@
+{
+ "key": "41e143cf00d78598ae714e421df624a1b94c5fc80d800bbe8696905b8f2c1446",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "32b58a38fe9f17da3ebf47d629878aa0b08bcfc2146436d4637c29975bfcb007",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "a27fc391ce60"
+ },
+ "created_at": "2026-12-19T09:53:15+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"Kinabalu Peak Mutual\",\"insured_name_raw\":\"Golden Ventures Enterprise\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"23/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kinabalu Peak Mutual",
+    "insurer_name_en": "Kinabalu Peak Mutual",
+    "insured_name_raw": "Golden Ventures Enterprise",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 12200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "23/06/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3289,
+  "cached_input_tokens": 0,
+  "output_tokens": 880,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt24xuQ16iLQk8vtbiP",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"Kinabalu Peak Mutual\",\"insured_name_raw\":\"Golden Ventures Enterprise\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"23/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3289,
+   "output_tokens": 880,
+   "output_tokens_details": {
+    "thinking_tokens": 557
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

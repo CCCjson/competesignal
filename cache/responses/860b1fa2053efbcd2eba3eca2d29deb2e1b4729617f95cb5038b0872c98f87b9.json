@@ -1,0 +1,386 @@
+{
+ "key": "860b1fa2053efbcd2eba3eca2d29deb2e1b4729617f95cb5038b0872c98f87b9",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7952b8608a5252c7930b7a0d3754f75dab168a867303e543701bff38e43877e0",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "052ad541da64"
+ },
+ "created_at": "2026-12-19T10:05:44+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 30800,\n  \"tax_amount_printed\": 1848,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 12400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 30800.0,
+  "tax_amount_printed": 1848.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Silver Pine Textiles Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 18400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Silver Pine Textiles Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 12400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2488,
+  "cached_input_tokens": 0,
+  "output_tokens": 681,
+  "cache_write_tokens": 2485
+ },
+ "raw": {
+  "id": "resp_09f29276618ccd56016b2656f53dd487d08331e9f83c3b009c",
+  "access_programs": null,
+  "created_at": 1797674741.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_09f29276618ccd56016b2656f657b487d0bead198d9a003a1a",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb2EBOacPKY9tX0IQzgFHcNn9h3s14h_qzFKDu9tOJSKj1NF0mHec7R-0Vw0pdSaFsVIC1FDoxeZkrYfi_S9LEg3PVGP77Rst7OQI_LKDApas2BOcum5Sb9HUJxaHCTxLcxCehwJLFANbv1J0Ng7hUlYX-yE4AS8KOJ7LjVR3qx5IFkMA_P41q92xt8xKRHToDvfsJMoM-AXJ8RDujVD0wB0ABnkFPXzlHegm9rJmx9z2oZIH5Jx7pQJCemFcTOkkoza1spb8Cpo56u_jIonRyGvh4aNw4qFsCIuNTNlsvODfcFWqrzkmxLoIkQxsSzOYMoLg4jsfZ67oCzjleKvWUdTBly_YzqfgYix0lDih6srbIv2f_xp1oTx2PMEMM3tkwprw-7BQYX6to4EWlcXxzfyl_S6qzJFYpBTtrPl4r243TCVIibn855nsk_lk40vd2Y44txn8xpQ3-LL_-8Reitxx0-SwBSObh993P3blsIY8Gys3R2sKBSLpUATOgYkwPo6TXyIfrlok3FfK0KCwK0DQsk1L3vmWQd47nT3iR5iUb1LIqGYsjO9KyGc9UwDuSKkMeTjZGwrQ_hbrQdkLpXdL0-39a9Veq96Ni9lZaa_q2PLB1c1pmm8Z1hdhqhFl45DJ3ZmqeCecgKVpG7i03HSurPU9PDLRSkT8ytV_iP_7b1WtLEFsjLQCR8u00pN51b0jm6Gfm2sz3HuGER2AYs5RXiJ6beWK4XH9dbhf9feJJxl051eKk0wFmn-zmb0NCxAefQIEL9pFT1KYSr_LfguxCL7pQPRqsDRX2LY4cg_lmYKIcSzIBuVt1RCbj7A8KujRJZVXCVGF5XWyR1_6VxekGWnpMHD7WrEZMJw-4uDb_r75MF82xR4A-JJopKuMu8eYB_UcaK3Zz0CLzNsBos8DkLlHk9xa7s0HSbulsHEW_n-2cvZ58Z8fc1qVQJ6EZExooQrXx1bGGbrl-epdLfVGiGIRTZigjoeTC9zlHg4iVfdY-mlMR4eS0KKNMEE82TV527O8Hq-RO_G1P0_Jtw3G3ubgGv9Zm93BW53bX9kNuTgvurjQ-U92dVz0mGJ7HbYJ4HS99y7NgRBTXgyB0w5-xJDW0oDzI2dnH8hfANKpJAJLLIOm3VShaMhsA-Abc1_3-ATeBGOSkf3eiDylUQ71YVxRkl-ruvkDjx9_K6JviUHMtsBwEPL9ScYvibPcuQz2DdFAHw1eTNV-w83rV_7ggcz0GOz_gccM3hyUmN9-hCjtfnAnrDnyQGe9cRQ2Mltzy45wUH9vOHQtVITlZIh195gx2Ja7HIUP1fANpM707k4-ABqm4jj2nmjfR9VXzFXjelb4LxlG4nyOBfEQ2gq94-KP65TA8hXhDCOMzDkLHntKJ4bcNhVENkVj6vln2vLXKA6_Opp3QAqO-sKGeCB4TXWQ0c3VJpjj0tzjabDtmfWy1NpMMFG2eWOOWLX7T0FJuty4DE2ENR8LW1-kKxEgMd2LbSQ3qbS_d4gAu-qAJRSuqOrdBWhsWb3AfqJOSaka3LnJq4HP6LP8mqc51e5Lhxy1BeT9TuKS4Md6KdutvwDraVm9yDcGvAuVUFx9WIhvi6qUTe2CUyhdTd9q0xy14kdtDQm-fnxGGCHwFOTK6raE_Td4XOAc33Nk6fv08CYveYuilq0eaYUAB6jvFKX5eZ-JE68oNlZhxvw3L4-kKIbhSIgakUgZ9uUk7yjvCkrFAsSXCuEEB7bwPAsShqdeTOKP84EwthEXjjpl-yMSP0MsENU4Q4zCnYcQB6MwDOWeRhX9TJnUff4SGIVWjnd0ejvNr5XAQIEcO2ZCMy9z2tRZn64Uq_tXd6riVPnnKUvDk9nQOVnACjK4yPR4M81C57OB6inl-bC3AHXQY7CAIypScJq2c02v8PantUDBcIiXYdajhUDKw6qB7PA9gJLmMWDD31quZ5Ph0Nv3KhqRkC0xfyuvhTuoxXR-uciMQLIg4Lp1Lll6iCL9yl-moZvzfeVcPRySRk7ejLVmuaYtXaeWQ-e5sue-X3Gi91KeIE9NHtTOKP1eZL_-ufeDTtqOFEa5OWWIQf4hstMLznOapoSwM8SWi0fZTR1KmooU1o4IMiEQVOlKkWAH7EjIhmX9dJ4V55_wh0TIMS9zNP-oSkHnrHhUjXilA9pSiDPgbyh8x2nVx8udSyYURA21RIvpduSW2DJV_grpwEzouXDal6lybK7fBnzoVAswV9hvteFEU1Anf5iTAa89zWu2lRwSnu0u0p3ih6pDMek76zOc-OHW2fnmrfvcv_0hxU-v9KzQQTtS-Tex7ebiEd2FFMLdR8WFpNYyuhNDZ20cnIOxWKsI1UK4X9jQAUjvTlkT0aaQqN4JLk1ZLgBwm5GrCqVdCewFX7xNux2tXGgq2lz191X9cx6q3C62AfG1dt8YSY1MpUDRV847UKHwOAhPwu6n_wRKVkGe4C6Bduex6lUaf70fPdjA3SIf2saen8Ljvw_lWYeFevF5oREUPScSk4tlyYtcmnY4HSOO-QturtiVAAzcil_r3DQnTNgh1ifYWyfGkBl5lGVaKfPiAXcRh9X-xEE9753eqGzGwiJeiDKGuOE5zD8tXa-XfJFFEnk9lK2PCMdEUZJqcjVEYAzhEzaj7fU90OTFqsMfJfrzAT49fS-1Syt8UcvU-NAAbEOieZgJIJ4f_tEVAfWVk5nriBLMH7Pt9hPSm4L70KC87IZEbtDDDAItIWIlzRhLaqsx01X2h6Pc7OI-tef-v62bej46Frh3aCnI_nlHUwrg3HA9NQdF1WYOziUJsN85KEIhli7oiLWAdSP9YjRjN2t9wf-KkTdMT7YuPpJ74iDr_pQYdbEACdJ-CVcuF89vTXW5aqYWQrYPzdqJL4s0K-QLnRrKeBkPe7-7qirCXu-TMnwWMDtwcvAUd2GsMB3N_J5fPuy8czf8B1azcrvm0EHdnMZW59qxhs82Js3wAMxe3boT73RSB8qmY30YLDi9wRj3gReOkZesgvStiBkqLrgDimh6qXCyeZcCFXKBcV1Sud2OIxcQnStds-zuiVmHtSss0LuchjB20pHfb8PwNqZ7LlvtomMy8FlPX7G8OdwF_077kxW859zpN_zcf84KiNaoR1JIdy8Wb0LhsPJwF9HuTX8VjV4VGcSSbwOkKxBvja058hoGMn8L2fhLnIxpCjUlkMmyYs3RsjafoWpckno-Ax_iDfI0aslmeiToQKlLgzA6cAjTQNiJ6qiVfvUdJ20CIjpIx3BsRM-DRJHrGjE8xZsk46HQZ1-jBbOm3OrkSV8jQqZNZ3TgKvwrFfCBfrG_3SigjpyD82h8uTOOBRFrLHpFktZfs5EJ7DK2AHFYrMWKx-R9-8mCFMVop8ZnA-EHqROITwXodRvP311I8FCZuIum0Qk202_07sP-EKJ7sjl1BndYYjSW2ivr2g1z54LE1RNOpWNJDcTXAU-0own-YFgOG50C4ohg5fj6CKgBHiFPSz4Gylcl5K3_ouUVSa2HBeNK9rBbLGy9goRTRAURVe70Wmwxh4MZNoSV9kiSYOQQE4oBGRSBGg6CWYEDSiN0-8wyXRikCCAyFVnhN9UFAVUQ7fejZowlqWxCmyCutBKDnfXWYYEy3G5xHXya1xdpSwn_sZXp7sRpk9Q09LOfZw98DM0St36DSXDyCJgHH5fBnCL_HqBwEP0yCYNz2k2mFFsgS-DhUpvvdXctmuv_asQoyNbTparpKjn2lZl_Z8rdQFHfWmHqdhSa_7xJITzbKS_jakl5t_SA3Wb0qIgCFKTiEzrtopSOiFbzAmPfPZ7dRZ-tlXAkFRfNvY1CFPHjjKwuWjVDl1NjVAEM4G4c_MtZmuotDwdYWZBLKAOyt_if10fAojCB2WQ1dOvC34EAAUgEoJ5GCAYMStUpyTHwfZxavHGpIHLFYxQh5wRjmlu_TWCeNRuo6NoFHkzpCYdGxFe4FjJq1MYFdvPCGAGksKi_Zfx6nQ3T7m-L5exrccPL7Eddm8oBr3PL3-ElxiBK--ne5Q_DFCqw2KJ9kJcN67GFCJP_kPQpwXJ4WGDk-mJ9lxOwxGp0KWamyrz63VClzV6GWcbl2dl5g9YqOwNMc5xggZ7dZcu1AT6CbfLhZcvYsnr1P5dJOVISE_dhXXwqeyqcocQIdJOkDE-qemRyhqPNuaYQx7nFn2EwPya84BdoebIGyY57gIdoCDhgXLTjO5WViGs5n7h7DBo-nG-dLb2Azt080NfBk1zHtV5wG--ps52prCSMHUqHm9oVgXcWELO8Abl34_iK3bLNXJIOwbVqZwdNI3llbzia_ETnDnropePtrEBUXp4MV0xXvGqgS1vxD9KzhMDz9-QoJPu48YdSD767C8IjOkbahXPgAGyTWpOOMYmcD1MB8-xMsNU822oMA52_Z6TymgJ2zpheGvIajYO8hU9Nm7Jb6HyOEszspQuGQZlt-XKH7R0WDcxlRZ5MnVZ0ike156H1VE4bJHjntKPVnCSUcbtMkzGZPPIE3nAd4m5mO3Vjv1J0f-pa-nLm1PHyY5Nh3_noqTC0Vg_Ng97QlN8_48DFQl5gljfo7jvITguGdgIXt9nPdH2aFdjK-JT-c-jVDGywZ6EPKmpF1l9Lx1h5Y1gisj3QihQC0WJAVcLtLONBTpPJLcD7qbHuI_jOAD_6pMoc2ba2C9JcFpYxVpytS3pg2jfNqGn-eDhY-XfRbQa__fBvVXzHpw0zbCP2ZbUVfhurOACcfCQ74tttGuJtYvtpQ80-NM-0tYc85mskZRpZjk7JzkMdZMP8nTsu3jWXG4Mb53tyWXvRrVEbVvNM-1Pky26W9RfJZZL-swTT-AH-3Gb_xFXJslkUmH_OnFfv_hErwEsj9su3mGxM1VsRB7otqpuHJdlL9QzbkHL5iLxXOQpQFO37g7kTqQzrnYh1Dl4Oum4ZOYdf2PVjaUl3jzrVkEQfFwZPc=",
+    "status": null
+   },
+   {
+    "id": "msg_09f29276618ccd56016b2656f6643487d0a1bc08a0b58bfa0e",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 30800,\n  \"tax_amount_printed\": 1848,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 12400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674744.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2488,
+   "input_tokens_details": {
+    "cache_write_tokens": 2485,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2485
+    }
+   },
+   "output_tokens": 681,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 3169
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

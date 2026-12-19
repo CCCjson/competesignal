@@ -1,0 +1,6 @@
+quantity,value
+requests used by production,258
+requests missing from the ledger,0
+requests with unknown cost,0
+"estimated cost of a fresh production run, USD",0.8362
+"cost of a replay from the cache, USD",0

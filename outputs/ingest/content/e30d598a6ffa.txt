@@ -1,0 +1,112 @@
+Durian Shield Insurance
+POLICY SCHEDULE
+Policy No.: POL-MY-231976
+Period of Insurance: 2026-05-30 to 2027-05-30 (both dates inclusive)
+Insured: Ironbark Textiles Holdings Sdn. Bhd.
+Address: Ipoh, MY
+Perihal Perniagaan / Nature of Business: Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | MYR 1,000,000 | MYR 10,000 | MYR 16,900
+Section 2 | Workmen's Compensation - Statutory compensation for injury to employees arising from employment | MYR 5,000,000 | MYR 10,000 | MYR 16,200
+Section 3 | Burglary - Loss of contents or stock due to forcible and violent entry | MYR 2,000,000 | MYR 10,000 | MYR 7,600
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Mixed-use commercial premises
+Construction Class: Class 3 - Steel Frame
+Item                                  Sum Insured
+  Building (Excluding Foundation)      MYR 333,300
+  Contents and Stock                   MYR 333,300
+  Furniture and Fittings               MYR 333,400
+  Total                                MYR 1,000,000
+Financial Interest: Harborview Banking Corp as Mortgagee/Chargee, loss (if any) payable to the Mortgagee/Chargee as its interest may appear
+Excess: MYR 10,000 Per Event
+Rating:
+  Basic Rate: 0.433%
+  Loading: +10%
+  Net Rate: 0.476%
+Premium: MYR 16,900
+Subject to the following Clauses as attached: R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation            No. of Employees      Total Earnings
+  Security Guard       1                    MYR 90,023
+  Technician           9                    MYR 625,536
+  Total                10                   MYR 715,559
+Policy Limit of Liability: MYR 5,000,000 Any One Event
+Excess: MYR 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.424%
+  Loading: +10%
+  Discount: -5%
+  Net Rate: 0.445%
+Premium: MYR 16,200
+Subject to the following Clauses as attached: R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Warehouse/Factory premises
+Construction Class: Class 1 - Reinforced Concrete
+Item                                  Sum Insured
+  Office Equipment                     MYR 1,000,000
+  Stock in Trade                       MYR 1,000,000
+  Total                                MYR 2,000,000
+Excess: MYR 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.363%
+  Net Rate: 0.363%
+Premium: MYR 7,600
+Subject to the following Clauses as attached: R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: MYR 40,700
+SST (6%): MYR 2,442
+Total Premium Due: MYR 43,152
+Produced by: Keystone Risk Partners
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+R701  Riot, Strike and Malicious Damage Clause  (Sub-Limit: Full Policy Limit)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+C601  Reinstatement Value Clause  (Sub-Limit: Full Policy Limit)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of this Policy.
+C602  Unvalued Policy Clause  (Sub-Limit: Full Policy Limit)
+The sum insured under this Policy shall not be taken as evidence of the value of the property insured, and this Policy shall not be treated as a valued policy.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-MY-171687
+Debit Note No.: DN-MY-165267
+Date of Issue: 2026-05-30
+Name: Ironbark Textiles Holdings Sdn. Bhd.
+Address: Ipoh, MY
+Agent/Broker: Keystone Risk Partners
+Policy No.: POL-MY-231976
+Period of Insurance: 2026-05-30 to 2027-05-30
+Description | Amount (MYR)
+Gross Premium | 40,700
+SST (6%) | 2,442
+Document Processing Fee | 10
+Total Payable | 43,152
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-171687
+This is a computer generated document. No signature is required.

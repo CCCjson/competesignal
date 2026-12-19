@@ -1,0 +1,100 @@
+{
+ "key": "0096bdf741b308730e726e2d956cccdb56a8a244c01804c91912e79cad83ae0f",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0e1dc42365767b493ee60a40e307b408682f0a0e27625dd15e727c8deab23153",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "4f9b8cbc1cf9"
+ },
+ "created_at": "2026-12-19T09:36:30+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": 6500,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": 6500.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "effective",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 772,
+  "cached_input_tokens": 0,
+  "output_tokens": 309,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:36:30Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": 6500,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3sZmgp5xBXNW0/vn2jTQbQGMXs1lIcFKXOS79MKVs/FZzVrkt2p2dP6stjrmOshG/QGnYAZuNemt/EWtHoeMU/Hf9pGrxp0d6GtSj0+3YJKlY3qNIqN1dkOR9pCq+IhKlJmqvD5OhI2PIc4GrXO+pelQ1gVwH5Emo3oxUpE3YFI+bPTbCaEO0hikrSptk/JoShSHJfRPLqzp/aepEQ=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": 6500,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:36:30Z",
+  "usage": {
+   "initial_input_tokens": 772,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 772
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 772,
+   "total_output_tokens": 309,
+   "total_thought_tokens": 0,
+   "total_tokens": 1081,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

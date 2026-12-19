@@ -1,0 +1,407 @@
+{
+ "key": "f83bb1af7e77e4ea662a9e9a583910b1c8ef2d0875741825470444b979899b20",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f373f1b4ac7b93ee94d77dfe29523623f2942a708c7df88b36dec6da8196b164",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "7aff64a05ef7"
+ },
+ "created_at": "2026-12-19T09:36:19+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 30900,\n  \"tax_amount_printed\": 3090,\n  \"previous_policy_number\": \"POL-AU-793638-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 30900.0,
+  "tax_amount_printed": 3090.0,
+  "previous_policy_number": "POL-AU-793638-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 15200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 4900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 10800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2663,
+  "cached_input_tokens": 0,
+  "output_tokens": 851,
+  "cache_write_tokens": 2660
+ },
+ "raw": {
+  "id": "resp_04a27afd09537438016b26500f800487d0b2fe334d7ab2570e",
+  "access_programs": null,
+  "created_at": 1797672975.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_04a27afd09537438016b265011013887d0a08f210086eb732b",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlARuejN5ItPtDm2BQLpgj9EQCOZwBxRkGFyZD3B1MozresFEFRTzUVoWs2trta613AdSRNqk8caOmKNX19gV5ahLBTG1rnr8Pje3OTU6Cnt_m3hziz_UvkilYbg6jrVDeDRycIS9Phohtz-Dze0d6GU0k_y-y-YnVtmmkPgowIlkJasjQjNWIik8gepGeSpgJIFcmbzXkXDaDWFDr4TPGz5Uihu7vhO0nndE2v7pRP_TlmKy6V71-SMcehfs48oeb7K015jc7aqXgb8WGh6Li1G9oObGANV-B2q97br5H_l8IHgimQpkxddqNNqMucc3i3fZU1PHs_R_0Af3prPzQd7QBS6D3XKXUvPSsV5qHbW3zEMFyrT3_lSF-jJoXNRvV5YLXoRO5L6NfZU97-6ngwYLqHmvaImLSHyCk0IiuBdbEr54XcUSbgoOF7L9itbg-KRiEmkWpvZqb1Q9E_xNHveN_jKkfRiOtqzf_a5Y4aLiY-DGowbrknXnGkg441k3hSlJlpq7P76_1npsmgelHsXmQXG49ghQ1TfLSyKWgWDbSqZ9QWAMKNKeeNM8YAMhOWPpBqzgh-ZyRKhEs8jCjRDdgKEDCXDzy89qX2EXTK4tHXxQqNNxO5pI751P-Ouc4FjbOv0S9NfVG0aErL7t4pS7WQ1gjLtjLvZXB-JSQUN3wtObCA2nt-XCCR5ASEvyuo87ENkt27Kg_TiPEV5KVPKbqJByXz1-w_Ut3-rT-Krd60NoQwfqKlMhG9fgwOUXSpMOmNR4Nt6DAcW3b44Ur5Ux82Hv4WQzn69H-VugqG7eDCdSEoiZ_96YKsfikz9V1uU0m_3W9J8dTEqCiUq64GyfS5zEoJ1FofrwTE7yAVAq56jKNqRoSwHZoNwMdowtziuKqiHDjBlE8ui2N25K8wVwOoCX3RaJ8-eEC4rHvEBB4HYEA_f9IfUuWU3clRpnpfSa51K0sHkkGvwG6MI_EJr5jD7ngde1QlXgQyBF-c0XtZHGISqM4r_QEj_RTMZZdKsCiFT1tVmTC_PV5ggmdnrO9ZNnk3mrYQaPifusaWnNsbRkdD3WjQGBmpMmxcInL0atyTJjjdpW-0hQfc28nzTfg18s7DICxdGSbi6aEs2V6iyYrs0qHEXz2oldXf0C1998KgJnpmW0TG_QYEHAltBMVqj2xj9Rqe6EcpSaM0LJDFWud4h8UHIs2woekJ88HAbgeZOxUNZTSDKkQ6_MX0bj8bLOfmQHRSmxGIrd1wkzdK_Sx0lTV0s5RFMfSvQ3wxRv-Zh7rZ74meTUnq3QtmKV29Crz2tttstMKw7hb1xOXul-XZfdiLj0ZdxdXBpKxJutsgAD5f2TuOnGDGHhuF30is44U7WrPfNnBaFNIUiWwo2UJiO4xd4RDrXQsiWoKCG1qiaSibjPdJaYRgBIDHQKsNUNEdt3lCdrPS3YjAIxPUySl582iOiDjmclmdHFEX031uQsCyvnYrn3YAiYa45ZEpnq08QR_xfPmZbzW_li0-ziyFjeOGXkcuZnaAp39WDyh7BB8kpjtwYEWd8ox8kaz22ZosOdpFLtcMWwrkU_lmH2Vqzru8pd9ZEKLc3jzZwWetTv47E9oRhD2rA9lML19ovZBSStBrcHj7qXMerVFQjujKHxp87aTfZ7mcL5oX8UoEH8wn_h9JMpLF4anOEWjXBi-rgeqU1GiMcD3-oewvwnkp7Z9J4HJ3Ft49m9NYw5gd3iEYaE4Fc-kv8QTO-Er0cfe-CzhvtSrzMo4PfS62r-Hm5C6SpmoANo6hPfoabJjDlQ87UJRmgp3OpSVmjqC4NrkEF6Om5n2FgQY80XZCM19r_5qDhgcxNmGxDmpHrQvp8hsIl8_RDd1mGDM2hSVIcEqF1F2_Ow60Uag0p8RbtvYJInbQk0w0SbD6toqwX98FvuvC037xhSw4aqpu4WeSbouM8OHMYK3JfS4VAHV1Lx0STuUKEI8hrwE4uXzdgKW96kAlcFG92bVpym0nTGsS5rv5zjqgkx6BtiVQe3uJHCX-oDqpQeJWA3wyB9TXH3CTW5Sxlyx2q5Gt1A5Jh0q32kgZORhGK8TDL5lTkKjlvsknMM1nqqjbWASKiCEGQcwh68WzSYBIA1wAiS6MyBcaYfg8QeXsOOPiaTAq6oj-lLMWOs816xQqG5dAZpbG6jgHPMMhA8lIZ7BASDZM4N2hSyiWKwB2orgYrIOQXQZ16OAP0RO9kZ8jkuLEItciNrkyNtJSeOQVlXV3a0vvcnW33P57EBoUs7o660ElxYbnwE905S5VQHE9rJ6T_4B9PooXEGbQFi0XLTp3zHYbPo_H9mSmhDEu9wj8hlHz5FANIOXHFbbrqgv3p8vO3rvCOh6_r-8hWqAfYQXKUr3GGf_7koAjcRaoxLfi-qs0T-83JRPhDIPxRIufKa5bSNvyeBA4QPrtsNdFBLl5EazdrmGuK-ZcNsp1tU0nHnDQyUK1PY9kXo9EzLk-SLbGRbUjSyyMgKfGFF-xgFww_7-Ex4NlS9C8AxtIEFp1_xTDBrIWUGp9wBjg421o3a3EK10Zs8swW4Nj2pmITzVELFA99kDaB_Q0mOLfzYsSp5td5bu8MhCiih-7rWhbKqzbVk40PQXLK4Ja76pTubuhGT8E07AD3lE27FFubgnFqMCErOuMw82U5u-E0ShPUWVAlXuGw9uC9rRsUC92cQfCAplNDpieEJBhUZXW8MA5DU8MaxsXLknbmesQsfD-cmLVyEk-zXjTUAZpVw6Dpd4d8mSUiCpJxQG-I1na44895l7UZJF_xRVDkU7UPXlkPGngsyLA5saGHMi62vAsselPXxuWqSz2Me-eve5X4CMRLQqjHRywSn4xvR3FYsqeErhPfFBEojDZkeY3C6Mb9uZUVzYzlOsOC-xcqKQBn2im-zZZhTREZfttf5vZRxDrPfwlAIfTOlABUDiwJyOewa_Bz3EYFCG_4_vT6wwepFxbWIUi556240p9JI7x2G5lP7YMxuX6pRAJVxdtIUtUOCSPNMyzxjtoFdIx4vCxwD-p3xN9YzsT6VucSY-9X0ReeBScOxWwTdShhx_cp26q0FWN0BLe8RFYpmUxeT8RSxu2NKv2UE6esNnU53zSH5W9SRLjHoalhHl9epdSBlXpNa1WY1Ao2LiKLcIedxr1vS3jI0nIvLinQ3Yn4qW_azPOWHb5VyhDXQOUIWwlKFEJyOneo5K4AIsE0eq_QHimoHpqfqC1xGM1v-YMaBcrTxkkXgIxgV71TgG6P7YIRYZm-KYjJA1lMw1TpWtEngYgkli7m1CGXWshc7JGh4-oMplWFTjUjDoZkqNIqSx2ZiHtTG6nYDGgookL9FUZPI2fdCUoXtf-Hltr11eyZcuwYYIwRuutn209twi7IG9tM7pLTSS3X4mie8wAQSXF2k1apADYRjGLngbSHES2h7f9wuieGtedGwN74MhDAgGub23r453yeoO0hdPgb3hJPnI6qWe9B6seG7rH-qUArqBrFzLUNrOmMwwD4qqdu8tH6qaQLZ7jOzveIYposA2vWWCOBju2ITgKhUjNyaH_4zGs3qb37-06Sb9UvUjJ4vHMwdrlFfPJz4OIid7pIPL_v8Y-8HX7mXwiiFK4coMqor8NgeNCQ4mgbYtTMaj7EktMBJgJwNDuAxaOJjI5WUg4ORmEPBXuDVUh4R4ObZvkou3WLqV4Cw3M6SFs5KDYmxs54lbe9LjcOSRyykgCL4fx2zxXQCNR8i8TbA2QzPW546Mf6eYwYDmIURfmsHJs229ArLX1fVfmAQTI87pIaDCj-neOu6P20xg1JbOssmg2cExjTl-UnehhCj6-nixtUVDKDHx36pnuzX5O7OZErgv0t84-tr8p3yaqE7U-0DFVrtclahcD1RebsgXK-oYhkeQ5JT8oj-6PUL46qY0pFL9I761KDWyGvvfIZpM1vLS1AdeIlqTgH6HjkbgMHLTUILJs5rF7fg0cERgYo_J3BX64yF2DqdChStXkK5R2cD9u4LLtnO28qM5kjDTJcTKSBrbicWu-8fNG2hMU8TG5O7Z_9DCHT09VnEsdHQZWZa9INlTJTNr-ggyFRjyVz7UhaEcHjScrmWtqE22mzt-9sCgnMdi9frS1aw-jxyDtg4110j2eg2zCk1blqyQQtCfw9dgh3cVcBfE3sHom9UjudQryZY50iENX3eQTs48cevs9XLR8Q0f5WTzNqo9i3L0xfiv8ex_zndGKWXRUpAxnopF_N7FPu6JeZJfeKHL1uGAnMHBlXsWBt7wUvpuAcKHTy-Q57WlpaLIoFI3LiB7FGQjqWy1QtO40I-NCfBD8FcRuOniRQcd0gAsUb65sQbi8UlSIstP6lUnuQ6wkyT2bEZXwexvX0gwZdW5ZhAEIi2HQ3v-8HcXeeG_Hld41DbIi1BHZKtbCRdbQkIwobvK0Ym3bpa8YNYHMAJcw_IOWW6TS00fq1-nY69QNkPBs_C8IJz1GaWMMOZ4X-WS9d2uwbwCsdB8583ekAym5vXu9UEcd6HBxYFNleOvmzDbgs7LCe3x6Xe5Bs9jtIsrbQDYHUYmLGX74to7uAKu4SUG0xCLG4uLfBOih0-Hi3pP01nS5zyzzKlzm5AyCUAD05edPz3y1NcrMiMV9jUp6HEaqbPn1eVnl925iGSFAhzqbBHEO9WsH10-Otw3sVczpP6K90ivFLHbKAd3gpzQuicrREnkU55tFqjplkS_T4ICJLU9YBYW8q3IRUDb05EUEBSwRSvlCTeGE-KOVoKzU4WpLMQKeJRh0VS2LjTBiHCw4fkCzZ0cZ4faRp45gfgz_qPncnFsejVh4PzpPhR2--zEoWi9JvmsPQmDqIecuzR3SqjrsQDX6W8cUX6IQr4m0wMg==",
+    "status": null
+   },
+   {
+    "id": "msg_04a27afd09537438016b265011236487d0b0b870335cfe7e02",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 30900,\n  \"tax_amount_printed\": 3090,\n  \"previous_policy_number\": \"POL-AU-793638-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Harmony and Sons Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797672979.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2663,
+   "input_tokens_details": {
+    "cache_write_tokens": 2660,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2660
+    }
+   },
+   "output_tokens": 851,
+   "output_tokens_details": {
+    "reasoning_tokens": 184
+   },
+   "total_tokens": 3514
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

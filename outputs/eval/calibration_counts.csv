@@ -1,0 +1,4 @@
+vendor,model,cases,distinct_source_documents,planted,caught,clean_fields,clean_confirmed,false_contradictions,fields_asked,wrong_picks,abstentions
+anthropic,claude-haiku-5-5,20,17,10,8,31,30,1,40,1,0
+google,gemini-3.5-flash-lite,20,17,10,9,31,31,0,40,1,0
+openai,gpt-6.3-astra,20,17,10,10,31,31,0,40,0,0

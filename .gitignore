@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+CLAUDE.md
+.claude/
+data/*.zip
+docs/discussion_room.md
+docs/code_review_room.md
+docs/conversation_summary.md
+docs/background_notes.md
+docs/implementation_plan.md
+docs/assignment_notes.md
+docs/decision_log_internal.md
+cache/.live.lock

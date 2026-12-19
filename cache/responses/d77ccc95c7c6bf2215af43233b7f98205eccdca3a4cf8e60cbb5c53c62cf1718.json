@@ -1,0 +1,100 @@
+{
+ "key": "d77ccc95c7c6bf2215af43233b7f98205eccdca3a4cf8e60cbb5c53c62cf1718",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "17b5ad725f6492be633c55cb7af9cfe3d3aa7963f43977090a480b0390a2e42e",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "f7df5ffb02f9"
+ },
+ "created_at": "2026-12-19T09:36:28+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Pacific Produce Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-04\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Pacific Produce Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-04",
+    "date_type": "effective",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 780,
+  "cached_input_tokens": 0,
+  "output_tokens": 304,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:36:28Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Pacific Produce Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-04\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3vLrkUGNuPXYT34sI0EZo3BRfY8vEqiJV5iGLRuNnWOtDTeM5g5ZYp8oiR76Wl5wFNu0PniIxGMQ1Jbj6jAlyEYyG1cLpVpJY4LDpPdUa/FhWudZGbl07okcETYgeeHjW413HwZoXvJ5+9QYh/2imlE39ZW7xQX2ZciJokiacDcRiwwkFwYtmHGHoxcNwbp4+E4TgZwuNMlvOdARw==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Pacific Produce Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-04\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:36:28Z",
+  "usage": {
+   "initial_input_tokens": 780,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 780
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 780,
+   "total_output_tokens": 304,
+   "total_thought_tokens": 0,
+   "total_tokens": 1084,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

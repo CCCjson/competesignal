@@ -1,0 +1,407 @@
+{
+ "key": "2f89f95697d640743710e0805637ec012dca18f5ab050bd6bb5b97175b511764",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "c7710b8534dccab069943e7e9206adc4fdab78ff9db9a2983628b2b653223677",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "cec2be0ef834"
+ },
+ "created_at": "2026-12-19T10:05:53+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 43000,\n  \"tax_amount_printed\": 2580,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 43000.0,
+  "tax_amount_printed": 2580.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Twin Towers Assurance",
+    "insurer_name_en": "Twin Towers Assurance",
+    "insured_name_raw": "Evergreen Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 15800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Twin Towers Assurance",
+    "insurer_name_en": "Twin Towers Assurance",
+    "insured_name_raw": "Evergreen Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 14200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Twin Towers Assurance",
+    "insurer_name_en": "Twin Towers Assurance",
+    "insured_name_raw": "Evergreen Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 13000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2651,
+  "cached_input_tokens": 0,
+  "output_tokens": 1033,
+  "cache_write_tokens": 2648
+ },
+ "raw": {
+  "id": "resp_01f3ab802e798800016b2656fb6a0887d0baa14479bda808df",
+  "access_programs": null,
+  "created_at": 1797674747.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_01f3ab802e798800016b2656fdd20c87d0a2ba6ba42c528fa2",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb9vtobQ7QT4PIw54KCJHetfogyv5_ENplj3qLiRNSCXHeuEiZoie4v4kuPqeDjADuXR0420ZXBC11yOjfzsD4HLzjZGnh6wRFuMCTB4YSKxmyNUuC7eneJr6zD7QIoD-kHvZFvF25BPIqqkcHjrfW3BZAjRM4aQomx6JQYzsWlOS_I1Gbr1F16mAQpMUNlV_O5VecH6QjuI332W-Cl4hSB-GxAj5z-PJojnu7lqlOjP5rlGCPhvvlD9xRkw-5gsbj6-zzJqgLHVYouGxtyWE6XaHiL859dbM6Iml_rJQ8fh0T9q3R9sf34uXrINjjvciOr0KJpCwsUpaOf1qY7xOVUPF-HBmwTwL6X7jjual_WA2Ve5bWKBJ-o7Fun1komjuKCsIj126dvxQaSl7p-5zmhkOdzvEXS2i3Ya9LvVvN-DsY5Afk39mkWClxiXkBcDq5AcWy20UfMm1yoZHM7gWIquFPO-vdsSJTYp4tzW3EAAddIfnQSP7_bmjhu5PkEWTbuNtt14thd1A42GNCygTrp03Sl4uB-qlrhbEcQN5aLoEUzAUTyXLLt6iaMj19RlmbH0PdYRcS3dIJ0SkIGvy6abxxgTVj7IqA_OgJBcbyAApK3wT-M0KDFvE29FJ407u4mjeB0c5lntE6ol_a3RDn85AIvSl81M8kB8PrOzIClfpx2mvmVuG40zFEcNQ-qa7-LSWiB1H5RRdCi6u1IKxK68-oxOyE_UsQiKqyooj5VDDaWAlXHUbeRiPoQ_OHE0_qMddxO2Chb5H-11atucEOD6olTlDZkM3oETXklQvI7mTKXExJFU1SmlxEy6aylOk0QqPFqY89IzpIe6MRSYEh3wAPPOmr6Qx0dm_1bDei_xRcKNlnjyXnYnFS8ZSc4QwY7_6SLMwRpkU-_wyXqeJ6PbiAoCsNl0rRKNeC5iweAXXzpjIm4xBuSpguzIsrPV2etLdP5UP2rso7hG14eoQm0ExC7X53-ScS1HVV7J_LpN3p42xtqjyeR-ZHDEcK2CPQxY6BGmMc44vvQBdSP7GnBzsUTXSBnqsYNSBdh9Ehmhy9VGv_ED-ht1-K_UJLd4niJ2AUu02mPjrch3QB9U7Gtb3r4LWIzWKkW_SP_ON-kilU16sLSwkCYYbyykbguTzBSd0ERlHpcJERT_1F35agfM378nwmTIhAX6ReEkW80fIsYmxkb7JyHEJ7URmUkDHdzsxZYXfK3aDKyT6EtdUEZpwD1PxT4T2wLLGPuzTgiIZlzoZVppMoAZddoX3nncfvUgcs6qevXxiBtbZVKOEKdVeeYCTAvUdZF-XJjcMA9r9alOvOOkGHeup12dKABhAsIqTClfqv30ROi2CHrNh9DsbOmWktdbnnAwoqONsMBownumcmzfSRzBTbDSEflxXJrOC01jK4HQpHdIWzNod9ou0LvqrSTaeX9w_4nVxZ7U24nYOx37DuG0eckarwYndR9pXSv0XA2p1wYEw6m-_3wYjOVZ8F6jlGTWVUCDxynALn1RXl17b87K-0zR3K9cQf2Nmgh8ZJas2HEGgKOjFqaAcEvwhi-7_I0YQ4PO5HwIy2X9R-9Q3X2nIzzHnZInK683wjVvu0ogujlcoKCa7NL5Ymr8Se3crdzsqk8uKxPEPckhiKIjMsRsqCydgf-gCbsAED1311BNtdkPJCcddBV03Y2WbZLxXBWBOTzndFNPNCuUw3cJTcFDgPTBOn7940-Qw0H8r0I7eFD2OMn3SgSWkBzMkbQd68V0FxTPxs3wxgcVizbXe7_ebdIiiu8tlpiB09b63Du2fmeTdRRxapZ8CDoa95v9_ptn-UG0Jr8uiYh_5eM308rjfN9aHbHtoAd8dKoOdp8l2xnOrUk7WWFMwSr-f-veIO6MmleQeptSqOoByUdKUzZrYCBrhehxw8mONSZ3ZlhBngm-eFY13ngLZdCdvFz-uXAIIfxyRvdHiqbSHj__Endj51rOhLxgMSEBR0dipn2kFQZN48JS6UOt3orx5AnyuQKvkKeqq3ACLoBLiB-ck-iIK036vIMEBpxPizhltS7rcwsFggJB9ck36HrPaPL4dS30CavDViouVJiUlj_Ltq54HmBzvV41QI8OT3NEQJWu33BXZMYsjPsYEAD_Ywk7bxjeGmnVNQIv51_YXX2KlxZQf91FHzsEmfWxzBz_ljGPRhUAnNHlKTDktbyfOmXTOVOcaqUNfbzdVbLUzN7lAXqov_M1AGVgbS2yQauhI1P2usZYXUKlIDsLnMLrIanZGP6pgkppMwWC_VeVQvFt4JtA04ykz2E83M33wEpIZnQ7IS5XeMkqU9HTwTbDKV-gFILeaf6Ob9uLWq87yCZk9isH2pXxGh0F3B7YxwwdAm6Dc3put2PDZR8Af36sbPjlysSmScAMXWPFcdjBonYtPLxNhYcv5A6m8w9P7fF-BQNq0jJQ5GBJFQNkQAHZrJskQBB88zTc2KP9IkGXAigLXeS1o0YWsv7hmPzPGNxEUkcwps1ve7sUft7kz_m554CUMa9T2krZwEmUfmrnccM0uCnKkVzLiOq3Iuo6cWzELDR06OCCBnL_0JD_AtMnLZNpRJdQr41iDdKH5p2HBx5DnkLN8Pob-X4Agm1gDtyA0ZGzPsBYrOfDXrZ2p_JB8xWGDaOb0gK1Y9ZAPRYiN3Gz9ST9Bft-72v4XzysICCPPQQJC-mq_Q5ri03DSrvq3-Hu_BjMnp6T2RCZ5phAG27w9N3qlde2mpftUSYTrQ5nH61RKIzbl1Qz9T8Ps4MvMOZUCEVkFm2NJTHx6sHFLS8aLDBQcTkqb-2TxMbmBsl5tOGnf3s_Cau4AkXF94wPkLeompF6IFCBTuxwH_RRRweo4OH421cOFC06stZBLRO1IFVTWUj66fbFeVluUFDcNmICmaWY5CtJXp2VPn4V9gC5EwzLMAhQkVPV5QKj13LDvIjBKudcvmFhNKBd6rStP3MPn4dlq4yWMosiiCEbFnC2aIKG0XhbRgvJ4G0nJe1tLEnGLsVs8aapqmvMcCrMPfvGNdEvCIN17RcmFwb0UDE7kEJeEiFFPT0U-59ZAwVajTLR9fyKlwJHDma02XAR5TMmPmNP8ZIPT6ZEd8FN9lqb9oN9hj6WDl-g9oTNougQwM0LFgnlUI55fP_BhnWweXYkoOzo09FY35bwdobKYH5UdJTCuHyuTDb23q0QfH1Xqhrj4Fg9xcHIz6TMaBwBZTTQ9_xkCnCtP_VrviHj_wwUhU4XNxiUDRT7k0v9eMiYxbBe4mxrdxNCXDR4Xxb9PlkFYBQ2LdG6OVFDnJX46pz7S_KCXAybjd9oWs9y3TBq-1oCB3b-lY2hDzVHOhUvp4uejw6Y0WyEwx9cVGDU1g_EWjc7NCxEpYoc4lvWFIKsKzDU1z8gXvjYtNJRy_yB3zYY5BDcwxXqXkvjDf0NfWHe7f4BdrWQMA3Adfnzy3snZ1kEEvMzTaMXxonB-VxlslJZl5viPrHr1dUIRq8aKa4MzZpo2n6uV_Xq5zTbq1A_Fovh1tbzsuNExtl9Q6M1nCAaUUVFY941yozcEXnG-wXDnvJtU5v0L3xg5Abi7q-nrCkfXgSmFtZCbdV1XYIxLdtJcog-0k5aSUmRA2IMzZunlF-kbdh1GE-VsrJNm18abgedKlO-csjjT2c5wRk-wtc5_Jy18mu0p9LSqWizxnIkQ8CUJ8GwuJT7ZiQxAxzKkutaVH52AIeyl-z9kdNe4jTpYyiAZvYwhdDC3D7YVQ5CftocMzieAQlx0oEVtKFmOK1gppZgkfX7Tj3bjK0quw5A09FawTVjKGFZGDnZu2qZKxL6g40SfHhq1IpIAAuTl2-scH7rtwS4GFyjl2M98mLHpsCw2VNP0XFXjeVSsXcjYBL9b6DBUUjU8zfaRkYIYB0NsCuAeJiKDjoPD6Qy_u7u4749_gDsnWC5Pxj7E4Mubm-vHWLXjTrRB7DM0dRkL6ZgnkuKZJRcurYD2eQRuAlXtVt4KhIr7nFtRm_zYgBgquz9lmsxLSKwiUNCCZQ2yao0jlboFqMwggrp9p2Dce9hGoRMBaDyKRm7LJ2eqMnGw5rQ01VtlVwCH1CxnLK0Zzi_73tnhoEZDRQD0j5ABxwlCy20Aeha6YWvZQ11KRjiQSGY1Fw2eRTWyKOKtj0sRaae98cGQNw5nM36w9kCkgY7Z5BlFaWLKADV5ZaIYbKzWIcgFYu5jnaYrkbThOtTCAlGUIa0vMIOLa56mHkmgMZhUrqOkN0DvQmIHpX79ur2fgKKYPvaOC5Q9KCC4J1HbxuJmc80xAv9eRHgqlYM1P1IkozBckHc6vR9DHwinuXYI1JpqCFphOl9doPUMhhC-QJBsl43wAudyq_qqc3pYZBh8pEsabBOU_BX1XLUhUQYS6ImDyEB1EDQeZUek6FAemkYEYjWr-nMqFoOob3om5le3yZhflPF4Cv6wCE321lE4jtI_vgqDt1hzaT-254DAdNJGrfInnOt5t4tXlsb03SCiB-Y-L4PyEoi56HNXY-v6x5M11yetOoE2Unpj-fM8PEKX9-3zG1YZyVCTzA0JUDPdn_3NhH5yD6_Op5pzCAnyUhv6FkzJfXT8d1dojAzQyNO8FrgmKM-ifgZEXUTMxVnDEWWN9upVYiH_3t_EidYc3kKcNi8WCAQFV_c7h1jOIDmjeVeO4i_GYY3fBAAprVbQsUywtmUKa5iuH5t79O6OFOy5yd9OZxiFCIXxSleOc5xFZJOtgEVOJMcu_oiqADEhz8ba8buaVNtYXVx5K74Jll8YDG46iufDUMCD9AUU636XcWWuvQtucwZS499ffVxvaxETyiQYz5plOSR7BUTB5yzKPFYqTeFpGAIUmeaijYtSskpuNJwv7zcYthuRGmwZfbtcY7ftW1tHd8ZfNfp3hErpsOnOmQRdmCWhyBkJk65b4UCa8L9Uzc91N7WqSOBo-EeuN-k0DS7LKLpAV-5Cz_bxi-LauQILES065Ti43IHivPsa0iwHmnuhx56PI4GJCvC3M4TvvtS6a1X593hWunqYTz8Zt_gJyFG6wsUxH3E93MDs-a8bhc-5I4HNY52o79UxOPFTDZ49ezNbO2dIyFOZ_LEcDoZXi1OlAi2sEVkLq5d_BXiCOGnGmeevwfAdJGAyEYKrF8iB_z6v5lzcWnz5Tkv1G04anPYhwvUUwH_k6gHw6iplmvr3l9QYd1V7Ml7fPohwctMmOcsLt-eUKeny7MqFiqTDRT6-8bvzxfaBBrCE9d_YZ9vfqA6C4vll63z_-AIBAOmVSt8QcVm6KxcWelt6rFrudqSDLKjy5Gc463rIkLGdtv1ASSRBWopZQUZYQsfYbmngweV4TCYaCmtjLM8qMMehXBLyAqUvRnO9BmF3ml4O33PMAxmdZZ6iqTHLFYi9rC8Y4xLfDDt_9UygtI4WVEKmXT5XvGiwmDS4jj0MwT5Q-UTv3kJ8I5iF8haUBB-F_ww6SfW-Rf1CxjYgKdXyQ2oBcqedESJKou_GrP8ko7pSmPfp1qvjURkq1usoowsFUPurLM63_EaMIgCSBRFgIG9uG6bibEi8XNgKObLrlpQqguizxfSkEEVzsTBNclObvbmoY64m5SLIzqggY5fuKaY0q5DD6vdzADJj6_2yBa_zMlxI_LogcrHpdTveb90sBqEPRP2ZH8OLFKct3kj5UVuKJFFb5rdDI4tg8zOJdzWrHQ7z0HjjGXf5dmlvc27FKHn-rpk1R8m4jE4Y1n6fizS4Ji5xFQ7TY0IK3cfTUvShyOmyiEJdVXnVbvtFYW-y5ode2pSVsYroFeWwCBVS12fc1IEay2953V_u8o-mQH40c2jAIJoEtEyYgS1OpdvEyL5HYymzeaZVeE4WdMSWG7dsiLYXRpnEi4vYWQOQPjzQ_BflHRg5XOpBCzJpsXJvutTKCzveapVAPEdipM8HiIOf5oWeDxx61XO7ct44ayPTcizg--AnkNOBD3cogJOLoJ7VQTyN1qS1uIGHbqIW3dBTkHU7jqVROPh76n6rqXCZdoIgMz7vrCGZCMqkHxZRpEuyseOUGY9Bpl5ehOb9P2nYzbKcC_SqempbbFP9vo3eC1k5kKdGLL9lDJNwS_Iaux1JTUXJMr1cIuQ64qgYuAQRTmk_68uw4qxUhmpB6MCWcCSbrOkOIzW5Je4rT22S5g0EHLV4sCePuV_2TIJOmgKyqBmnrYPNbCEwGVNeHFR4knPufdtTmckxMPQ61unwqc0ANk05-_bfxo56fKS_PHd83Tv3afTEIr1U06UFhwVUqMYQttK_q72HXWC5QQK3QUJq0YTTUrC5WM35_ut1yzRvnS-UYljNCRnHoJJ64g5cFsPbwqMyUwUP5PAGIbzJs067vi5WDxe9uPQ8xIENhEDw-DfLJVcBZ2Pn7oFHozcWXMh3em_UJ5DjatFLygCBnd7T_K1RXPmKifFbnWF9b8BPedmQ4Tluncv8HG_wV6_faoA-Ue9Gup__iOhr8Tl_8tWDAXUzRrRy1JOAAzjuso58Rdy5fNiBuamrj1mPnpAy6b_GD7tpiLUdwxq654kHEBA5hOwcgKRUgsw9XSs4HPOLBFdbv5rYn7wLNy6SDFLQ5GHQ==",
+    "status": null
+   },
+   {
+    "id": "msg_01f3ab802e798800016b2656fdf44887d0b8df26a8ab82f317",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 43000,\n  \"tax_amount_printed\": 2580,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Evergreen Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674753.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2651,
+   "input_tokens_details": {
+    "cache_write_tokens": 2648,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2648
+    }
+   },
+   "output_tokens": 1033,
+   "output_tokens_details": {
+    "reasoning_tokens": 323
+   },
+   "total_tokens": 3684
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

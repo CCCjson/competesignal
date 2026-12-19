@@ -1,0 +1,449 @@
+{
+ "key": "f43cedbb4f4a91e44c7f489a5dc55c650bdc89eb6d41d27d1b6a8d9bbdfcad09",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5c84f5a6bc337651a6bb0f3cdde7f242f54832cad6ec4612a4327a47ec1c9fd3",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "02b30d349031"
+ },
+ "created_at": "2026-12-19T09:36:25+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 47100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 47100.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 12100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 9600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 5700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 12600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 7100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3235,
+  "cached_input_tokens": 0,
+  "output_tokens": 1305,
+  "cache_write_tokens": 3232
+ },
+ "raw": {
+  "id": "resp_0ab2ce22bf9cf139016b265013040087d092770bd9a023f12b",
+  "access_programs": null,
+  "created_at": 1797672979.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0ab2ce22bf9cf139016b265014a7b887d0a999020d9a262b9d",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlAUn4NGGEIUFHR8h92gevaQ2LBHuETUyOssZj9DcSRQQzsUe8ysZqp8vK2WtVppBSq6z2mDslMbNQ4dDkdBfCPYkGSBgqPrMnHfF0LFo4ybhpJPYRVpfLTsGoNIUm2KEHixDERDgW1G7A6MtxAFT_xKHQe4RyEunE0QctEmBN9bdI2qy2BRYMXK5DbbKZX3UXDjDRfBpcyRFG6RumoaPtI9vSNGutJHgcs4AyRNxPJkQy-gRonhn3dJ0pdYUcmsLMuCnpixuqAlso8Y5LcrKfRlbbdplQDhA_rvHYXyXEsetnRznhBWWMfR5BbYGdXcd6lFpjl1BKPyfHr6opRKjHyTzXhR5coZpEddZotI9dkNTMFXEDs-y94AyjfotGVKkaan1Lu56duyTwRIzUIIFAFs0hPKOgP-3Oi2PXnVuQHCOTt5DKwSfkAvjAKGg6oSUFQgRgp0moGYFUUzuCWgJ4a9pDVaL_lDx7BRfsVW6xLE4dhwElqioJRo8tLAzxypr3mEqNxt161IGoWmP_jSl7fhW09hpU7QRZ4UwGLaMDlQGI08MIJMiCoSzwDw8ybiZAASLKN76UrE6GIqwqgYPoY1__UbpbVBiAyW85yh10KNXEBAE4zQC_JJ_YsKuDyYSLH8Z3iUrDhlaILomCjoovLvB9SLIqlivv2ASpx4doWQkykFsZne6SxNHHeJkcKiUYpxsZNJHMJhnSA_sovu3eIavWoesHcQaiCeuJHQbdiwMIhhaZgkj2axwa--CZx2z8viQtWAXV_MHOLcPoIGTlwzcH9Q19IOjYf1RssLQ-63meHJOGPI_REecNPvPIkfEuUqIRhyO3SrKD01f-Tdifhf5xob14M4p6StofUGB_MEEkCSUTrmvx6GMttIc6jotP0QMgEK_yWxInYEBVRPOvdCEY6z9Fvc8ubVXoDZ402PxkzPlCRmPCQq_PGtm6BDui6IJFjF1WoVCsvYPH85sdope1ov9IHnc5UwUfgL267zrwuHsVQDsmOQzFpMMcKAELA7OCrjZdnZ8_2pE2jmJQH64ODomkwmPhOglhZFRBPGCWtj0Q_qERzEcP4rqFtqPdolU9I7BjLqOgmeY64j9KxsRUgVPdilEL1RLsctXueNGyJFrynGxM--4fk4jb35pvOBbNH5j8wB6cVu4AQqJ2Wz3trczQJZ5U8hDNX3DHxXWhUBz0MV2sgO7BcOBQqIl-Mwxn9HRhmddFa7_ehqa1WTOqSpxLDBJZILUNFmvgGTRR6Xlrf9vZA0Zibc9yB9KAdql3pz_9DI59UyAS79vDcSQrNCBlCZvw5IkV7_UpMnAW96xNsGVlFXeKKOZx8K-OBRIgBg9f5x11O85T8tRSe7Ip0EU8DGWLXEFWioxl5b4ZkfmK2TYY697Ig2oWQMMtW2kJKJzVn8sNj957B_v84cforiARSN-cjHZwSzlkvB5zJr_Wv95C6xB29htZLdTrMdeTT6weYFnLmH2bxnj7aC30cWbedag1IE6aP5dA0VWeTmIcPx5xBTCcHVx4m4_VA9OQmWpffsAd5OjRNKpeK87kYWHmviid5L3VqCzj6rbmC03aMIitmP4jMYquduhLrj5FaHrThO4-Hm42mwtChA3K49b2WtukFmdeCSuaVviSxRdiT2sBG9POLw0TwAvAZ63IMpGN6E4h5f3LF4nN0tv4ma3X4jERSIpxABSMbbTZQ2ww9zdxsJdVZ0LdYx6oCVdRnjUzkxAmVyReOp2913W2q3ZpIvYQqdNo2BZ5P8hsv9OGIWIe_S_C45u1wy1tb-lApM4eWC3aAZlapXUuuRGzzq81OK1x3wODt7vp0pL-3rPvD3arnE4F-LUsePN3mE2cNSErTHoj5oAN6SIEi9nSdHTskuAIUUWPD4fEu0o2FpNB6WR5x3OGwQEC3-AdhEKJdB8OR1-m5vF4kdWFUiDFYn0Kz0E6POZItHvZjIpQ8Q9dcMW8tv7Gsf1mwOHA-xWKRI12Ttsh1YDwKzhVjA8gkh9fFZ5IrH7MECvrxW9LOapJSxoERrs0iHSKjzPXkgD7R8JoRzqoD2SClW1CS7IxHzrRz0_OKyiJBYx3t2R2EHAytoh2eyNhNPgt1WdtgaqpF2MqsoCpbPyb8mslIMYoQUXrr8ssfLVr2e_tT6V5OxTlwnmcCY5w1DfltiSNK__5t7DF-slDVcMVhOHXiuSxBbY0GabJG_3NSC7CpGlmsl5K4F01iGxngRWi1QUSv8VSXp3rW6mBcterOJG5y4_0xx3vmOjs1FB4tCytshskzpET-hWoujwdmQoX_IGOlNFUaO-CRnTUEPUx8nXh7qOnGAhlVdR93RkVIj-nGhPd3gpW703f9SF3GPKearbRQbf96IOvu1S9-7pDL0WsR_5roASSlVtQVYT6ohKhx1RZ4QTVtvI0nPJddLKbFgFhk0v7oydKLipDS-3r1I6aS4FK772kTPkFd3phnq1KQRtxrDwAq7VYcosi-aTY7ShRRC36iBGCFBqXBkGgUVA6h_Tr7uwKRYSwvelIVmcTyHhRzV7B_OHYaTmReD4b4T8QPODGiKPb6UsXVL-J4ZRKaaDAbCaEld3fEJ9J4bHUghcjt2Hh7VCh0wC0bwAU5KS0YQL3JecIgEuyHf27JqvOdSCIQM_Z8WMLRW-6Vi3fZE8jNQnf4EBy18HDIYtNN9KhF76m7DMhdIkcn1Z1sAkX7eaoThW4UpQDyDMBDvNh2jRsFt8Z8UOumYjEm-k8zPdPmHj6x1JBZav6rqEnOrjn_1UR1lhC_9SaDQY1AgpcldQGGh6QlePRdppiobCz6q8T_63qQF4R0IKVemcsoyehg6ITcfvtcsIH1KGtiW7ffgHIGDUPYoMDeDhJuByCLomMePAPpQ9XBkRvyhohDOOzeMpoGFB0_AYI4ZcPqtg9mlP8i5K-5XJNttXG6Zg7-De0A8s7-JMtvzsHmM1AGx_DV6Io5GP9PJ01iR1gi9b61a0nK5A7-OMIckux7ZUcIC0sXNpSOEDvYvLE11f-tDB_KEHihExptwkka8WHj0VWvOTTFbYIjKJFxayLPpP8AMOEVC--Y8METOLbiDWoRflBPxP3rbnUiYelhHuMLSDzOFgRFOE0wUnENN4hUAveOCI4Ki7TLRNJdZzummRn8ooYE86tbYFvowJov_qtC9vGglPFf1SoSZmulM5Yllh2USYsHrlCYVLFWkVICXMsubOWHoyv8qJg51hoV1IUB5OCNHuZStm7KyFf5BUhAsz14CK1dIJ0MsJYyic3bv9X0d_fgHaH2EML3x7DUzIG6yZaKpuolPkgXe7kYQUq5RnlHmdNdjCESDvzVaRlXNm7kBxMWXRbD_7oeWuK-U_SUdsF-5Byp8kuC83vgP2-lIgodUUFVH9AIRunhb-r0_dIWCpu1cyvcmAYeH2wPcU97IkKka3U6SI4X-vlDoB8OYj5CB88EtQkSXgn-6T0S0PedMBRKBTPn1ZWxK_SOrULNTXw5-JIseEyklC_BeOjfs-x4GMlkGtcPKWnyJwrMAaqJL12b0S1F5wrFKKIc7EbEaDzX3hr6HsfZBBoivQAHOiVVDQBuQCxlfeD3IHVWkISmb1dHfNQ50p0RGYzORrZMwJhbPOELR2DIT2eMMl4tSl12VhGD0seL4p8R2Tod6vvqROIG58Sl9mu-wvdpLwf8UBLC3NFwOKmTzsSmPwm_ZxXzYx0ZSgE6ZEbXzF47SzPBFMko-E58_3Ny-qSaJbIRfB4kuO91thgXnH6ySdm1Rh72JgvNa6jhJzpYStWswC-HwRMczNyFFAy-ohxQmbhtMjshwkBVe6F3B_pklS96MMhr0lnsyutirLGhqG_-fqafctiNG1HhXQI64Zzkr5xWsqS5qy8aewcpvBqQ8q3ddiTdgvEH7Qvzjlh-Ncpdtu2gkdbAG5BS2W24OX6LxWRuKLl8aMN1Ba2_A7pBXYJMSYFm8MEWu-bTqKfLT_6FjIeSe0rndcgrb3rFvheg76os9-GLOm4Ab4_Zo-z0j1PscrFYJ160tf1fGlyT2h_txMIdDixHYouhLEeTAFZhnd1lmY4bir3RI2jcRi72nQ85EHoapFgHdXiF53CuIV1SZXG5iyKq43AvZI_ZKBi1u2NMYTPSMEGs1mmwBk4NkJq_cbuZ2XatQsU5e2aOpDJcg-BNNtbD8UcpOtBU9RuKlBUyBoHf7wsdzfxmQzvuqOImR7lHumplmypmMZOohxt_PLuizmwxVwHMU2huMCF4dTOhAcVtCmG6pLmNtezQU0yz5b2QCtwYaUWg6MYaJ-v-ThMsfDm3fVFaIFx-18rhTUlWDv2OnUe5FSn_SeTYL7NWqKrtH5zVpRiM5iBZouRm2ZdtxbKpaydlq1kmYYcB00zmKPWV91Peg31_QLzOatZqjnTKuR17AouAnVIthqWFVHYylOh9_S2Zfzsq8ebwpMDionQxtkXjJROSg9dXnVLgZfFoMmzb6UGwZXQX2En3Xwl1gptvpfs8To_bHHRuagJ6WuLMvsCyod-hbL1cjNghOz4J2dUvwA7IEcqHbvhr_YfZplxtoNe4tQzMdXVbyLs-YC4KLwXmcq_WvxOxVJCh-nLicZq1H0Ay8yaczXGQ3Q-MnBS3onA9uoQ37ainNyeiPfEJ_HJW1_KfDUgRN2UsE-k8AfCfm5KriIHC_vqTsjHJDf4pGQ1Qo5cGJmFSihOLiEmQY6sYMG8rpmDVeyKB0fc9vrnZ4sSJTvyPDpunKaenlFa6YFPDuMLZvltHpmQoJP_LpwUXO6AfU2PbVH00JyXfUdvkUMXRFcRP5OUXuk1yR1MNw7ULdBgelhA8Jepdw0IAWmlCwepHe4V9xredswWqkRHCCSw-BUTJd82FiJZo7aOaSfF6R90xwrXQKmkLQkEp6blqIXuXS5YztDLsEp1aF4woBZOykPtkd5A1xl-OYaSjmQGbJSLJTxiUfuIz3qEwDruTZV1qDTlKlBl-6A8WbZhXZP-9jpr7DKEDtgd9P7Bf0ewNlJ9fms7xeHIwh1n8p6H1SYQjO-X7FPV3Rzz8J5UDKRhYneE-Zw1HvJJtPSMXZSCwmqb4Egxqwp-2PuIWNZDwONDuueNdyM6iKz9B36QuAra-7aKy0xaf9Iaz9fp3-cRcBOPB3HhXvGna2ni3P8KXeXxEbQZuwNmvAyt_qoS-TIpRaAnFQE3CDpFAIzGeBpy93F5h6i4918e4dAhK0XHfLHvTCQNvP70-pY2McmksvZfmFikRZPty0P88a1SuXx3cJl6LSAjyYJO51MtkX3hTsInNJ4w6ZFSbbgJbp8qVtObkX8zRsDfucTzfr6dPQcDA_6_GmZ2Bmb_GmpImr9X9EOUL3q66jCn0SK9A5z4ov1wxeDQAwA_ciLetAvAcCIILkIfODY-d0UJTA1VIq3cS6-qTvR2uG9LQ5oUkLt3RK",
+    "status": null
+   },
+   {
+    "id": "msg_0ab2ce22bf9cf139016b265014c67487d0a7a3df00cec8a657",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 47100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Meridian Produce Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797672985.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3235,
+   "input_tokens_details": {
+    "cache_write_tokens": 3232,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3232
+    }
+   },
+   "output_tokens": 1305,
+   "output_tokens_details": {
+    "reasoning_tokens": 232
+   },
+   "total_tokens": 4540
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

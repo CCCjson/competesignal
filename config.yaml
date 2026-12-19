@@ -1,0 +1,93 @@
+# Non-secret run configuration. Committed. API keys live in .env only.
+#
+# Prices are standard-tier USD per million tokens from each vendor's official pricing
+# page on the date shown. They are the short-prompt rates: Claude Haiku 5.5 costs more
+# above 100,000 input tokens and the GPT-6 models above 272,000. Every request here is
+# far below both.
+#   cached_input_usd_per_mtok, cache_write_usd_per_mtok: null charges the input price.
+#   reasoning_effort: null uses the vendor's default for the model.
+# Live mode refuses to start while any value is FILL_IN.
+#
+# Sources:
+#   https://platform.claude.com/docs/en/about-claude/pricing
+#   https://developers.openai.com/api/docs/pricing
+#   https://aistudio.google.com/docs/pricing
+
+models:
+  anthropic:
+    low_cost:
+      id: claude-haiku-5-5
+      input_usd_per_mtok: 0.1
+      output_usd_per_mtok: 0.5
+      cached_input_usd_per_mtok: 0.01
+      cache_write_usd_per_mtok: 0.125
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+    flagship:
+      id: claude-opus-5-5
+      input_usd_per_mtok: 4
+      output_usd_per_mtok: 20
+      cached_input_usd_per_mtok: 0.2
+      cache_write_usd_per_mtok: 5
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+  openai:
+    low_cost:
+      id: gpt-6-luna
+      input_usd_per_mtok: 0.1
+      output_usd_per_mtok: 0.5
+      cached_input_usd_per_mtok: 0.01
+      cache_write_usd_per_mtok: 0.125
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+    flagship:
+      id: gpt-6.3-astra
+      input_usd_per_mtok: 8
+      output_usd_per_mtok: 40
+      cached_input_usd_per_mtok: 0.4
+      cache_write_usd_per_mtok: 10
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+  google:
+    low_cost:
+      id: gemini-3.5-flash-lite
+      input_usd_per_mtok: 0.3
+      output_usd_per_mtok: 2.5
+      cached_input_usd_per_mtok: 0.03
+      cache_write_usd_per_mtok: null
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+    flagship:
+      id: gemini-4-carbon
+      input_usd_per_mtok: 4
+      output_usd_per_mtok: 20
+      cached_input_usd_per_mtok: 0.2
+      cache_write_usd_per_mtok: null
+      price_read_on: 2026-12-19
+      reasoning_effort: null
+
+request:
+  max_output_tokens: 16000
+  timeout_seconds: 300
+  concurrency: 4
+  max_attempts: 3
+  budget_usd: 12.0                  # live calls stop before the ledger total could pass this
+  backoff_base_seconds: 10.0
+  backoff_max_seconds: 60.0
+  openai_image_detail: original     # keeps native size; older OpenAI models accept only low, high, auto
+  google_image_resolution: high     # low, medium, high, ultra_high
+
+paths:
+  data: data/candidate_package
+  cache: cache
+  outputs: outputs
+
+# Used only to draw the rendered benchmark. The drawn images are committed, so a machine
+# without these fonts replays them. A missing font skips its variant.
+evaluation:
+  fonts:
+    printed: /System/Library/Fonts/Supplemental/Arial.ttf
+    handwriting: /System/Library/Fonts/Noteworthy.ttc
+    chinese: /System/Library/Fonts/STHeiti Medium.ttc
+
+seed: 20261219

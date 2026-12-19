@@ -1,0 +1,121 @@
+reference,sme_size_band,channel,price_band,lines,bound_lines,bind_rate
+document,all,all,20% or more below,4061,1808,0.4452105393
+document,all,all,10% to 20% below,7722,3526,0.4566174566
+document,all,all,0% to 10% below,9648,4066,0.4214344942
+document,all,all,0% to 10% above,7370,2510,0.3405698779
+document,all,all,10% to 20% above,3589,832,0.2318194483
+document,all,all,more than 20% above,1620,250,0.1543209877
+document,Micro,Web Self-Serve,20% or more below,985,439,0.4456852792
+document,Micro,Web Self-Serve,10% to 20% below,1313,574,0.4371667936
+document,Micro,Web Self-Serve,0% to 10% below,1009,429,0.425173439
+document,Micro,Web Self-Serve,0% to 10% above,407,152,0.3734643735
+document,Micro,Web Self-Serve,10% to 20% above,97,25,0.2577319588
+document,Micro,Web Self-Serve,more than 20% above,8,2,0.25
+document,Micro,Mobile App,20% or more below,854,329,0.3852459016
+document,Micro,Mobile App,10% to 20% below,1207,489,0.4051367026
+document,Micro,Mobile App,0% to 10% below,1010,375,0.3712871287
+document,Micro,Mobile App,0% to 10% above,438,130,0.296803653
+document,Micro,Mobile App,10% to 20% above,95,20,0.2105263158
+document,Micro,Mobile App,more than 20% above,15,0,0
+document,Micro,Broker-Assisted,20% or more below,415,217,0.5228915663
+document,Micro,Broker-Assisted,10% to 20% below,883,470,0.5322763307
+document,Micro,Broker-Assisted,0% to 10% below,1216,621,0.5106907895
+document,Micro,Broker-Assisted,0% to 10% above,806,355,0.4404466501
+document,Micro,Broker-Assisted,10% to 20% above,343,108,0.3148688047
+document,Micro,Broker-Assisted,more than 20% above,89,32,0.3595505618
+document,Small,Web Self-Serve,20% or more below,589,260,0.441426146
+document,Small,Web Self-Serve,10% to 20% below,1131,538,0.4756852343
+document,Small,Web Self-Serve,0% to 10% below,1230,514,0.4178861789
+document,Small,Web Self-Serve,0% to 10% above,701,234,0.3338088445
+document,Small,Web Self-Serve,10% to 20% above,209,44,0.2105263158
+document,Small,Web Self-Serve,more than 20% above,45,5,0.1111111111
+document,Small,Mobile App,20% or more below,514,217,0.4221789883
+document,Small,Mobile App,10% to 20% below,1035,434,0.4193236715
+document,Small,Mobile App,0% to 10% below,1180,420,0.3559322034
+document,Small,Mobile App,0% to 10% above,795,254,0.3194968553
+document,Small,Mobile App,10% to 20% above,230,38,0.1652173913
+document,Small,Mobile App,more than 20% above,61,8,0.131147541
+document,Small,Broker-Assisted,20% or more below,231,129,0.5584415584
+document,Small,Broker-Assisted,10% to 20% below,663,350,0.5279034691
+document,Small,Broker-Assisted,0% to 10% below,1127,545,0.4835847382
+document,Small,Broker-Assisted,0% to 10% above,1093,413,0.3778591034
+document,Small,Broker-Assisted,10% to 20% above,563,168,0.298401421
+document,Small,Broker-Assisted,more than 20% above,222,37,0.1666666667
+document,Medium,Web Self-Serve,20% or more below,208,101,0.4855769231
+document,Medium,Web Self-Serve,10% to 20% below,603,286,0.4742951907
+document,Medium,Web Self-Serve,0% to 10% below,1005,377,0.3751243781
+document,Medium,Web Self-Serve,0% to 10% above,937,285,0.3041622199
+document,Medium,Web Self-Serve,10% to 20% above,541,120,0.2218114603
+document,Medium,Web Self-Serve,more than 20% above,176,23,0.1306818182
+document,Medium,Mobile App,20% or more below,184,81,0.4402173913
+document,Medium,Mobile App,10% to 20% below,588,235,0.3996598639
+document,Medium,Mobile App,0% to 10% below,1091,411,0.3767186068
+document,Medium,Mobile App,0% to 10% above,1178,320,0.2716468591
+document,Medium,Mobile App,10% to 20% above,636,100,0.1572327044
+document,Medium,Mobile App,more than 20% above,289,33,0.1141868512
+document,Medium,Broker-Assisted,20% or more below,81,35,0.4320987654
+document,Medium,Broker-Assisted,10% to 20% below,299,150,0.5016722408
+document,Medium,Broker-Assisted,0% to 10% below,780,374,0.4794871795
+document,Medium,Broker-Assisted,0% to 10% above,1015,367,0.3615763547
+document,Medium,Broker-Assisted,10% to 20% above,875,209,0.2388571429
+document,Medium,Broker-Assisted,more than 20% above,715,110,0.1538461538
+internal,all,all,20% or more below,2139,950,0.4441327723
+internal,all,all,10% to 20% below,5510,2466,0.4475499093
+internal,all,all,0% to 10% below,9791,4405,0.4499029721
+internal,all,all,0% to 10% above,8599,3324,0.3865565763
+internal,all,all,10% to 20% above,5245,1435,0.273593899
+internal,all,all,more than 20% above,2726,412,0.1511371974
+internal,Micro,Web Self-Serve,20% or more below,554,235,0.4241877256
+internal,Micro,Web Self-Serve,10% to 20% below,1112,499,0.4487410072
+internal,Micro,Web Self-Serve,0% to 10% below,1320,579,0.4386363636
+internal,Micro,Web Self-Serve,0% to 10% above,635,257,0.4047244094
+internal,Micro,Web Self-Serve,10% to 20% above,172,49,0.2848837209
+internal,Micro,Web Self-Serve,more than 20% above,26,2,0.07692307692
+internal,Micro,Mobile App,20% or more below,456,189,0.4144736842
+internal,Micro,Mobile App,10% to 20% below,1022,388,0.3796477495
+internal,Micro,Mobile App,0% to 10% below,1265,495,0.3913043478
+internal,Micro,Mobile App,0% to 10% above,653,224,0.3430321593
+internal,Micro,Mobile App,10% to 20% above,191,45,0.2356020942
+internal,Micro,Mobile App,more than 20% above,32,2,0.0625
+internal,Micro,Broker-Assisted,20% or more below,203,101,0.4975369458
+internal,Micro,Broker-Assisted,10% to 20% below,579,310,0.5354058722
+internal,Micro,Broker-Assisted,0% to 10% below,1220,645,0.5286885246
+internal,Micro,Broker-Assisted,0% to 10% above,1063,521,0.4901222954
+internal,Micro,Broker-Assisted,10% to 20% above,537,181,0.3370577281
+internal,Micro,Broker-Assisted,more than 20% above,150,45,0.3
+internal,Small,Web Self-Serve,20% or more below,323,157,0.4860681115
+internal,Small,Web Self-Serve,10% to 20% below,809,357,0.4412855377
+internal,Small,Web Self-Serve,0% to 10% below,1346,627,0.4658246657
+internal,Small,Web Self-Serve,0% to 10% above,967,347,0.3588417787
+internal,Small,Web Self-Serve,10% to 20% above,366,94,0.2568306011
+internal,Small,Web Self-Serve,more than 20% above,94,13,0.1382978723
+internal,Small,Mobile App,20% or more below,275,110,0.4
+internal,Small,Mobile App,10% to 20% below,750,325,0.4333333333
+internal,Small,Mobile App,0% to 10% below,1276,508,0.3981191223
+internal,Small,Mobile App,0% to 10% above,1008,342,0.3392857143
+internal,Small,Mobile App,10% to 20% above,398,79,0.1984924623
+internal,Small,Mobile App,more than 20% above,108,7,0.06481481481
+internal,Small,Broker-Assisted,20% or more below,116,60,0.5172413793
+internal,Small,Broker-Assisted,10% to 20% below,367,204,0.5558583106
+internal,Small,Broker-Assisted,0% to 10% below,1006,528,0.5248508946
+internal,Small,Broker-Assisted,0% to 10% above,1144,494,0.4318181818
+internal,Small,Broker-Assisted,10% to 20% above,850,276,0.3247058824
+internal,Small,Broker-Assisted,more than 20% above,416,80,0.1923076923
+internal,Medium,Web Self-Serve,20% or more below,97,47,0.4845360825
+internal,Medium,Web Self-Serve,10% to 20% below,365,174,0.4767123288
+internal,Medium,Web Self-Serve,0% to 10% below,904,378,0.4181415929
+internal,Medium,Web Self-Serve,0% to 10% above,1004,361,0.359561753
+internal,Medium,Web Self-Serve,10% to 20% above,760,183,0.2407894737
+internal,Medium,Web Self-Serve,more than 20% above,340,49,0.1441176471
+internal,Medium,Mobile App,20% or more below,77,32,0.4155844156
+internal,Medium,Mobile App,10% to 20% below,357,144,0.4033613445
+internal,Medium,Mobile App,0% to 10% below,924,382,0.4134199134
+internal,Medium,Mobile App,0% to 10% above,1206,375,0.3109452736
+internal,Medium,Mobile App,10% to 20% above,925,204,0.2205405405
+internal,Medium,Mobile App,more than 20% above,477,43,0.09014675052
+internal,Medium,Broker-Assisted,20% or more below,38,19,0.5
+internal,Medium,Broker-Assisted,10% to 20% below,149,65,0.4362416107
+internal,Medium,Broker-Assisted,0% to 10% below,530,263,0.4962264151
+internal,Medium,Broker-Assisted,0% to 10% above,919,403,0.4385201306
+internal,Medium,Broker-Assisted,10% to 20% above,1046,324,0.309751434
+internal,Medium,Broker-Assisted,more than 20% above,1083,171,0.1578947368

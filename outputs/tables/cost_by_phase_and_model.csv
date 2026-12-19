@@ -1,0 +1,16 @@
+phase,vendor,model,attempts,answered,attempts_with_unknown_cost,input_tokens,cached_input_tokens,cache_write_tokens,output_tokens,known_cost_usd
+bakeoff,anthropic,claude-haiku-5-5,87,87,0,260143,0,0,80875,0.0664518
+bakeoff,google,gemini-3.5-flash-lite,198,87,111,142894,0,0,39047,0.1404857
+bakeoff,google,gemini-4-carbon,421,0,421,,,,,
+bakeoff,openai,gpt-6-luna,42,42,0,65888,0,65762,22139,0.01930235
+bakeoff,openai,gpt-6.3-astra,65,65,0,101978,0,12541,16172,1.487786
+calibration,anthropic,claude-haiku-5-5,20,20,0,29318,0,0,2871,0.0043673
+calibration,google,gemini-3.5-flash-lite,20,20,0,28836,0,0,2339,0.0144983
+calibration,openai,gpt-6.3-astra,20,20,0,20130,1053,1053,1321,0.2079832
+e2e,anthropic,claude-haiku-5-5,9,9,0,41202,0,0,14190,0.0112152
+e2e,google,gemini-3.5-flash-lite,18,9,9,19689,1606,0,6842,0.02257808
+e2e,openai,gpt-6-luna,9,9,0,21262,0,21235,7250,0.006282075
+production,openai,gpt-6-luna,144,144,0,353199,0,352767,99019,0.093648575
+smoke,anthropic,claude-haiku-5-5,4,2,0,3809,0,0,1434,0.0010979
+smoke,google,gemini-3.5-flash-lite,2,2,0,1350,0,0,614,0.00194
+smoke,openai,gpt-6-luna,2,2,0,1560,0,0,675,0.0004935

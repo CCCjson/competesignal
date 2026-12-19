@@ -1,0 +1,100 @@
+{
+ "key": "ed57dee1897a30de64594b3497f2d621145c91c5596ebf796277fd141f143aa8",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6da257afbdd836ee5b7ca091350febf842787cdbe32772d326f9ad66053b4600",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "b326c57768ba"
+ },
+ "created_at": "2026-12-19T09:35:51+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Diamond Contractors Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-07-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Diamond Contractors Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-18",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2451,
+  "cached_input_tokens": 0,
+  "output_tokens": 836,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArh8CEC9ucoiMjgndtU",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Diamond Contractors Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-07-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2451,
+   "output_tokens": 836,
+   "output_tokens_details": {
+    "thinking_tokens": 529
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

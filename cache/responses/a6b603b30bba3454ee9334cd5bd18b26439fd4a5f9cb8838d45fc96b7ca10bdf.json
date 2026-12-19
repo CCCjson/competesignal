@@ -1,0 +1,91 @@
+{
+ "key": "a6b603b30bba3454ee9334cd5bd18b26439fd4a5f9cb8838d45fc96b7ca10bdf",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "dea31af77be82b7b618ebde16a45428c94a18eab649ea1fb9ea928727a869fa9",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_16_email_e082d04e246c"
+ },
+ "created_at": "2026-12-19T10:03:05+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,800\"\n    },\n    {\n      \"field\": \"industry_label\",\n      \"choice\": \"A\",\n      \"evidence\": \"offers financial advisory and wealth management services\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "AUD 18,800"
+   },
+   {
+    "field": "industry_label",
+    "choice": "A",
+    "evidence": "offers financial advisory and wealth management services"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1454,
+  "cached_input_tokens": 0,
+  "output_tokens": 106,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:03:05Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,800\"\n    },\n    {\n      \"field\": \"industry_label\",\n      \"choice\": \"A\",\n      \"evidence\": \"offers financial advisory and wealth management services\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3st/OpgMK+u+8bnMunx2O2TKyqJPa3fNmirQgCqLPlqWXcjlRL9x+NZGxiAlkkBiBFmIVKYpsMRQmEOsC+c3GHk3dE49SW7vc/4RyScuUSL2pn7Fp5MY1MtDw8tLQf2jmtO5NWKavgThabJW0HHGj2KwKnkzp7LU1NFqx+yPnNyxcFPXzzmluo6N2jq+EoefVTXUQQusTA4+QqCaVw=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,800\"\n    },\n    {\n      \"field\": \"industry_label\",\n      \"choice\": \"A\",\n      \"evidence\": \"offers financial advisory and wealth management services\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:03:05Z",
+  "usage": {
+   "initial_input_tokens": 1454,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 376
+    },
+    {
+     "modality": "image",
+     "tokens": 1078
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1454,
+   "total_output_tokens": 106,
+   "total_thought_tokens": 0,
+   "total_tokens": 1560,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

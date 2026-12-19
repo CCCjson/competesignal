@@ -1,0 +1,86 @@
+{
+ "key": "825449e98abe9ade1563a09b6efda04e0c4a141e1c384e4ecd4f4f1eb7fd5b17",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1c865082a65ca210eec11a708808c31da1dd93c0293f3e8ba15b4061d2639f7d",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_04_chinese_form_f7df5ffb02f9"
+ },
+ "created_at": "2026-12-19T10:02:49+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"自負額：AUD 5,000\"},{\"field\":\"industry_label\",\"choice\":\"B\",\"evidence\":\"業務性質：提供財務顧問及理財服務\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "deductible",
+    "choice": "A",
+    "evidence": "自負額：AUD 5,000"
+   },
+   {
+    "field": "industry_label",
+    "choice": "B",
+    "evidence": "業務性質：提供財務顧問及理財服務"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1427,
+  "cached_input_tokens": 0,
+  "output_tokens": 351,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkSLhLyv7XFEcgrwAz",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSwAoKEAgkGAI4AUIIdGhpbmtpbmcSDLlwZHSHDpw3ZNKxsxoMCJfXcePWA9nrbpr4IjAUQR3IS5eKXbiQi+1p8nYRvb9RFzJysjv6EKWoYks9TG9pH2+gQU0P80Sp1dwoKDwq3Qkl9sdX5aUcqoDsvAlNfypqscsS+o70VJ3yd6YAmfpzqHrrRMZjld9azSVScZIRe8of35ffvu1NzxPHTaCmy8np/dHR04Ndj2X2AgOAj6TLd0A08DVpcCsCHketJZ1u3YxwxhPPpXOlj+Hg/vQi5mvJjjMQLMUWIMM2GrGeyKxpgsdEyNRVTLA9uIAelfGolup3NOZbfqZfQE4kT8Sx9dXeG1R2QSD7MnmUA2DeMlzY0ULa+3fsk4Gjf6BLORxB6R7AaH9Msx/PGMNJjfz0ZwcShLCaQvdd5XtTGKe7SCZplZ3L64OgtvjvBja6MIysalsLopZpK52vJzwPk+kAPOHMNYKX28y/0XGMV1Mr4dtmEFdhVCgvkU7knpd6firYdSt21FKh43ZjU8F1X5cWL3RjdPjIy5A5WCvSjnJZLTRk37pS6NjhIHUIrzVscOeLqr3C5Jqv1QkReP4hfT9gxzHAcbd1VBpaKZBztwc8+DXX+es6Ro9RfAAXa/MjHkfE11iCUH2bmAHC99s92oV+QA0P4EmwHYr89Ulbi8A/YZyUEPb6/aJETypFdHOmhWRPmIrmkHzfKp+gNjdmXsYsf0hpADnggM3skrvhVs/zmZf/+7cqZ8RTIVe03D5sMLyvu6DbzM/9uU5VvdqtQfHKFOK0KcfQ60v2lIloS6oBayOKYsV/9iCMDKaq9tbC+VUVOZCGmgcmo25l2ISwU/3cfPmtwueiCt9ZR2FlFlvi/P0iPM9HLGb/ESEklHQJfhuXcr+IL3mPVANewBJLZl03JC/5Wo1M1tZcg23P5gmiEiGdDZsdgRVVQdGTCu8DQB58DR3KomnEQyLvk1nlpfAQ9rlPM7ONZEK/dq3n+TZi9EBn7s9/1+XhTiLaUgsZUrXyjBcBYwPmvGUcWWY7g3d0Yd3Fk2ocxuAmf52ckZqbK/2g/sSBXpgT/tBbSWZj/utxkTCTVrPS/ceueuePhV4Fqds+1/nkQtlflFbcSUTm65MdK8v4LQDaEuoXMOy1JtH4wA1YyeDhd62yF3GI02oIZcpB7u5DvvBLrK8G/z0GoRk03QPeTQ3ngt8AqJ9cUQIcsJ9gUKsHzbOY30YIFetRcmNkJ8HiFAe938r+JLibRoL3N279DBLF5MPMZFLAdNoqUXkjO/N0OQKTbJHHiRx8/RBv/+oW6OONO+GfFECsqxDz4sFJ2OZtxvZQP3wmGiuDJ8aES1muxU8BTnV/5gmjMX9uVQSYL5WhjHn4wQrDoN68Glj8qIrEgVyffQD+ZUK0aVWUjHPcSwvzWr/2HE/B3In4wtjDb0vxQCKtqas6Zm7RbUoFl9T1Ya8l02h0gXWYsER2+qUnR4ZOxyMWLyuNctt1Z0PQRyG8Xm3lOVUQpQHyeZRtbICFDwhtlTqs/oflSTdGk3WTJgSg39wKr+XRHW9dRUtw6BVDlDQAHYuuzG78ngST1ViJsedaqmD/HNFtPeJsMv+8NDyyt0R8KrT5z7uXtDXYJaVHNr8osfTHBBE14YaPP0gvYDx9avHsvY/TbxcTXtVrC6IvGMgZZLcLlmAgIkkEeb4a6XxkBEnibiH/fnTR1dm3BUR4F4d/OA+08NHOVUHdOs5Y/snOWGbkt6Wnl/hRy6NJUtiT2dS7Pw44nbMvaguDnyk/2k5K74kYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"自負額：AUD 5,000\"},{\"field\":\"industry_label\",\"choice\":\"B\",\"evidence\":\"業務性質：提供財務顧問及理財服務\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1427,
+   "output_tokens": 351,
+   "output_tokens_details": {
+    "thinking_tokens": 255
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

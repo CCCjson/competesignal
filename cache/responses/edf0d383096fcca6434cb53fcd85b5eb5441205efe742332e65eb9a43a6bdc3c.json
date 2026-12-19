@@ -1,0 +1,100 @@
+{
+ "key": "edf0d383096fcca6434cb53fcd85b5eb5441205efe742332e65eb9a43a6bdc3c",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0e1dc42365767b493ee60a40e307b408682f0a0e27625dd15e727c8deab23153",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "4f9b8cbc1cf9"
+ },
+ "created_at": "2026-12-19T09:35:54+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"IT & Software Services\",\"industry_code_printed\":\"1204\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "effective",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2435,
+  "cached_input_tokens": 0,
+  "output_tokens": 806,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhLqFAXeZ7JPC2JeZL",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"IT & Software Services\",\"industry_code_printed\":\"1204\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2435,
+   "output_tokens": 806,
+   "output_tokens_details": {
+    "thinking_tokens": 519
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

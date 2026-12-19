@@ -1,0 +1,81 @@
+{
+ "key": "8a6d95c954718aae447533f68ae02aa585760b86677dc980e7b4f0a233372c6f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "dca2e72861530f94e14fb5063a82300ad3fc2220a3d43457c99240b2bf084b1b",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_18_comparison_1"
+ },
+ "created_at": "2026-12-19T10:02:53+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"premium\",\"choice\":\"B\",\"evidence\":\"RQ-58233 Jade Apparel Holdings Pty Ltd Kangaroo Hop Assurance AU operates a group of casual dining restaurants and cafes Property / Fire AUD 16,900 5,000,000 2,500 Keystone Risk Partners 2026-05-15\"},{\"field\":\"industry_label\",\"choice\":\"B\",\"evidence\":\"operates a group of casual dining restaurants and cafes\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "premium",
+    "choice": "B",
+    "evidence": "RQ-58233 Jade Apparel Holdings Pty Ltd Kangaroo Hop Assurance AU operates a group of casual dining restaurants and cafes Property / Fire AUD 16,900 5,000,000 2,500 Keystone Risk Partners 2026-05-15"
+   },
+   {
+    "field": "industry_label",
+    "choice": "B",
+    "evidence": "operates a group of casual dining restaurants and cafes"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1494,
+  "cached_input_tokens": 0,
+  "output_tokens": 182,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtktWogCwBubQdKFQnr",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"premium\",\"choice\":\"B\",\"evidence\":\"RQ-58233 Jade Apparel Holdings Pty Ltd Kangaroo Hop Assurance AU operates a group of casual dining restaurants and cafes Property / Fire AUD 16,900 5,000,000 2,500 Keystone Risk Partners 2026-05-15\"},{\"field\":\"industry_label\",\"choice\":\"B\",\"evidence\":\"operates a group of casual dining restaurants and cafes\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1494,
+   "output_tokens": 182,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

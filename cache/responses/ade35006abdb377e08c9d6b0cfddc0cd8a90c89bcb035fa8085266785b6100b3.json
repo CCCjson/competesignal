@@ -1,0 +1,105 @@
+{
+ "key": "ade35006abdb377e08c9d6b0cfddc0cd8a90c89bcb035fa8085266785b6100b3",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "c3033adb1591b03cd83bb18f8ac4f5baa3d15ae02ef84c164fec95031a8d8d4c",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "email_555e6d2b9a4e"
+ },
+ "created_at": "2026-12-19T09:37:56+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Summit Hardware Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 9000.0,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000.0,\n      \"deductible\": 10000.0,\n      \"date_raw\": \"2026-11-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1757,
+  "cached_input_tokens": 0,
+  "output_tokens": 315,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:37:56Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Summit Hardware Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 9000.0,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000.0,\n      \"deductible\": 10000.0,\n      \"date_raw\": \"2026-11-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3uFK3eWcwmZ6Wyoifjve/sm/KQBAacyCb5BdULebMwrgPNtoxHxAj35d5fFC4/7JU5RCAuGg9oobV2KvDKWZjzCFt+xUe9wjPin+6/smYUPiiCJXYNYf+t775xPEBdQujXHUtXimSmPBbHDAxonjDgFT+oDUCbkLqoxcWGlpju1Q6zx0/YdF9nVtYbHgNJQaDUAVMRWxQKnyAncnXY=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Summit Hardware Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 9000.0,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000.0,\n      \"deductible\": 10000.0,\n      \"date_raw\": \"2026-11-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:37:56Z",
+  "usage": {
+   "initial_input_tokens": 1757,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1081
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1757,
+   "total_output_tokens": 315,
+   "total_thought_tokens": 0,
+   "total_tokens": 2072,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "2efb0deaf03a07a92e400a6b01e7af11c078a64ee9a974afbaaf4ba096037934",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f7b28208a9f6c00d43563f3767b05fed5d3c2cef843614567ace5785d49f347c",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "3c2a44d72e11"
+ },
+ "created_at": "2026-12-19T09:53:00+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"KOALA COMFORT INSURANCE\",\"insurer_name_en\":\"KOALA COMFORT INSURANCE\",\"insured_name_raw\":\"Pacific Hardware Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"17/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "KOALA COMFORT INSURANCE",
+    "insurer_name_en": "KOALA COMFORT INSURANCE",
+    "insured_name_raw": "Pacific Hardware Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 11400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "17/06/2026",
+    "date_type": "effective",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2939,
+  "cached_input_tokens": 0,
+  "output_tokens": 751,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszzWjWRxYimXkNayaU",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSvg0KEAgkGAI4AUIIdGhpbmtpbmcSDOjFmGmdYkvDiEa+ZxoMb1kOU8TDG/iqDlmvIjA2fDACsc3PCzFMQMNBVQR8qz3EK+Qfcj6vVkkld0J8iwEszGuRMTNN+HbaoCMdvOkq2wxZP+AHhce80OzMVHvj+IvxHdeCFD2LM0Vjs/+SHOSDqHO6a35V9zWfmwK6BhK5E7iHtnvd+RVHgy9VNtYrzK2leoR6Rg5CSoi82YIMErMum5OHLsqJUnJ6gzmle1ZqwQsT8xgkqsMwBu+5/0zYOgvrUGUFn8w1yTnbNYIppZ98vq5KkGYp2JTnIF5nyTEzasH5K23UzkvU2X3Mc+mI9Qpxo/n2N4MuAli4nnuMvIpktRWqwWeoL09hKKptxQrYvdJvzhilVWiPGDR8h9kU/c3i9wEr2fr5WKLVMnbji1pVZCOlc3fQiNr7ZTBiHPm1JPN142hlPF+DKtJmG1CgxtjHL0/KjU0hju/E9veWNY9FJT+PhWHdDqoMCLbNAvw7rlPGUm93hx/tw2im4/17aXSjiwluwMK2NICSxuM6myQUFgbNU+7k1vNze5mkWa5TZxPxmC0Qx6eh9Q5MPjfuT3VSx4utLKi5D9f/doYbJgsfeUt5g7F/OmCKi1uoD8+dGObqT+kin46K7MlhRkkNSzNHBXAp7jGIne/h8DzUaig2O0ZcwfCc9xLXIFXw/fdeBNNuXiIDGvXNOQ0Az8/Uw8oApby57WdP4cDFVuPHA3T1drhoERXqxMUbRzm7lnOC3xTOPoGgJwkJrcawERd7uSVyw3Z2vV2bTkcPyhBnhm8pQzM9tM9UaMT4Z7QPQfVqPSoQIZtbFGGwNkylK0RTk8FONuoY5i1vkKAWnN82MXo8y0kIIFSi1DHScqyUBY+pS1SAGQzkclAe5cXQ8BMDCPvXDqR2pW5coVlf2jiDdnGs0UH+m++qdSTBTQ2Mo43UWYXb0+sT0Jy6srMjr2xb36fNV2nC3lSs3D+dpzQkQyjsj8IlRd/BDK3ohZkW1tl7Zl6brIYjaaVfIq0P11+wP15L0CXuHkz1xb40LkyryJgh6Zp9TG6XdQX1xNi3PHMV0mZ8qqgixM4aTz+4NvYBcv8zs9fQsP88gp4doAShyqCx7wyGMP1qPFZYNUcNv9zGuahbREZ2qhLPqXKzY0vnbuUZMCIacttRZO7V3HMbm2Lyax41ujcPXSXg/dGRJ3PxBfZg20rOCrqPf9wJLdvDgPARWBzUBd5xP5mHVkkRdUhvg+mlDvExo/XZTlvsYh2Tqy1WH6PMw2Wf9tFQlfHpzj+beOEN29uH94gVpOMhxKFgfON2azEWDEuWnrXWXGsBFq0cR217R+a7vIBlrjM9I8G4vuob8eEEb1l4rY72hhtCxQjC8wQ3HvC3fFEtx9V1R3xJ4sJS8tnwTynOQszBFK9kU6CBa1/DXGQjur29Z8e+ZKxN5jQGAgjGSj/1MPts7vsh1PpsQ8mr/NRSwI5wq3BPLOoMEakXkS/yyV7ge4F1I7cRZLziNOnVhOOZa+sDqHagDItdWurL0l8jJCuHE65C5NE6QYu0gf6VVK4TiW18cLmZ0N06A/CdXWmUBGvhW/5orqcoYK3zVkfXeddNiu0PsFsqeLFKbv5TnEwNy/TIqMSAaWat/YsFJum9Txnu9XYds+1OfHsUboLA+luy+t2mAhQRmEGOxJ4+MRdNsNTxpjUfnh62siJ2u2DZZq/EPV2GleLqJbsnbrdLSrM/gy1E79khEsdQveKInCIgiOCqZ2mtNBXC8gFYsDyQ8yizjAKXdFszjev5ssJM6ERwgcRqXIsJ3aLTed9kd33yJYF6vCDmmvgh42n+ZrQJVYcHZireYGBROrWLhp1jgPefw6fwudqEh/sk1JKrLAXr8jJ/oKcUyVxd+mZZd1Oe4dhDB/yuZllrD1Z7tRpNY5XPyyOnEfqdo+/ScTnbJq9isNT6WyzAKy5cnNk/5xuiieA0N9NmAC0yrlS71kmo4R4b3va/eSfIkySf7/VqPL6IYi2c1C+rqtehKMM7Hdzi4gapO7a215BWz4lG0JH4Jyw1HuUUCeRyanthG+OOe78iUf6GwjN7mqtQAKICKz4isDwreJeqqrD1cs7JFL+ynpuY6rkV9zXbXqMHLh0OqR90NQ71ypsGvrz4XPRIHgezhEk+RTEilDuBUHiNUAJtGtiDllDxau/dnOACn33ke/mTGyCAYVIeEg7qg2ZOGMyoK7KJ7xLx7zUye8FiH3n4pg2n+6jkEBu1xs8WS0Xm1EA3QzbweVk/t9kdfyv+H1WeGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"KOALA COMFORT INSURANCE\",\"insurer_name_en\":\"KOALA COMFORT INSURANCE\",\"insured_name_raw\":\"Pacific Hardware Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"17/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2939,
+   "output_tokens": 751,
+   "output_tokens_details": {
+    "thinking_tokens": 438
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

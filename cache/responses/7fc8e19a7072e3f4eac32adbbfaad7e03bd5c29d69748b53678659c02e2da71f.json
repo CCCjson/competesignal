@@ -1,0 +1,407 @@
+{
+ "key": "7fc8e19a7072e3f4eac32adbbfaad7e03bd5c29d69748b53678659c02e2da71f",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "18c1026cd823860f37f4f34529a29e5e32dcd77fbb4ef93ed2f16a9136698d25",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "b9457ced289c"
+ },
+ "created_at": "2026-12-19T10:04:31+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 51100,\n  \"tax_amount_printed\": 5110,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 13900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 51100.0,
+  "tax_amount_printed": 5110.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Starlight Packaging Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 22000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Starlight Packaging Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 13900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Starlight Packaging Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 15200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-15",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2693,
+  "cached_input_tokens": 0,
+  "output_tokens": 907,
+  "cache_write_tokens": 2690
+ },
+ "raw": {
+  "id": "resp_0696232f81aec89b016b2656ab5a5887d0b6037e5e716aab06",
+  "access_programs": null,
+  "created_at": 1797674667.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0696232f81aec89b016b2656acdc7887d0bebca0854b705118",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlasiRLT7BeXVcs-VgSy2MKQyYNTNVWsF6CwWb8IeC8PdklO7dIfO0rog8TfzkjoftVTF0fj0DJ5Ev7ha6cmStBFR_-Lnnv-TCh7qmd4w_onmN9suiFIRrRbIlMzg3zBqwCG_PZ3-TVqR_QM2jh3BWjUhgz0JEyuj8IVk80VZx_ryWpbBgAieG4v9oI3XQUYlgNZPRCH1ENVJ5icNANn_DVDw78W_VB2yPnfex51NsaoW5qCMhr3qcQKy4POlm6ftYBCTiPNaClcEF0IqUhGPFhbMV-cKo4QRYdlu1tHDcCUp4ydCAkDar2eKQyhTfelUI0NDGwuAWLsiZtQctboxNGU3OHPSVEulierYG_Sr_wNd2_hEDdUUJFOGtGWoqdBK3ef5P1WoaZPKN1UrDyhUhxrw24Hp3g1fKC0TrFjXza8fjCNfvblUFITp_iZ8k5YscZmKvMytw_sgFzC5gKy2uqg4VVhIx1IMTmo29jrXzQyGm-fYsMj-ta71beyF6vQiiGTlTM7fyZb9ompDGVvD8WMqXRXyLgTcwVtLR6XLUgPFydgG-tjwf4attUaWrYYku_ClYynv3u7eIygK_20hTjGy-2UeblEdQHl9jVj0oEHIfz_nXtSLW3r21rCdQ-9PHiV1wZWV6D8FVpbdaskwJ4WvWY92kF0OesYhXO0RYuXVz3E-V850QTtJt70tyWppS_kdf5iz1Yt5N1edSsuKvQH942vhyu9xj4pNW2qfb9WiBHL1Pka1YFhY_VuZBhfyrQbhVYHYfS6rfIWkFPLId4hVqY1KBCFH1WtJrxaK3Lnd-kw4PGIy6d8e-Dxvtbm_dEB7l9BX_Qqv36IoAu3r2l5h_9n3yh0GjpNgeaD2dDB13mp2hQnyC_L4gPQgmWQx_lEEuaMqGMNygxHK0ddvtV3EvsZlJJbtiOf0qnDnvBPdfqLyxfRVartBHPfxT0xoOczpDTGPWQsiq5IV_28M9tdcxeXCdmOHJZMquoCo68U_-pCE63P8RJm9nzUaW8fpH8-M2S-VJDMunVUFvM90DWClMmadyZufFSCEeTBYs2gH4XHbseVR4u4kVlPFr7AVMpCvhZLlbsQiWDli0j1EsLfxf9qSVu9UjVDITE1frRb-xNrRzAy1PafDQ22SHryIbg9vKM4_iVtixyEHfBpPAMh3UTfjgrVdBdI3xF_y-i1DYDUdfTki2Mdrq5OvqYpZKGr4MzdvtqmSaX_G_NVOCHSo_Y9y2KDF0PN1sFLQ61igddRbcZOi2F9b7ftwyybRH8ULdKxkL2oUanAvZB4dnQ6PaA4tR3KSkDbg8Zh7VJngBh7CrCdyjyHaFH3bmgDX0z82MqLfRj4ydqWZ6mATmG0dntNv-KkkAh06GlQh45i1nD8bsZUYsJ9nrGpCvlvijk8FN5Fs-iip7H2eO5QhdWeGpWGJNOfm7TYCQ9W_Auu3hlCNobff8g5CrY1ga3zj0RuWSMmCh1UFLmD7yoya26D6SLG9KXYl498r05mVpYXNn3n97E5tskWGT9zj6bAzXJqEoiwoqwYArciE1itS7lnNBm7uHyIdYnCmX3Ca-pbKc6E-9bY9YoyOjWkYWPqTDcEmMDgXnbBMw6RIB6Mwzblf_EC_1NFx03pxINvcObEPIJ2VhrzvRpMokHQuL_Te6izmU3Odrqj8QXvKSux4OgROHM7t6OQIWXytvTRZKKgyKqDbrs-WhZwS36DYHqjDeGxp4EYjOdL_f1-2n-FWIhWyN7iD8DH0fIzxGoTrXch8J6Vvm_p8otkLdrO_tB91LJcMhws1djA2ApFU5l45On_JkBEqy-3zBU9n8h2THtDf2LObdErCiQ4H1g632MColU8gCjlz7NMlfncUb57kDjzxNRbpfFIj0WDBqoig6dXnmWpmKciJnduz_a3sFeQgWLDPkccMcgIiBI9neEunszqb0WXDZNPw0692GlyZv57p2qj3Y6VJHCuXmQJzYm6NAIqbSh48jsStD4YWcqvhsCQznZXvUl8Sp9e2fIAxNQ8oGCEF7b_NYKuUlaGpm09NltXITkGxmtVC_S-snnFyIJ1mmSEFF_17XAeSZTUWgQ0OnwSQDTYBr1evGXQTW9feXbRWNsjrVPIsAC470pZo-EhCorP24BuVtPcgj5nqO_Ax6Fo6OQJwp6TjI7jfsj8MobcAiEIDkOFxnPWaoY5l09_COLdLRXA4OnQkKeMSSXF5dFsYnQwqduBmV_Kpg_04qFy7lZXRvA29tJ6QFXeV8Tr_pkyAShBUPp69n5NX7beApeatLRRocJAHM4lmBeb2PTeAGfZ_Ggh0adi_5kkkm2xNkZDiYg3jpv3vt9hybAGexTMCQgzQfOVVlg9YP22EApCI0wDRjB-sgWNmg2L3jGWYv79ZINVuhurJQ-o3EdERiUX3zbGMxf217gayP9r9wcfyb4cBpf582JJx_F1SthGH5VX5TLeskIZhX4ZuhTLQxBOiHs2x-r81ojWAOc_-HsfmH_Gcd-c3PEUpkaScVr7Tb6NVkU5HqOWxYPzsObHRMw17xFqio8JuwwKUapjcj2CHleOUY6Id7BIymyNUWjgJyhm-9QMVO7jMHQCSlBkO9U6u5TbPGLNx_ObZ8w47KGNJV-PPY1c46F7bdZOb4wrmI1pQLuqzySZCBYqU6e6p761fWDYQf--4YUMVvU6Xugo7rQYvFr5jY2pcUjOpc4WpqTxXILRXK4nHxBER_4oxMIs3EavsJUMm8MF_MC_hE8xmezxxvebZJ13iXIh-Q3jcqhgtKQq8897bY67rNiDHHHiKANidGwcrGNfdmj6NcVKmJLkBKWpKT9YVF93XPXQHMXeFFPEJT5Os3MXeLKod7CW6lQ44gOtbIvcTyWKCL9fndn60Oz-qSL5565rp0wbW4g8G3Errlj_eIrT9jRXquclpmSFGudJcuEy-3VNJ-bmsZvPaZqht60CSx0CGGHoXkYGqfYbF5vnA9Otl2KXEBIu9liQxsE8DZAhu6wNtwQEywKaQDQHRPxhqaMln0hVVZu1VjmeYLYdgEojS4MKAuILbJMtmRZBRkOHJ8aAXt1BaY63lbWgbS5GuA76ZECbtkf-cliKOEExqOF4UIElFmz8vcbsQM70adrZBe60G5ko1PhRR-JlADcxUGvRVUzY2-PyKi75YNPXla4TBtMUgOIZK3Y_JQc4hLlwXHsm4EhtOqgueDHr5JvRwwwj8SHctizikxUIbMmP68HtIClukd96Lr8noXGgovTUsNPGZg4_YyFKtC2B-VKwafDNcebWhEJPmdHdIJP6_1_awk2fkNGu6k2hjax9AETMWFhF5K4QlngmafBzGVOTPvulWb1mNVp_HJ6s4vdu3_IQVIGtU66_8ZRgb1HX_ql-TjNahf0bM6EbuM4WB1niIl01gBtnsrM8eNhpNuxOqQhBhH8I2u2V-KVOjvvB0DFaYkvJ6vZSYHC8KCZ_Nlmf07GriGivsbVpIntBB6z4Di0r04WmxdSfvOPwtoJ_zZDsTIhyK_a7segAPw4KlyB0INpRQaee-vdi0KvAF_c97bFThD8XQ7kTdyaYHbF7x7hJr52BKIpGA9_LUd9lKYGYhrSgInrX3XC5HjcmJOr9lantbiBZlwqlixirzVROv1ofepwBbrSfFpu8Vl3YICjmiK0Q27-yEo7UpIublTh4AgUn1zII6pb8Nl9Uy_bnTwKgEMY0Asi3MZxlG5KRljQ-3fRZSjFyq9A20n8JrldW_7WQjrNuIIT-lelKwfUvuTOwinAUOwZdwxEvL9xy-fHtVEsa4TVaRdPFyHZ6NUERPYIxsYNtrlaRDFY3onL22RYqqujlJMpH1RqzlilxKfQ1VTc5PRkWMtvwtn5whD1OtdHLZIKMDRIBE59FKeofz6S2TeekhiLvUzmH1FTv0U0_Ec_mqB9tI2Bn4WvkwGDgxtDF_uad2JMGQISLOoJNdQnOvaefdYgkQolv7-K8HzISUEz6kRV_3E5ezOcMQMRJ5T0uhf6taRwxVZ1ZLPk_NMkwzpnFpIWBcvggemAK1OALDnHYeTR5vz1pP16gp63DVzectJaKVSVriCakGtZcHLHCDfIZiRS98GTzeKcXFFcoOGJotlWiQx1mBCQGj2sevCvj54pVVgqgbET1bDdJuJlATKWuiR48HFIDwWLe85AXrj-kVZt1MdvW2uCFnNpjur52LGTyMt6EkK3xYrw0w-EHnAp1haeMPLwoZ8FnTId_A0SL9GI5o5g-AuUZw_h4tDJeVbNT3uwCtXsr6fyjyddIYR_besWXp2P828u8NkUjt7nsjn4JQi3DgbG4EBTDf-xEisZ6dR2Hqf1Xlt5zuiwEu65FxmR_Z5jqMSRM9K4lUgZPQ6CYfhnQM55NvIvM93wydaz1dMKrVcIRIAy2y1oOvDKi94fGF2dVeUBozN3ACMPMIA7d7ItrBsdOU4MxosgUHsL1anGqqChayrdVuSNU7lPvZPlG_Z-7liRY5LJNQjWN8dAMIccx4xtMiB1pg6HjGeC1dELMzn2HUfrtBwzrWsjYOFxj9nNGV-3gq6-lYGqhlRH9mUqaQoHHy0e9EF0BCfIdaOaTp0PvvThn7k1H5krvOHoaDc2GFSgqsnBEXnBd5qW8uf_MJi3qsZ3NpX9Cey4aaHvrjUraJ02HKHLmUm6iifnZInFuPjGAgfv8JR5xcyzo3reU6CrZW55qaEwfIBLcuyaG9UHcMbvL9-JY64aAq8NNu7jb4H0oTRnxQoVPTTlI_RoJoOKsEJFUiSiCa31_XjPyNi_wtBvx9BGYnlVfFJXhdvRZVIzV60un5leyLjG67eyDEjcUKWHF83tg5lvp30Bjdt4qlKkGqQxqlKo6_nX55IhmWHUqkp1-P7TbgvbhvO4z0k7qgxi8IHpi9QBTakd94S86UzqFohgE-lCNEbXDsK5J1yOO4BdeKMgGJ6QEFbAMFBCZY4ivXUlLPKrGaoCFfG3OacB5mKIXpesJAwrpsxWrtipomNHVXdwF8Et58ujBTKUZx2-159P2fdZ-QeWN3mJPB741HUsZyxXY4XTFfZNL-tYm9Wgpdx-WE-wn8LKPiwz5r4DfJ1vRhFVkgbOtZjLRcRA2_Zs5NyYAeFGH03X4yU5TuxCc-3QaOMJZpvwdrpi_uj9xxmvNU3MoQ6r37oudzk3l9yEWu560PYt4FzE7ew-SmNFjMHC76GQt41fCHXw7YyS8bPMJpu6KrbKZRiY8_YuhTVccuAa4eTjcPbb68cM5eap2gxknrut9_arTBb1c63wA-OVr7F001e04y61twmh453C0p6xoxJrZFF1pZH1599wsvRZC8vdeWhf3Epl5wCYM0otwEcaW3No5EVMu3EOQ_Y8iTvmg_pwd3grRLigcrKW11iYbUeCL7d-nOIq-VMi-C0RtWlrWSOriC9pv39KD_6g-S8qdPJHBOPRViYb9VYe7cSdt_YzEUh1XDcuxCRIFc6LDdeCZgULXohJZXFfFcrmU8bOMGAG6a7vZFyMpIf_CjlFUIP5VBCTRX6efyOHkxCURg-I92Fc=",
+    "status": null
+   },
+   {
+    "id": "msg_0696232f81aec89b016b2656acfd5887d087f4487455af193a",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 51100,\n  \"tax_amount_printed\": 5110,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 13900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Kangaroo Hop Assurance\",\n      \"insurer_name_en\": \"Kangaroo Hop Assurance\",\n      \"insured_name_raw\": \"Starlight Packaging Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-15\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674671.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2693,
+   "input_tokens_details": {
+    "cache_write_tokens": 2690,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2690
+    }
+   },
+   "output_tokens": 907,
+   "output_tokens_details": {
+    "reasoning_tokens": 245
+   },
+   "total_tokens": 3600
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

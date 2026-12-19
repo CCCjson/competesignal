@@ -1,0 +1,4 @@
+model_a,model_b,documents,rows_seen_by_both,rows_seen_by_one,rows_agreeing_on_every_field,fields_agreeing,fields_compared
+claude-haiku-5-5,gpt-6.3-astra,29,43,0,43,473,473
+claude-haiku-5-5,gemini-3.5-flash-lite,29,43,0,43,473,473
+gpt-6.3-astra,gemini-3.5-flash-lite,29,43,0,43,473,473

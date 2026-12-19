@@ -1,0 +1,142 @@
+{
+ "key": "e55720971398ac7adae45f4c8fb90fc34e121c9d6a219760b3fadffa80f118b6",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "abda5b142b07717cd80c7894d13e50176ed937d0a31274605cf5cfd8985060fd",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "e30d598a6ffa"
+ },
+ "created_at": "2026-12-19T09:05:51+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 40700,\n  \"tax_amount_printed\": 2442,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 40700.0,
+  "tax_amount_printed": 2442.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 16900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 16200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 7600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2465,
+  "cached_input_tokens": 0,
+  "output_tokens": 857,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:05:51Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 40700,\n  \"tax_amount_printed\": 2442,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3vwkQcbyCHoRIbnW/AAOc6LnJdAZPo2nwowu5ZE66IaY3jAPrfK+vcrny8t42taPGPAty7KcEHlPsAUqdGqu/AEWhhbgMXZEKAz2NwT2iUDifggYvY+DCyvKyqlDeY2wgDOr7u/2YgTm5i80qzzetfDol47MdzljFqtxGdCpxa4bjUe/Sc6D9fUTWpbI1ZaN184ZhRrjSTsamO0OEo=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 40700,\n  \"tax_amount_printed\": 2442,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:05:51Z",
+  "usage": {
+   "initial_input_tokens": 2465,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2465
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 2465,
+   "total_output_tokens": 857,
+   "total_thought_tokens": 0,
+   "total_tokens": 3322,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

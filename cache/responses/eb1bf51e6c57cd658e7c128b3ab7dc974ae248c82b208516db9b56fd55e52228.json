@@ -1,0 +1,100 @@
+{
+ "key": "eb1bf51e6c57cd658e7c128b3ab7dc974ae248c82b208516db9b56fd55e52228",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ff0413e1f1ca3cd582fed9769a02a807ad9bcbdc37608280d15aff514cfefcd3",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "efdd30d32845"
+ },
+ "created_at": "2026-12-19T09:53:11+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Vantage & Partners Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":17400,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-06-17\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Vantage & Partners Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 17400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "effective",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2705,
+  "cached_input_tokens": 0,
+  "output_tokens": 701,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1opaKbiwkyHYUpdsy",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Vantage & Partners Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":17400,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-06-17\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2705,
+   "output_tokens": 701,
+   "output_tokens_details": {
+    "thinking_tokens": 403
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "key": "a09100de701a1115974dec58fc37b9ebec7f05d0596f9edd5d59ab4c3901e1b6",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "a20259d93ad3eb184b53867e73061e0996e8b31e6803bdbf8b1588da20f38666",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "14e9c4beb5b8"
+ },
+ "created_at": "2026-12-19T10:04:54+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 29500,\n  \"tax_amount_printed\": 2950,\n  \"previous_policy_number\": \"POL-AU-424360-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 8700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 29500.0,
+  "tax_amount_printed": 2950.0,
+  "previous_policy_number": "POL-AU-424360-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Meridian Builders Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 15200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-21",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Meridian Builders Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 8700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-21",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Meridian Builders Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 5600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-21",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2658,
+  "cached_input_tokens": 0,
+  "output_tokens": 896,
+  "cache_write_tokens": 2655
+ },
+ "raw": {
+  "id": "resp_00c0108f9600a556016b2656c1e32c87d0ae0cafaa7d436cf5",
+  "access_programs": null,
+  "created_at": 1797674690.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_00c0108f9600a556016b2656c3804c87d0baab8860fc0c14cb",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbDgBz-8OK1JjDzp56vauWUpK682zNBAXcHwLwXvN5WVwHWAQKQsjbGgjr-MWsSn2mFmcI_uNdGmRP22l-yBpPTtPHBoYgAc3L-jIDAqvgfWYLLFLoFtg-LJiESY9hKfA0ajNmuseaEPmUUwSMe82kC1FJW9MHhOLxlYCk5lC4TQTZOz4kFXbl5-OxLUcR9Msl3I5HsifUiUUZNPKDNq-wOaYFpKc-BQhiNsl_fwJQGMyj1I4_hWWeTaGCb9rypsKw2k6xHH8v0IwYJDbNhJ90mTAU0WaLlHpsvAiIjvYF742ph-Bu-qtOg62TNMX8WrALLw_l425T36MC_ymysIoCv4mpZSZdsTf5qArEa_q_tby63tTspA0lN8iJG1_KdQJvoBkr1eqxnoYnAnKfvrHz-5Oeml4M-wlEYtgjPRSEn47ba__MEgepvI9Soq6NzY66OhqcoLj19toVRVAPTziEmYrAkdbsPS9jqo5TrkgMbYvR5dZlu-7yKs0QUyxDcV5uch-6v3CyEL6mYmmJn_mdapyOz8jsOv804Wp4c7jVC2DUnOyTiyizPI3kUIZNLCslZKIOCDFxpfPhmKWitPn-tNo4Kd7iTCupkwFRq4Qdw3LRXYxJ3dg7OnOXc8eLtAjxwOA1OhaAGFkV_to-KIVnQkQsi8PHOwyRw_D_Dpcqj4wSGnj_ZhlZfOpcDG33VCXbq81N8wcKJE4w0i6RqXYBSai7gn--X3YY2LVlRq-whdByNT8nLK-dFA0yl2M7ed-3HpKX5FPwvg0c-0jAl0rxQnsyNZjrxTmIVbmGMmhkAT1_m231xse8fEfQt_qZW2YPBXNWv6cFu561cZfBHtzHeGiFFKqb1AM94ZEKCYDRs7Hsyfqmk0Rl8yT8oqx3QkSiphCjgo1KNZDay-h0b_02iGSFO2zy2Xl9WVpzGWzhEi9JUy4PPdapgloFOaQyor-pY1y1xSA3YDn1EoWOn1o82u4dScXLwIBMbaUTn-l5eNgmsfZ-VmbGgAE3q-7-15RUXW7m7Ld0CX5a42HWed3Fx4w5XmObq-N_EnR4xdF0T4pKam7Sycq8FPOFHdh5lN9TK0Nyii9m6M9Seuc3IUPXixMtSU0jjnfO67cdKxv5O8_HmWS1YKPoLRjVld9mNA_9ZlXL1TyoON06axKJJryEOwdWg70pAoAXHlvuHOseUqpy5gKF1V5y2xTjWqZ4EWe0uNq0VvvmlNEvh4ijEQQfT9MTRp9aDeeRQwXtRh1wwbkrKkdoeYXCA0GsF219wJH1h2teBjbESzQJSL9Djxd96m02pOGLLDNr7G2bff2D_A42hkp8e8dTlI4YaCQ9ZqAowmnCH6nU6wa7TIiliVy5XramRPudqFc-CVn-IaGkgxqo3i8GDh4aLnNw2xW1Vz7Zf5yP5Ng86TYay14dgILFN1ynLoxqv-Vlgi4JhQWuWS9x8fjzil-LJ1tuguH-L8p9SJtIEXbl1BR16ws89n4c-K9kHVh-NLR3WjgozHMT8YDcK8oS7TLhhFtHgA0Fd6FLqUSyuDfyviUkRUHlnPWkJ2XGWMoUKra_Lev2G3SKpxeyXAI6R4a9gjoHGStnucyi_1EYqQOh5rI0tPMHPczsczP921bVM4_pWHRFQ8Uv3II7eJs6Df5-RDRH6GcUUg604ja4s9xDyBGIs0eoM7TCeUcpuT3eeCIjMhvHGiZPJIhwjfzXA2Xa2UpYfX-gXCdTuxxH9ojkjW6IOrzfWWxXzJ8uFUo4gz_5dVeT4XDK-4UeUGnjtci-Tqr3u5o3CeqDDtH75SfCpul8kBybaK0EHiWK9KKMhvkDiMu25QlUA0e5M_J1eI4WvUngxVru-f-Gqy7AtvlI2Ru4CER3GA2BaX7Df3KUo_En9EeXkGt1ubgl3xS19N5b92yfpTSvqOo4kgBJ7J-VlcdA8QptP0oauQs3DAYO81DZwNx2lcA3WDNHIxuKVg_nuCU-Dxtil2H7oZkWicHlmmhUr0C9SQ8PBIi8aPmQHN0BuJK-JZRXkgWD_sr49d_0-jX5e-8RAkUXUqCngsJClGgd5hRbuUzSC8AsbYVZUOxCD8Ft11EPA1utwhRKdGSs1eI_MN9VOtdnMeZoFdfIAq1DhhDSH8nRn8HZCmkwv6ThOGdVZrCbRD4kdrie4L07U4ztP4ZIMTPqyEPNI3wJTIVG6goSudLxFxZixTQQtGdCDOnYky4QRLLA1uf0v7vLeTAqpRapkh56u8PHBDXtusFV3koC3N1FvNL70M-FRnzQGWxzCZZUBKRgKlbNHQWvvr1CQRy9LugmFwYSqKJijxM6E7dZfC6rWvz_fmPY-rhwjxwEOIJN27QOVcGcVLeIB_sjRhzPtklcCeeLxJrWmneeu2Pm_GVY4loTffX-FhEXqtl1E_U4nc9T61cCxgK9FaWga_I1nSKKzFUEmfVYt3Jjnb1zJQQAf_lgbJRoOaQVnvSbVYZ3gXCsZgs7EAFaIGj7qiMtveOcu_hnZ46C2rPdNMim2KiBh1OPgbEE_vhVVbdhr3Xy3Sp9x0Nxbu4VoJbf2GcwsHTnxKLs7wpcYzBCZZ84XceYz2_vbtJl2EGJ8-BPMhKJtF__OHID4Fv3RvNWEXNjJ8qkK1tdIav_en41ho_YL1iHBzStm8Vg5aSbyiKIkAW07JEuVat0qp7_TTfK7UNVRnbPHFzb0gyQqQwiPqiswxenSZqh1i4AfGRJUlmrYEZdw3m0dxVwZTewNe05L58501ZTEEdA8SQ-xHfC6KQNfwnov8Dfgdo-10Pqc3miqQXcDcHp7sSWEH3jv369iwrMwIQ_dDclkMF0kJ_0muO6-X0dflNDv0McWSDaZCKgdlgrcIXmW576kFCq5uCpnzwvUOzrA-USMoT_sf8prucG0XNMSRAwF9T3yqpynqta3cdgq8J8luVL72iuAt71yYNydXCDpWF7YXfpZ8Hgco4Y6ggYtFr-jULYwBHAVUtOo7Mr3LmFDoBSo5whGUoGMOuLCM8nsS5pt-NFTeSTkWkLX1PCfcRisJokqboNz2pmmTCuuVtZF0TtKOIWgPAia2y4vM-u5cvkhReA-j_hkMKjS_SPv4sgSYAv-UoAvu-4ZzZUVhBy22EpTxCt4BLLxMiTftkFf6gWEPR2IGlF9LKeabsPNRSKoOTbvVMvaK4Kt-yeo0w6dn0BTm0wAPq76YsmGLvOwm9AYw7Q2ISJU-OqZA77lcruIg-iy2XVSDjexjKf32AdBIpSZvK5zZ32qRxTnAq484j-rkhFdgk4-_03X18Vse7Lyjt0ska6yaJO_2IUU59_JczryFxTWqwFTt2CUA2uSGmfk6WoGizggwk5gdF2rzNcOJCNhgnLf7Wj6OpfVGLms_xO9pAmwZT4ZLop8NQYrkzE8Xl_KRZ57ATjGvK6sN_YWRKWFfN4WlNsDzEuRUEayctLdCNLSo_OKtVA9N7OADo_Ex3HzFbKvkIm4E9C41NvYo37Scsg6CqIRdf4b65yuaX2kOC_vzthuWBmQ3mKfVyty3hq77yHmpS1gNHe-3pc8DMWzkG3Beg_pTNV9UTOKJSwTlVEPQejcRX_eb3lhUAMAGKWgkMWPKJuQAH-UHyCFZiyM0CEbZwg9f-EK7u6H6q70y5R69KS_bNJABpE3MCtXkFnyziLC5_xtfMtpSsoXWg95bJ1_brk9-4bCAGzxIo62P2mecz-E7q8S9kBuxzdwNjuyRWb4zmoQ8Njc1i9OCpe1CgOB6ekgt1fyfz2q5s1w4b5yjCW8hMGVWCzo0ze4lEqByNgQ3ZdemwCBdWtR-Yv7LMhYlYDXn9NF6Qo0OSlDtOouvzR0VAXw9IodPO4e8uh4eVyky_YJ0LeV7ixaM8VpmM-dlKVhPsdHuOUzOQWqGiiGXdrijIFxn1eP_TBLZU02YlgQndguBPhKg3qK44_x5Es-jhkaGH6LmUHZv4bL9NkywfDf4kI15vEmki571_jzSeokMNYeMbzrjpl1a0Mx0u9nMNdT_hxn3n4fR1yk7NTumSw84sjly8S_frTzAUgh8HVa21LTDjF9TtCW6cPUpIFOtLqsPU2x1TrJk-a2rNLBPwWVFn9eFQrvRNhmtB-nz3GcT2ZijU-reZaCojXE2IhYFdDZEfdYQWOWunTVCtTOMvjrLHoRDJlp1Ek8yOZFjFDSauUVxVSE2PY5NMDw8NvNG8gFnOpAllin1ujy9snSX1Du-BlwMFSoaCbGO9iACgD0SM6T_v24h0q9mLeOeUjXSZotRkYatTkBa_93A1gjnWF2M-VYuWTuQNZQP2OlCgxdSHH6N995byR5q5yMzQAN720DY3DVPb2Rudl6AUkdab1vHIU9UoMigX497BioSerwdVuyRImXFbhGqMavpSEfTsPijmLdxAahpY1ssJa7eW4WIK3Kf85_ZqWB2UZg8e9QWCtFYNQzfV6RDedw7luKhQsQCCVi6CaXjjaSJ8rvJ0_W1JdFIQSks976kaLPmrgfN8kZ7GVebM0h6aBoaY-dXMzP0lEOmD7FIF5jPBxZqjPCeDQlsM5ZfTR1vB2qMj3JUzrLfVzslCBHRfh1L3jtIyKD4an34vKkQsSj5rhavMrS4mD5-Y3YCDpMgY8RD6cfu8ePd_nqepPwvOKLWmU3zGySzmfHzAPQ2YNdzGldbr2GZ_SR6iUE1zGKL2j-IGK0iAzVrZ-4JtqxhqNDvkj2rHQo5-brftPehOWlvSxJAgK8FRWiMVAvne9cnS3qvic0BRN6dXdgJTLU0elUqOAyIMfFxtE15Qn3nevu7Ka7W9lg9PGtRyUwl20C-O9xjl3ijlw1xi5Vh0PpxoMFO6nuOeHvniywQm4RwMyDkr_mVgBTaJ6dv0bd2JsRsGD9kKtfHa523-Cnk9UO_b_l2_MTAOKuKo5ZUfZyVn4FK_OPj8hIbhf_d4X5-nVGHKnhnDI1QxmjXMU1Ji13lW82SsM7rUyHKKpawtp1F72yEMqR9pxZt7NSxaN7bz7F5cFEKqbj8TlRPhIbjjJWmSGW9VnfQN_ZWdh-pkFPtnbyXpb7ERyLvwJWCC7zBwPTK--kNtYNeRMGjk6vCqcn6gjVSMh9O1HUP_XZCwrynN7kL82ain12mwnGJJR6jo_JYJcRODIxZ6WdZxcyS2qNMGqGYUBfqsM_b_y1KE20JMyEJ8BBFQnUjGm-p9_zor-kXv8TE7DhsfPrHRgdv75v5dPRil36w0ln55kiyJ_G-qhv4JwjayB1agvfr035",
+    "status": null
+   },
+   {
+    "id": "msg_00c0108f9600a556016b2656c3a5cc87d083855edb6d88c730",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 29500,\n  \"tax_amount_printed\": 2950,\n  \"previous_policy_number\": \"POL-AU-424360-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 8700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Meridian Builders Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674694.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2658,
+   "input_tokens_details": {
+    "cache_write_tokens": 2655,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2655
+    }
+   },
+   "output_tokens": 896,
+   "output_tokens_details": {
+    "reasoning_tokens": 222
+   },
+   "total_tokens": 3554
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

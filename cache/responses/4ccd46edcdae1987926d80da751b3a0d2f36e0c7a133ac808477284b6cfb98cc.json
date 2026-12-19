@@ -1,0 +1,386 @@
+{
+ "key": "4ccd46edcdae1987926d80da751b3a0d2f36e0c7a133ac808477284b6cfb98cc",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1bedcde313169544f367c07a89ad65bed1adaa2f054e12f47b82409c57c70020",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "a50fbecb57ec"
+ },
+ "created_at": "2026-12-19T10:03:52+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":31200,\"tax_amount_printed\":3120,\"previous_policy_number\":\"POL-AU-593080-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Happy Printing Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17500,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-12-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Happy Printing Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":13700,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-12-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 31200.0,
+  "tax_amount_printed": 3120.0,
+  "previous_policy_number": "POL-AU-593080-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Happy Printing Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 17500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Happy Printing Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 13700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2364,
+  "cached_input_tokens": 0,
+  "output_tokens": 535,
+  "cache_write_tokens": 2361
+ },
+ "raw": {
+  "id": "resp_0d9b14c10ec7c7f7016b265684f0c887d08777d8164bb5fac0",
+  "access_programs": null,
+  "created_at": 1797674629.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d9b14c10ec7c7f7016b26568689b887d0b801d13c99ed2267",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaGxbcH06beyGgWHj1hbZG1xOu3uE3KlerGNq-rOwUbebHzUIUtiSH1RKJkTWeMqXA5WRB9nD5m6xm-HBrT6iKKOhQytq3X3xReTts_PU5hK06AB21c1WalWOv4xCgGRvv5CGITniFYxVhlK52WnahF7D95ao_jySVA8d9GEiMGHQYiCynZSRyHA0-GCh666mqlf0Nh_nUN2rHcjaPAVFciPtT5S7gMZ_jKxQm3jXhTkDy8f7QAI5c4fQ4VfXhXTpvA6wgBu8gOFnTo2nEsrqRJ6QTGw7tW68R9FomBXeA5QPErPgb2nr8_SR3t4gJFn721eznir4Df9gLyiFibbl4ukZMrfU2M3gT9PY3h7pLek60hHKWGBPEjYElWmi_7W2zkfj1Ywhjx9JW8epRXdsK__lqOLh76XIpQZ3MD--yjvSFbIBHFPjfliI1bK8RT4kHrskYEC1PkKV94vRoKpODUxtHV0h0zT1KIsG-3CYdWrXslDdKCWDij5-dQHxRVv0UbttzytPkuIQ-kXSW91EHQBlbLFBAde2QtBLk0GCPCjU01qJ6mlARysuZ5pxnoKe3hZ1SZ5IHt9Dp9Iey706Z5LK3SM9auKEnd5Ay4yCZzCpbLwt2SAGuVxB7i6MKUMd_lQUx4GXvGt71oaTUmfAl3HpqAfWB0fs8isVhTdNyCZxe4nL66OEuxl71OhNus0ROutoJ2Vj3CngnStjwZSOSmTK0dn2ALoRtj5hKIt7AHTFrdEHKNNzm3eIwVhJUOEpbh1EkhJsLigAwLTLUro-cchMXR3xg2d0lZ95ceiKwODF-cWyUFKi9YAHqpCUhfP7tOvzJ4EgmfS4f_XP9d1wMw8l4pYo6gcL8Eu9mwQFM5l5Ht_bSfMV8PgphHIcioxh9WeJhFRPmEGPVhw-Et4a9XChcy4w_Mf6NXnZgC0t-cIAsW9HwNzFzwi7N7_0D5fU8IFLbKFrokG54mNEh6oxL3FVk_gGhMpFDvvES190s6V-U9T_7S4_JZ0gE7nip15mfOavlVrn1nHsUKwBLXo6EVJouBccxnmeTMdRZzUrqJgNtRr7MoOyXQxFzM41GN50CtNWsjDAVXQwnb01Eovlpb71Ii01Pe0W48cfBEetwwzJDliihGo0FtQwJe5SlR0Mkzjxxub6Vu8jGRcD7T5w-DHwZLLlfDE7Tp0t6fIJuDK3f529vZccRrZT3PLHCRHnJ0fMWFXit_Lki2-Jb8yNW9K-PuJRTuXSFbOiGEzylQLKygrEZhJMpKXgOkPd9HvOFhGvuysakJzHzSXODaKC6TLaEfjaKgl61e0kA8Jx0yxAX-RNVJD-d_TcLfe4cvL4tFAUgw5YFkeMR2NqWJ5uK-lrjPyhRnWHsmAvrvq2IHV7KrHs2EIrWkj9OBNDKVN5_SQa_yHOTTmejPEUDm1ye6INWdInxZH3HmQPKLV-SE4XKw3TLDnAhdwWYaB6mww3ZQsGdcmpE_RHSoRi33UEb6G5XlvlckGtfSJSOm8z9mxs_9Gx80gW1NrNBKsLnm9tr3wpnqrFqrhO-AC7nOxXXD7SAwZnqaddubTVjsto0n6hw_ti1I3spdt-50S07r66HmkfMywJBVqZpQhIFc2uTelC2foq5q5hy2eLhZwkmhkIBYJIpRowiZNHH6EFEx5a1bHqcJrSiydNzhXbCgdRVKr0KJjBsOyDudznZuZpNaA3SWhUTOw_oc4PAeNV_VwoPOOfUQPfkv-ompqJh-_cIcEPaGepTfvpn98XMM9NTau-2IRFQJW2J_lFKMK9F87z9fGhS4APzGa0TMYZmaEZGXhjVepp0DMgNCmeZZQpwqD0DuvSwUX4qG3-xrTReGwgv_xlsrFb5Hor20Q3h6BW3gm_3-6XEz2vwexOPeidj3syb-XPfrecTdVZ-E-B4M39YjfBoD_z28KcgDVTY4J_Z_jZfikithsZjSnL9Qiz924hSX90_byo37ayaPozMZdJNPD0YFYn8wCekeLERk3XksxngT6iwnsVZqHuVw3kV0Pt-t4VpLY1RbsUmYpFznTiRKOycajmDLnGIbThOiV9QMAd_2Xcuh-RLmtUjbOjNnbY0N4H26xpUB2YxovrvfrnmIArDNhR6Uga3RA0TJTxxBiePHHSzXt3o4zZohwZxcbIgCR3Hb8eDq1zyIRz9Mm770RkKtfUa9XgxEkRL6hPl674EqpjKXvUep2MN1_E9VMaHLBeUBiv6pt3iwUDUH8a9Oo9wbURCPIEXRrosROVN7qonnzA-dP5-ea9ThSGgseAJYlhHoQOKLUOBa1htBN4E9YG4WVU2L8BQ44GE7fznvQV4NFIcykQev9dCYCvKxdK7L_6Axss_CWYP_KRQ2UqTl3IBJ8_OW9vTH1buteexPWuW6WZEQCXQTePbuVIRe_fHQ2r-NZ6kxzcBVFgM9v9-caVye9LcVZscfIo79w2PolxDno7R1zs-iAr2QtzUOyxBnvzX_AmOX_kkSfH6XQ_8GXbze-4XOij-uroV1bjSR5NLgzOyQFuGfmEcmBBUYDR6Rw4mr_m20BQOA0QskGNPBr_yMMNv-NgidvDOWH7lKiAIFKwz16qAZOyeekKApCVOFk2V0h-ruJka0z4PWyhba6l7-aXFDQmmy0oszTMe78INcdVwRzaw6H452qzYcHhfgsRu6SHOYTiCXgZPaPj8Ese3rn_2yFMFx1ZGt12B5qM29UUACMTUsHlcyHAj3JE5kb1rdzGAcR3NJDzUz9E8-2lrnYG6Mo8Jnq6dZd4xljogKGiRlFnvhsHvaqrSnA7i7m0UEz8InUgEDX0oVITKJvG8NCqj_dJI5VmWaAgQB00tCo-FDuxju-W7-q0zzfgVTYoKfmjMzT55J8Z_5JwsC7IKFoena5NJBT1nKpALf_piKwyQk8DZeFOKUGHEkiKRqv4fyePj8gNyk4-a284Pf9EKzQ9pvHy9gzCZRaIgemPKWzn7vxwCDAA5qNMUCL7nSKrhQhYSJStmcfRkZU3S6ppHW9dyC4ODrHnEuQhuP5NmSQ5RURPXnv-05anoNmm7Khc79dwAHlsfO355W6azT7FMdCBUfiVVzjEsXqae5nwCEbL81DWDyy_PH8tQHal90vq8qQbcyzYIRNPAb-9tEPeCkmpOVf9elz1W-I4FlXDfn2rJujUg0KVYt2V15pMujHNM9JaoaqsZMA2AVgzCeJlanTD2UCCkCudXlqlmIFH3cNxiqcE8A_jrslXxsFuOTI5C5sB5u0cReA3QODMfAKUmdzPSoXjL_l-lNupdsfHqLrIXO8lSxy9T_MDoAcq11ZTP3D6JHU7XU5YIP5j82iD7m6gqRXIx4SfqKAt-ian7PvamVCJNyRwdSPYDv0TDY5briZwCYXyK0KvNgOlkhOz23j1mQRKCeW4eRyhBeQonCo0CGHw4A9SkqmkW9imGojNmVK3RXzgs2K0L3uANWn2MmlJ0WCD5TzYyey-3kDwJMolJ5Z_o5tcwfUCneqKXJC4Z-gy1He3pO1agRA90K9qfB9lTacO0tj3FoktHqX8iVjwcY2fhwzx5qEtp3CIAcfWPDDJHCEg79qJbEPOpWUK34EEPECJWN2bJVFB2y8U4cikmFbI3Zl4uPgLECK9MnUARkYUwz0JQ1jkkezt8SB5YTLabFsaEXYsmfCmQ1MVRrvvscIoNRkb1KcDKaDo8BlAWzKqN7dxq281ycYkm2S5gKMcQ2E0EzOyHmeWIbOoU50gW60jJT_xH3OU0IDhOkhHpzxa6BDFG87FllBQ3Rz80EP7fbJO4eExxFBYLuryMbrr3zyhdNGR5-56J0b0e5tMth24tUxbWv72c41Y5-rXlWwrJ6ur0tQWHxFJfcWNOvvZakqAZ6bTLBz_XjXrIe62mrC9FhIfO84MTQW8OvPk9o1T7j1Nx_k09vtE_4bzvyrS7Vp7ewS5heS_3kwKN4l8jYnAvt7YVPTPz59xV0u82n-yCzpByzR-zlROgC7guCNpsbSZNw6hpX_xQHwKNpR2BpXZOIO8sM-rzaAk30rhnmczJoCmt_WsrVnBrS4-15hIacdRCya2AINvW-7f5LT85dbI-UlGmDQeW4RStZqHV6radeKHAq9FfB-HhAutfZQsMx5EwVQZXO-i26N47V3fK7XaYylgRaHQX9NVwEVmaYh_Rb9TOL2BDwsZVO8xo_Id56lFf14PR47oBJrZ6NjdsDldr7GGkHf3reE74OpLFBzY8SX7wATSEGPEI1lFriOi9eLhZxHCS0KZPQXfbG3MazrtMKF_4hc38pX6tgSzOJum7oOdIRWnDKpTkEJgtaZnc0FK7RbpAVBD9kF3-SxFdKYOgQbWF2WVHEzyM7QHhN69RgGA4TnzBuMIxyqoVejvZgSRjoCKCv0qrthTOR25vh0JeYPDT1aNU7JrpZpReAOXbroM-klR4Hvvafig-UBW89TdpciBFpRxVtncaM4-vZ2J07PFu2qddKy0wBzN_7gg5MawTeVLfg3Csz0YEY2OTlydxTXJrPhVlEGaNrj_05PdCZ4VAeNRcfHasgk5gh-lJ8rHxYPpRwcaHWvQk7YVm-oAFlTdzmlldhmeXeFEG8THBxaeuQ0JmLgPDzVFoo5TvubGuHbZtDSjxT5XJquUrfenbqF881sOn_q1inFP71hIPZr9k7OjA34wMsPcoZqIIqYu48nK93EqLF0I3dWd6QnuN22yevD5NVMGTuR2F-rtJYNfdGhUJSqz4e_EsGx-2YAc3V__-olNJIHBZljXECbW7euO2VVrXFL-t6hVZ_XCMA1lLUBqmXNRnIQ1t_YhgZYycZHAn0Fy22FqomCxChtefInK69wBj9TPmJBUXV2RJvBZ3ceE99M7l8TiEmHfZOKrc0YiE-spk7eRoi--qBIq09NC6mkXnWB8Kc8tpQRR_L-sNZVAvC9XMBIQbfVu84uWuxyZLNhhHIq-FPi_r6X-a84x0XX5tF7sbyFN0OrxgFyBNZ0QJZR3w90bvzZctCIQZspgXcuKySUoAExk486HaMPtDmOof6VDC29FhLaM55-k6nTRh-VchLHAsM5shkyq2BIxhEUH2lAg==",
+    "status": null
+   },
+   {
+    "id": "msg_0d9b14c10ec7c7f7016b265686a9f887d0b14cf47d4f5a093b",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":31200,\"tax_amount_printed\":3120,\"previous_policy_number\":\"POL-AU-593080-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Happy Printing Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17500,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-12-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Happy Printing Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":13700,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-12-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674632.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2364,
+   "input_tokens_details": {
+    "cache_write_tokens": 2361,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2361
+    }
+   },
+   "output_tokens": 535,
+   "output_tokens_details": {
+    "reasoning_tokens": 206
+   },
+   "total_tokens": 2899
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

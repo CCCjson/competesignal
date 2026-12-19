@@ -1,0 +1,407 @@
+{
+ "key": "dc9761b40234621fa1c70e154f65d0500022e30512641c2772c48b2af0e448d9",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "4ad7dc06039c88d65b2a60e5e57241f557b45cecbc27a74f77b4e1f57d2ea47a",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "4ae480cc28ef"
+ },
+ "created_at": "2026-12-19T10:04:20+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 50000,\n  \"tax_amount_printed\": 5000,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 50000.0,
+  "tax_amount_printed": 5000.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Silver Pine Motors Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 22700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Silver Pine Motors Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Silver Pine Motors Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2681,
+  "cached_input_tokens": 0,
+  "output_tokens": 895,
+  "cache_write_tokens": 2678
+ },
+ "raw": {
+  "id": "resp_0aa9ccaee75a25c9016b26569fcde087d08d26bb847578946c",
+  "access_programs": null,
+  "created_at": 1797674655.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0aa9ccaee75a25c9016b2656a1ac7887d0a73b164478777b72",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlahPc7pl_a794rbCj1D6PfakfeVKFZQefNvr0hCcgRGzjpfrzr2ZX1Nlr9SUGu6FDaZkM7H_ThHX5Qqdrkw_vv5pnKBY1Y0P1vbRHwlmnAVzeHW1TbXePwGLK8p1sAesOu_FNCLQJen0gZAdqmdBt6PeQf8xKMSrSX_HwiyHMlJIu1zoDNpFaRS_6-eD-jcju733G_z-49onKed7rreBVsJCcOePCxyPBKDLIIzTHGNkdRM_sZzf8_QclhoJeRUPzfF3mxIxAnQXMSvMMzQQTOFLT5dp6VCsXUS31KAwq55b-w6lQmJg6RUAzm7IgnW7o92N859TdUP3WNpDjU3QxhucAv1EWjQPF7_ePb-U1L9YcQ8SOULCl7_l83NBv5OupnFSDo6w6x7dExG09PT8jSiheLaoV_Am-SxNS4Eoax41YonBjZ_1spPGGNmXTmUiMvhWbVJedpPLzfz-XS5v3iHsZKff5DtMko4fuY7y2Xs0PVmMhvYWNLinrwjdobJg7z1oPU9ySD0AU2I5HLWze4ZLbYVeZ7a1Z6iwunAScN-Z-vMeSNqAvlz0pSbDDfSbtz6z65zNU_uiOawBuZvAINscq4yu56QhzqsNNBTIN-uQUh_OvxssTUYB0A24HhNhmkET2P296uDUchR8hAxaFp_2FGTQ4PS73j98xLQi4tj4_0I2nt46FjB8Fs08qpvArwJ1-hhBiSayPVbL0ua-O5KPrI5wvvWDkf2_W8cTY-hkouwA93yDP8kcZJ82ix3VUHVq9faS_CfgQ0NZQje7TgHtWVWM-fFeKbQbsTMcU9YYskQ5LSDIljWWKC0Rla_N0SOZPlldQylwPj-MlMofk_Scvn1qB9NL1IE0kLMeJZtBDr4jEFu4zazQE-SuwbcRMIYHXu19wCiXsqwb_N6tue6Tk9c9FLGQJ_x0GaDaJx9h2woo9p0Ijiq14Ev-LEpoEp20wXZ5-Pdf_2WFz7GfFomMZMXS2WgL0gJxKLvKVFqqkkQbImydt4YgH637Xr2HR7IA-nP47xCxXol6D12Z0iSoRiXQ8W4D5BH4taTpApNAwwrYliLn_w-OLV6OYk33TZaZAHxwkB7O9ntKssG5i6E7uomLnnYLAgwZsK6cReKwyTCXc2uidJ6DSqY3xfd43LNQHUtqfGKGCo00fwZDJ4UYH0MKK4-87SLShMS5e3u3f6FfIrggiJqAkV7LofIelqSgGn022WCt1qKgjyxvtsS_0JpI2m_wrpenOSxmz5bZw8A8qKqAWT4bwFknILhjs1sR-rr6KcPPs4hqtMbD5OwhCAmSwwZXHOy5_TG_ey8fYMKQ81RMBweQItboZVpV5IGsxNw5uaXr53uDeadSHLXfgrTONQPWn6bG3_-b2cg1PI6Gl_TZ5vieIHHDH4wsAsUS3NKi4cj7yipqM4RVVCAKOX9wGrD_6GY3K6KMfvCeTN08SWPfdWgY9fE97Xky-CHprWUbHh5kukxFPy5ArzodCBm0DxIYbMXlKqC4oQT2bntoWZ3w7umwm3cnoM6Dqwod6u-Scpk45S7CSVS7KA87DJubSpUtyv4dQeiuiLvSy5eiFaeEPLg2CMAOCleO99LQcHFGzR_ekbz750Tch-kMz1UvtANj_0LdxuJ6J5mlF_A8CwQ63NEo4Ni2dSXB0z7F5wfDjr1NL8jVXiCPAjX_T4raqVJLKDU9oETvZKUtQJl4CUJBd7JnTyowzuvPUaKO8losi-sMKCKf_Pi8BS_rz4t80gqabPnvg9y9ja-eMTOXD419EmRqvBnexrxQXQtiEgF32c3e98m30qfTjiDBazo41kUaFrvOvbKdAbcwqDzhB3DEs5aPxDhY-yodgincgYSO5lLU4lfVFD7bwAQXWEsB6TIY4QG8F-aGFAoKLRLvW1MFBx9x9QuxzrPlQNQbZcdTRJ0j2IsiShEBwM6Dv4VHa3Y3cgYqmAE6v61-d9iXVHCRtfAyzZEj9eoZf7-tUHUmPEqDsmnbCHbUscDcj7N7afjcjn1NNA5Thax1VJO3zg6KLNuGH136mzozCnEB82f3qASHlHKt7ygLlY2QJDnzWFgtE5Z3bMo2RQCcl3-tZtLMJB9XR2Wib3N09qUsbEHXVf0LFHykwK3Kk49fBLya3Ln6YAdqRlXAWz2SOjgXhBWpbkdxYbI2yB_ehDHDQ7Oq-cdzBG8MjL9xmDlOR4pj7Y64JHyCHpfTvTLQ36kH1e28nyZMcxryFq1ji48fL7df-Cfgmfo0pvld_Saa2KM0cBMM8tSVNxKW2LPQlj2dNzJZt2fwG6c-xK3rACUddz0Wk5tK_vno2HvuBBNOXACrbrJfsH_bMNlTuOO77d0FFb0t8V8hg0Cp_zUhBlF132_h10Sd1vKFuvQrWK8yy86l9ouPXwKla2-R7CuKvg_9wNzmqpOTRA2o7QIrSmq5a3HQDAoRMvroIMS7nK2NnqKVn_lzLIKufXK5N2TVO-gHO7FfWutKGNlaRrwHUWOcVXbHGRZxcZA-RH1KZvI_CsByJpuNk56kFdaa9eRFHsngHK6B8o0_AbOqvVha-FLplUQWnlQuSrr1W88vEk6fVSU3_23SCwu_sqY7TiMVpUERxZCpnq5LLpE7I9OZT1qgnVVDvlX1Oi_G9c4knj2ECWhFSyYGWMJVud9af-AxOzOF0l307viF4pNoC4_Wfgy0FHHDqifuw4JJ_fJzvTjKueEwIWrHyEvMzyqAdVw367qW0e5i48wVGcg2c1nhLI-ku6Yb4gx7XOambuDtsWZMDBdWzvZVpsHtgBAGJ5z7Ktj1g2cJL2ldaBte3Rjy6rr6pj4UW1sM4Vm43uThpH-K_j0gTqM3ytB6KZubzXGQ2YM13op5e3zdU2cfnbPPExG5CX-AUn8L79oRuvVIeaywm-zh0HbtmtdTWCL6-CR3536NRRxYhISMFhA3zF-SUg6nBWWXJBwW_oN3m2hM5pb7xc1_JmTeWHA1S3RjOmSTHrC9-U3oJGQ8R2g_hQuLbG4b8SA-tMfzxm_UdBIRx2aMbIE-DUceA3KmJA7RoOaKC6mvnwgNglOnFGloUVNFu7bfL75siajbtgnD_ML69oe2v89SUbxrdoyq5-aZsqtKxhjrldKoP_CnNBPkmGWVtM1ZOcxJXhFJUBWCdKv_zicpMN3TxnrMHm4KRFuLlZVwk6-a6EgJvcoR-whu5-2IJlkS4LyTUyeDr3lA_ETzpFBbPJMHIIFmpfBRb7IA5lVQWDYS8Vk-3NnKto3g5sQvzCz5cHpVaMezdVpZJOVB08KokTB36kUst_XROpp-eHL3U9ivbBYuh-RM6kA0aNY_6dS0flkNlGg2eQrFye3epHLx0upkJoDsj6nAImiPv9SsKQTlxkViPb30p_Pl9GKfqVQhQ2p33mUvzjwHgv-F7OZWEi_LX2EG-7K2KIa7_RplasDud6at2wGL8A4njrsHlDKr-qWLSkKMglF26F_Coxwf-1sOf9ORwrTI8flEjg6Ndwtg-Nz3xAk_IPwbGRWTcC7x9BGf1lsFCJoR39hcaN7pCPvBdt4WZE_XUUlv0pq56qqb7wG4N8MzSQZv4UPicVf3N7nxEPrh0HWAp0jP0j8I4qPSrYybT-xNlgC46tBoB-tXhPpAMFIfSvSji2bP2aM0RBGQf9tgLrtIvZuC3GqYtLYIh5R-7nunpLON8mF883zD5G9WwUjkWogKS4A3ckIhv02wwUg7rrnL30wyvBe9_CX4mYJM3x4-t_d7L0L3gXQjB6_IAPyRho3LKRul6cQ9rLHIxJXRQMWMtEF4DRn_VCBJF2W9CpJpI3bfOkqyxlv2VqTq2Hp9Hc45LiqHJSY5dGoVvaN2XF38HtLa3SmwT0LGGAf8fiyzxa0Nq2m5ufb_oYIe-jCTl0fvsQNbqct2nbXI8_7C0CTPRH-D61g9HHnCWkfNBER3FN30ocJ4FAhboKU-uhu1GqzoK5ryQDlKElSHDRX6QNPzNQjaTBH7sTZNRGv1Pb8UX8RZ96PcEG-g5oLYNYuf9F2JHfDIbs0S7PYZzUOQJWZUaCmozIgE_P6HIKO4e6pRcMczX-0ed2tG4KoV40CFCVtC2th5VTcfRFzyAB6xCmN9UinuTzan1C9FGxvn5foXjD45OZeOFgJvXNmDQhBZmUTdrcfC9zR5Vy9yBG_VbHHeAifW6NJExY3pkmjaQtL5QktQm6s9CjtUzDo5TUHjkDuS-Q6xg841fK25HZIM8wOw7SOV4JE8hFmDU996-n-KqoMN3mox2gKH70H5YLGsGU38ZsrV-FvmeH2kkhOVDH0oqiI3t1LK1DdjRqX3blffiYyyC_ty3vg5LOmZBkDTg23vL1olrM06krqo2TUBcigSP9xX49eLCHbgrW9VsDG0kE4_R6Kvzn75v0jQ_T1a3HMy4q5pPtz7IiQDQGb0I2w79Q73tOMYMT7eSZePLQvtAk0GU_3VW3_8Z5NhfGtmdBtpsdu53yQtO3sgRvCQSgW2qgqRvWeS6NnNK9ssMs9KYxRkDYJ08TZQUI-X3qgjOgCCWrzuaAQ4GHzHSZUnI4O1SBxeKVvsp0-91z4bqrXDPw0Zg0dLiIUyqeZR51zp_MfXFGRxMr_TcGJC3HBpOjsY6AYCdl9d8jmQLo4bfgXT05FpC8fU3cNNJKo-MJyz2eFfXtDrzw7eTgKQ0om3LO_UGsT9r1GSRfKsRSvd-vWLHHijFG4QueLfkXjXR204ufimUZsBcAB_QpRSQNSNwRhNVbkOuNNwz27nJJ8JZww-lSIgzkva_6ErRKvGb7phYu3W0CXZL1nPw43Cb3799tD9aNJd_f7GBNldqMg9ebm27TkrLJVWlQeqf_ifwlO1sx4wFRz0_XuyrL4Ny5ECRFlW0K43D1EnTzJCsl_K9ZGQHK63RUbZ8UjISjOlyL5SSwpaRxctabmrtlw6YQsfgOZ1way4_vyCnRRm2bQ2FgPXpTa-i78SqHvf-wghGgwO4mbgWgFVgN9NftopJTseh14qTKWR_5okKNSd3tmHl5yX4l0r1HLMDbqod4ffrhKYVbnxRDlX_x3tf7xDZOgFdTHLpeBPqL4JIJDgI54dpeybu1KSTEa2o29uPP4qRCKKZOu23v4wXje1xdq1_qLgHh0_SW35j2xzZyELgZsehPkC2CTEEQvwJGjfeU3V-9rmOxIBCSY9uhaH6vOEbsfj4Mmyw52NwkXjBsztAP_NmkybLcIkXqsZorpWnAS7dhw8GPdci46fh6jd4_55oKusPpN-F4lxjTYO5mkDEPITUbdxIxyTPdHUgH7woBeomN-Ahmpzm4V4Fh4qD9szuybBHaljSFwDHSvRV7AvXJFTIZ2-w_z-W78--4i6RKVnP4wdbbS_mzum9rjGyg1SWL5DEn6gdWgdRAG4bLdeqvs7OY86Gn23gPOn72apL_Zj1mdPgKbGvGfInN3nQrcltH79WImFuOdhHKqyo9lubuqxwP70pHb8etEFFDag1LhKD2BphV3r2eDGjvxeI8SjxarcOVQWcHCCGCHQj3dXu8XV9bvr9VSj7b3VxtOizLM9he8632ktMLebzFJM1Vcjnzx3spFniAgFJxye2hqB7fxTErJ6QQTjsqSHV4IWA4QAHrhqu8bsr0Q6SWz",
+    "status": null
+   },
+   {
+    "id": "msg_0aa9ccaee75a25c9016b2656a1ce8887d0b9d0cf81b1c0a86d",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 50000,\n  \"tax_amount_printed\": 5000,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Boomerang Insurance Group\",\n      \"insurer_name_en\": \"Boomerang Insurance Group\",\n      \"insured_name_raw\": \"Silver Pine Motors Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674660.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2681,
+   "input_tokens_details": {
+    "cache_write_tokens": 2678,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2678
+    }
+   },
+   "output_tokens": 895,
+   "output_tokens_details": {
+    "reasoning_tokens": 238
+   },
+   "total_tokens": 3576
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

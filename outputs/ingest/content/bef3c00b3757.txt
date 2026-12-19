@@ -1,0 +1,75 @@
+Ding Ding Tram Insurance
+POLICY SCHEDULE
+Policy No.: POL-HK-100195
+Period of Insurance: 2026-08-14 to 2027-08-14 (both dates inclusive)
+Insured: Meridian Furniture Holdings Ltd
+Address: Causeway Bay, HK
+Business: runs a network of private medical clinics
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | HKD 5,000,000 | HKD 2,500 | HKD 18,800
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 2 - Brick/Masonry
+Item                                  Sum Insured
+  Building (Excluding Foundation)      HKD 1,666,700
+  Furniture and Fittings               HKD 1,666,700
+  Machinery and Equipment              HKD 1,666,600
+  Total                                HKD 5,000,000
+Excess: HKD 2,500 Per Event
+Rating:
+  Basic Rate: 0.182%
+  Net Rate: 0.182%
+Premium: HKD 18,800
+Subject to the following Clauses as attached: R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: 25,000), G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: HKD 18,800
+Total Premium Due: HKD 18,850
+Produced by: Horizon Insurance Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+R701  Riot, Strike and Malicious Damage Clause  (Sub-Limit: 25,000)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+G101  Sanctions Limitation and Exclusion Clause  (Sub-Limit: Full Policy Limit)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable trade or economic sanctions law.
+P202  Cyber and Data Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident, including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Debit Note
+Invoice No.: INV-HK-207095
+Debit Note No.: DN-HK-731993
+Date of Issue: 2026-08-14
+Name: Meridian Furniture Holdings Ltd
+Address: Causeway Bay, HK
+Agent/Broker: Horizon Insurance Brokers
+Policy No.: POL-HK-100195
+Period of Insurance: 2026-08-14 to 2027-08-14
+Description | Amount (HKD)
+Gross Premium | 18,800
+Document Processing Fee | 50
+Total Payable | 18,850
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-207095
+This is a computer generated document. No signature is required.

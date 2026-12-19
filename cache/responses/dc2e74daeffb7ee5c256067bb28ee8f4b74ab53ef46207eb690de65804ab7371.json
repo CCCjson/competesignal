@@ -1,0 +1,407 @@
+{
+ "key": "dc2e74daeffb7ee5c256067bb28ee8f4b74ab53ef46207eb690de65804ab7371",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "fdad231a5f02541fb38a0722106fcd2953aa809b8fb2dc0d0106bc0bbdd575b3",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "c5d25cabac20"
+ },
+ "created_at": "2026-12-19T10:04:46+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 44100,\n  \"tax_amount_printed\": 4410,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 44100.0,
+  "tax_amount_printed": 4410.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Anchor Electronics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Anchor Electronics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 14400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Anchor Electronics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2478,
+  "cached_input_tokens": 0,
+  "output_tokens": 852,
+  "cache_write_tokens": 2475
+ },
+ "raw": {
+  "id": "resp_0f27119bf648fc6f016b2656b9ba3487d09d05eab16a67e6e7",
+  "access_programs": null,
+  "created_at": 1797674681.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0f27119bf648fc6f016b2656bb3fd087d0b1c22c75f5c28061",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla7PsG3I63Q9GCYXoq54JDNti872-Beef--MvDf5otlL-ePeVMOLJfBAucQO-yUoPEz-_cDnx7LIxc7AK-jMAGnUExbyep2n7soBNB4ChYgvVbA2XCEE9UflIaI-v6ihoJg2Cuh7RCijN7BxbloHDyXE3wSlWlxK7pqriBfSo3X33LDPkn33wSlUDODcgHwXaC-9ow2_NpTgurVfHkyHDUhI88FFviwU8jAbGkCrKOzocPik7WL17CtzTLkaL1X3X4rR2cFNmja7golKW0fw7aXdkrhlhvwJ_2xySUAvJjNACcn7rhEAspq8pY6Qf3iSfCUyq_48_MAQ77O7X83ijARxTNet9baJH0iRh8aIDsxLVg1Ei7Pyub9OrLsdJ1N9bun3MRW5aydgfkmvYjAL-YjsKnqg2YKzgCNPy8yjqKqH8rZ-ExreijsNUbZMypjfYVEIHk_-BZLF-h_2pbabS7klFYkpd5TTzcqk9tyrmpfcX3xOrsOmXiWz0tmgNWAoeRljUYlGKkcL7v70flUYgnXZXzqbpQWf2ZA7CBVJ3F09nsJaRPVnkPARnMcHxTnttFE7hiigPHUVA0LcBY1AKMMNkWq5dmjt3zNstGbK7GZpM7LozsofPGiA2KiD9h-GVTlOpupuXisJLCQ4JSmIwDFwZefTaYLxuzB9WaRCxYgHxaG2lECltCf5E9nU4sAyuVeMP8rdq8nFs9AmwwYaCJ9NBFBPAc47nzBr_FnjcOzKvkdlwEVyNbPQ5juby0hDor45TUDvLPVvVnl2PHBR9kQG7iC1p59tClPFqLzS3N7W9n_TkjVnjCOeJX5XVAbSGP_y3JKJS8py1cFcEovC-TwB98mfghg5u-lKqq1unBAEIZhIPqnbGvqWn3qBcFrRqs8FQuw5WRgpeskGyJxTAB6Vfx3u7atkqTLoGWik3-BvywxKUqIrMf1tS8IMzZzKDIF1B1Bs818ALWHGMvmUZUjq4-s9An0nWP5xPvzhqpj2HsN05eJwoMdjFmxcvpJgJztpiJYzNrRLUMFVdKXV7q0M43mrmby5X_eSXGNnU5TJvJ7HSwnx6bZ78FTH1JgUTW00T2rYogV7gS0MyG18pv6ar-5ThKtueVlU0cQ7_BOHec3-hNcldz7j4DCtTlOTs1tecFj1I7nmNzRmWE1Bd7FgivsmS51Q_x7eb22X3eeDDjM4BYziWuuzttxT5xVpuPUEZ5RCwPGw3zTbWxDD6__J6VJGZEz5nT9H9QV_dmIYV1Fb0cu3bCzFIDAlLvAidQtpcaVv4b0M7wle-uSlu0eMxZGa2SkAeikE6-lboqxcqsatQ2dIMh8Rhg0XbXM1Qo6YnMrGzIpHc7tCHuBeZFB_IHS7iFXIvHyXG4qFRFARmA0xviY-rfY9TB80T0wIK6EupNZOyIwAg6dmcyYL5CIRaImXWMedlOYGzFzC5W4KZ9tujPoK_-wy6YLEFyhbE1O-W7QEOd51F4-v1dd23mzIPlJnPxX0uGu7m-qOVCe4Wa11Bv3-zl_jGRo-Ls3uDKexlBomyrbqetRgaFlRHG1ySyjtaGmSNEUYpzzfTD64dpgKXMeIfd6SkAwRX4uJ5-e4rYbBogXgWkHV8pnJR-yg3WNgulegxgOMNg64sCPPktQ_wSY__qITaSkSnCDSPAjmss240k0hgfgjb-6i-0r2xMuRtjeEYplUePrOAzeaGRRrE96M82xvDFkXlqlYgrHr7UQCfosbvnSksDczBwPy8Qn1heQOAjt6KEb0scGu5irVH9eF7A6OcCNGjId2T0WUmLtYBfiGHRAr39qpHAfUYvZq9k5BWEoJafFRUubsAW4-sd8CvGIHfE3GPp3b_w8fFuhhjFEZNAIfLZMp0mp3Eos5lRjc7F3JG2yS3JBp8USOCCLW76geoA3zkBamKetkGRe4JL3OdjITKoE5ee8bdQOQY-ljiCZbFya0YWJNkudIyCciBWcG5uM7X6hUz06MLj1I49oPqU0JuKlvCwh3JLALWbgsH3TR03Hb-Gqumt8NGO4bXI3gtBVktS-fXVd1MePOWOtxH04G38sjhouN388Qad29I0DCwvst162MgWUFp06-F2C7owlTVa3OeK3oZdvlXt-_Zdu1OVzjmCqws2MhLUW9prl0SG58qy8o6x5V28dxU337fHPpZIz6Ssr54fptJOw25tZ_gCnxVUBYJgxsHfFTuzUGZGIx0JVpO99VXZk0-5GTRGV1bE12dS-JVgyejYJo-cKvaYyWRdEgqvsSOu3MHb9WTipiWM8JDfqzWnz6RwJpxSDoNWG3iAGLbOs9nhXZ25B4eNxyIsf_PXS4mFBKInKdrLedj66yjDiiD0pmRfAM2-sPA0bhiAxQBqX8Ko8k2L0wel4QsiBk7DOw-qNxgqhGPKfJ3pK_-iyo8emrEiOxXZvT536Db2Y5Ii35FOiBVv4nCMhZk6G-XhhY8gmpqHbR7pTfaPdyoZanQn6iQjftQyDGs1FFxd1r6Kc4vokROch9AnWJN5vVKc3tQluHzSIjwUaRvt4TWkHI-q0bWWd4xRVWtRSftinfVV8VzI0wnTJunv9BD6zwcxg7yF5ycfXk8lI5VGwS6o63MOH6CxXxbxV1RarQGj4NZndMnrj7fu4QmORi43-OtwBaBW0EllOh_p1-CD4Yr1TIZUmcYYL9EUsksiBZeVAQwcJ6odwGzptceFcHLc6gHSpBRuU4Qykhl_CuLc2t5MdJ1juoby_9mwfB-qd1x6OY43efT4iYbg5mIQTQhHBZSKoDFsKeNpPquvcd9k3RXqKkQV7EHycPI-1hl5kML-oe6KJVS0GYYz1HIP_NoWbFZrmEKlc6fABLZyaYYiIgv7Y80DJ5VpLhYUYuet2FaJpw_UKX8FOc6jcu2jn37AFfzH2D4ZAVVG-L6EiewUNw0mrUj2K42KDqKwXVuocp_Fv86L-sOKm9pQmJF3CM8S0FTBy7nGFbEeHLTmh4K1PoO8xB69hoIEfloZ7LuaUCC4f6g1iN4cNp3dixz6JtZ3SccOWpwH17_fy0rkTEt_NPA3sOmtW_dmhTXI6EuJ5jpZURSJiHIJDxqQznBt6cGoLwUUJ4X-6G0Kjm4hmlkMjoTMRg-NJ2CaTf-oN4heiAh0bvr60bSNOnSH3YY3Z3cYsCfw9IJEvMlyy2NW68z9Qf-2i-Z9CoSi8NgbNH2ja4dLNGfRlC93h3Sran_CvyiAv60MD5EeUMK1TttkdXttas7SB94x2ed5DZi-P6pGftm2eEcJh2BO9bDIHU4nxDcvyaGwOtvX0RcX3vBMGRpOlq9w-smxLoWsA9urPUWWa1aYqASxGdv6V2htrRx6-j2v3XfiguGZjtBV_E5qPZko1DaPqgo9qY8gonUUsA_OexWYMhudHN8D4SJmZ_B5oR1_GHakchyaz_mGXAFyTCFKeEfpQSTtECvJB4zb6bLsZZOBoVDE-1qfqy8bi65My5ej5kS3gbuYpW9R0X2dF4XjvEQBuMhXRKNIFRL1nFPeSz0aUtSj7pDvqpsle5cUYW72YtNsAVHEzpUI_CahQdWskIK9o7DxSlrRWzDLjzFi5K_uIlsXQm-15d1T3gzCNc_AEjm_SU-bX2oot1KpUaDGF6xUbyx_Tg3pIJ8CG5tk9qlpfeD5WT0OPwLOsxgpW53bPrBzOlAc7wwJF388XlB3npvIG_ugTvoAMsCvtyx07cAg2mDaPrGLgcnFGr3JDXYvlmxbq66MhyvGe4SJoN-RsAYKezHrbT0vH6a01cqWYr08LPqtOkfMyx_QHvtgrLJfNAD0C2jN9yxlXmadR1mgJjHeHLCpRcxvvpfVcjKfOW2ko_vjBs6HDl76kIfx4Zr8bckvwQUA-9ovwT4a-WKV2tRLb8Hkr4MafNWqb5N79R_4cNRGfIHw2ZveXF0OfF4GMQAl_05Ys6GppozzSWgGm5u0EGaPRpE7NvwsZezyiKV8wVMJxW5VsekHzZYZzOuos4sbzK98djB-gSLxaA5TGnH35fFzvcs2s4aYAqkiSlZMPmPtSvPDiheTgT08B2zxpZkNvUXo-fAvk-IHvdAA4wDFaaSUZ66V_SamyN1HgmGArCiXFWv910CHmkCn9NUdpNUZQY3EFLGO6R5s1abBVeI8mL77XxCPIuVRNi2AMeZBXvW02e-zv3anDBwGe58ybLVow-5FhbUgjGV27GFauXY1p65NxqIOUEwPYRr1xk6IRJYLDzabBzqCeUag9sxacPqm-Lq9uOauI1aVWx4XCE_5YXisOaMCv2YAX28GnPkTc0Cyzk-inIyx3OuuswsPEZWsMZCdQ50mCaE00qCjSU8njZ0Jn_pHoPx9VvuWRr4z0ENgRyYUh3PFLOjsHyxS8ZUSYQFh7f6TcTDVD7XaHgJXptn9s-1dFoC8dU6dD6CdjijYbutJbr52dcGaaHxukj946_ZFhRjwa6ezTv0j6nOD87p0lRksmyVyBhO1goxtCvN9JW4rdPbmNHQw1M0cyazhqLgFnyXeYwkXXNG-oeJj1qhJpG_9NmEDrHf81O-VB2WQnr6YrK3a9dKl83Qt9lCqjuLHQz58oHeSNlzGzd4C88M_4wF8ISxrPPZx3Q6N2J6LCTc_b3I5UNMJYYJDpakeIWky3LqHEoeGZjvxISHLU4ceL_kuAFCA5iHK5dpKE02obV4gyhLSBJ2g1rUgQX7q6E1xjzg3V6ExA4VC9ryElehPlmHnJu-YoNH4tZq2q4XyWXmO6sYBoMpaizJTp-PT0LSFlag_MnuMmoTLOUR2a7CgV4XrdIbVNyso0MGn2lPVZsk1BPBWTQItaZHWPA1n_r-8uqVF7XzXqjw9LP_fWfiy7Xz4krwXbmbpXRbwuY5UKMFBpUoObYhgErDfJyTd0BprmY4HVJYiBdOM2iaMNghLSgfC74bwsiFJYP8G123Gf7N_3c7_cOQ27W_0J5h-ap6aNeaem-GSZabylS_EbaKDz60FgCHsgsTWHADbWpbxiOa6x8fBG08mn8G_ttKuIx7wOTrUssu-zWTZhYpzdY8Hi71pi58mHlhyQuGKGeYjqONff3P1N1DeQQ8an-9u4Yr1RpbgGn0Apx_D2KdVx61zEDVXU0saOAEXygpyyvnynIK0XTJm6twfFov5sISd9lPGiTClNxOFZOWaCgrBYVtEHI7XDKY3G7P7qdrHPj2uK21CCQ8KExRH93zjertu8dK0ZE9ivmr22f8CiN6w=",
+    "status": null
+   },
+   {
+    "id": "msg_0f27119bf648fc6f016b2656bb655887d0a0ef5b2026e799a8",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 44100,\n  \"tax_amount_printed\": 4410,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Anchor Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674686.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2478,
+   "input_tokens_details": {
+    "cache_write_tokens": 2475,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2475
+    }
+   },
+   "output_tokens": 852,
+   "output_tokens_details": {
+    "reasoning_tokens": 213
+   },
+   "total_tokens": 3330
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

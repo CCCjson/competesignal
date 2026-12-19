@@ -1,0 +1,407 @@
+{
+ "key": "f205f8d97aafe019131403d06452da1d7b35d5b5f10f8881ba2d26185b735301",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "17c81a3c66c77f107d2f129ef83e67787fdd82ab2c252cada47b8e1f7f7194f9",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "5166fee8f5a3"
+ },
+ "created_at": "2026-12-19T10:04:39+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 32300,\n  \"tax_amount_printed\": 3230,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 32300.0,
+  "tax_amount_printed": 3230.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Silver Moon Foods Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 12500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-05",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Silver Moon Foods Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-05",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Silver Moon Foods Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 7900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-05",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2497,
+  "cached_input_tokens": 0,
+  "output_tokens": 897,
+  "cache_write_tokens": 2494
+ },
+ "raw": {
+  "id": "resp_0d03eefdb97eb9f1016b2656b2ede087d0a370e6dc3b43d276",
+  "access_programs": null,
+  "created_at": 1797674675.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d03eefdb97eb9f1016b2656b4a09487d0ae9e9e12cca0ad00",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla0DoJZWLT-W0VRTXwdq8TeMgeT8sv-nFkpb0BKWSrTA8aE5I1k8AnzGR28D_x5D0iH5S42xXNf6b2baHMJ8K8gUq070GViWhU4-xhTVUQG_WEX6SmlOwIGvXUT85PicLTVK3RQIhlBZx9jNQys97GlaWWsT4wARXgj29WI8ZwzZhr43zpyutmlYOsDP4FNb3CcPkIEXf2LV_EY0B5GpO2_4p1frgad0almewOgOj_OfVN9Y7tvE4CFPs_f-Gf2BJ6HkBOju-jWvpqOY6vvdcotdYxJmUo7N1EUIOJUeC1JFxY0atoygADhKMZyWaflPSzIQHZOympl5qLygs1Ym3ByLKnIggN_CdYvnHNPVqBIrYYQzwVVP5spzgd1JieiKevio5V28nwSxm2CV_cuaxSJp6efCI07B5hqUGUGq1M8GWresPT6eT0WT-RdZJj6HIKZVS1-XgHts1tiqLFovVMkMDqonxdYvedrwh6NFvSGxQLGQHsw0WIbqaAq4P1jt2qd6LVNppaAh8tsFLXI-ovwrsksBmUEslftg2ojSJbSCaCD5JddhmbO0HjjBvHiwm-Z7IhaSWLsvqqqp1FWpmrF-WNhhQUA50wQhWfEUePUIctGaeaO1JYD0ke49ub6MGBaklxsPJm51nCKtnUdwuGoCgCyObJ9btpKup6qcb396dq897g_L-SnPxZei-hC8bKSFLu4Y7676JsNZcsyMpuwft9THOGQp0-2R0VuFEFh9HOciDNZoJvJU28PmJn-fFBdqdA4Q0BK-sS3eslT8VP32sUDKC4h5IFDjCiETX2_ZPF69xO3qH6342IRl8DF-xHlCsrvN-MGSAaGqaq3neIGFYssHXPQbHHmxXWpy-lm4h1Cs0ny3caGYQqRkJsy5xVXym8P7riHZj0BcOm0wQNCL1NtN0pH789zFaidguFEjCVLGcCIfAXefmaf8ZM4yCr3zboHJHTMP1qhg9lUgirPLoCXFpn7hqxpX-MW2YFCges9kJoTDz_jqIw4BqXX_p0cPb74giGDQBZiX9_QS7YNsE0lJS6j-W5zUGkZnYZ6dWniJzdiSvjOOCrV1WKMeJ2r8Mu58WwKcN-ZvJYviQCoA9xXQi2vrhPCWBpE3oRVYWK_HNRUWyAtDqyphcKZp9POmAq12b6TjEfUg8P-zCk2IvzU1tctAJlUaeg4YSqK-gAaS-69bpmVcRKMhypyJTIxozTccmrAeTs0pHj8ARJjn0ea61IG_SqQHVo3ScvAmPdmO4WvtXbcqRKcrhpOiK1mmHBMj_cUGtV7Hghsf2ObjlMEOQml95wY--fa3sUVbRHizLW7C30vkrjeOi4Bt8GRON4j0cVF-RGUyUIHa_XEMp4BqKvOBg7Y2Nnu-5yfJ79szL_15jUn735-sQuZE9Fp_A2sjvTEeiIj1fQe-o-Xxf5syV3IzwP-iGeV42K3Isv-d4UNB8wS6du16_RKYWhB9U9L0wselN5_mX9BsFeSZUFpOMW4PaKFzgHNr3unupwTViT1IKqWDKcpQlGI2kHf1TrucuM48ZOws8rzIdjTyNkfK8JN4k0uynsoRcc5ofk52dnoaIq2bCur7ziEyWJcYU3ZVMDYHO_oc0wRMYLDUWhtUfLDam8R-1HWeWrsZGS3reI7_R9HQ8UHpGEY6DQn_elMWir89ctEHoc5NtaykL3sZePFGms4I8U1cexKSbMnbNvt4n4DXVmNBKCmnycmkbiUFTFVUPqpARO4l1k-Uz6zg1F4-_H2vCjhLprriQM5otk5frWfZ1bBJUm3fk0LoO9myZIiNBdQU3a7O77Qhc_WWiOuh_B8UrgO-3uiQb_5d9JNEj35mMW7m4BEXLHjL2v6oFV2GVmvJ0eOqDJDFzPOOOJovWQu-lOBf9aSu8Is35l6uyEg5HBt5dHAzNhQHItz759p19fimAOQh1VnEEFa17wY5WJRYnY8jPdljvfKwgH78YKaebuJGtprJUC2agKEWPjFHrmTnfCbwGHAiU6dWjDBtnT9PSs9aFvA6LLnHus3ftGwxuu-PBJMK4I_Rchkot6k1qroOEAHr_JOfl_8UTCbX4VT6Qa_1OTwgrpzdU_ccoZkbXs8J9PFirBUNqYeaneBx8wYp4z74Mlb9-QMAS9F2TdZ6nAH4kPGdEAakVI-NlkNwyvMAboE9XYNC3W8c44zGrRcdeMTWSiP74EI5Ce6dhVzJ1NhE-ysThtx5jN8OWw-qJtL870stDQolkz51ullT5nNF42L1KEnD7yiBXF02bVwIc0JYHeZ2Sa1Bkq02obEj29J2VMKnQMzG1K8v2Am5X0GY_baGLSzxLm0A97msoLT560FopRn8ggK2JZVN3TXhIzbYCoguotc-NytfPcXgDk-5mUha2mfbt1PlXSzk8TjxX90O9xAPagz-49wtB4mGBJ43kfmn2gVJgGOYnbP1Ey6CAKazDeMBhoT3MPkNuBGu2NeP2BMDHr6euVJy_Nfr9ioKQXXcTkA1eWZsekOLx6vXNOvZKUPcXXIQJXSJhD8JftiQf8nnJg_WfwI-iRiDEbQJXd1TUgWAqERN3Xsw9d-Hc5PnVHNmVRxMd33Xr-hE0JI7681-OQHTqW1eSFrYikj8__O-AoS8KYVU06XP5aX_vBV059se-qmKzEMXJfwvtIgUeDDkTyylRkAU5cpCab1oM-M-XqxRqfjNuvWaijwoWJZfkvoHrawUQe8v4P_aZsT5XtZwgxk8jD9Vg-MPSjy8a0bWC8950uiEVWvD7VFBwuO_brBEoKi4R7IoTG-gGoTe1ExWx1Id9CCSQma4iMcmrjBq7AIHWi8FaejdVcLMkVBDd2jVKm84V8d1OcKgo34UE7p0MffushElhMTNLQ6ZR7FvmvdtMErQotMmEm3HiIt3QNmTTDuR_SpWmoPFTRN4h5LjUfZeDdvC6favbILcbPnIVAxRbUltFLzIi-kzj6TrSn-k6PJZH3jDo3sASNu7-TQ8v4mJkzJEzmjEM9M-TsigFHlmlXigu2HbL1ytGkqy81J2FyaS3-JCX0H-1-owHG1tuLZhACiDl5iuKhG1j-zJGD3LDmCuqUSbc6Ri8Hkvf6HJSoUgtT0BIsi3midFRsrG3XOFi-9jWuZrzF4dSwadAllappqhIWL6vFrhnvSX1TGnP5L0rcENcYf_Jo5v3oPtOWU00J3hto9657AUEgdio_GtF09A-kDCUamlom5Yi7OveMYqle3SfDwG0Sh_PJDNYBa5AjiTEUm9jFN2GUWkmVqFSphtmS6t8WcJEM0cPpP5dbBT8zZsssdSDWSx5A1SLuQfH6s_ebBFX7hHkZ46PDj9W0cRx8nvMDI3S9qSPW1E8Lr-mRcvR-sVps_2bYuUB2gkfTaEatlmF8hGpl4TE_e7GthpCw6gGn3Y7btC08p7gLOUq7-7vkL8VVdYsvzagKtIkDFDoEIzCpXvMOeV2BrmSahB0cWOfOhWwDYg5DMk_-Vi_-p9cpWilm5e0zI13pkRPd2D-SeYvlyCvckgN4kggxveRUaU5vVInbKuNLo8nv7Bpt3LzQUD6UbVhlfb-mG_ADP_uNF8pj3uF0gRqS8dNBPufKYv-Ke7B6qhfbLwyjV-bzxm5201uG2V2qTW4CEbQQpuWdW8z6pX4lgeiwnFOq_gSp_E-Db9Ie3LxhnFy9rpBLIphwz_fnXcil-7FZQDD0Se-Hw66U-modqsx5ZVm1IlJWc5Ci8KUh4g1eXV_xB0qoSbP-TvdK3LMx0dksl4Euc4D5b-a9vp43mvbgufmGroQsE5o0YK7JI4ewJPFhghlhMu6Qy0SH2WDf3oYbvghs0D78B5x_bu1joJo8X1OArNaMOd8s6f5CZGMW9oWinQ1TKYZD3G7wJqJHyqvIarP5sTInG0YBuzqdoBQssuXoGYSsKV1zHgQxMCVdWrFeLruZL8zf355OcNKfnT1gYjUYkB7GN-Sf8DH2fGvXQUxwD65t7cGVEv1zKhhlxxdmJvWPvpYz0qqI9cEiwstAM0Zt-626f4WQT7DhxrmJMY1KqB-7knWoidNlDLUuu3yCY7VYpannZpnbrOe3jzhWKp6aYVTEkLfy_qCAl_3ULNo-d540ool_iaC1I3eN5OSt5vEzbxojwIBCS7U5fe18osWGZLPvKrdJP_f3voTTEGZeTad8Sr3X6iDsKLJHxWeLyXl0XhYkH5iuaHR7OSqq82bc6UnpUKwJSbt54C34XFJCiZelwvHfLelkYSYvGKJzBpm5LfM_yO8SWx8esPLjaUGi6fYGb_NkCwkwTzOiQWky0ifCQF0gZ1tt6AyMlpG7W7AmVUbSkme_1VJ02TLSk5Vn1mRl-WpRnKLZ-qTJv-aVHI1kJMN9Y1RDmz0m997Ch5OkxcrSPM_c2g6zlm-UiiFf1p8h5MhCCMy6qoKJTIg9cfyKD3bcudTUCRjBkdDDrALy90JLbiYb7fta5tuHSY5njXZr4vcsTQleJzmq-6wFiq7qCWlWrh2IPKo0fU9Gyhsm8Cm07vZjDxHPKoEDXXu-5eVT1DkaPLv5WXBPCGdW8HWhno8lo1W6Ptvd6G7cVfDH0yW-DgKwD8BfZ8c8WVB7XSYajsdzi4qc5HJIyagugsJkHxtfU7JedTFiYTxllqmp9YSl3oNMJdk1B3Uyg-Y1WcNngi3rzel1xEcnxG3o3Irp8M2QytI6RvvImJ3ln9A0RAM4ZM-ZeqgwbYzX4icTbT515WCH4KGlTcg-GhabGRXi_1ZlEqmTvCiTE41ak1CAPhdgfTLeQwsPWDHIsCch-B0ujJ-x27EsPAXEy7rh3bkfm2DXqj1FpILaNIEfqy-Jf_GVSlImkyGnPpo-u6ccFHyYb_BOlLtlDm1W4F4oZcNO8rXDYLPB0oyG_prWvNPZifxWZDzD5jaIB-Jt_PC6EfBk0LdEav0_BfiKJ_ZIov627MKwEjSY6YRnubvKC7iZfhf18VP1iqoXGs-VPUONldOC_JW-eVsJFWR53aOyuDMf68q8gmQqWZNtCzXsPkTAQwLrdBEJnX0sbCXNiyElOEk_rDYr47MuaZR-07hGCCaGEc5t9nSSJ8evdVXnaXH8RFWKI2_PHZa1LBlBjyivVadE45qXmUvv2TSz_5CSlTPfqVZe8t8Dj6U-ATCF0BMdDtAsKMZDeLm3lVZSDwzKBmqgI8sTs8VV_itXC4OThmqhPWNkR8_BJG47RyMxXKi9K8EwLMU0eEDzMRz-BrWNo_FMwHBgoXakqfeDOmlvhsJGrBXzrZp8LBn3Wsm-v9P35XtI1MPGUA4JywaAbI83w0FHyAyAnb47NbKUBHgtnYTFqg2MLVq9offYtsuzpTCPZcTuHeehjWig8niIwQKNFQJsBACD8LTsoJNU6WCbWnNoTkVqbVo3WGFr4UuYO2D9AxODPI2btIBKmnJ7uM11teiA2PHTLG01fGO1Z-27qGGzv1n87_YQZ70jn-zKwSZv59cvgZxgjdthuX8wCby8wtGSg3hihsaVVHK48QEoHnMhBchcfmKZhoFivWZ7Qs15KRK5Z2di1zQvAjg075CXI32bfUbwPjOFvT_Zr",
+    "status": null
+   },
+   {
+    "id": "msg_0d03eefdb97eb9f1016b2656b4c18487d0899b06e64b7ea73b",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 32300,\n  \"tax_amount_printed\": 3230,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Silver Moon Foods Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-05\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"builds and maintains enterprise software systems\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674679.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2497,
+   "input_tokens_details": {
+    "cache_write_tokens": 2494,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2494
+    }
+   },
+   "output_tokens": 897,
+   "output_tokens_details": {
+    "reasoning_tokens": 234
+   },
+   "total_tokens": 3394
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

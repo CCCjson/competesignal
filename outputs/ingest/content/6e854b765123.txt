@@ -1,0 +1,76 @@
+Peak Tram Guarantee Co.
+POLICY SCHEDULE
+Policy No.: POL-HK-816009
+Period of Insurance: 2026-06-04 to 2027-06-04 (both dates inclusive)
+Insured: Southern Cross Fabrication Limited
+Address: Causeway Bay, HK
+Business: runs a chain of general merchandise retail stores
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | HKD 500,000 | HKD 1,000 | HKD 16,100
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 1 - Reinforced Concrete
+Item                                  Sum Insured
+  Contents and Stock                   HKD 166,700
+  Building (Excluding Foundation)      HKD 166,700
+  Machinery and Equipment              HKD 166,600
+  Total                                HKD 500,000
+Excess: HKD 1,000 Annual Aggregate
+Rating:
+  Basic Rate: 0.488%
+  Discount: -10%
+  Net Rate: 0.439%
+Premium: HKD 16,100
+Subject to the following Clauses as attached: Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: 25,000), A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: HKD 16,100
+Total Premium Due: HKD 16,150
+Produced by: Meridian Risk Solutions
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+P201  Communicable Disease Exclusion  (Sub-Limit: 25,000)
+This Policy excludes all loss, damage, liability, cost or expense directly or indirectly caused by, contributed to by, or arising from a communicable disease or the fear or threat of a communicable disease.
+A801  Asbestos Exclusion Clause  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense in any way arising out of, resulting from, or in connection with asbestos or any materials containing asbestos.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Debit Note
+Invoice No.: INV-HK-589261
+Debit Note No.: DN-HK-663237
+Date of Issue: 2026-06-04
+Name: Southern Cross Fabrication Limited
+Address: Causeway Bay, HK
+Agent/Broker: Meridian Risk Solutions
+Policy No.: POL-HK-816009
+Period of Insurance: 2026-06-04 to 2027-06-04
+Description | Amount (HKD)
+Gross Premium | 16,100
+Document Processing Fee | 50
+Total Payable | 16,150
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-589261
+This is a computer generated document. No signature is required.

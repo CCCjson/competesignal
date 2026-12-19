@@ -1,0 +1,100 @@
+{
+ "key": "39b5d55985a7ee325c5c54c5e62885cfceeb9bbc1e35615d742cea1db1e6b3d4",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "fbb4f2896fbb369db1588de5d054ee5b006ae5e0a431d409e3724d9b853bfa92",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "e8641bb3c68f"
+ },
+ "created_at": "2026-12-19T09:35:42+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Southern Cross & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":10200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-26",
+    "date_type": "effective",
+    "raw_industry_text": "chain of general merchandise retail stores",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2467,
+  "cached_input_tokens": 0,
+  "output_tokens": 711,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgXYPrAPDPubiZK8tD",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Southern Cross & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":10200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2467,
+   "output_tokens": 711,
+   "output_tokens_details": {
+    "thinking_tokens": 408
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

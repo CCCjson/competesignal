@@ -1,0 +1,168 @@
+{
+ "key": "2b08dbe1869c8b381e16397cf056aed343a4818eadf9427abea727e172bd638f",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "f5037c05ce1c6c928f293708c29ba763d0bafaae25f7f3dce6b79208f25ed7f7",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "5af39230dfd9"
+ },
+ "created_at": "2026-12-19T10:02:36+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-31442\",\n    \"RQ-91934\",\n    \"RQ-12955\",\n    \"RQ-43973\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-31442\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-01\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91934\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-07\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-12955\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-43973\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-11-03\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-31442",
+   "RQ-91934",
+   "RQ-12955",
+   "RQ-43973"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-31442",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Eastern Timber Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 4300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-01",
+    "date_type": "effective",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-91934",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Eastern Timber Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 5400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-07",
+    "date_type": "effective",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-12955",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Eastern Timber Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 5500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-09",
+    "date_type": "effective",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-43973",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Eastern Timber Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 4400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-03",
+    "date_type": "effective",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1736,
+  "cached_input_tokens": 0,
+  "output_tokens": 1080,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:36Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-31442\",\n    \"RQ-91934\",\n    \"RQ-12955\",\n    \"RQ-43973\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-31442\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-01\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91934\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-07\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-12955\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-43973\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-11-03\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3sprlFiF3LjZYrb2FCQhijK/x/g6sIMQ6z+QShyBY1KsKmQMSIW5OZF1Sbk78D1gm56u93Q3QPHMXW9FdSoYHnEke+dmbd/Lg/+Jbvgi/ozDDVE+j7EeBjnF4tnPVwH206Da7iPTtxKCMA5Wcipb7VMy+DuB/XeiwyVxyqgBIyQKFva0d6AQm2y2kj0JoR2WZRO5qEDPoXZdHyJGWY=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-31442\",\n    \"RQ-91934\",\n    \"RQ-12955\",\n    \"RQ-43973\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-31442\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-11-01\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-91934\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-07\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-12955\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-43973\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Eastern Timber Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-11-03\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:36Z",
+  "usage": {
+   "initial_input_tokens": 1736,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1060
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1736,
+   "total_output_tokens": 1080,
+   "total_thought_tokens": 0,
+   "total_tokens": 2816,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

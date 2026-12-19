@@ -1,0 +1,428 @@
+{
+ "key": "8c61712f7a3a696589987d94baa079b4bdf55a724e2941fab0f6400b1b9a348d",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "b6f63a7ab8e00196230a948c281058fc863e61127726cf9099a6c20539c25502",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "6158f32393b7"
+ },
+ "created_at": "2026-12-19T10:05:19+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 37900,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4900,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 37900.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Anchor Marine Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 14100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Anchor Marine Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 7800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Anchor Marine Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Anchor Marine Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 4900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2847,
+  "cached_input_tokens": 0,
+  "output_tokens": 1101,
+  "cache_write_tokens": 2844
+ },
+ "raw": {
+  "id": "resp_05d71808b071e5f2016b2656db74d487d0be044c18361eaa11",
+  "access_programs": null,
+  "created_at": 1797674715.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_05d71808b071e5f2016b2656dc93ec87d0914504336fea5ce9",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbcemHYiIriV7v2odLEmsLCDk2ZxE4Il9vXLby-PixVZJv7aPLlokedVq8JhxePFfr2o0a7pznoBQbvBFTTQbHVPwckO49HkNqEowQBTb3IIOcM0WuXUxcuEv68gicpxur_AkY_KtGFMwxA3bFyNpZt-jjqPTYvLvhkDrH4K33Lon86_1Z5P_ouOWFfUfgj11oQGkM2R_OMakJ1t-Bq1QxxwVOFujfooknm22NP-w5VzCxmJehF5byjJ1wgnHK0MRSL5YLiNZWAfvRTWcmvR5jOlyheRznD23hm9VZGLUEhfFxISGYvnsJOJHm5_op7FStiWBckjUQH_FFpfaEhi1XDzlorcL0m5XKgZZH7UXOe6OOT7TA4FmpbtZ9ZEDhFJ0r9LlvfDz1u91Etsg7eYAMI0sitz4j-q37KuZQi81arayMqxypMbbW2LxaVdYmV6z4Qics_qf2s_vT31sk924PYbyDbgBrpccE53uVLd8XwHE-bhzlMqcXOXRIsUd8qTB_D59G3D6jQv-IuR5XHX4ougEVyw3tJYC7h9gy0nZA1F3BTdLtC1oOKp-VKU9LBSzi5YekSUXOl2QBV6EPSLOYw5JYywjToyCfd3M0oB3y6WLHtvUXq1keSY-5YRNa95PvSfytwFGU0bW2e1eWPyQwEU35hPg3udvjBt7FddJzG7aNLSz3bGFwIfNZKGhxaZWl1LYBRYX94gVmQceFVAyis0wHtPYs-o_RTNsOn-WcNg1sPAO3JA3vL4nl0FnXVSFcNcbqhrO0S1VTV55rJMUFLP7vglpjW15di3DOIYpR3M5WBtxviKDQCYnAsWEQVN00jStrpc7Z49hcMZcYApf6L9Xv6sqtQuDyUSr362EwT_POnhDnhqZ3807_0Y2hIwTLKAOYEGCIkHxxT1G-gWSB-_Fgwa_am9mvvGEsCrbR1zh8VDGYSuwIblyK_WiAWKCKzViPAHWM-RiWqDJ5Od6E3KqrWCvEnjDrS7LT7WYxxEWNw3Abek7L23JUAWYL8ht1pSOEYqDdGixQ0M-BgerXAr1jQy5dCXpnopmPKnOKkBsyTJ_llab4hNSJrmS-zD3jDfUward60qvozknjoaHtcWMM3BmLcPtVbZd_ikthnqcABnAi2khOVcplO7j13_DLABQT3dS8f3qNEjFQpWaB3IsIE8DJCbW1t5gUkjVWpQi6dUrdf9ZBAprkMKC7AZF0jSEzC1Caaf67IOzYpc7yMSflrVaiXyXSfJc1taBr_N3tdWyY5BX21Vwqa2mixWMFWNnkVJS9K5g0sZW8NybxKQfuIXPrZsQBXu-PbIFePJjIzxPgXm-aTZrHisH6UE30or8Yf6_gbdYeBCl6g-vm6VJJU6CTKKMtUZd4Dg2ZwbsvBbEsRhLDG-EppzP8lhHV4E7gWtMS7SDJ9FTL8ZJmEG_qkfLSYmecGjLn1X3Os1QtyDQTWYWMC0Zy1Fv-yYSE1CZfZP7PXUSucHj9ap-Cg-dhxyw4FPGJ7_T5xyy0PZiygg2OmC38CvtB9CBz4n2IJ4Sea0xI4Z-HlZUyKU_yDXvBr1lp2jgzdW4YbnrlramvCmSwzbbuE4FT07KFCiyEqDtILXO9RndMhbeu9OYToBvWTE7Bw2A10Mhanztre9d7SQzvGSL-EZv1KQ2DZTzQNHknAhYjVUvFnjrRo9PZwvQn_GpQ0PzZ1ovUXWwHHv91ufONR9tqLGDEkl3KwGDeu1zK6dOgL4GI2iBeJ3nuYSM1NX0nKYCGYfHFSVma8I6-Rse9FbNOPI9TZFswecyx6kd3rudUZQBrmcpLxckdFn9XkOIkxP7h8UjVMXjVNpbtjaB6zXhIaLGGoBRu9de6QPWuYlFIxSaBsPTp769fZXuK-25OLbFY9y6KKosCzlGRGDlDaBtlMCvzpwLl3EOsYBgIPgvkN0NtKIRBtQVBLm2DHUsRqdimOP3nMvsMm8MV4rMMpEifyMPHfjnSmTQUUrhGJaWGp3g1zSsv-ksTDS2Dfj6HJ_FIx2TdIHqDCPMSkEpr3Zu2e0dNu8ZgVqdDAMylPP2rccK74GB25fDu_QW-izs4WvCzjsDptsEJ7kXpfWqkT-_raBGgGjhJju_kEdp01dUU2dqHC5xkSkwbjEw-EVo7ksCtRzExQQBxmGTo4_eDJ2P4HSulDJV2RSJq7ttCxWSjjVe_UwE2M1260ulfwLrClrvNAMZmxM6eQ-X_r8orhI7xg6tBnf365KPzKArB_6jQJklldBTfAHY5uIQyj9O1RKKyKQmj81CyZaGoVHfEyeAmkFxbkUSgqTKc2BhjZEBTHJo_JtKFYWYWeiym_qibeY4O2ZxMwTTQY9FZWxKyycPInzUSmxpxxgiQK2_vBAJp3VPk4ukpzW3OD3f7fgEyioJ0-dE8M5qPvocp2NvLr1OSYWsFWjOxfKcBfdb7DUPG7yzekst2RNrcXy2uV3SjV7BoyQQvHzVaR0kgmhWTz-K5fk4AoQOCh3i-3tQxIv7O6om8wUKyDbFpkbVo8dfUbZWIfG612vDLLyMgnEIsoy0pNoUGbd-ZudfJ4qydl8N613w9nMjEE_Vv5FsbGXCjWPp9wJk7BadA2pObP5d-Xu8IOjb9jYUP2XANEBtEq6sZvK15wF_IyNakHgIaL2-5KHYRFZMmtBaqOJvzQcjQw0LQhsY-HTcyb07tNlXNeeOHN7SasGJuCG7vPhXiDzk5ylc4SkBVuzY5ZL5o3pRw3Yh0bfb6KnwU7KlSHDRaZGL0hoOs_zFlzrwo7VI2V1OLSuL7weHK_Ok9T3IKq5TZtFMIn-59PS9hbBxl_UAA330-yPcs4fXifYprfUglW677W7N2n1XAstTFm7WS7kUgFUYZZF-0_bViFt4dUddYgqbqjrIFSg71yGIWwKdoAWup0zOVhyMEwHd0dCb40kLNps33MZ48EG0CPkQRYvC0SusoL9UDiXnXW5A6RI88NDN6NF_20fq3Sip8GCNWY5Exmph7xy2zM7bxMPitL7YsY-3pwfruwLWLueDDyicObwyvz7nn89Pjthfh5E_kNo9KOhYY9gXvQnDOQnqRaSpo-T5RCZFne7IGd3Q0g_p6Aa7R3BWIi0AH1s2kxNRe2J79A0DnfsmLz9zg0bO3pQ0JLMzN3eblyMUVwyBAunxG3SV0lm3GQ_ccYSbnjm6J32rZrfYeOksknx5HvEN_ZRZUruyEjHQzv5ZTmhxmKKUGZbiTIq5bxr7wdhDgQogjg6Z5EN7pT7udJakK_tE-Oi3iNcQcn84ppHEzw-pDa-Tl0hFfet81CSTtV2gdwEdp5dOKkO4TrXVolLth29LtXIDhwi4xgXj0HSOwM-ROjHff97zgJm0fEJxX8Zou6FIZZsG0ZF1dj6FdL3_-HMlhc_WQTzkAUZXrj5XNHzDTR_RtSfRUsiSnoH4yXfQxYbVggbRtkOcI1lFyj8DQQ_z00kCkKJr4sK5OijxN_I4HZXe9nvYGnhKVs96tAO5L4wpbAzFgSS2J5pAWRr_AlldG5YtbE8qeP4OvpG6Q5JPY8rAWvBGE0IBdVjJmBpvbpK06asn9_whlXqT5b136dRv1RRd0hsR6cIYSl2jcW-VokjUZom57f0zegFJgyC_iMrFCHhyTD__VMdszVfd_B9wLh_xthKB5JpRGqoelymnK6ml9hBSvZNCHW-vd7vGP3l_LFolFYClh9roPwUmkMCIQIu1FGW0cE9H1jZ7y7EsoWsj0EFKVOnKiEKYzB-aP29KjAqA_THSP-A6Z_HlQnN2DXSfgpNuIgVyj6FReC5bl6920TujLFxljrgbgJF7tqMFs0_Hc48jpdnWHaX8hKMIWUlMBOaTWp0iR2xINr41iXfajjnMcLiqkNZ-hJWEXOZcSOc59oxVfxK9K65GOqgTm0_v7nxRlL8Kai9sKlD8xEf1H_znTfjlGv7uaWdhpiTT5hLLIGVdGCX3RnR4J6IeDHAC2CYo_xbVmXcWY8fFkm4QcwVCTHNxuFPyZZpg2kg5__chG9nXbzFGOw82sxrwoOa8QCZH3ZWNz71eSHdDgk6SgJD5B1tpWjFm5xCJ9NkXtGk5unAQPhPDZ2vg13SyI0mz32MaG4JmxContv4QPOOLwi6pkbmiFKDQj4VuDQ_-y7lzjEvj8pI0b1OzuVvhQrWbe6ez8Q0ORCsBBUp4K1EaUl0tEBibK9uOxkXTTZSzCpTFXy10XuTWjjw6LTMTX05woqUH9J-7Z2TXnVxsuzTUMu6rG8iqKapDFrSB_onaCexRDwzrWLFhB2sSdRCLE_sBQXywCKxi-qw8dFOaMYN87hc8G2zo3aHbDTSgdI66ho_sk0YRWZiLErZ4wH9YA8skq0HUZ_FEQS1olxMejHfJF9QAuvTQeQC1XeMvJGSSM2nOoh6dYuZiY9BupzzOZ8kmkjOsr0atSdjbIEF0UorH5IlWrKYOX9pU7cwWzAkDaoqnZ11mLl_MyW6vvtIx-PypGVSKOmFpRe_02GSlV2gmtggmnPXufNxgXRbxDLAnvX7ZWOvgvwBbmtsc00E-yuomUW1zjflQOrdYuojcQ0jcIsDTIw7rOQY-n0qiVz-vYqr668yKt719LjMaRDmVnhWZoym0fhWqA1WaSV4IYGvTYlZgly-l5tIaD-m8byF_jHrAcm3j-Hgjh1vvqNIa0mLkBttjXTlw-sGJSNIJsNw9zqv8RdIwzkmXFSAoQUbCQjmmyplps-_tq2z4S8gGq0o01pLLjalBxQ_dI0UQz92CkKBnHb8Hzm5H3HTCBLRTCszjNMxdedFsiL8R0UqCk7VVdbWBEbzbrFDMR6-jBxMTzPe3s1AthNkbYMIhDlLOqxhN4ZOFiuORxr-WryoZtQyCgzfbvz12ne5wYnE_CxfUzhiA8ftbgYhtRoPH6iX1PzSjwc1U4G1UKCEHjtZt1vZzOAK5i0n2Ipn-oPR_ydYO9FImbfRr5dyrJ7OYHJScdMNkbLfdmEfgBLSFTB98h2Aw7GYLprL3MwLu7Qy_v964We2mVVc7IOvMOMGik2Bg1GZaHpHn-DXkOxFT9L3bj-zVgRD72d2NmcD8-pPVcaAkQMZY6jS-CAOj7FkIiEMNighIS3qGEXtdlVQCyzjVfx08-suV9kHqaV78gf0bVZZeJ6ANeB18arijJoIGwn-zZMfwprGKCZlshVFEzgDnDqPLYbad31iT4r2dfNULE9wshsJPAWW9te0ICpGW6BteANQpMF6aWJe_VwhsinSURPz-g2GYsCvAQk6q2FrQ9SNzdUhjQQyURPJCXTXw_TCo8VOkPaR9uZ7uN9ooLS1S9WNDkRSg6OS39a7mlBGkkWEyLONW-O5Ilcoh_rpC97Na2KBMRVObG9hg3Eu6ffDML_",
+    "status": null
+   },
+   {
+    "id": "msg_05d71808b071e5f2016b2656dc9ccc87d0bc30195f4472407c",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 37900,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Anchor Marine Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4900,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-08-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674719.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2847,
+   "input_tokens_details": {
+    "cache_write_tokens": 2844,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2844
+    }
+   },
+   "output_tokens": 1101,
+   "output_tokens_details": {
+    "reasoning_tokens": 242
+   },
+   "total_tokens": 3948
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

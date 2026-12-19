@@ -1,0 +1,449 @@
+{
+ "key": "a20b24ec4d33424529dbef0e30b1fe9e2e4bfff405ca5a83d779dd7ea8dfc764",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1878fe145d96c441ae00bb32d099bd63843819b8c25bed575bf532571364052d",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "d97c0c0406de"
+ },
+ "created_at": "2026-12-19T09:05:49+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 63100,\n  \"tax_amount_printed\": 3786,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\", \"Section 5\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 63100.0,
+  "tax_amount_printed": 3786.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 18900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 16000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 10600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 11800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3115,
+  "cached_input_tokens": 0,
+  "output_tokens": 1260,
+  "cache_write_tokens": 3112
+ },
+ "raw": {
+  "id": "resp_0d042d9e2ca836f9016b2648e7a9c487d096201b1555f6f3fc",
+  "access_programs": null,
+  "created_at": 1797671143.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. In a document with a single offer, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. For a single offer return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d042d9e2ca836f9016b2648e9712c87d0ade257cc73da14f9",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJkjpEl8atwm3hTY_Wd1Bh-drPZniWd6YAUgUV2qtfJROn99ZAclWh0UbK1PVN73lZBERdFEmLgXELjSuhb3LaFNCOOqzCy9M7BqMDuB31hsyKgYXEfTJf8-bBFW3pA1-w8o-UWd1ElrrTeWeGny5rIG4O03D2syEupdlwNVEL00dJg8Nue55CUAvkLkjXH2Y4T721Mc1tXucGfTYgPI6nVnPTNfH9tOjd9fW_KarwRJoveVTZWY--rl9T9K1ltyDC-W-S7dM_PTCVZEZJCYHN7UXgB0nQI2JcPy3pLB-qGSAb8HiCG-3M9f_9WIDUsojxknGOCwI3EQ8V81IlfntlQIG0W9EkC7h14-IsDzgnVjqGe1ThM-eKQ_ZdFbEP96awQZm5EjsSNzJl1YAMKs1GFyE_nQZbtm9aFBEYRznU0j4hxzZS9y-8yebYjfK7_eTJEC62Ds_VtuGaJKcgOruEY4j6SKV0pMOG4boYIYqzXXD6UQn4giUdJuTZQKIp2sZS9AwEtZp5zFjrX2aMJeomjTqomJ37o_UiII9SkUqVHRXmrBT8hsKVYf6MBY51qSp6mtdxZ7E13pE5Zkz4Nk7xEcAhmImTQoq9Nl6tcFwRJsqJKkxyBECTG8BqifXrQVyNHKsTEAqm00dRUbW3My-6zEG5myf1EQwmlOwRqA7pvWC5sxFLpigL2CA97Ng-fO-TsZg32cVlFLNiBYhp9kOmmM5IHE9JCu2fOWUK9n2ZK5EUfVNW8JRQSgr-o-6-cp_Thwwrvk4NsP6THyZe5ReUZtpSdLUGwnck-JopMxpXeAc4Al1DAdR_LXix06AzfKzc9tj62seBLl2OiS8Pkm0AspKYaOnJnBbjJzEOrWIoeZokIhS1UaO3fVfFJaIBq2paL3ZA7jvSSJjDdpvI_0qlO-zlok1JtsSDHL_yOB16LyvlCCuf3RTGQV3BTAAmJ1_PHm7AXwWTkiHfSCczhrYicg5zT_C0rFkyBeLqX4StxMHjgEMOSsQO47YFTqN8_U1vuP7J32WKoMkKMAZeSyfB0eQPFFEGYbCsMcI9lA_2ykBMJCFwoCvsni2fLYeNswoy2wBRLT31-dnEI4h86PsrK_JAUr8T8o66LOTsQMebHoqspQ4T09wZzENwqkDjJGSRsr9JICCWtPJXHf3yRTAnvdk9-xoe_Z69XHG7gJGwejUj_o38DxiASS08arlx0HyJGYxCv0o5w-XwehagnrfgZfaID-dmZCOJwWOHcuXIanhABPijmOxpjJbunf1X3UrGRGvqCkkfTVJWlenn2-H8WY6y0IOPva9ozVFUXcPn7_0x0VguQEeId7xRK5St0OFtZbN_3O_v3iT_BesCHo3YWNAYEyYnCWadIFguMPjO8ooVXfGjKmW-I3F7uFGYJwVTroXT2jPCatS0wgpJzXPXw0rHFgk0Wd9_RPMVrnlZPKsZ2mmGMNUwU6lqJQxdjAgX2MNuZo8aAE-15r4kVU9dl-3WpHgtGxZqh_RBUxT8wNqDzxw7iuzhJgi0goSd5jLE1i94BoIsSGNOP4h_GfyLOx_C2wWvPD3jOLroDw_3BS84500QhRyLm1pxOrpBwSAEVmNH2SxQTJZRQ4-LC-lmRu-bGK4sDayEgUOUYrAxGUfyBES9wlJzx-0lR95BREvn8S19h-6UW2kqmZCzIxXFOQGnhxKqgXOA6wCeD4IsONdRNerlU7SguOe1TK0qOmwLv7hlMwXbIW2ZmVKpKb23b8pdSyfye85MOkqWhALCSp2rv1H4xJQP0IYmRSDXM8eywywkATj66pcFOroTumXhf9N3Fyeej7mGzIfr9l4rjDE_z-BOb5mTglywiblxsFceFSi-HEMvc6RBbY72vFrWcoqHiKCQdcfVthB7Mr1J-mF9CSkGIQ7Lci6BlG6dveeWHJ2mO7-8fwMfFVz7An_lBuUXLVtqhVf0NcvXxKQ2t49Ucm9q8vKzaC2HtyMfydm5Naoo3sf2u2jkAYa5z7bq1QhF5kwKHCDaXam0jTniV2OctaIboDWcJY05XdCZ5fgWESeatyWt2qV-CCRWFOGDQ9NVDIxE5gMVlkVd2Gln83aYAbm3ofydkPw7PxpRGbl4S9QUGkpUINn-na0zA76cnSjwWRZHgOLNhNF3w9G_4ZeNCc58Xb9OFYDXiiIf-MOjMUe-m9yY1TGzzktaGip1gIipd6JyFzLXbHn5JeBp7Q9V_-Cdd2zW7QES8VH70duKl4-pNrH5f928VrrLD3LeVS530Kf6fUakf0LPWKQo7KYVSurBsagdp6hYfdaRDcDNGmUiqBxVS3ZN1EnaGMEbUKP2DddhsVHtI64hvssuao7JDjQAIHSlzLR_3pvRTnlXvDm5W6Yo-b08BxxQwbx7gv-VSsIdV5mDUuk3RhuezI6GSiSgPU8AvvHcwj2OLEVYac8SUleUcdzxd293vjRj6jeJHEHlLAJdFJZwsIUcAk7XoOI7rPXgjvLL9b2voeCfu8BynS_dvwuntyC6TrwLW4-En-aOLq4n5ObbKNCfV4-CIN7M_QqNYWXx7kpGwR4lT39aXn5eF5DNEOYIhQo0u2mjseOOQWz4XAvlkUR82aR8zSpp8K7d8KdQTtfuBsfyYgZww_QSEUUkcHzzpFFd36O5-lebDb-oDZbkqnqf0H42NLXSN4VRHiF3ywSR33JSEbM61wepFjTKOtYEeZwIqnxpHlj7tL3N7Er1mfBJfe7XbFSAGbE_AXK6oNvQf65fgK6ATaNVc0SYnCs5om08_P3GWqStEtMtakq3I9Rd1L7u5d6FwBMJl9Da6epUKzqSaUp6Oh5qyr3urjxJHDQIBl0DBPxUaCxZoiqTGaIRz5DY9FOkMU3TFxpLMueAHBMO43rS7ox3vpYCcZX5PUaIfXLHuPaMThlmyqPtFn2XVedpRLlgtyvxKKBCdpwUi7e-6IaDWjskuB9neUke2Omho9BVhd8U0Sn2nOp8fqzojC7g_sXuvHZu63Fm-nR-3NGNEvq8ntisaV6aWTVW3L5BtEfHd32nnT5ty6aar1_lnclEeEh3rJFN5GQ663h_iqqvSgDbZuQ2V-YF4fiGY17PZQGflRBNriELzu4-wDM9q_OpsafJxJiqgzDThclxpKq0O_f8RFp1vF9Z24syvMI5MC6LgDICEXLBBl0mIxRtrTYPW1xHxkKVi5SlXO0uYUzWBecqUk0T8WKPTeiKbzTijNDQHme7re7qV-xViYIh6sh07OIpx1m3VZWCUl5t7bVt4Z1p11FFK538IdDy7qqLkO6MDnmKiffOW-CxucqOI_-yi2DzsOp293ezkkJp5boIlC3QZJyhF9dsFd_ve_NOkart85ruugsjlz8RsOyC5jhsThm7mL4M2HHMisDK_kdf0G1iVGbFqIRt1gyE6EASy0JH2GiCNr1Py0I-jV9jj6KfaPM3v94_ZfMxwrk8NYjOE1phJrhSL3KHBNGq1LHRKc_hZUpgKAqj--tNBaS8osiK8Vg3Bw7330LyzLxqHdKL-63168nMuu0ZL12ailQRP_wJlyAo7cnpobrzpiIdF_Fp2TCwk1INs2tAWINuDOorupa9Exh4I9uOc4MfoxJNZlVjI6-R3GUsaEJ1N3yitJM0jFiTlTRt82IQehUpCaJL8NxO02xwDxoYf8eMkppusc9iUohq9Mnvmsj8Xyb5EIM7oKLYGWgfP1X1-TyIFf9wvyIWEJfLpPygdxMDdwtWZqKEMkScAoHOm7LkGn1uR-tCQIXiqLTItjCfUo36JvQIzmJ4LjnPjnZQW7irDtWfvcmpZg4KpY34FYac3oXIUdUCvCHMIRX7x6HGSjn-h4bwFLZifwrzSkXbKKkX2PKnw8yRB2hWiLXHZszudL6Y_a9GvUEM8sd2704uZBOH-X0uxm7F6gdgfhMlum0jV0Cv74eWaF0JgZ8zvI8-_7QkDY963kWPXsa9hQc51ViQk4IeCRlX4iYZPUuidA9d5IE-_pBbOPDLgQTi81EiadkrFe79ksGmqClSWYh87L5QP-moMxr7zykMnRvHwmKZm8LRKApRSSxNUqujlYyWzLMsjQZSApnEgdBLiRARtEwJPGf1wJSmLmh8qF8blog-RIv6AbonByqfEJRVwxLX-gSYLquP0iG9Jb0Quv2WtqVRLR60-6ktz2zW2szE9EIkWnHqCsE0Z9Ge0y6oCiLXYOl7IiOgn2NAhBfho8EnK0JD8VFBcfjtpYMojP-tpNjcVfmRtXCvGVnT2MgamBz1cxtkjz4RgOhlpgH_AyxuErBiOqKaowsHSZD9BaC8Ww23Ct75F933oed5eynzg0F_wrHvkSPaTf6dMHd-sgRSdZZXrQpNz6r3LD3m0Hcp5t7intYrntZWPYJIeSwm2Ya8MIPjInqMr2MlL6Xx0y7Pk-vobhtD9CKRa6n0l51G1lIpoEZask6nOBY_F5DAJqos1LJJgcEo34BKZEigG5PTl6MtCa2kg2zqjSPqBIAwvOjt1I3YqGnIn5DRPWqipj8dVrddan-rARGUkq77ybUm7rE0CEMSqO7g9pDlKBD_tHxd5ypqeipCg-INmCgpvgISaI0BhQBjld4y9QewOmRtIrygnT0W407RhnOtzwlwOA9nlzAahQbsSBw3d90ax0EyfdbIBrn6d3g15EwtIbRl4evYnCGFWcjPntzxpDikZk9WDaqocXT24ub_wIntXoidKoBDq4likE0DcWLSMswIWQlobF69x_sXbVUQpVhLrpab0aCXlSVw5SrZR-eWfSgElTbshM0UqJBU03-OS8ieppw615lo2ewFWho2JGQmgW00Ta1WCpCwJRRLjy3fP_-CZ9asGw2Xfm7vGrfX5J3ebWaMZWPAAJtfHAlic-VE_MAru3VA1LoSro-tdN83ygtLWVYZSvgVi56C-Hf8vfTmcyfCrJL_NN0loG1lGgah6EiUUmU75TXWr0HZ5GjA-3sBG1Xe3VGc2iE6HhL9HuEK8KIE5bl8tJsESpTIgsCcj-HSqkqrZAtt_4MHEcF30S94E7xPGJi3jJ8O0KAx_tr0zUqAFYi5SsuGfSqF0eVV_2apaNFsAfoomijwfwc2SBCUgzFZCVjwDf7PR9i-Hp3TSU7MsJLtUUstsVIBH6UGHLyUbNNGhU7A1sTUMlTc2JGma61jYKKwDg=",
+    "status": null
+   },
+   {
+    "id": "msg_0d042d9e2ca836f9016b2648e97b7487d09b8c3611088ca7f6",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 63100,\n  \"tax_amount_printed\": 3786,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\", \"Section 5\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Ironbark Textiles Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Construction\",\n      \"industry_code_printed\": \"1402\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797671149.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3115,
+   "input_tokens_details": {
+    "cache_write_tokens": 3112,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3112
+    }
+   },
+   "output_tokens": 1260,
+   "output_tokens_details": {
+    "reasoning_tokens": 218
+   },
+   "total_tokens": 4375
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

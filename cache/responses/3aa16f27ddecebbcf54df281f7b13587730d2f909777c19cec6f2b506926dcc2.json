@@ -1,0 +1,91 @@
+{
+ "key": "3aa16f27ddecebbcf54df281f7b13587730d2f909777c19cec6f2b506926dcc2",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "ec856e79571afb677376f65c30dc339e223c670d31230f83324af6db55f9ce2d",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_13_chinese_form_5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T10:02:59+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,200\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "Barrier Reef Mutual Assurance"
+   },
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "AUD 18,200"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1427,
+  "cached_input_tokens": 0,
+  "output_tokens": 100,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:59Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,200\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3sKujSklheVucFMbAdERX7PXCkr2OwKwxEUCEoNrIvqRwH2Qep+C7gp+DDu19byqzCMI1poFbfqhtRlHLR3q0Y3QeXnDEGMzxeYbmczaJsXQ1kui6AUgJ2BDD/VpBYH8rR1swa4JWilFyIjz0nwrvR11m9CzaQ5SwFdqoyPidtC07m1tc+k6xJP4zql1pHh+dpH4q8a10pPYpjvTTE=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 18,200\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:59Z",
+  "usage": {
+   "initial_input_tokens": 1427,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 377
+    },
+    {
+     "modality": "image",
+     "tokens": 1050
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1427,
+   "total_output_tokens": 100,
+   "total_thought_tokens": 0,
+   "total_tokens": 1527,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

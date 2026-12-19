@@ -1,0 +1,91 @@
+{
+ "key": "521d70c8d080df8c860bbba399e464182e8db7123fc42f150d578366acf01044",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "3c1c7c5eb92a36446923af65b7e7a5f56933ca8ee118057aa336bb94d80d1d60",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_12_chinese_form_e8641bb3c68f_jpeg_q20"
+ },
+ "created_at": "2026-12-19T10:02:59+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"AUD 10,000\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "AUD 1,000,000"
+   },
+   {
+    "field": "deductible",
+    "choice": "B",
+    "evidence": "AUD 10,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1435,
+  "cached_input_tokens": 0,
+  "output_tokens": 109,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:59Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"AUD 10,000\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3vddCEgmEnhNbLj6AXlh/xrTGn2N+5PcKLxxqWZfXlRy9RNO7NNHQO+YrrBFkTD53usOtRMRQXtXB2upZS5WeHAVioL/SUbYVbnFjSVZp2/IJGgR3f0jgX/EEuGvaba3eyIrPYv/xknt4heoGU47TIRWuEYaW1zi1vXm6y53nWr1HqVB8pj/J7NeO7nRaFtMn4TwwFk5ruqhlJh52o=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD 1,000,000\"\n    },\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"B\",\n      \"evidence\": \"AUD 10,000\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:59Z",
+  "usage": {
+   "initial_input_tokens": 1435,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 385
+    },
+    {
+     "modality": "image",
+     "tokens": 1050
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1435,
+   "total_output_tokens": 109,
+   "total_thought_tokens": 0,
+   "total_tokens": 1544,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "key": "8c8552b1183c24fb71a18ba93c33a269d4e0e19d0d2ffd9c85475e43a2670a14",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "913fa2afdd760a33dc165f879e3cc17f435d3ebedbd3bd96bf4bf13bafd36adc",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "9ac8b18898a2"
+ },
+ "created_at": "2026-12-19T10:05:39+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":39600,\"tax_amount_printed\":2376,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":10800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Business Interruption\",\"premium\":12200,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 39600.0,
+  "tax_amount_printed": 2376.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Diamond Supplies Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 16600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-08",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Diamond Supplies Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 10800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-08",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Diamond Supplies Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 12200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-08",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Construction",
+    "industry_code_printed": "1402",
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2501,
+  "cached_input_tokens": 0,
+  "output_tokens": 671,
+  "cache_write_tokens": 2498
+ },
+ "raw": {
+  "id": "resp_0d8fa7095bdfaecb016b2656f06ce487d0993f01b9b0a05d05",
+  "access_programs": null,
+  "created_at": 1797674736.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d8fa7095bdfaecb016b2656f2116487d096bcda5fd1e95c5c",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbyXiNA-fnSqAXuQZZTCQI-ULqkg1QrNvn944Qc3ijpeCv3ZdI3QZWHRCV3FZi-MKbvkSYjJqgHrT0zuDsc23ZGBMI1CTExlwH2_KPTvG1ZdGzRBNldXWV_rVo__9PzeTCYLJE7IZ1pJ4_t6JEKdfUdLKAzmAznt43V7nyK9vBFdVTMFzqwT1-M8eOcSQ3anKtCPzIuBOElf3UgHByXAi9Kd54_bolRi8_bgNkmqqqwff1HIefvHwehP0hPcigQ4gnUA0NwJ37eE-DnDIzM1mRd1EdfM09nVAH7-Kbrq-zHc4aRgCsF_f7daIb5ToadOV-_2cesNJPKsnCsTxOEK00QzhqttOgSz8F6hJCmDJsH9QUUyL0S5KVaYtjM3xeGYYwzH4PtgAiHQFyXNeyXlg3Yqcunnb8mFI-EH1paSglCcHM-8xCkG2XDh5rLf7euYKVyj2PiPX1v3MxheJ4AWsVafpS1T_R_Fxr-_wcEjOd74NX_XvoqpQRbLTW6t7AaDJ8P_LzsrDvmPUoeeWgx-Bd0NG8kFrgYUXB-vK_VGlDTp5mrAYOrZolHWynJZVYzWUaGauVYPA1YnasXs0R1ztA9fLnf2IhuuhAzBeZfDrIgcpMlFDc8v4gFZk_02QFVy80iKZY7TaKeygFzSYLlR2FYLI7ELffUyde72bOIIyv_GE7MfZgTUPSGQRO4XYNSb7SWCHudakMhnbrUHK7SbIsP0yyj2tLa3FNE9H_9HcxLlzqoM8u_T_mVp0tEDFWBiLkEKLnASOMoW_qM0L81gaWtF_Ofe_fwg3iVnMyhF7KQaPHFaomBLzmZOUYh06sSOD_bpgkSdGkGnb4X5qN61YMT3zxDfg4YkDlcGz2Zvd7EGlLDc64Hg-zh-xYHq6ECuEsu5QnWA86-I6GsYGU5IGKj_61P0e50U7kAY84z7lpQVKtehuzhj90hUyY2mDitbyiKXcPSpwWFw3F4Qy5F1SR9GyEg853jTYbTlBpNp8ok0-TRL7pgok8Ys58226K7uLMtWK0bWm9UcBsqJoPSiASpMasFRv6KhfS_-WbtDMjyZ2g5dM10Xs8V7-wmVOFfDBCfFW-xFTPJ5UMsqfPgzq3CiBOt-IFAyIKVkpNGcusNcEmJhT4MxFqtbdenPotx4qzqHpwadmHW73jOUq9GmXU6dHDNApz-2qG-I_pf-AG62EF-BwpmUaOavIWjV_qdlG67C19Pep3w8qoxmP_nA9bk86Fdi_AftNbohHOuJsJQNe-BOGiueOTJu7qJ8tbZZUj1LRqfH_pxs1ONVtuqjNavTXlWGPe7s_yqjyCLSTnDQ-Sl3Uq5Us4mEvfVZ49uaVRPSGcZ2FPz-IA6zpS77oCFc8hGktuNcdYBTeSihMzwl_JakBVSYJ8SL0Vu9f8Nh2w24erfMOHgJctE9LrX1H8Tmv85y0BAa-jyoGi8I7Gz8_Gc_YVrO-M2KKMsj9B0ITgPlREE04HlLQ1WW5kizGF_gnpObZl1uY6bJMqVMG0fia-JJshVzyX_alyc984T4ovOt2tvLGUOKvuvNX58GuwuhkR6w1QCsQLO8_55ogKIuQBZ7DTqZjJLu9iynH6vPLtNkIUJDJsih71yEtAFPsT8T6eDqG3r7-vpknTGCFpzyeYGFyOy7PPuIJvz_O3toVSX9nW5Oq_tfbT_ZSUulX1FA58stg8UB_WlMy1p8d4NEOODvfi2VIAxJ1bgtReUnvkI8D5y2JAvMnEOssuzocIWxOtKxK3PjSXsxRyGQOunmHIay6IJOv5hYrfaLMgsTcjYTrm88iOw04H3BM_IxGQl3oFKbI69JS5qrGn8sv-wBbAv7ISP6HHbNhZL8l8Fje8naOIYlr7ABTtmXzO1FYYZZ1_IrAL2ML-M06GV8xWOL7SHCQohLU4GzwH9sDJT3JvTFHaVg5pQuTIa_x8VaFEXqO3eybyEafnEcD85CfvMhkvv0O_ec1Ni_KS3shH9Khza9z7bdhZ-Tqo3Ua-77UMXBNIQIj2qtboqbm6TLuynA5I8CGOrW2UAGvhQV6tBFF8hurqCYZTPDkBMZvgNQPTg6L-glUXdqs3ecJqTr2ljxlAkCzxTmpaNMAYwDR2Q8YK6zsen5kAKUwCqpPRc9T0RFpi3e2cdoRt-EYnYrczJhRhBQkvqKiGdgpOoin3iPhBWJmUeqMp8HaUxrtpq8apfEr4PPPwmMd5oyJmhQ1Q9brNR7yZ-SNQdkVQ6LiUC3IWVqcstryWLBKc15DQSS-C6L1Fgtu2K2lpDBieYN6sQy1gvUJp4ROvcFQZbK9mN3SGxpAhhxPHCp-BTG7uu8RexFyUDKUC3TJ46W6eqRBaOVJbaXePPv7uCWFKfSdh1p29HBQ5WLe1eEU_hm3SpRDRtXam2CNsrorw4un1kve1BiSQ3hRgrgExpOWc2-3YTLZTb9lMrCerYaec6QRUDmQ98jiRXeSfQyyDhS-vNi2EEOawmGEb_Ko49jOTwsicbApFcBcgFNEK0jixIExxoWVJlp-EfVMeGoaodZjcSzcLcdYDBnPgMe8vUKzPSLQbRdwd1ZPSjd7C9cg0nd2roiybbspIdMo5j3yKS_qmGrDRYngTLmsIxyvH0ROjUdxtvZjVjILQvxTAZesraIek2515MGoErnz9VZ9oWLZyrCWaoT_RaKgKUXD4vRDTAvbUs-dGAtznI8pouhO_1DZq14LYTKbFKu7W8Jk1mzNyDZLlfmzL4WNlLTo8fldztRxPaUwWyot6KHPgTlPQvZctWGpcmYcNHaxzRCdRo6EcmJiruABHjv369CDlUrhbDecFINmwOrSJCnGIgIZWJH8NV85Q8zG1RvtVkwIFe6OiJitmbJwgm4hWERJ7IEkswBcWzrPRTLYrYH90E2OZYdX39MD1FXOB_nmboHg2ZPks66gMfLGnPobqPEmazTmMQsZK7fhLJ9mhEzbA2hgcg5GlBgoDTxMWfkWuHYsG91S6e5kIDckk9qh7LfmHEUPsghczgFiOne-5iFZ-F0n1sslHtzTUi_mJzvhrUB0uoF5Kib8Af5mq6KHPYAoh2yWlJFX1hIQ4J-aOoZewTRpLoOXiyKobMhqdmjtBFC_KufuRrPeqC7tYlI8JtkU3F13ekXhUBnXbFhbUyTdhgKE1ifOGyuFbfILjdc1ec9XknMtgMCmR6JIoyOf4ruh6oBHn1teXtmSYrl92-kUK3lf3CN_Xc1PqrtXEhyVhhNKy0uT-Y01htarMxmOsS8aMZr08ENgGdkBEropmzC1IRV9O0LZpXnwW6DmzZPSdYXZaEX-zjlSneasOwjVywk7k0GwzTK65dTfUrsgLXU8zAr6LYRiYrJDaLYcrjHjas5RemYHYJ2R1GrEVbyf9XdgqrlOaviTp1EXtHWT75Jne62utoOe0_e-rK1tjCmiMlwi8Iu-hwlRK-40DEowkDfUHXQwbGlJ7B42NzZGBYSV2Oyz3U_we8Jrt3cpfa3OUrLyPi7ZGTite3MEuDVkUNZuLsASmbHRrPYjQ66T2hn3weIbwKF8b5HkOrpeenaNLhF89O5h7UgA027zKy4SdEBvVHlptH-eSU8YJ7b5B-TcfB7cDAkLdA9WfhUJ749RkknDeowajv5T_U97H8eYEt3HeH3R2dD4b7BT18vmzEwm1JVm6t-yapokOjDrTxv5Sla39BVzhmdSjXDRLT6MDBulH-bbgKzoV_usjjiClqpXmj3fprPhQvr04bbVHz3xxLFc1owkgaelf2mqxPkHhrdkMuloZRGmC1LnwMZQc0JaZ8u2BWfTfCWym49nkQOO_7gky4RzRD4vJliuQjsVaWKPF44WMYfkBfHlZcp4MSGvWLc41TXPknYRS3Ig07gfN0IPBf0tI0Apgl6KbcXG8pcFqQxYB2tRHO3TilIIJgPz2kv5PYllmuoLl8HExgYNEerDUYnaw2xLuhLWNdHsXBrNNGmkmG5hk9uRbdVh9-0pLRo_bXMZNwa2I1jHA1XNrzcyYWVuKAH1Aum1Grhy5xGdhirOt2YWL2EiSNiiGA9tausZFVnZSHmdeeJcJCa7IyHjczqsUpUrFV_qwSDkKLdHlhhCqWnwBNXwH5d1iEaZ0p6HysAB0I29oytULBqCJjT7rZEC8LUBlCZ_Z50IX3int_pz0vLNCzRlek8Z4yJdJEz-KKHeGiPdm3bt2DRPK43oWtKfMvjrI96aKbGRsosKO09uT8XLcl4-K76GYSOglZgd_Uq8HH58ndjYPE7gi1kXd4xcuQwo4Y-K_F3_dtsNejOqSNYsAG8P9REeuz3-Zk9P2YCWWlt7AFEuIt38-P83GFciBJZAHHfFp4BLEi05jRwBVOfLTKZUJ8qmfkqb1oFBUnjfeIQBnH_QCmEuktJzuuPVg12ZccxgXyy2jfslpv7Jcg0Nuf8UHU5H_D5-mpzji7Omb16RHEzNVaGjsjWFCk7ok-Yb4f8t4rpoHVJvvUU_zhBfo8z7wXxemS2AKvigNOpPQhTANNPTjLO2fg4bBNBd5LtdMdCo6iO9fC0tW1hgmGycWNDEDiTU3uRvyG1jkZSNspQ42zuAYSAjVYvgxEo08eY8wEfzCgyZoOCm2l_UUOuF01FH_d5dVkwspS_StZ4K_X46jQqt8LFiHcedhIN2RPcEluDRcDUdOVaVija03Z5nFEHvHvrzBJOKhGbsZOVFcM1Sci19qIWn-8S1zH9yK3OLTOgEB4j6bQuPPLU0RYqsr_uVHdB5jls14hiSRy3wVhQTrALGRYr-3eqoENcqVTtuhFvFgePuwhI8Y8p6D_9_KgizajxQ9K90OhXgcG1B2ud8mFNMBcChLjwnoUnUO21O3xg9Ai3CUf9iWu_hdqUFV9tYf94pf2H506nVM8tO_jT-zhTkCgbX_fye9GvcigS_hBBFLTcFuTB5nAV8ZWnYgIO2t5ptig4PEC59qpsBKre2CRxrruNmMGn4FusaWqePidDq6Hr4mIS5Sa0LRJ2iuus9AyE46oo4JgyOkZmm-dN_iicx4ki2JXH2d12Le4JGZqVHqmGpr4jhYg3WEGmxpYDTVTz7n7LJNKkU38QBG6V1awdhLrMHHR1lfRVdx-s7PLIEGcMX6prpquVxFJ25aox-gp7R-xeY55bHYjTIvravZsWEFBAmK0rICkoIS89KAO-Uu5Vapc7whzkjd3ZrpU__jeZQE--wTrzTKrg0v0PcV6y2nvRucJsbn_ZAO3MOSe1VNv9jWnKD23gHRdwTMEWcH2ryYrUvtdPMJJ3dOcEu5_Jkbs54kR0LQuNIzz8rg-mtBNKc6XQ5bPnS4XZL7TSldHZxfBMA0gMnYmp9z_gM_Jz7lnb0lmqW1aaeKY-hzDwRGKcqPq3RgFdl4QgD8i3ALQ",
+    "status": null
+   },
+   {
+    "id": "msg_0d8fa7095bdfaecb016b2656f230c087d09528cfe4af884bbe",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":39600,\"tax_amount_printed\":2376,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":10800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Diamond Supplies Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Business Interruption\",\"premium\":12200,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Construction\",\"industry_code_printed\":\"1402\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674739.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2501,
+   "input_tokens_details": {
+    "cache_write_tokens": 2498,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2498
+    }
+   },
+   "output_tokens": 671,
+   "output_tokens_details": {
+    "reasoning_tokens": 237
+   },
+   "total_tokens": 3172
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

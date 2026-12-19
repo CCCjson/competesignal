@@ -1,0 +1,100 @@
+{
+ "key": "deb801867618b1ac7e42aa4f814a7d8295fec202b12e082641754695c340d936",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "e9d20574dbfae591d07d2cf2c6689198986e100cdade3bad7127b934546a46a7",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "handwriting_77a1ac955c6b"
+ },
+ "created_at": "2026-12-19T09:37:14+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Nasi Lemak Mutual\",\"insurer_name_en\":\"Nasi Lemak Mutual\",\"insured_name_raw\":\"Southern Cross Builders Holdings Sdn Bhd\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12700,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"22/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Healthcare Services\",\"industry_code_printed\":\"1214\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Southern Cross Builders Holdings Sdn Bhd",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 12700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "22/08/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Healthcare Services",
+    "industry_code_printed": "1214",
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 818,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAroEuxxh8WiiLD9ekAY",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS5Q4KEAgkGAI4AUIIdGhpbmtpbmcSDIl1XtebLxF/zghRyxoMvGZqDj1n+3XbxgAtIjDy1kvwsDcJGoOeo5fnElz5yffZKAEtQ+mE6R9B2LsezptvKtp01azcAZixjP6X0Wwqgg4BTXvONqPBumAmxxESvqoU84PDBENU+OQc18e90kHXJJ0BRQFZbK16ru2y3iREz3HDT1ZssFPqZKxV1E9CE02QwL8xZy1YbRY5QlVCUszBOaj9P2fKhQ/NYgKF9Hi2xnwLOEgO5fRtOOBzLT3ZPaF2thxTIg0Du5pDEsuMr/LxSbk3h69QLntRuyxNuCUW1Zaa0buua8H7bItW3bAwmoAKUzyKuVryJPSig2XdcWwQ5fbz+dAjLcMWgLNWeND7lsagdUWLL7kVAa5kR7rhnAArXagUDW/cZx88MEMpz7oxZkAqOv7nQwPqgoR2+6SBfbPJTRUfgkckx6YKhywqX5S8CeSq1PdWYrtsFiXlT6C33Cjmq12GkSD/y3HcHU7A2C0RCpLhH7An6jtiik75d08riplB2fZoi7AZ4r/2Qkmk0gKnohHcYCakZ+AyPWELhz8r5YZ9o6ekUoHHXmcbocTc9htbdIq51i51CPR/9rrQ/BzOA6PP5e+AtVjEaWRZM4TUrSttAlcW9ER86vWLXabnv226YgW1ILS7Q63kUGhtQg1+hIQNwNvoN/M6vIseU8AazVBJKf1L4LsB4/cojdFhvSQKrIjlabJx2KeJeze/kynr4M7bk41dmWPcTuxUFOifqpmuXaqXyECVFNjL4w41aCFCPzYpuWjpu5XrpI2jq0+gNlz6EZHbzVI74uLrE3Nng+escrQtNSmGChd40jz8aQmMsJjLUvHechcwqT+VssQiZNEz6adLOjl/GtD72VyRqMBt/I+tPXqG4kzIL4zwdGF2Ur8s2bXOYYQrWP2Idg1HOCu4Q9sdtvrrhCqxXIE8S/PK5b5o/4Aoaaz6dOuVRmKw8HZ+4ck46zKDViGl/vvYq1WeQ7ujLzNrb1SzpOdvqWea89NK/8GTIZjehuGKfA9yc6t8vJ7sz6oBC5TIj1MJa6mTmWfIdOdw7jZ1OvL4dYMaWknHIg5KOlLo7md0u7a0TjFsgahXLkuNyQ7AkAJYgAw4jdbnV8j7wDRDrNF8sOCzAXuSB6i9gnmPMumZQOxTWDysp8B8569MRik4tPzSN9u/unn9SCM++BzAHBVL64nhR9VMbDirYcWTjnwbBD3FgouA7BQ/kGzoi+i9duzakg4XCHgXg6IFZOrwzjcFwcxqei7vNq3wMqMwxpHUlt/81Z4aROR/+t+exJGXk/ix6Jmw5ly3mW2UnZffyIZSpd13I7AEwssbG6nPm8NdgJXMigb9z4d/YnHYCief9mgenXfcrS93/B/sEI8PJRwedOb8r03/HqDAp7Fh6QrREZUpex/WPyHLneTV7QAeLoPs3grzZYFzF9XZenqkvWkbnWRbH+hKaNwOD52FYAoisgUOxtq1K5PtHVD6W4ZW2BtMRNw9C35n9vH4Hok/F4w+RaVP/OxPPDGoz/6IG6IwWcld4scjd3X+Wl9C907ATXQYhuAEDrCgD7AflkX6wOwxTl1kIJrWtJ9anagUUW2hbWvVEUAJUWu+8BGXGv8bm7rWUDJD7gLOOqmDy9wuKxXeZVOMjGrfe1ENGNOIpp5xuWT+Z2XPH0yDBhpaDLJCBRhbUzx5SpJ806fcf9RQfc6QbFp7qWsWkfWI+ApgBwjwF56vE7kE5EHT0aTIycuaQJXhhoZl3G1FK0Jmbhv5j2yNi136A7VvWBnQyWgVoT/JcGEbW7rNkGh7rzylR4E4n5N/1h08dHJDiuX1wFI84S4Nu+KkSvGaar1nJ6QwEonuEDOYmeEphfxCD49QYc2Z4eqLQgapz9qLCnjvmVZAthIQ4AdQEpR2dx1M7IMIYaT9YWyRoxz3nPnMht53t16CPn9X69tF9stQF6gzjnFw2Pd6MoRKipPbpgpDM9qdOGWDdz90EN/TxQa0xbGyRCllpYIxij44vtnkgU1K35Nz1ABZV1+yQtnf12DRvXeDfw5iQZNHrHX3LXFQzMAPan0Hkw8qGRvcj9UV2rROdVvefe3Bq6KP8QPv7uI64JAeK4sGCNmwXmMtcDYih8o8A0kbSQEmXCitVmQl6lUv8TmYSuHxrnp8n6LrdThRqnACVB+gY9ppCW/FZ8MA1a5CagzbBM8EJWDcv5rzGmLZc7gdr9qme/49ee0zoiSibeybIUUDPawvmr6vXPkHyeU788SQ8JyTRNU1LwhIffrhB2eNAmifMskfFMDTEeATiXgpCperIeauEhp9cv78u+z9Wm8V5sXsxecScyrsF2kde72G7gM0PM6arNZYNw8ZEGujl84kNTEN+QOZlcUiZALmMYWtw8/wj5itG1WUwU6QWPvjAJjLG9psHYlpoA+66EIoA9FRHyQClXT/YRcrfqTTEwPc7uYPCYig3I0r/kNHtT7dW9PBwQ4lzaD+NbNrAtyRFdt22OMYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Nasi Lemak Mutual\",\"insurer_name_en\":\"Nasi Lemak Mutual\",\"insured_name_raw\":\"Southern Cross Builders Holdings Sdn Bhd\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":12700,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"22/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Healthcare Services\",\"industry_code_printed\":\"1214\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 818,
+   "output_tokens_details": {
+    "thinking_tokens": 514
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

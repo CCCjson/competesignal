@@ -1,0 +1,121 @@
+{
+ "key": "9725a76f67d3f9b52c6a21ea9cca1f59b165b2ac3de6a20c3bece7ff4c9c2c54",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6093dc48bb01b8f5448028ab57c7b5a7fa3b09d90ae370e5cdb55aaac9979432",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "9f179b7a53f7"
+ },
+ "created_at": "2026-12-19T09:40:03+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 20300.0,\n  \"tax_amount_printed\": 1218.0,\n  \"previous_policy_number\": \"POL-MY-615928-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13900.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6400.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000.0,\n      \"deductible\": 1000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 20300.0,
+  "tax_amount_printed": 1218.0,
+  "previous_policy_number": "POL-MY-615928-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Starlight Trading Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 13900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Starlight Trading Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2357,
+  "cached_input_tokens": 0,
+  "output_tokens": 615,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:40:03Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 20300.0,\n  \"tax_amount_printed\": 1218.0,\n  \"previous_policy_number\": \"POL-MY-615928-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13900.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6400.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000.0,\n      \"deductible\": 1000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3svW47NuovGkvGFboghdvJ5PTFT+fpgI4cvgTr6be9N5klJagkSDEhZlrvY3mHTyWFUMlJ8lqjwO0cBqeYjkzmWOMwi5oifiksGmdEesfa849JdTDHFzD0uN80iSYsq633oA23P1hDzkuqYg+OvBRwrYdjzPrrIhGy7AgMVPczREVERIvcTIg/S7UA1xBFVnhVz2tecT8ChSUR9eg==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 20300.0,\n  \"tax_amount_printed\": 1218.0,\n  \"previous_policy_number\": \"POL-MY-615928-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13900.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Starlight Trading Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6400.0,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000.0,\n      \"deductible\": 1000.0,\n      \"date_raw\": \"2026-06-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:40:03Z",
+  "usage": {
+   "initial_input_tokens": 2357,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 2357
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 2357,
+   "total_output_tokens": 615,
+   "total_thought_tokens": 0,
+   "total_tokens": 2972,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

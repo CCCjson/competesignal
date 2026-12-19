@@ -1,0 +1,407 @@
+{
+ "key": "ab78d25224a2b330d332454e2b5f6380e4039a45ff69a230f4fbb521cd8313cd",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "38d3fe3e737691990449dadf10ff0afa61b472c52d9accfe0471bc5c873b909c",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "72ba1aa2faac"
+ },
+ "created_at": "2026-12-19T10:04:07+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 41400,\n  \"tax_amount_printed\": 4140,\n  \"previous_policy_number\": \"POL-AU-805507-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 41400.0,
+  "tax_amount_printed": 4140.0,
+  "previous_policy_number": "POL-AU-805507-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Heritage Contractors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-04",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Heritage Contractors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 15500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-04",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Heritage Contractors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-04",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2744,
+  "cached_input_tokens": 0,
+  "output_tokens": 850,
+  "cache_write_tokens": 2741
+ },
+ "raw": {
+  "id": "resp_0893f4e596f64f11016b26569349ec87d09c8e1fd32056f547",
+  "access_programs": null,
+  "created_at": 1797674645.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0893f4e596f64f11016b26569609b087d0b854b43b792f8d26",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaWa6_h_bZ2R3Zwotg8_ecs1mPBatUmTGelPXCqgquDbd8UpWhWBZCNfV_OyFS0CyT1lRDjXfUTXpFCTYu8_VF3SMfkisv9k5WehcOSN3X7XVwUTAbXdaytBrTwbLOdKLeZb6BGl8psnpl050FxM8kY2a1L7Uo4cg9ezcSaq1m8vp-UfLaHC0PKVCFUeogafRnAxP4sQi7uNhO4JZhZRZWRMiewscFuSfwLyKh56ZG3wkzr2zTznPm5cwAFd_EAIcYZ3OUKyAReq90j1z7pyxRfmPElcoFmcJCy2YjV6627lMXTUMwuHPro2j9K0bdD6_ResaZnRleOmkphWngzdaPPuz2Rr8Ua-9QnmDdLNFCbFHxB-Xf66GWN8nl03EIp7RnbLxsZGRIyIazx4cdyUBAPAyB0W3dD-1qLtBZBZ2tHjDl_DvMqEfO4NfEt3Qv92JPd3TyMot6ngkp7bTDnIczBD36FLehWpYU59SvtPl-Fsd6qOVnRD-mdhYADksZk7d_mved8VVnKJhIHTmenZiIncJlEISCaCxgwAsFamAWKLsvGTQvZjRX0gkOz7uKueu058L0AWQ2uzvP0kdNNkJ-T5fSYN7fYuAJ3DRJ2ZdV8cK6IRKSOwweVyVzDfs8NjNY87y55BP05yjlzgUKOK-qJ8t1PmLTrMu7p9gEdUmgR6ELIYUMcBYWilDfu7_GSnwR7VeQlThg-TRyejz9iprbjkhf57oakGGIHkqpSZXFFqTRIzCKW41-roxNhqWflUknlZDzu7oDFTLKdd9iJYiC1psrm9kO4eVcizT3yNDW35bp0Sbn5L6C9oP9zM9dqYi03rjk36l77bFD4fz__1M6EnsSOXhla2a46ArS21EMUF9l98TMa126c9kzNho7hhKVD9wwMCIxys-HeGPtFjygfgnOKkSOMpXqA73aNFvtuTPE6uFwwZbZFCVdkeDDtqWqeFfMNlBqOD9VYPJoj_OsxJU_w_J5vL7bprz4DwA_avqhodK_MQjSdZCuIOtyYzgdlgIi038PNTgy2uU2vyenr8OUnaQH6Jfhr4Czl-2_mJl4AiB6TwvbFYJ1Ogr_C0YKhda0uDb_fBUZrRhWowBL9EWjNnVlRIhBN8CEDtWEZxYE_1QtGXcvADDMcp1ocNeO5pGTugEJue0qt-JPZn-QW0-UtRXbm_mGosKoS6jLhOivlthPZKSIBvdCwmzT-SEQbPYOL930obTOUkMXCmFE4QHl61zug0vpiP6MSsrn32L5aglryeJpYdIxrz3IEppd6fybLj_eeVBxMEbBkBw3DjeKJkbFltPidOAV5YK8EKPjPMZ7ak6v8hESYtkMu7ZGgeOAsAtGp0s37ntF8Tq9CHXDsv4ULG0SKWxSqiHgsPkKxBQHJcCY-RjBoZNsNTjyuvFXB4evnbQeKE-d-i75tjy1jkehVEu1jOOEyd7EE0vAMx2nJPpTuXCgIiDbUKIBUDTnCKf54XQ0hDEO7eOWKLmKEIwWRwqqpsTgYN1WXQ1NdXs0q-t2k0-xBX4jlTRF2qseyPr32nN7Eo2sAsaZOAOaJB8jWfnkkOUgvuBnjDb_sH0rBx3sfpFP7yUgrvkEyifK3vRy8ti5HW5pq94LfEybj_p9JLW_yPurnJS1vN_hZKuYhHF8Sz84FL9Z7mfUAFaFqqpHVz49VDjWUHKo28XG5gsi_9TM35pfo0CYsaQdblfDhGNX5FShyhuvHF6T3Npo2nlQqezfHpdT1WE0dmOgwbhNHlluRLYS13gG4md1OZjx9FXYPNEmh5gq9-ZXB0RVuDlokNqJpklKepaXkFak6Z7zGdkI7FFDBTqBeKEfkoDEoRIoZbmL6DUVyEO5Hi-MPdSX2QajDTcMM2f_oFKof_-YAiCG9NwgAEoMp4lBz2ssXjcskCI_KpcBbiF_fNdnZJy1XPRCMl_AnkswGrnQ3SwP7jm4gTZaQbDJAiA5AOrrnd60iyJlyvlBQMQcXSggthM_KiuRCxQbKvdVO2I1TqMivuS01blaokK438IKZzCzZdXOjf5GWNit9ywKGACXTVDBdtNvxLPbRk7sxRFt6EfnpCrImL3ZypwBCTGadFaeddt9CXGrK3mzRzyoNX-WtWDjtjav3xRerP1gMdC8x9wEylppbql9cHLK6nK8gft28aOsWIycyrsMIf8e0Apc_Gj7MZ1rgQcYWasM1VZnr7g-Sz3MgCo_G_EkAP24D0V7a00W8rYqXYm-bcv8y1G6UtjuyY7gKpLCZ2xXHHNBxeGUvXmc3902dY_-kJL9ssz6rJZj0FTg7suXR16MzIyhE8NtyEGX5IZpjG8POH_g-JD6tvu7guC9zB51okDKvfQJ_B_Pbcx0aSFnBWtp6QDt9NF7ALqEbc_jVvcdqNGDyEfG5qL2k1qiygqyS12CJR0eLKZ1jdDFEIayc8IfaRXSYKOFNslUInLNN-g2izOXmOONijaaPNfNJvxvuDRTphszAfwkVz-kYHSCQwofu55hteYdZvrLq-dqGwRdiZj1pjwY7qZCgtYQpjdcdaa6a9fhdNdENoeG05qLcF1jVy84DWqg10NC2gU7z8KwFgjJALv4jGE0UswDW6gk9YY5IsBNNneBkoqY6rx01bnROVw4GDVnty91aS0jzH-30oMIZycx5MCEbcGDlqCNlOPYrj-tkozv6Q-415tFamfHtePxDUZJ1ANm4T7fWgmrG0PjnfyJNQx1fHX_YXJuc_acIw0biKJq66ThvR1zlBQx61fJi1GXMLwjXeUzPrbaIEUEdxtSeelSmIpWMhqQwlGWOcbQfIq3Ad0BoJQ0S6vCHSu5LTvZb6J3X_jMjiLysvOoeeidlXhaA3CSZnFJ3YROBj3z-flkQKjDN_IuQM2CyQDpRCam856jAAajPt0ZgNXyNAB9AqGr-lOPNMO6VEDrr1DwTP7xguqN0gNKc9dH_bJxUZ7yg5q0uxHIYhsK25lq7Igml2Gc_W0ZjvubAFQpzoL0dfBZz92z_YpPUnF0cnswjCZ0QoqOtm890gc2rrM8dPQIgENAIX3Qux5LUVUo2hPVkBLQoKUEjxbi3jlrSMq01HaXjEtCwE4QjwSFM9JIBApoDodsfAio4wVu2xswEpw1YHgZTE2A7nCfNZvvTk1YB9IngZKT41erYSEkYYwFnZZ8ZbQCSf6-BKyCjbxPdKg0EgP0smqzaG08UYvGfzVqzytB9_cukoeuKmg4Awq_NS71TcqXIoys9nE-KDiR_cIE21dZIz-pg3vpx6mwx4XUCGNLJfOtipcYPHAetmLnLwVtT-4FbaTZvtFlieO9slnRCdAVaNi_RamzGCmyKrITw-akMkVc_6T_4h5OfQL-4hAYyxz6PjKndiwjoY2PYkgwHy5DvbU0BILuFobj-zbpgV8RpOM0bw_Vccgmc2cctRlQqhTp1MpRaWAnzXnILTdzbiqc4sodmAwJnNHpiSOsVpecPs2NpLGAEYOS7J8VJWvSdsA7z-C7mvH4x1nT5kwdH84xHvapF05XGMmRth_bYBl4b2BA-A9ef28w4dE9Ov1oKiyR4VNqnkaZRYsG4Rxmxz_MEbWFhonF95cnw_t-o0lCFN-kEPP1GJMHjOLAYzZ1iNBCRspCmF2q0y8kTrWKF0UA__XyaoBCfKo-yQvyvbDTWOdMwt8BZEFPFkJq5mlQFa1uNVWJ6NVEon-C6pWssY8fpnMArLnLEVpYC-igp-1ZqTXlT_cBaBMLrUXOBOadhupxZcMX5M6WzEl0zw_FoN94HU54MgwspZZzhEDfuIuzqaHpgxYuOimQZO9FWi2fa1yp9_V-tSU_HJKCBZbJnbGE6FtIYUS4mybSg1_nWqglKfQdDv_FeL7IU93Mq9JegNYUNVnEpl5Jum9JGht80hjulzCp_F_uOvNTOxnYZQO1KAmbpNhEwLM75PgOsZ1l6Wwgd19EK-Y4ydyRbrqa-lQpVcRImJexAg6FhHPEWgOIkD31fBReWkZGFp6jlqPPWHTh3VO8-JCaRxd1saS8dM440Xh3HcT-zp3Bhfeh-oGWreVrMypoGJUzgkNONG9BuKqaxLtrTgzS5E48wQG0idACLZ-8ofxC5cAmQcyGz1pEVgmaJ5qj_ZiNmhBoOHcpotxQTlqX_3PHtQs6jyJ9cUycNerjwx4Z48WoVTUbjZ_Uh1iCZYATMKDvkGqUOw35TF8FcT2D3F_mNA-5Hq_4FmQYTZKOtt8fYKt-Miky1gW_HbZG4NI3whFJ0bBnpkuU8gQCo670bNLqEyVSaWPA0nJmGi-yHsGYhK13jNOHROpOItChyCzFy56_kcS_o6oligDcdKw2PG9dXpFPIKX8TsKlB7hF2253Df6ljbY-2C6frsEsr4Qc-kTdGCM1nm7vRfBLAdp1o8Vv__ZmfyNYTcbtSU3jmaMP8tyKkw_g_SCVU0osJQal2COePwsq3RheW8N4TfSVSP36l33e0L0mzi8rXa4xPGw37f1xQipAnzJRXDh3EQAmc7e9Y7ACoTimJEG11dMw-G3MSFK8AQ2Mk-Keoo7VnWBU6ASfIKxyArYRYzmw5dFHNR6B4UkrXIqsbg4qrFyskp_QUI0jlp3tU8nF8s__nRUvOImhr6oDZCSxpDhGEiEeiPwUGUjAnfMxtE-JjmamyhQQNPs897KM7UkCC35_ut0ukPxeachDuoe9sE4sP9tnh6NOsC_lX_0R2nmUu4k-nQQYjXNFpC6CmZ-BxfQAfnCFCKPn1yKxP8JpSjTJlQ1g8B9C5qA==",
+    "status": null
+   },
+   {
+    "id": "msg_0893f4e596f64f11016b2656960aa087d087ded34e63190604",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 41400,\n  \"tax_amount_printed\": 4140,\n  \"previous_policy_number\": \"POL-AU-805507-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Heritage Contractors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-04\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674647.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2744,
+   "input_tokens_details": {
+    "cache_write_tokens": 2741,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2741
+    }
+   },
+   "output_tokens": 850,
+   "output_tokens_details": {
+    "reasoning_tokens": 184
+   },
+   "total_tokens": 3594
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

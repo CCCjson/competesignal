@@ -1,0 +1,10 @@
+Field | Value
+Underwriter | Kangaroo Hop Assurance
+Insured | Jade Apparel Holdings Pty Ltd
+Product | Property / Fire
+Nature of Business | operates a group of casual dining restaurants and cafes
+Territory | AU
+Annual Premium | AUD 16,900
+Limit of Liability | AUD 5,000,000
+Excess | AUD 2,500
+Effective From | 2026-05-15

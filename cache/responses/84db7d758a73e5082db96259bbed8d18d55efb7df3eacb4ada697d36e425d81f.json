@@ -1,0 +1,100 @@
+{
+ "key": "84db7d758a73e5082db96259bbed8d18d55efb7df3eacb4ada697d36e425d81f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "8ec6eda6b7326580fdd45a682655ab4f95d342a7b4b0edcaf1b1034859b068fc",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "email_d973e1c2541f"
+ },
+ "created_at": "2026-12-19T09:37:22+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"06 Aug 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Union Agro Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "06 Aug 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3029,
+  "cached_input_tokens": 0,
+  "output_tokens": 611,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArotsUvxwEggzrvFNMb",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqwsKEAgkGAI4AUIIdGhpbmtpbmcSDBqY139URu08v8wi+BoM18yof/KXxlUL+3iDIjCMu08dy759glBl2PVJvfU68cQswXp+lyjZJSnogHa2kbutoFgIeADSq4mfSbhQ7usqyAoiCVhuzoiXETwYSAoZAPO6Lef8hc/JRxq/hwA3iizLU5Px+dAkJKvC4ga9DrayFx+NZuPBbjymp+1qy7NAVUXuaPhxxg/2IWTOqc4dfj1Yp3aeCA9KDFR6YZFjCEvjPh/4MdeRlpcLA0s1ZKdaBNBhKdRp8DUte8eIWTna6amvbjLJTSE74FlIMde0BuDtMApuGLme7eiVUQ1UeSMXlfBo0fhKkOUSK7GqhvoMBOxE8DaomU5gA9aSpE27puRnuj7ubfdZWOcH+bBWKLa1f6Z6m6Syp2iMhPKm1lwiPy74Sk014uoXafmLOTLVrLyDsHoF7BGk4eX5mWNN7pi1RKvJiEgXNQoe7dAurmy3c9LrzHlkDhm/2W3jnpvKuIY1mOdMvYLSHgJvzOPiKP7tos/dqibE5tNTR0NGwgE8a+p3zP7BTMjhs7Nys0HzDH5UkLyNDh8gGRS3eTD04SMtBKmtc2lkIStOQ5vmmqsy6iYCldaqHrEZEue4quIY41dKm/gWVaPifFLk7tltJVzCn/hvk+Y8YdxVEjqf32uGMx6d8PdG3xK57HsS+oDUcBIt/EzaHO97jugBsZDNprZxgjsL236wDWrAMgW7+GjNBPTFSTeHarETamoK9PL736KV1Nx/OelE342Btn0omD63lEBlLJZvMPtD1HVMLy08zpQH1Z7H0Viwf08tpDt+0Ca6Ka8jJDB/iuF5PXkW+lQaRb00ebjEx2ewxpCk+cJ2t3X1xhYzzeW2gAJLuk/O30nk3m1a/pDtYn9CtYLKNjEeL3nu5cEZYYsoFAnHe/KgVKLXemLPMKZIR+jwJtMxiuRgy0OvbNbNs4S1+1XX5Y3qoH8GwL09FooNBT/IOx6+LdfyN+W+j+RLaxlJCL/M70MTeHzwi0/MPVLHvEBqgdFsrqBqTYwiRcgmsOOHKA+LGCFB409dSSI/DENRGScAcwvDNE8rjoP51/6SdTkj0qJAdzt7JqXPaUG+0NLSEFkssYQXAplQWhLb/Uk3WVqaWngXBA0Or2UFSuq6QzKbwdnOAP7deNKaX07i5bUPbMdE/UtLNADz21w44CfS4scX8aCUZCnDpVq3NXHcCz9B229q9GJazQVl7++XGc7QErZfOPz4bXu9CX0uQMyXeShtQVAONjxF9gllCOLoI13VRYH7Q1GrLUl4b0mN0FD95FHnJAAzEWTpKjVOuABPfwDT4r53Xr5N14kHiLm5lWoXSERMNUP34ZUi6ojA8FZd+FxwgBgFHT04xiv7dgaCEC7Bq7aQda2jHQQOWTF4L2wEG6yhPnuQsWHvanJOuITLoV6nwHXE/dMql60n5g2usul8OtseYUUuN/1rzpsNzsiJ1zEz5DBLj9KuC2tvy22bjcOGc0gyrZa7d9qmk33GSsX/9M7gjr8KuJxLUCMc8r9mrZ4pFYVwNEWb4QYRXMuHPlKMJr9D8RtCjjx8xzz2HkK/bY1P1Z3URbKUNgE7kzIGw/sBeJIqQgRfcbTyz3DHvHvvMU4Tbr0ALAya8LrNr93fxHhZUuR6aCa4Y5IkcMFPvDRo+M0iyQpcnYwVpHgyiWBftGz5KvFl5Ra1M03Uc2gDbpQ3hhzjMBG1lEk5wNzP57hNeOIEzycRuPNSl7+MF3dAWQztFHmvLIQflcM1YpDoIAPbMY/o0lAy5L3y4uCL6H2OKtRqZtWtFKzFninnutMB+crSe6dHGluNAvT+C2yKS2shz/R8WmFX5nrQckmuH8cjeaRlauNLX6vjEmt9TtHUQ0WLX4KuO0uwqER28w9cG3tWQ64XmFBgJjBLERgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"06 Aug 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3029,
+   "output_tokens": 611,
+   "output_tokens_details": {
+    "thinking_tokens": 311
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

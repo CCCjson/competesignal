@@ -1,0 +1,100 @@
+{
+ "key": "c268eca98bc2cc8f104dfe2d551cb60028aecbc4db257a5858f14f631ab6e52f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ff16212c4d24c00e4451d858c6df29d90faff9c2de5f65224954e5cfe6b0d1a1",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "printed_748f5191ae1a"
+ },
+ "created_at": "2026-12-19T09:37:13+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Northern Produce Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-19",
+    "date_type": "effective",
+    "raw_industry_text": "general merchandise retail stores",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2741,
+  "cached_input_tokens": 0,
+  "output_tokens": 711,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAroAYn94R4rTDxpDcYN",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2741,
+   "output_tokens": 711,
+   "output_tokens_details": {
+    "thinking_tokens": 412
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

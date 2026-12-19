@@ -1,0 +1,102 @@
+{
+ "key": "7b15fa843ca27685771917328e76134c40bbc65016207f0c08472482929201ed",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7119ed645f288090ff44fb843192bf9ad9d5c24743c3fb8585b6450c378c3fc5",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "1a8f18e04657"
+ },
+ "created_at": "2026-12-19T09:53:20+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Teh Tarik Insurance Group\",\"insurer_name_en\":\"Teh Tarik Insurance Group\",\"insured_name_raw\":\"Vantage Electronics Enterprise\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":12000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"01/12/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[\"insurer_name_raw\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Teh Tarik Insurance Group",
+    "insurer_name_en": "Teh Tarik Insurance Group",
+    "insured_name_raw": "Vantage Electronics Enterprise",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 12000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "01/12/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": [
+     "insurer_name_raw"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 1131,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt2Pb5nsc2kQJ9jGSpF",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Teh Tarik Insurance Group\",\"insurer_name_en\":\"Teh Tarik Insurance Group\",\"insured_name_raw\":\"Vantage Electronics Enterprise\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":12000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"01/12/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[\"insurer_name_raw\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 1131,
+   "output_tokens_details": {
+    "thinking_tokens": 802
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

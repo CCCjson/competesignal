@@ -1,0 +1,428 @@
+{
+ "key": "4918e54ed714a12a20a632a1b03f0bf022360cc57b507b7712679ad1fec52c11",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3c9566c6d81719bf830615d45030a4a73be4dc797f649ba5ff56644c47c0141a",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "18aefd5c91ec"
+ },
+ "created_at": "2026-12-19T10:04:55+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 38300,\n  \"tax_amount_printed\": 3830,\n  \"previous_policy_number\": \"POL-AU-429112-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 38300.0,
+  "tax_amount_printed": 3830.0,
+  "previous_policy_number": "POL-AU-429112-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Southern Cross Packaging Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 14200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-22",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Southern Cross Packaging Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 7300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-22",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Southern Cross Packaging Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 5700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-22",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Southern Cross Packaging Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-22",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3011,
+  "cached_input_tokens": 0,
+  "output_tokens": 1015,
+  "cache_write_tokens": 3008
+ },
+ "raw": {
+  "id": "resp_08e7177195ef3223016b2656c3648887d0a80642c0c4dab2a8",
+  "access_programs": null,
+  "created_at": 1797674691.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_08e7177195ef3223016b2656c4743887d0a0075a485d2853f4",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbEmGwNN_a3pDOVyljflmSCMKx_MHkhFAFwZ_L3cfkzxqLvoglvr0Xg2tsxSdmcZ_YB84gtr3ayZoTqXytgZDorlmusY-dpBNWqP3MqUC_imy76kO-g09YWoKb9b2WQuzslpHSA_OWHMfSBPrSXcB3y56FdEfajaXKNYPfcRhvj2uv86WauJG3LZL-urv_ZOTbwRdiUSZ7qLRbvN6XoaoKfR5GmhPkYNVTiqvtkLYxISKaJSuOkmtjQCh_AAaxBzMz-DFV3f78hWTcSqZJBCRztFyd-0FoJB3XFqtDcurRCv1j7813VsNLq0WeE9jSd-wCxcCusydDjrz0uLcg06TbYQ-0D3VL9Q0OPyChW4-i4262gunXCG6p-Rgt-0vmcjncR7rjh0SmljLqm0DjSHATLyc59omwkuCM_p_jYMhzW17_sTlq56yK4gCMrP5jEn80MEl9OScnRuAN5R0ffATzvbnuBLTFYkgmmRNVyuYe8bq_G3oWRuaUZUwiDNwP4v-N6I-kr-P2WWwLftbZ96rS0AB8AeQeEj_KJByIew-Hv6fIdujS1FqEKrwg9yOrtnACyIHB3iXySd_CjoPBKa7JgEwN3MgQIpMyLctZ7fLkTOIHN_S9zgdh_xEjS87fjwqt9eNTQjHigK6Uhe2xsGSlo7HoEOJfvKMdpTBDjZ3H3dbn11YzyMooJJH8q7GWg-VdcA0M1s18EprqaRhVppMTpMKjEPLDrg4_sEt9Ut0SNrzltS1z0F7kbTgb-dDmt0nW0HeHljOW2peLSTD1vWbZkbvJo7anZ-jFNxEN4CU8hcPYB-JffGjvKJ8YVNpo9pbHYIoOChi4bR-G9xibuVYTNeBX1AY3cFbvXjUAI2i2C4XqCdhQLK9yzTZGZfLbYrh7a4fEHKmWhgywLhyead3LAi-N0OZbaZDgnJYUy0OnsoTc9QOyMb2y41cdizWwRtQXB63dkEqG8vPh7iyP1Dn-QJp7m20Yw6sTYIk9xJ287no5K18EaDIfDFb7HN66obK-Gytin1tc7hbOelxNEohgO4HbTIKmqocoxUQsBo63TAA1M77iSQvgoxcnuqdUwpkgeEP4rncqHwbBu0AECgWEZO_mJfOKgB-RRJfawZbaRcr1vy0UN11-m1oqEXn8FKJKLyPW8CLqIuH612KgsCaDhgEt5e-nVGvBm9xNWaQB41gPCOp9FA3UZWYbYpusx4cU39sYfgVU_RGz1Xbcj8CYipH5PzRbM7vPhS2wWhWUoFe5v8Uo2cQBWlHSBO1hWbUBbYRJsFabiuBdpyCbUyWU6VDrxUOY_n6oxZMkGSRLpvKY60ndakISXPmfQiW3UvRv2MrEWILQCFM0Cvl3-8fw1a6ZoovMDaw93bpBh5tJJqYvT6KUnfempFrUsI5r5MnLdjtW2ilg8djC3GzAyIas23M_llkJrpST0W3LaHBuhlnHlmh6SjGpJgLh_gtPm5ePZzsar-QXLhacQ2RgLbznFFkhdRit5K0XUHwIQIuvfXXhBjkklAoynpU--_HOZrOKwgy-IoF6LfM49jNuhFeWLc9vTYNZBv4WmnWcazAAMrjBeujGci8ji1pHkAaGbEv-zY_xcTkesWIlHTLrqU47MXxTKpXrrvyvk05BlXRwMRNDc9jQuc7S7EWHMNq9anC923dO55SJ2BP5J_Y1g2ISit-Ogt7-hvRp4Vx3pr1U5WGgwrQEDeJbnokE8aRQy6rdcy8iLuEZdWrLlvDmqW41LJl4rnr9iFKsY_TLTilwRYy8fNHaKM8b91qWxOAHu_OhXbUovlm2KYwKM1Eaca1i-XGELXMMOZvVDSgoIY-uq5I0gb1Vp1RphoVyjbgnsVH8-eXlx-D5ACAluDdM1F3XiuYMyeO_qq4FU_MfI_xi8mb0vMSyYV97z77Z-uiOLUZ3UhPyI_qZeUtVKBr9xewyqnnjN6eO63ISJmpfsry3IWSbwZVMOMs2av9u3hc9sHBDWuIGK9Tv0h7fiLyMyb0-dNVIMsvwheuAWreby75d1b56LPHnCWXgv-cOoyTfpHDR_98owDvPOkbskNr905AUvc_rDJSqTQ_IYkKI6PbU4aLJHkMCLIPlcJAQPsxPda0Id4LxkXxphTkU1preWyXy_-U-Q-JwcDPck-ughcCJPThZxv3uxXY36O3dO_NQnZU9_zPdVrks5G9T7Q6M3vxjZpYuyX6WtRx9pe0jEewOS5XJ-hnOaZw_kRhiIfy-dawOVah0-9PtDqoyu6Cj22MF-1ZayBqjijNxOE2FZX2EWVJFZGtiG8Rj0B2Pe-ixJSUSTRjwD5p7qJ7IBD9ZZhBifqDaSI7uFhDuPU3JoA1SgCmLnkopauS3CgNv8Co2ohWj26h2BAmUGurXTk4IhbNrV0BjD4T8TSybsO-_l-uqV5Fe2C4tK1JShOcqozO5baaqhmy5s8VkSZomuW7AjA-S5E9SMgLEI_PMZNcsgxwvSiZ0XB_OF9T0fD2Ls9mwvNQzwAXN-u9wDGkA23FEewWb38R43MuPvNs7oUIjlFa4QjhL1UtTkxbmtWbAUCTuPYba2e_XDVnUnS6OtjNyqmgAenH-zZsyPDxuR-nCCRDwSCGM5zvBTwEyuESHNR3txSxcCWKzZokTxryl9JuHMz9tylQr1zT5mY3mBl8-ryWjqlRMqizHdoQtGEYwBrcNdEkg33qyNtFUkN1Gf9mhVFD9SJFrJZ-_l91NpyRCe1If8lLP8F8j-Wlr1zA2mcOAiPRMTr2o-4AeT6TQrUYqArbeaQgmbRBx55W2bT6_WSf9JGwVIVbyJKB8g8g67DiKl2sOHeJt-a3NVEK3mMaRTO1elnt_ijnzqu3OanLjioqWrRV7WuhBbhnIfkm7y9MO6CP8ctUQ3NXr2NEdMGwnJGsTQwUP754wb5jqekKcPVZdzAcOdw-Wqh6mFUAhwWlpsInFwFpUL30aE-WHpbbBz6Rbs2-E40x_IsUpwqXwMEmvY1a8rJT56PLgzZE7aRup0hzlrvnF9r2Y1jJ6BLIOx0aD3GoY3SXqkato8AjWxmpo-aya_y3K7Hg7jv1TXaYTrY1NMwSMRfgE7w87Gc0eZsVYyFqHmqgCrc9HjRPPFahPUvFBI1PUcBtIhqEAN6Va4z-DCxXTxZK7fLt1q--TWU434GD4Ku8T-F_yWsC4KS355fBWR_M2DT2hb8sR9_o8pYT2ia5vmoYeZ-Xp3AOjqdjGPoEsP-OmfRRg7KSKosmaM5HHqmCe05TwziS69iOOERqhHQH_aBQTDfnlv3Eq6oDAS5aJbXy0nciNPbXq7StSjiT1IOPp58PnpR6q38x9D-btyd88vl5T44lCAogkTgInrrLmCRpqRDmOahDKSNSVRHQyHDgyd6WAEZ9XEw7jgrq0QzTboTR0sdV4r8JM5cFm8ujAaRteXM8XBmlSn4xBAD0d5AQM5q3wWede1OxnZKFPxB7nRgQ8ljvAqeeH4c2uEOE1Ug340OmddgwcZtF11mesTXDLtuokuNLqgetqE_6s6BJ-DsZW1LzUOW9vLOCKtXaRk9FqxQnRuc_Lom9APaTv3YlK7aogDi_qQO1fMhVEnCC3PACY2D41U6f5hziHf8RnQw_54FZuwNQyqgTlIto1G5rQ45yX0A02a5YrUIrrUw6KfijxrxI0BnSt3POgujIoOfBGHkn4hd2gTNslmPAIc5YfkZ3sdQGTbJXZOfYL5PNlyMjeZCcyGvyKlj0PyNSHGPnI_4JiIWXWbEp1wT1FMpQ7BJtC7SBTpAr5il7a5DXyMWlmqgibm_jCXbV6Eyt6wPESAUos9nUQ722pSWATKOy1Vtg4exlv0qCyFuZg0t4ImaczmE08MYMad8I3isteYtYf5DXwM9wjk6mAupxg0rqwGutajybhK85DZ4RwBI2ydg3MG-nzfDAxTsx3whU9WlVv9zOYp6A0eyQq1WfKKdXhnvRK0Q1ieQcb0cKnC80OVKL5xPT4inAEk1sIUguX5Izv6MEoRz310cjSllWJjElbiKDR89bAnUZOAenuuEDYbyB0DwwB6qOqYZGwH4XpDvlsWldHnGMeW5VLVDm2LVBphXZ9oORKiay44Y0g6S98UHcAPz6LgtMcS66-h-Q==",
+    "status": null
+   },
+   {
+    "id": "msg_08e7177195ef3223016b2656c48c6487d0b18139146b8e3d81",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 38300,\n  \"tax_amount_printed\": 3830,\n  \"previous_policy_number\": \"POL-AU-429112-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Southern Cross Packaging Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-22\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674695.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3011,
+   "input_tokens_details": {
+    "cache_write_tokens": 3008,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3008
+    }
+   },
+   "output_tokens": 1015,
+   "output_tokens_details": {
+    "reasoning_tokens": 126
+   },
+   "total_tokens": 4026
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

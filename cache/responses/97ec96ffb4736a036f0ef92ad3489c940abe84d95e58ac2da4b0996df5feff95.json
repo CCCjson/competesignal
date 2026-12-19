@@ -1,0 +1,123 @@
+{
+ "key": "97ec96ffb4736a036f0ef92ad3489c940abe84d95e58ac2da4b0996df5feff95",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6093dc48bb01b8f5448028ab57c7b5a7fa3b09d90ae370e5cdb55aaac9979432",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "9f179b7a53f7"
+ },
+ "created_at": "2026-12-19T09:36:00+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":20300,\"tax_amount_printed\":1218,\"previous_policy_number\":\"POL-MY-615928-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Starlight Trading Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":13900,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-24\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Starlight Trading Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6400,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-06-24\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 20300.0,
+  "tax_amount_printed": 1218.0,
+  "previous_policy_number": "POL-MY-615928-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Starlight Trading Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 13900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Starlight Trading Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4907,
+  "cached_input_tokens": 0,
+  "output_tokens": 1614,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhabUcjN6KNnYQrQwy",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":20300,\"tax_amount_printed\":1218,\"previous_policy_number\":\"POL-MY-615928-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Starlight Trading Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":13900,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-24\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Starlight Trading Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6400,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-06-24\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Menyediakan perkhidmatan penasihat kewangan / Provides financial advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 4907,
+   "output_tokens": 1614,
+   "output_tokens_details": {
+    "thinking_tokens": 985
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

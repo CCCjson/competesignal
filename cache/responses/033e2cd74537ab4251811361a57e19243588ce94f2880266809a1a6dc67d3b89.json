@@ -1,0 +1,428 @@
+{
+ "key": "033e2cd74537ab4251811361a57e19243588ce94f2880266809a1a6dc67d3b89",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "049d2d120301389aec2549c44a97ca1f07bffc6cf55171dc0f3d8973b6c10870",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "d91147e9374e"
+ },
+ "created_at": "2026-12-19T09:36:23+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 41900,\n  \"tax_amount_printed\": 2514,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 41900.0,
+  "tax_amount_printed": 2514.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 16300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 7600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 12600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2846,
+  "cached_input_tokens": 0,
+  "output_tokens": 1050,
+  "cache_write_tokens": 2843
+ },
+ "raw": {
+  "id": "resp_0f865ed95452aca1016b2650129e6087d0b487d1d516b9576e",
+  "access_programs": null,
+  "created_at": 1797672978.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0f865ed95452aca1016b2650141eb487d0be99f2e1d71875ea",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlAUIt4GGvoFcnoSElkLQ6ThtFS0M63oMI6P9t9RIiOMJ4YDsj387tlhgcIDXY2dFmmGsR7tqe4c9leou1HDEL44ihFGINF_HIE4QLhkVFS5Hxjxo3bfcmHlIXK_8C-K89TF8Ab7c_C0Wb09ft7-FbOcD36p9GXKrHbLstaOcaSKtDQYdmkMbAnxREcaz3FrALSgxbsgmwx0mCzXB75G5-6lVeO4j4I23O4yzc1l2h3S4emG12_efY35CFnkEsIrK1bAJGH78t591IBOmu0uTiy1pTjfUbqLhpRCFGLS_yftwuoinXjYtEwe8m7OHvNY1AAhrancJiy5qQpbC-D5cu13NXsSLimMQFY2uP7xM4pRZras6OE9Cr4Br1oO2pPoT9fEuoDlwKquDNCqc6KhgkcD3gSf4TJZRQqZ78QMnIGo40rp0RibQeZ7eSjS8txseN-ndf33UU4fkLl_GkxEvlDyJs43ilro7HLPCKZPMiewVDrSZ8mtY763lRpzebVrzp8VIrbitB4DGFW9-BVh2zwjgg7yw32-IQuLJSNajvzxte0K7OVyT2pHZRyGR2H0vwVS0u1s4aYH04dkBR1QOo3yVUVZtGi5Ao-4em-rTIvZwicMVrX8QWYMQTPXSuiVgFMGIKxEi7s4coBQnBlUVNzRgzN2EbMkHyeM7ItYcapUC3IZmXG_og2KT0mjhrtW-8KKfPUTZrwqmseJxGoKjrGLazMOONYH5YzhUOUisPOue7eGxKqSMZKyZJAAaUjHbcLRCTKNbcHBOwriKQKIiTeMO3cqCRIXOmiFTiQ-VCboajiO0SpCMELGheWEr426DOh8gopfUYcDtDdKV3WB1ySTi5jeNP2KAzTVEVOgDlarTndphEDhoF8ujgu_3CUYsX9nsEx3u9JhMsobLSxuYVMGoB0mO0XSkXX4hg3-GQvAy7Gh8x9A3k4kQxOI8gthZPy1ToXCoxDdBaMZlHFmcGa3WLQZaQbJyKt7KpQOIY9IdJMGKxDdTHHSt6L7I3PPzv1UKYoalmPdAS2SE5YQo_nvygziqGmGW6mF7PI8r6NGTzvUkwBOpBH1yL_FFDMrC7K8l38DQe14aBe_JUVmUclzYYIsvnD7fC26zsSAmHuO-gfwe8qQcxZKhxzoRdEgWoMO06Kn1zoMweZOUffD-3psiybSSwi_rsviRyN1m6TZyg_BlOlGaiNeJEKe_NWm0ZrpU3119V43hIppv8PexnDmf6kIaqOR9dsQxRR8WVdQ2WNwH4ExCXjtVMs0105xG_U-MQaKKBmka68CCv1g_UhxNIysIb5ia6izMHJVBSXO6WXNZHdvL7u5zJ8Poc5PGdjAi_at097JOLlis_Q-KUpBcg4ys7kzcojYX4MjqVBBeo8rrlQus1h-WFX9-LYCi7Seflutrg67W8KFAoIrfkWQKj-xRqcsiTZmP6a-ujA3QgzHuW3UWVS8FoB-kM03wNlfec4YxgrpZ9NprtGgBu6lgKbETeqXsM2BwaUrM9LGvWDugr57W9V567w8pdUfsyVr7ORiz0hbft4K2P2JCmjGBXTkARpyFfzJuKZz1fiPOSONkPt14aHXsWaZhwPPum-l7icgwgbE4b2xVQGxpyjYGuhEeUtvqYP0JXrgFO25K-ldsJYn0sd1itF5CUTKaLAXFSp88Pn1kDx9JzasggW4ogxoIk6Ani0NokSJjA6HmUCCh4sZcBGjMwsxInHHk6BfPfwInfdKSiwI7ALZRXX13z1TyEbxJ6Vfzac_wtMjOGOMm1-o1aynmwQ4wKb6SAxxOBAV0ZoY9DtlrkYNTZuSgNLBxJwq4ko3OLPbfXTVs0_6fhw4nHhFp6ylnHdsGI4tRRZS9AxJBFDA3LBs-A1JrLA9ksUYa99uBLvPQi74DMDnUhjQE0G2TestRFH4e2Hb09mYgi_8J1veg9reuYUDqH5VS9Vgxdz_pMtTlEeuADTmvUJdzdU2VYZKVnz3HWEv1qZeu9tUZxeUK2t2gKjxBf6eS_pV-d0kSe4vLrAw95JH9_Z6nJr5wiFIe-Mkrw8eHzuyLWqzIdeG-4xJbGLY523FJpMWQfbvuOkEKKufaUOHARZr8JKl-2l_iH4nRJkYRn4uITB-n8CC8dU8ntLy2zrO6YZOxKK7wNe7ikqiULFcFTilCboxkaOUK6zCa_6jZfa-0aXnjo3G881SiT6gZe4dqunYynZm4wiJXAy9PowVAcEPxBTbqnovalWVcfCKd8zOr2U-Nn9-uXZNUcMuqq77foCiVU-sdzwn2RUavBQSsrtlsJMUmRGyyuG7ObhgDlQph-_8wBgRwcKD6EP2aRz3rJmvO_TUXUpPWv7zjYgbJ4oGYlsMNhsqeVFNy_B2JruECurqDt5YBG3GN1th3wXHO-YvigjxrVBSUh78YZpYl-TAJabEf54z9Eo1mK63KR2AJh7ClzO0wX5qHXHim6FoFQhUQeec9KfzJMI2KDJckVjK6HCVJ9C5bRwYdhfjYvof1RYQ5HYiRijBf8cElbR5z_RjniXT4ohCM6NNhI4_KkanRSh6gQm_9dfXAR2BnPjOoaMN4gtVYczd6KbG5aBcqDnvaS5Gk9eUk-FvAplmXs6aNiCXwRhIFktxn37K8-zSl24cXDDhZ0EyypsrcBNthClZfIbrSLKIBKamULKYV0oiidxWDTYJ4L7Pc2kIst0TBC0A6joXDY940XFKUOq3nDX2Ha5YoQsBQRyuA1-XC4hFPvQgP6oc-L2Nzng4ZQkB2n7ja1ITPn_eiMX3cibPE9z5D93RgAcBbnWVXTzx1g2AbAmSjsH01oyF65TkwnU4EJORjxdKCjVGjZVCT_JcB1uWAVDg0kYvJD1U78kvGV85g-XAejrKjEt5eIGhFXajek11rGseTW-XeoffT2pbSvJtoV5TABZX1QIwhobIVtNkJcfUDIYkGz-uQxO_VRx-QvNnIfQI0ZtC76ds0kUpFX7sFqrVW1v48zmZVi7gHUuF6iNee7mExyKOLmFJg-g9R49vj0Wty2gfNnOu-hnfpR1P4OthQS_-XzqS3ST8nu70qrlv3NgBqRdCYPUwxMPkOmJF7XYZQGUBB5BDjrN004GMmt6oj8Qg3jVGse_ZiuJLzXqQJGcN1zrm0gaeORr_8QDKlio-OWzh_pDuhFg1KQfQMt9i9zHRTX8iWIl5STatrCOLbm8bSZXqKyWhHrTsDWPPjzU5cfvGuDxe5aNF_o78rsSoOQcYALsNUtxYyhm-2oVAbj_j_lmMrfmM6eEH0Upw2l0wiB0rcF5pKLoAbunyx-PtbWXwhXGYryOlyyY9qvyMu4EDOfXP-PwlMW4zJBlP5EteL92nVG0sb3yBz9sJABKGwbBC0ZYPWYrWR-2P2XTVItiDOLOL3emzXMDpblr60nihzOkDGhw2vD6JHLJvI3dEtJsiRbTx2wlWrSPKQNmXoXVncEwvWdDeo4UAMyj-bGWaSvcK0iiOww7m02Zb4CERaiohUE-92txxbd6mTbZ8IGt1K8OuEev-gkG5R49cS3Auu-JRY-HMB7vPC5IDViPagTkXP4Df0DAggxfeW6NVUyuTJ8TmbMzt_c4XmA2kmfZeJMoO67e-7p5FZnn7mX999WlDU2nTTZjPZQp-H7-XbBs_J4Na_RarYAYJHCtj9mnPwUMFDtmho475iq06tbFcoDacgcTU9a4JisthYAuqWGgQIP45gOt6hOeoF5_q1xH5kxRn_wAo3_nCelhYcxTuwZOIyD4Ij7s4yRlw9pjdkUKd6NQgM_HDNEXdul9VDw2gyfRdi7RFoARJEjLO6qBjT9cJNB2_qLdIySk6h7DCTBc_Z6Qk_fhvqruVvlClYdFGe79-Q7Tfv7g_xp5oqn2CmDxLFPe_TMII5oamRy1RKgotBhgwpihG6Y13J31RCoNg5549iQP66VHhkbvG7wjHzb3By-mNHuzYPiq9NgnyXv7h-n8IIjXmDqOTuZHJ_S5cIKc6185ofrm-B_iyFsHP7UpYhl_STsekjn5YiMFQ_tA4T-WyO60cM7wIp5AX8R9EWaLUIUzV4TrSWMC97vI8BibZ-EbDEq_9WGfD8iMT4ZTXFVBRXhSvLmagZUL27ylqJkvGEcch4XYRsETjmo-1INqM4bSTnuirVbcDed9zdOJnxP5XnQU4MMOJ-XwBjj-P9Pd80E7qHb9pPW0OH8IvF7GmS5rB3I6cwYrpzuE13riA20PLkbPPvC8DXm6-Yvs1WZ0UavFr2bJGpZ_dLG95LnF707yJZoYuqhyoOe6tkSMUumfgKpCJY1GP57tcp6uvTHYwlvNwUvz9Nl810qllR1jkFvedcBPzGg6rTZDKiAL3ZqAONwptdwdGfFoJu8Cm1jVuyq0cIVZNhXgaym97mjxYwic5_gzTGQlKnWqwZBS7_3rINwQ90zfoTv57GtK9xE_RurmMUHJhWGvIQ7JBFEJgPGkb2MJmRiduxfo2jAqgu2yIdJHJ2btXaIKg7g-3VQkH-kE9G1YG8FFanEo9GmEhQPIf9Lj2_yvODEr8BiJpihWxFGjCalOSfAlb2LTIOppdyljvOedsJOZ5lwOGaF1p8xYq6VI1URTN5atTEl4mIS1NX17cie1vgmwo8ptGZWq31XxE98_7AVC3_xI62sy8MFadr9X-l2jvH2q33iJw9AHf2n3G423z5RlzcZq6jRG_Xq9dUkOONf2sYmRcT8eoBev6iVnujOoAeuGnLwxcPvbg0N3qTf91vaO1jKCh12p4eciGqY2rYz0wZSP5C5xHGMxUt-bLAB961uvy3JUtoVG74fsAEphk-QyTuZj3nqS43Mdb6D3GYX35iNjACBxeSB-YdC4w_0e3JCHoAdyz3IHe-CUJdcjtm_UQBmDo7KmF-gm-h74m8xQikziut930AaFBbhGdaSf_zVv-5wBB3bL_cphGDus_D5f5DFAn_cDfH2ZuiQ==",
+    "status": null
+   },
+   {
+    "id": "msg_0f865ed95452aca1016b265014412c87d0aee8e976d7eb230c",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 41900,\n  \"tax_amount_printed\": 2514,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Highland Meal Trading Sdn Bhd\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797672983.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2846,
+   "input_tokens_details": {
+    "cache_write_tokens": 2843,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2843
+    }
+   },
+   "output_tokens": 1050,
+   "output_tokens_details": {
+    "reasoning_tokens": 203
+   },
+   "total_tokens": 3896
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

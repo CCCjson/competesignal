@@ -1,0 +1,407 @@
+{
+ "key": "89748d8cd41a7d4ea8f8094a961516f87bc92b98b0e221cee2c792176e52d01c",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "90870285c56c86fbf6ac0ad42226bae585b3b23628b622974b6eb00801be5701",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "f08fde02eb8f"
+ },
+ "created_at": "2026-12-19T10:04:38+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 32100,\n  \"tax_amount_printed\": 3210,\n  \"previous_policy_number\": \"POL-AU-980970-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 9400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 32100.0,
+  "tax_amount_printed": 3210.0,
+  "previous_policy_number": "POL-AU-980970-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Northern Seafood Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 15400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Northern Seafood Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 9400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-11-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Northern Seafood Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 7300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-24",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2673,
+  "cached_input_tokens": 0,
+  "output_tokens": 831,
+  "cache_write_tokens": 2670
+ },
+ "raw": {
+  "id": "resp_0c4abc75d3d77cee016b2656b281d887d0913f4ca995a9b768",
+  "access_programs": null,
+  "created_at": 1797674674.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0c4abc75d3d77cee016b2656b3ca2887d09844f1e1dca302b4",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlazAT0ntvU9uXNsdxXe-TIeiw8BTvqitimaVKIYW78V6kbeS7bo5ql4kXsFhtkDurrAQklHYp3NDEf12EwKikvT_vlZ8JbrN_tq8IvfYon69ZxUzo9scCVEqVHKHhr2HFfDZ6ZpzPdVbZBqQ84hQ3tqjC0MeshbWhTJWPh8pAHn8K8AIQYbKYfdrqzdQS2oexGchAGqfQnKWrRxQ2QIO87X6tsUk9F6sxXOjRdy2FJFznyKalQfw-h1n4QIh4tkWkFyeBLimF5t_GIYZJxDj0xoNwQj7SaK2Czlv-L51P10xN-GNitAsLlatTJMvXxw-UcrVsHKS0iJOFU0ToxQ_a-JAMzbCvAExRwl6ijP8XR_NE3CQMeqzIHtw3K3MinfHSk8qYrNkzhWq4lZ4FQ5nPdguRo_D5UQWQQd_d10v3PHh3hIdDGoVpiEv69s9eiPeGWarLN3nfXrT5hdLH6z3FwaLV6_nE3QOmLTqWyyrgkHZZjhzgruxrqUae7006WCVeDEjmiphR4z-Dlc83vs9ZJvBtenMtYqTLlFT3p0BFS67YJnou_xDJkiUAlEHJmtWuscdECQ3ZYBfLoAeHqp_ynLYdiDEqFAoal9Lk_nlOb1tCVuMFZLRfnQmr8cLrmnbQFDp4tOmmaXS98O23zNUjFIbqiZLgxANaNAmSKBiZiWDqBS84pP43PS0rcHOo8rnEjab_Q_LPlQmMzwXqoEo66dggAstQV64IG3XcunVLb01DyIwrnq7UVFZf0Dm304fTH63AbnK_td8WGJ29p3FFRC2-Elu7_4HGl5U93JVETeb1MJh6DEq34sS18veJ8KEOpXmDDHXzX94JEi3zXnoTnDU3HfGz-lAxc4u3BEdMcaWfRgegEmHVlYgDXFRr5mLWAtAv-2GhcO_qooX_dRxxA7ZGtVuZ8dC7ztjM7Hrvwx7gS14BYvdPAxPtLYE1i6Auys-dPHf7I7UnP7Oh_C6CI98JOgoSI7sZuFiq1W2TiFk_H6iNEsbjAPKJdLHAtaUOPMZmZVn2jl5E7N6BImMkwzAxkFZq3MJ1IHpiBoalEK1Qn_d-er3rWPqV1SPkOt2_V4VxSkyb1aDOKo_jy9cGjoZvjq5INocSKnoqXnDV_P-bsw3gtLaWEph1zo0yAianB3oi1sx8gvhbKfM0ZXGeLx5iXNQqXGwmOPzQfy6jH74yaqzv5MXPOQrAjELlKOS2hwoo7RfS3LyYGVeFA-Kse0j8NTpih0hX2LLthPbFfMaCrpvi00KsxnmK8QgGDmDMINfArtJSbW2-e1api5wiLREcn7bpNe_UJh2dPQyM6uJ8xpdbAwY0orTNXeGw1ws8nJDE4NvrOq8gP3R0XrswdDBHZZJtLvtLGhc0h4jSA3BNoBnIelgONOiSIZhXk6IdPSte6g4MoBZSwlE8vYsDniiwHAEDV1ibagf6rlHlYGpjRsI4Ba0ihp8vgx5Wv8XuW1lA49wHKrFyTP_PnIzdIIKj0-819In6aZy4Haj7G1sJ-JGPQtjCki-dZUGsReAgGdja6HdXi4ZwOP1TxD91h2vxZwnnp69U5IXIKf_7Eo5vJpRVE7lV0CjbsfR96oQ2aYnA6G9y7u5wmNMbHnopzigretqEktv3C5eqEfkLQBqu-4PrxCIS_QGGCr0fKQTE3e7n1KEJubC0g4VW82Y7hth56RHtT18EP9tDSEdYcLIuFGnPgHVOfhuKTC5K0DWuAu5kc9bQHyk90K88pGI57XPZ0yUREPEi8fNf5NO3xIUi3_Lhwyg6O5t5m1e5k5n_AEaQ439nE4bgXTFYIJT3gMJWGYh64S_DmP-X9pV2A1kTXvEprQeFPVq0XGPRm0jg2zMCiaQRp9TOoeczTmZ4CLph5zlfzFzlVw808iWLKDhnQji-vi3dvg0f0UdlgV0Q4IHWtQtfZWHw-YiuAjqsav8pAwONJjnXx4a9nVJFqKXcqPUn5pRIWN7x5w1AngkpyM37TTQWTDf--aNSAv3xAeXTSt6-VF0c2p9gdiqwNH75sAT3vGJyT3Y_031ovfYreAQPL09PKEu0fWkaEK6kv7UQuBBzUdYmu2uk70tHXwLeo7Ksg8d2cddc997Kf-1qL50f_0mlOb7kacgl3WUzQwCQrifXUJv-BywXYuqMhlMKStZYUZ_pUJG2yzTiq3wW1V15w_Hd2zie42agiyzT5DJLPPijc14Kghb6XAVabucpGR48lLHybFZMLAMSQ_s6hWV2LRX0ujJunc_2R_GjbZlIUN3mKlahFZ700Z3GdNz8Z4FwCqgHsjawWco4W4IyRM1Kk2k3nas_v3WkjUEGcULQel4e640uK28N_ZpcoSjAR7VMV6kcBUPeh1n8XpNOvfwRtTj8Q4csIGEsgarbG7SYHmrLuEiqv2NZoCUawevvf7zqPGEi7Syg1LrRna9tH_4dZHNIDbMDi382OTmnEMElPcXmg_f0mzTexBJpU8XGAfNLhgCDbFqB8iUsBZE3Sm-cMcG780UZ-nkfkj3QvWt_sV50y98j9i0v4XXyHvaBrn1z8BImH_wN8PhzQWyu546fRn3xOB7Q1_ZKXG4BSlH4s-4rnhilMriM-bYdTw1NPRp201cefqn37t-BXSS0VoeO67R50wxcIjytO5bYXm858-YGg3N7MYSWZic5s2orB551x4c4KZR1cRjB-DTyjn2I0AAmOG4dfydLeW8YlZunbEifZ5qF_eiQeSyRCoTuakb1558xNDczWd2B0Jd1NOFYVecPGF3O2C5te_BzXgIbawAnVAwJ5Wh2cAbPCaau2b2zq9x6hSrnrokqPdnF65Xddww9PoFmU5ync-fRAoUCgR6Wt-ffecj27f8Nwih_6xNwf1eMWJER57QuUOEQv0YgluQch1kQGrPTbLgRAktZQ4RC_8hoXoaftzN1kN6aA2ko5HbEDkPD9_beB86z5ddA90Sbu1HuqUPn8tr_WPAlzb6C6Z2pd3qo8qRZzP0XykfqX0xwfuAEPfEA9VcDQMZY6DZ726Dye8UxnWGmHu-yEyU9CZeD024Imc_lbUfmdNMZADcroPHAZPF28P9YxpAYkeQSVcYLp-yG-EAo0ui8ukszifAm31eHQvPxcjGpGXwERRrvzsSSoCUD3dzRsDb3mi5mSwcUA3B-yJ5bXKlFUK5TfH6onamUn4373bBanuQge2rxZamRUrLAQlfG-tTX4MzeoAlnqgx7p-tpQFn06BWM_atRdLXrly3uKWVrzP0ibh2sEvTFzxnlYmtiaaK8_Ydc_inLbqkTBbEqnAU4gNbPGQxkj0NqSPj-U9fSZQ20VCD-7Qv8jlcvKY5iIvXU79gg9u2XPFi_8nm3Lj5KoW-AFJcJBVZKNUKMfA673m5soB2tl4N1YeDfeiZLXUrZ9bXRNN71EhKUaN6X24M5nhDyPg4O2oHSBvE7H2LMCi2w-mgQ5okHccZJbmnGULRAayv-Wwm2jmUAHA7yUJ7G6GkqbG3sCartLfi7PLuTPnwegg8yCzLDAopt_EOkviGVE6WDnVvZWMxrMOjMAmetDYWq9ztDdPjSZFbw2NtbaneBuJYxB7D4BQzaENtS0cNGdbsEX_hTYuaMRnehsMtFoI0HuPpsZD0B1kK9Rt25EoVwNopEkx8jCK7VVaIAhfbHkKX96Hn5Mxxxw-afTcmeatx_dHoj5raBTUv3_-HJoq_MHU8HdMOiUNMRdkKNOEaUrf3VHyaySbrS9TIb5Sihf9KIlhPKQ3LAu9yXAuzeRXcX2bKNGqDLZEivz04cULx4jZEDobCVnKVaKMkKPl8oUBPOcNFMBohnOWDzXSqauRn99exgW4TGQoFjIUFUac3Hb6jyO0u9uVTnE7jnQMPDjUZfIcx-mg4q_cUa295QOAzTYZdRIeScudTMnmjRrvZZdIv-hEFxLLsRwhKR18omyPqT3PmJQrwbZd719R2OakLMnuHXI66NEGaoY_vDNoO3Kx8mY2lXOAQAm3SPn28r_tf_UPUYo1Teql6A_QNhLZuuu1VAOSUM7LoL_kw5r00G-RZu-GEHBpo478KC8seKoAcKaVms3A1HMGDRa_zTFQ-Kt-fsYndm6A8OarAQOWuRo3LKsA-0cdzeaXXJ726VXpB962OjvAE7QyIa1f-CRZC20tA3_Uo7r2mjhz8ZnWJSB-J6W7vW0YZeqOPFOZfH0wBCAWpp8F-V2VskIZpwkbsDGu_JNeNw_nMPvwVMj1YwAlMx_89uZ2KakV5tCqEsOWQNckY1ftv1zlRg5VJut7nWxpu2T1vxCrrloIq2Cwjzg4yep5yOOC4yrQbqrHZKMlhTQ940I-ijw8uk-zY9wL-LQs8tv_u9F04487HGj3PeHZ9t7kmjcnus08f1O3fJabh-wIWttJvxIcneP7IS4-ZtdO674UDc4SXFplKtkbB5teU1mNMwBEahAz4dDV6MkgyebWUHvSFPArtZ0jg4a2rtJl7JBKI2BI-ev1yp2xtKjp5OPrtz6VqxjtQz5ygWMO5tAUh1JPI-Fu03Dy7fHgaEpAg74sGh1JGRLjEhU7QUOy03aaNaoqw63i9AwbLg-uvSa2U7hnJL_VUUiLj0ZMRU5-vAU6Bld9mLTLE0rWEo7Sb193643_VZLbLNhVW5u-nQpd6QuVh6hXyf-Jnb-L1hDWSzjtPPzylaG1y1KYVB4uF7uKAD2sGm5azcbc19hSz7wRDCZWlKJs8a86vpg=",
+    "status": null
+   },
+   {
+    "id": "msg_0c4abc75d3d77cee016b2656b3ee8487d0975d917426b948a0",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 32100,\n  \"tax_amount_printed\": 3210,\n  \"previous_policy_number\": \"POL-AU-980970-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 9400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Koala Comfort Insurance\",\n      \"insurer_name_en\": \"Koala Comfort Insurance\",\n      \"insured_name_raw\": \"Northern Seafood Group Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-11-24\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674678.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2673,
+   "input_tokens_details": {
+    "cache_write_tokens": 2670,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2670
+    }
+   },
+   "output_tokens": 831,
+   "output_tokens_details": {
+    "reasoning_tokens": 174
+   },
+   "total_tokens": 3504
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

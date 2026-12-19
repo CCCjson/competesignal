@@ -1,0 +1,3 @@
+group,compared_with,lines,odds_ratio,ci_low,ci_high,p_value
+Mobile App,Web Self-Serve,21431,0.8315004549,0.7798986202,0.8865165146,1.65242107e-08
+Property / Fire,all other products,21431,0.7928287871,0.75068825,0.8373349198,8.03014156e-17

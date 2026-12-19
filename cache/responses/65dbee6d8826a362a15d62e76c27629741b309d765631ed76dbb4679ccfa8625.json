@@ -1,0 +1,100 @@
+{
+ "key": "65dbee6d8826a362a15d62e76c27629741b309d765631ed76dbb4679ccfa8625",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "06e9755120df44f501718063cb8fd95b1abfb4f224ea72f5eebaad9de9ba83f1",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "fc869cd6f4be"
+ },
+ "created_at": "2026-12-19T09:52:51+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Silver & Partners Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":5200,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"09 Jul 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver & Partners Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 5200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "09 Jul 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2777,
+  "cached_input_tokens": 0,
+  "output_tokens": 659,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszNxpqoqQq8oskTxEB",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Silver & Partners Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":5200,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"09 Jul 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2777,
+   "output_tokens": 659,
+   "output_tokens_details": {
+    "thinking_tokens": 361
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

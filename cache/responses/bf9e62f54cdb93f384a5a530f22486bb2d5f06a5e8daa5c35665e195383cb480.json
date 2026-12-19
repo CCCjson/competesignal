@@ -1,0 +1,142 @@
+{
+ "key": "bf9e62f54cdb93f384a5a530f22486bb2d5f06a5e8daa5c35665e195383cb480",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5cf4486d5c48225a3a961555484a99717564ab741f3902c512fcd743d65ca5ff",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "comparison_2"
+ },
+ "created_at": "2026-12-19T09:37:28+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-81615\",\"RQ-76773\",\"RQ-91228\"],\"rows\":[{\"source_ref\":\"RQ-81615\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Pioneer Apparel Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":14500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-11-10\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-76773\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Diamond Contractors Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-07-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-91228\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-81615",
+   "RQ-76773",
+   "RQ-91228"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-81615",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Pioneer Apparel Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 14500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-10",
+    "date_type": "effective",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-76773",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Diamond Contractors Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-18",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-91228",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Highland and Brothers Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-09-26",
+    "date_type": "effective",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2664,
+  "cached_input_tokens": 0,
+  "output_tokens": 1487,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArpBNfqV64tXmGE55xi",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-81615\",\"RQ-76773\",\"RQ-91228\"],\"rows\":[{\"source_ref\":\"RQ-81615\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Pioneer Apparel Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":14500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-11-10\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-76773\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Diamond Contractors Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-07-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-91228\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2664,
+   "output_tokens": 1487,
+   "output_tokens_details": {
+    "thinking_tokens": 664
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

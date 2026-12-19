@@ -1,0 +1,199 @@
+Proton Drive Assurance
+POLICY SCHEDULE
+Policy No.: POL-MY-354282
+Period of Insurance: 2026-09-14 to 2027-09-14 (both dates inclusive)
+Insured: Wattle Marine Sdn. Bhd.
+Address: Kuala Lumpur, MY
+Industri / Industry: IT & Software Services (1204)
+Schedule of Cover
+Section
+Class of Business
+Sum Insured / Limit
+Excess
+Premium
+Section 1
+Property / Fire - Buildings, contents and stock against fire and allied perils
+MYR 2,000,000
+MYR 2,500
+MYR 12,400
+Section 2
+Business Interruption - Loss of gross profit following an insured property damage event
+MYR 2,000,000
+MYR 10,000
+MYR 8,300
+Section 3
+Workmen's Compensation - Statutory compensation for injury to employees arising from employment
+MYR 2,000,000
+MYR 5,000
+MYR 9,000
+Section 4
+Burglary - Loss of contents or stock due to forcible and violent entry
+MYR 5,000,000
+MYR 5,000
+MYR 3,900
+Section 5
+Public Liability - Legal liability to third parties for bodily injury or property damage
+MYR 5,000,000
+MYR 1,000
+MYR 6,100
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Mixed-use commercial premises
+Construction Class: Class 1 - Reinforced Concrete
+Item Sum Insured
+Furniture and Fittings MYR 1,000,000
+Machinery and Equipment MYR 1,000,000
+Total MYR 2,000,000
+Excess: MYR 2,500 Each and Every Loss
+Rating:
+Basic Rate: 0.18%
+Net Rate: 0.18%
+Premium: MYR 12,400
+Subject to the following Clauses as attached: E401 Extraordinary Weather Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause
+(Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), W501 Premium
+Payment Warranty (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: MYR 2,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 18 months
+Excess: MYR 10,000 Each and Every Loss
+Rating:
+Basic Rate: 0.396%
+Loading: +10%
+Net Rate: 0.436%
+Premium: MYR 8,300
+Subject to the following Clauses as attached: E401 Extraordinary Weather Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause
+(Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), W501 Premium
+Payment Warranty (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation No. of Employees Total Earnings
+Cleaner 3 MYR 309,237
+Manager 8 MYR 505,680
+Total 11 MYR 814,917
+Policy Limit of Liability: MYR 2,000,000 Any One Event
+Excess: MYR 5,000 Each and Every Loss
+Rating:
+Basic Rate: 0.436%
+Net Rate: 0.436%
+Premium: MYR 9,000
+Subject to the following Clauses as attached: E401 Extraordinary Weather Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause
+(Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), W501 Premium
+Payment Warranty (Sub-Limit: Full Policy Limit)
+
+SECTION 4 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Mixed-use commercial premises
+Construction Class: Class 4 - Timber Frame
+Item Sum Insured
+Stock in Trade MYR 2,500,000
+Office Equipment MYR 2,500,000
+Total MYR 5,000,000
+Excess: MYR 5,000 Each and Every Loss
+Rating:
+Basic Rate: 0.322%
+Discount: -10%
+Net Rate: 0.29%
+Premium: MYR 3,900
+Subject to the following Clauses as attached: E401 Extraordinary Weather Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause
+(Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), W501 Premium
+Payment Warranty (Sub-Limit: Full Policy Limit)
+
+SECTION 5 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: MYR 5,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: MYR 1,000 Per Event
+Rating:
+Basic Rate: 0.486%
+Loading: +15%
+Net Rate: 0.559%
+Premium: MYR 6,100
+Subject to the following Clauses as attached: E401 Extraordinary Weather Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause
+(Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), W501 Premium
+Payment Warranty (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: MYR 39,700
+SST (6%): MYR 2,382
+Total Premium Due: MYR 42,092
+Produced by: Keystone Risk Partners
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any
+claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit)
+Where an employee's attendance at work is required during an extraordinary weather warning, injury
+sustained while travelling directly to or from the place of employment is deemed to have arisen in the course
+of employment.
+P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident,
+including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or
+replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of
+this Policy.
+C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+The sum insured under this Policy shall not be taken as evidence of the value of the property insured, and
+this Policy shall not be treated as a valued policy.
+W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the
+Company may at its discretion treat cover under this Policy as void from inception.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error,
+omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any
+question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the
+Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or
+servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the
+Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details
+of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to
+the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public
+enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-MY-136476
+Debit Note No.: DN-MY-888644
+Date of Issue: 2026-09-14
+Name: Wattle Marine Sdn. Bhd.
+Address: Kuala Lumpur, MY
+Agent/Broker: Keystone Risk Partners
+Policy No.: POL-MY-354282
+Period of Insurance: 2026-09-14 to 2027-09-14
+Description
+Amount (MYR)
+Gross Premium
+39,700
+SST (6%)
+2,382
+Document Processing Fee
+10
+Total Payable
+42,092
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method: [ ] Cheque [ ] Bank Transfer [ ] Credit Card
+Payment Reference No.: PAY-136476
+This is a computer generated document. No signature is required.

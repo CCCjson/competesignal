@@ -1,0 +1,153 @@
+Bauhinia Mutual Insurance
+POLICY SCHEDULE
+Policy No.: POL-HK-234955
+Period of Insurance: 2026-10-20 to 2027-10-20 (both dates inclusive)
+Insured: Summit Contractors Limited
+Address: Kwun Tong, HK
+Business: provides freight forwarding and warehousing services
+Schedule of Cover
+Section
+Class of Business
+Sum Insured / Limit
+Excess
+Premium
+Section 1
+Property / Fire - Buildings, contents and stock against fire and allied perils
+HKD 2,000,000
+HKD 1,000
+HKD 20,000
+Section 2
+Public Liability - Legal liability to third parties for bodily injury or property damage
+HKD 500,000
+HKD 1,000
+HKD 11,400
+Section 3
+Workmen's Compensation - Statutory compensation for injury to employees arising from employment
+HKD 2,000,000
+HKD 2,500
+HKD 16,900
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 3 - Steel Frame
+Item Sum Insured
+Machinery and Equipment HKD 666,700
+Furniture and Fittings HKD 666,700
+Contents and Stock HKD 666,600
+Total HKD 2,000,000
+Excess: HKD 1,000 Each and Every Loss
+Rating:
+Basic Rate: 0.565%
+Discount: -10%
+Net Rate: 0.508%
+Premium: HKD 20,000
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty
+(Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: 25,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: HKD 500,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: HKD 1,000 Each and Every Loss
+Rating:
+Basic Rate: 0.388%
+Discount: -5%
+Net Rate: 0.369%
+Premium: HKD 11,400
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty
+(Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: 25,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation No. of Employees Total Earnings
+Supervisor 5 HKD 157,430
+Manager 3 HKD 138,618
+Cleaner 5 HKD 225,530
+Total 13 HKD 521,578
+Policy Limit of Liability: HKD 2,000,000 Any One Event
+Excess: HKD 2,500 Per Event
+Rating:
+Basic Rate: 0.303%
+Net Rate: 0.303%
+Premium: HKD 16,900
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy
+Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty
+(Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: 25,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: HKD 48,300
+Total Premium Due: HKD 48,350
+Produced by: Meridian Risk Solutions
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any
+claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or
+replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of
+this Policy.
+P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident,
+including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the
+Company may at its discretion treat cover under this Policy as void from inception.
+Z301 Date Recognition Exception (Sub-Limit: 25,000)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing
+equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons
+taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error,
+omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any
+question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the
+Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or
+servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the
+Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details
+of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to
+the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public
+enquiry channel.
+
+Debit Note
+Invoice No.: INV-HK-238936
+Debit Note No.: DN-HK-552362
+Date of Issue: 2026-10-20
+Name: Summit Contractors Limited
+Address: Kwun Tong, HK
+Agent/Broker: Meridian Risk Solutions
+Policy No.: POL-HK-234955
+Period of Insurance: 2026-10-20 to 2027-10-20
+Description
+Amount (HKD)
+Gross Premium
+48,300
+Document Processing Fee
+50
+Total Payable
+48,350
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method: [ ] Cheque [ ] Bank Transfer [ ] Credit Card
+Payment Reference No.: PAY-238936
+This is a computer generated document. No signature is required.

@@ -1,0 +1,100 @@
+{
+ "key": "c97653107d9bc972fec26fad3ee96304218190b846d4d265fe804d6e62fa9a2f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "28934b109b3ec778ac3ba56543e1a382ca64de53eb3461c5102680f795e31a79",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_degraded",
+  "doc_id": "chinese_form_e8641bb3c68f_jpeg_q20"
+ },
+ "created_at": "2026-12-19T09:51:35+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Southern Cross & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":10200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營連鎖零售商店\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Southern Cross & Partners Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-26",
+    "date_type": "effective",
+    "raw_industry_text": "經營連鎖零售商店",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2885,
+  "cached_input_tokens": 0,
+  "output_tokens": 766,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAsthoykoHGwTwd7qqsW",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Southern Cross & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":10200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營連鎖零售商店\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2885,
+   "output_tokens": 766,
+   "output_tokens_details": {
+    "thinking_tokens": 465
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

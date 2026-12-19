@@ -1,0 +1,105 @@
+{
+ "key": "83fb2e46dbef7e2a93193929b534b55073111ae9297674e3351adb4888b8dea1",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "0a5107eda9e99d7f4676564e727f5ca7fab734feb18aa21875835bab4058c9fc",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "24fdfa36aeb9"
+ },
+ "created_at": "2026-12-19T09:54:16+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"熊貓保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Foods Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營連鎖餐廳業務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "熊貓保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Silver Foods Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-16",
+    "date_type": "effective",
+    "raw_industry_text": "經營連鎖餐廳業務",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1756,
+  "cached_input_tokens": 0,
+  "output_tokens": 299,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:54:16Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"熊貓保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Foods Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營連鎖餐廳業務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3vNn08nwN/V5p9JU1ZbuXUXglyzC2ubME4a0BqoVWuhbN8H6jpg+r+fYQJXg5Ft3FXQIpOtL3Z1IfQsC2shPk5OMzRuN51wWdTpyFPr2ZP7pC5QYQFK/NibiidI6Mecvb/C3dT9+9mPBHCMwqgprys+hggSlo6IVtz3dnAHIoZShFs8fWYlpC+PQoI0UJS3zugJ2egFH8EFSkzy/g8=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"熊貓保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Foods Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營連鎖餐廳業務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:54:16Z",
+  "usage": {
+   "initial_input_tokens": 1756,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1756,
+   "total_output_tokens": 299,
+   "total_thought_tokens": 0,
+   "total_tokens": 2055,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "key": "e62a3b6433b481a94214542619eda21a4772adc10862d7e864f634be5a3aaa38",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5ac6c972bbf5b38964473f4e2b4fdb0eb42fa638c086546286ec39ee04201e48",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_05_email_555e6d2b9a4e_jpeg_q20"
+ },
+ "created_at": "2026-12-19T10:02:49+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"an excess of AUD10,000\"},{\"field\":\"effective_date\",\"choice\":\"A\",\"evidence\":\"This quote is effective from 2026-11-12.\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "deductible",
+    "choice": "A",
+    "evidence": "an excess of AUD10,000"
+   },
+   {
+    "field": "effective_date",
+    "choice": "A",
+    "evidence": "This quote is effective from 2026-11-12."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1500,
+  "cached_input_tokens": 0,
+  "output_tokens": 92,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkbB1i6GGCbMU2kJj9",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"an excess of AUD10,000\"},{\"field\":\"effective_date\",\"choice\":\"A\",\"evidence\":\"This quote is effective from 2026-11-12.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1500,
+   "output_tokens": 92,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

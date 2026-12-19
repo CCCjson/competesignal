@@ -1,0 +1,100 @@
+{
+ "key": "b692e7e21d3ad10d2b79f1f45f2b7c46c92ff35fa043b11c866a14c7efebca8b",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "cd978615b2ca16b3482001ea40aaecce160ba802bafd40659fa300bf5661d4f3",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_degraded",
+  "doc_id": "email_d973e1c2541f_rotation_noise"
+ },
+ "created_at": "2026-12-19T09:51:25+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"06 Aug 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Union Agro Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "06 Aug 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3183,
+  "cached_input_tokens": 0,
+  "output_tokens": 701,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAsszPbd1xthf5ghU7eq",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"06 Aug 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3183,
+   "output_tokens": 701,
+   "output_tokens_details": {
+    "thinking_tokens": 401
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

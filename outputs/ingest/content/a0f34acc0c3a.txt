@@ -1,0 +1,128 @@
+Barrier Reef Mutual Assurance
+POLICY SCHEDULE
+Policy No.: POL-AU-251664
+Period of Insurance: 2026-10-23 to 2027-10-23 (both dates inclusive)
+Insured: Sunrise Motors Pty. Ltd.
+Address: Newcastle, AU
+Business: operates a logistics and distribution network
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | AUD 2,000,000 | AUD 5,000 | AUD 23,200
+Section 2 | Burglary - Loss of contents or stock due to forcible and violent entry | AUD 2,000,000 | AUD 1,000 | AUD 6,300
+Section 3 | Business Interruption - Loss of gross profit following an insured property damage event | AUD 5,000,000 | AUD 5,000 | AUD 15,100
+Section 4 | Workmen's Compensation - Statutory compensation for injury to employees arising from employment | AUD 1,000,000 | AUD 1,000 | AUD 16,300
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 4 - Timber Frame
+Item                                  Sum Insured
+  Machinery and Equipment              AUD 666,700
+  Building (Excluding Foundation)      AUD 666,700
+  Furniture and Fittings               AUD 666,600
+  Total                                AUD 2,000,000
+Financial Interest: Cornerstone Credit Union as Mortgagee/Chargee, loss (if any) payable to the Mortgagee/Chargee as its interest may appear
+Excess: AUD 5,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.477%
+  Net Rate: 0.477%
+Premium: AUD 23,200
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: 10,000), A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Warehouse/Factory premises
+Construction Class: Class 2 - Brick/Masonry
+Item                                  Sum Insured
+  Office Equipment                     AUD 1,000,000
+  Contents and Fixtures                AUD 1,000,000
+  Total                                AUD 2,000,000
+Financial Interest: Cornerstone Credit Union as Mortgagee/Chargee, loss (if any) payable to the Mortgagee/Chargee as its interest may appear
+Excess: AUD 1,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.422%
+  Net Rate: 0.422%
+Premium: AUD 6,300
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: 10,000), A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: AUD 5,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 6 months
+Excess: AUD 5,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.254%
+  Loading: +15%
+  Net Rate: 0.292%
+Premium: AUD 15,100
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: 10,000), A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 4 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation            No. of Employees      Total Earnings
+  Sales Assistant      3                    AUD 178,785
+  Manager              14                   AUD 420,812
+  Total                17                   AUD 599,597
+Policy Limit of Liability: AUD 1,000,000 Any One Event
+Excess: AUD 1,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.207%
+  Net Rate: 0.207%
+Premium: AUD 16,300
+Subject to the following Clauses as attached: C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit), W501 Premium Payment Warranty (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: 10,000), A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: AUD 60,900
+GST (10%): AUD 6,090
+Total Premium Due: AUD 67,005
+Produced by: Trident Broking
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+C601  Reinstatement Value Clause  (Sub-Limit: Full Policy Limit)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of this Policy.
+W501  Premium Payment Warranty  (Sub-Limit: 100,000)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the Company may at its discretion treat cover under this Policy as void from inception.
+R701  Riot, Strike and Malicious Damage Clause  (Sub-Limit: 10,000)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+A801  Asbestos Exclusion Clause  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense in any way arising out of, resulting from, or in connection with asbestos or any materials containing asbestos.
+G101  Sanctions Limitation and Exclusion Clause  (Sub-Limit: Full Policy Limit)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable trade or economic sanctions law.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-AU-590996
+Debit Note No.: DN-AU-384647
+Date of Issue: 2026-10-23
+Name: Sunrise Motors Pty. Ltd.
+Address: Newcastle, AU
+Agent/Broker: Trident Broking
+Policy No.: POL-AU-251664
+Period of Insurance: 2026-10-23 to 2027-10-23
+Description | Amount (AUD)
+Gross Premium | 60,900
+GST (10%) | 6,090
+Document Processing Fee | 15
+Total Payable | 67,005
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-590996
+This is a computer generated document. No signature is required.

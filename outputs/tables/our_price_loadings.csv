@@ -1,0 +1,5 @@
+group,effect,ci_low,ci_high,p_value,dimension,base,lines_in_group,lines_in_base
+Small,0.05069927461,0.04734222384,0.05406708575,1.57601862e-201,sme_size_band,Micro,11619,11190
+Medium,0.1366965607,0.1330556931,0.1403491276,0,sme_size_band,Micro,11201,11190
+Mobile App,0.01134212273,0.008127223068,0.01456727466,3.845815689e-12,channel,Web Self-Serve,11400,11194
+Broker-Assisted,0.08230936451,0.07887816715,0.08575147424,0,channel,Web Self-Serve,11416,11194

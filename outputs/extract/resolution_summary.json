@@ -1,0 +1,28 @@
+{
+  "text": {
+    "documents": 171,
+    "expected_offers": 367,
+    "rows_seen": 367,
+    "accepted": 367,
+    "excluded": 0,
+    "missing": 0,
+    "surplus": 0,
+    "by_status": {
+      "accepted_text_validated": 367
+    },
+    "missing_refs": [],
+    "surplus_refs": []
+  },
+  "vision": {
+    "documents": 29,
+    "expected_offers": 43,
+    "rows_seen": 43,
+    "accepted": 43,
+    "excluded": 0,
+    "missing": 0,
+    "surplus": 0,
+    "by_status": {
+      "accepted_unanimous": 43
+    }
+  }
+}

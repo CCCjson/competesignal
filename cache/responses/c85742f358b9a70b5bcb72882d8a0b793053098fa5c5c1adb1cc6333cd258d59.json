@@ -1,0 +1,148 @@
+{
+ "key": "c85742f358b9a70b5bcb72882d8a0b793053098fa5c5c1adb1cc6333cd258d59",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f373f1b4ac7b93ee94d77dfe29523623f2942a708c7df88b36dec6da8196b164",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "7aff64a05ef7"
+ },
+ "created_at": "2026-12-19T09:36:01+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":30900,\"tax_amount_printed\":3090,\"previous_policy_number\":\"POL-AU-793638-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":15200,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":4900,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":10800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 30900.0,
+  "tax_amount_printed": 3090.0,
+  "previous_policy_number": "POL-AU-793638-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 15200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 4900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Harmony and Sons Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 10800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 5085,
+  "cached_input_tokens": 0,
+  "output_tokens": 1750,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhcCxak2xtsZsQXrm4",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":30900,\"tax_amount_printed\":3090,\"previous_policy_number\":\"POL-AU-793638-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":15200,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":4900,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Harmony and Sons Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":10800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-08-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 5085,
+   "output_tokens": 1750,
+   "output_tokens_details": {
+    "thinking_tokens": 865
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

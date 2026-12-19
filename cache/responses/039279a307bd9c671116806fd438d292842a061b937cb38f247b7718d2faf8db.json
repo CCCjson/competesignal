@@ -1,0 +1,142 @@
+{
+ "key": "039279a307bd9c671116806fd438d292842a061b937cb38f247b7718d2faf8db",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "438fe44507309900aca41f93eaf75046ac95901e198b199814a719841f83894b",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "58f7a7738f03"
+ },
+ "created_at": "2026-12-19T09:53:11+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-87794\",\"RQ-60843\",\"RQ-96513\"],\"rows\":[{\"source_ref\":\"RQ-87794\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Sunrise Trading Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":10700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-08-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-60843\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Sunrise Trading Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14000,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-12-16\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-96513\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Sunrise Trading Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-07-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-87794",
+   "RQ-60843",
+   "RQ-96513"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-87794",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Sunrise Trading Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 10700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-18",
+    "date_type": "effective",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-60843",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Sunrise Trading Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-16",
+    "date_type": "effective",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-96513",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Sunrise Trading Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2735,
+  "cached_input_tokens": 0,
+  "output_tokens": 1391,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1gJPhavDoBFV5ipYt",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-87794\",\"RQ-60843\",\"RQ-96513\"],\"rows\":[{\"source_ref\":\"RQ-87794\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Sunrise Trading Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":10700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-08-18\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-60843\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Sunrise Trading Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14000,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-12-16\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-96513\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Sunrise Trading Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-07-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2735,
+   "output_tokens": 1391,
+   "output_tokens_details": {
+    "thinking_tokens": 547
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

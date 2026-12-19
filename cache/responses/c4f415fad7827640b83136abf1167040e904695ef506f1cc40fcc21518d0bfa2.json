@@ -1,0 +1,386 @@
+{
+ "key": "c4f415fad7827640b83136abf1167040e904695ef506f1cc40fcc21518d0bfa2",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "01fc425feb43773a8fdff8c4165ba994a1798eece97646956acd074253b7c919",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "8bf05c40bd79"
+ },
+ "created_at": "2026-12-19T10:05:43+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 17800,\n  \"tax_amount_printed\": 1068,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 17800.0,
+  "tax_amount_printed": 1068.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 11800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2490,
+  "cached_input_tokens": 0,
+  "output_tokens": 767,
+  "cache_write_tokens": 2487
+ },
+ "raw": {
+  "id": "resp_032238eb081a2ed9016b2656f40d6887d0bdd83b3c0f23e668",
+  "access_programs": null,
+  "created_at": 1797674740.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_032238eb081a2ed9016b2656f53a5487d090a507b70c97709d",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb1ID2An-9mLsAOjXxWwq5lKK0QwLlZt7Nwq1XRXGrhNopYljjYuMDGWPefiI0IqpJ8GjT8xbLKJ2QiCHr8OlGgERMYyB2pzIJ9_d8TTU6-dbSeLFq8fU5y9YlrXEXOh1JQB2rh3xOjVCe1CFWH5kgEAdz7LkaA8U2_pMfxboFUVm1Q3FVILNG6XeSH44yydlu-AR-sMHY4F_4G12fOPNnZ91OrFBIWzmNFmwVRnvBHG1nzP0NhUMJfycH_8elC49_C7MHDNv2aMFnO9ZOpFCrKL8R8ipml2eKHMeQ0AiDOYMoyqNOLORFITJOM4t3L7zW7Zx4akzYsymAJTGhk1WYpA84upGHhDpMK4E9i8AABEYel_Dpkfd1Rtj8awcS6DfKPrrV3aUs9f_8TuGJp7NSrCgD3r2UHqiarNjppNgCjnyuHyM9fwMKUfq4h5bVST9_P5FPOkWLerGUpEtNelJ6pnz9nRR_6QDGa6now-kblrO8dUndx9nsxmzB3iwKCQRwsNpma2dh2Xp2cGUtgIuF3EZWFOdiXJGrZk_U_lzM33l63XVwFWqI9qz5HtLM6cwUFDzdC6s7l-M_AolpK0bjHzOyzCmfcfEdvtswNH-a7MM-5i6TL2PmkYTYaLdA_WWLRb7RVIvhX2OQoFa4ytTdA4OkqP-1hqi0ZDDvSKyNmU0zvJyCS9LEEMF5MfcgT2AU3C9u3zy8NsJU2F-pbU2h6zLsHWAKfjzFpEUDsqPiAuFtNekZw9pmxFkikgKcNobH-vnAiNf0WNROCweMTdro6MPLkA46si6T0HwxR9P4PyNbZRKkszPx2IvN3LGbvDCq5LFeq2Dc82XUCfFiZayu39GKTNX5w8ZG86ii4ZPUbPBuM1cwBRTGJt64p4m8zySywK7bBkbn0eieIsgG5HTqfuBVh0nxJRAiKTuVuLW5TcbNSCdqgxxwtntEG_93AVVSo5RJnMx6cM01Yp030EB8xZMiGi1rKZczSR4n3QW6n4iFqeBOAAXWIUyu7j2lTjkyoo0Fd7meoxr7sY6gt2A2W4npB4vZaMLc5rV3P7LWNGvQ6uNU8oyGnnbTdXqr4S0bpEvu_v19H5LrLqcyNzXkk7i2q3zNXfBQkrypmRdAo6Ui7uvrStPb3vZaW5fPZZzjFswgivT8F7jUxDUQ5WZHg5uEGuSGNXNh2MYQJpWfiAaY14jr_pLtCvCtrhajKGPISdQF8hmgUI4L-UJ3SKH6Zv1uVP5gzVRUAJreHrjuIsqjyl_XhVWlyiY5L2BO6DWjgMZKZT4gDhCLumrU14hzo7yC9Z5dbIwqDvWtiwnPAWKa1keMuePFeW0SxTgzg8t3a8zv1m4PkenfdzHRvgCNb0YRYd-dmBeiC2Du8KqtxGqikBECimswIp03_5wIePdKh6W-yaGYgFCPqXEZp1F0T7XXg78mrO0OsnBOt0mYUTnc9kJmgkMEjo-OF1Lzu4Sv1HIz0JRaIckVHmRgDwB76ny2k3U_mjZAUviQ25KnTtsogFwPZRwzqQU5CMS7vjGEWcnI7frtmFagJCdF6lI-GEO0WiJrnrJ6xQzD5p5usjrqXgRbd1E_RJ3zdX4CUto4CwwaQctlvRFFLFMgVstsDCnYqddkPBaEosuMbg9PVdPZjL9CXWY4OqDbgwHVrd6TglMJt0g7jLJw4PuzxhXRaoP1eKKDIL79nh2fkyf7zcCi0JzX2q8x43Dwmg3pBjkjg2wEy7nsC-xaLh9nQMC7GNDibFiKALYuRB_sHkc-nyjgjkqNF8a1wEm7PtIcmGZ5Yw5NDrvAexAlrVXOsITE0KgevIfab09bnrNT79qzPbSoqXgLpAGZVQSesIN63jmOs4ntHr7Ye_RhPnGYJ3I5THE505HtqfxWnEfP06KS4B1ccE5lfMuqMdP-K4PThedJhM0UFWio3f2NdvLM8sYezSCEGGbnqSFo-2KoC4_EMmIx6clEdVCCnlsqw3fClQktlCRwVV5zf1cPILFfNAxLLQVX7n3fQDxH9_DcznrwZ1n3BwQBzVKH88qp91_vJ3iTYe8H6aREVMX9iSjCMvgBET0m2Gkf6uhN_DGNKKLqWIU5xmFJxk1_14vjVGix42_EYdYfIAN12wkPHfniL2-WCJIMw_gb4-EwTZEnTFS2vmnN6lYMcRojgt29riGTs-vslsnAjE1EFKsyIrypkb_RJJqJstx-1UW_STFC2TGiGcLxo6r4WBWclBF6p9_eo0h16SY4YVOhOypbqHFngOnrC5720bgcaToAXTrPLAQUFOnxJrGlWLjI2TPoid1IUOX0wKVd47aHJJA6RTaIL0-H27W6xQd6KcXkGddSYtp27loZRknRdYtoXxq_EEOyf8sAL34lXbjg5qEYsn0NAVAw_C0oStI9r4dsE72GhPmo0igwtr5QcJw4wOBPaY5hCnMAHf4hmtYLpkFQDi2q5cBZjic7Uh4U_gmQ7O8FgV0n-WEgLqLEsBKZjxCofMJMoNgWY19S0hEoNy0O7b6iV3uUqqGjDnz5_D82nQCq3BNDDT7PcVEDj5XET_CnlkYMznuOsL2eNH-2KFlmo6thoiJOXT6dwCWCpOX4V7ceFSDZM6EWzGAO802qx-3lfub-ki7iUpEcolXVYe322Yufr_NBAPkflnWugC3xINxdijU6bPGGBl9WTsWlfcJhZRg1WxD2CDI1kaAt9fF_iLKjP_KoJkNvY2rA5uabXTgHLzWB6T77K4lsAyVlnbh9xSl8UaUEo63PgZ-mePVjwbxIF0A1-SkwKfH0KP0jUxy_tjcgpo9ST7dPxchlAnl23CEMqQKdqeIZuhJ-NhcKPPKtvinljH1FcpLtbcdeguRRKOlDzdun4vBCc3FGh8jHi1pFUO6JqK0tCK_pCodGK4Ixx3WZdj7n0mOe1uiWePUVv7_5qbrdWakJEs-BOH5wiKSDNXOPGIgioOeppbwINcEhn3r_GytC0bWmCxZjMzKPFe0F9I-t0meiO7FQZf8mwSWZCj67V7s5LxLhyIw4e-Aqf2NaLF326yNJuP7d1f0418T-aFdqth2BwF1Ns6nbqYTdbL05xjPB6vO44YhMyx5juLlX8wZFcjtK0AAyVBfmFp5QkR3XLo_KVLGCMKnOj_vMGDzZ4FIPu3bDKf7sWn_p9ukIAJXOR9PBlXo_UymBw4dlevqQJ1HD4H16Vhe6vzhvEI-eCcc3VmRt0ibhpVgMUQFONOxVPHp7q8AIh7q2EHYXX4U7woR95Sdwgsw5-fkBjjQxpFx0b4RIImfOFrXuBkbe652GMx5p5JZ-9j5-Mcc3RC8BZu8y9-ZiTGzVNxs0JG8NpZjFoAMIRiUCcPeQNusB5mCYkpFc7onzuq12hQHBLdwtdKJF0KPY6tM3WYcKpHBJvRLy3EyPYOgFu8cNHiDNuiHfuGfKgHzAO6IvScQoEscVwfUevgPfxZ6CZqYdmdKKyDkwFrzCg19Fl1QqH8KPemE9AdUUbu2vmhBuOLWVYhcuO_ndVjyGXlaiw-k5AaS_RX7JjFDjY_zkXWbznsU7f8gRPdIqsLLCNjWcXgjpsokotqj9jubuv2rmzonYaFwqCYATrBbbhMXCW5mGMLCyQRKCrBLSjO8cjrStK59YkNbPDAxMp5-CYdY8UwtKTUEDABYvzFJoOxi0Ctlx_XTVq_w_CJPPM9XMMtW0wypAoBdoVlboMx9MPs80Tzz9xzsgLeJuYYczUAYteJVlLCTGOXZx3eTYk3TnrmTpy6UvknLYPtLTSMvtRB6LxKsgCJzzaq0-ZoKfGHiXNqOAoQ1aJA96he_n17XfTgaxA4fXVpFvcChdj5iOxY0E-P-mY8thky9nP9boi0LPVDEiIIn8X8RUrbr3pK2aspqOyBDLnVSGeV5UzqPIuVUrbOoxQDQ8zI7LXsH2rKHBmkzRnNcaum1zSqlrdKfpnBwchD4PZDwrIXyBpFIlJQ-uxE2jfL69SNyyMhTBFA3T3wzbJww0xux4-g8TxNnSVvIi2aqZyTighbdN-H3ZLUJYkEZlnACZ7hLSK4Dz8TCYQrYhRkl3rrskqp8U4_cNDsC6u-6XR5dZzDfXt1XkEI40YCzD0yPKwRcYNeHCMd4oo1E1liSvYURmRklSOKN3UFx4gDNm2J7bmeOtNBsuaP4MZEftshAGiGclTOpeoBFCeUNscA-xoYk5t1MZoRNOkBtIwsPVUlgxsVVpL-4_I8PCdfV7deA4XOfBKkpnAsQgpTXiE_iC9wxs36agh1LLZDVDOPAMFJG61KJScsz67yNjjFYpFiYTJJQcJbp2O83lmxwPcAPkpGoqwz3xeMVaYk94sED2CyrHClMf84YwvW_yuSigqA6kRNXhCjJbXENjzb6gP9bXNRsMdRMk8aIJJ7GUBkftJyLg33yjfFpRVRG_7TczCHAGU3LUFC5r3-sRdKsAJbm5fCFhST_s8bsHCRqh1zYf_fJAmKPEYyrG9E3fBKP-snW1Bub2xG-RZb6XvHKxfEJW1FzCOKhZ48tyE4deF9FeGtBBwn3NzC932nDMl_tBHkz5_nEYSnlRANkTuDCOM-PIOsgzao59PKlYhzB88pScbr24uqoSOjZif3losE02QO9p3fXXIcdgK0LrMQ-0L_oRh2hg9qdFF6CNUTtnh06bSQEJ4UsVFhR_To3_4uV29YFe6bU4NeiX0fCxW9PJ3oglUnaFkSSw3XbDqARYRl3zu1QrofoJmdj3olXlt43uaTf5Lfuxwgomr2JpDi5SQ3ZCBgCq9SwQT7R0bsIZ_MwJNx2A_l9-Vb7vunyt_hIFoUwWvfda75IWvKgzvf89EKH0llGUybPau6nlJKdpb0YUrysNlZtc4O92TF8Y26VWXhSu8Hqa11WP5bZ8tyyr4X3_qUCXSoR9CXNrNBmqJJl_AVyihOqtqW0w63BqLZEv2mU5pQDV1ueFJUU1yIv1v59R_r9K-vZruuPLRqkPbRTtQ9m7g_uYLDoLrLBUIh7NajGwHzP7OkLYBAVyxaz2p0pqBvzRKx7Xu74SCMpc5-j2ZEYxGNB1zbxTRsCL264jUKgyiyEtSEr0ft9mhDeJJ0Ju1CuU874TgVdlUiH8hu0HbipvgW0x7i2aYG4z5XwBi9FedZvT87Aqsnh8K9jXnTq6TiLlRqbl_dpPmM_vW4eRRo9orieo2ikVp7tF3EHAEegwT3lpVSWh9noCixy8lnWRKLW6LM2JqJoac_KoFhyhNb-92eTPM5GFUB09UpWSGOtjAZDqg9IptNKbvyk30XD5AcX3VLFDlP6P-y6pMoxI8nDh9aMuVVsMh6X8rMOl53Qewz46Vc_zsu0zVpEkmtMtb-Rvi8PHrNpArmVG5k0jf4rLikyfOzlygKRub2A8R2ySMNHYAI9m4dr7qabuayeO26_k4VjVhfjd9mvtUMVPOtneGy08E0Xm4z9HuKwn1yOVUMJLNewstJSY-KOmNYL5fsusnGfzDs0LgLTbtBI-GK_dqaI6-90YF_QxfkxVvFqQIsvsN4QjifOUD2hFlINDRNyACxZ_JHunvpf0Lgs-Bu3x5WVDKJPb6wOlGH_WXcIn_6xhdisHwADA_rk6qqxZrzn-3sYDE2mAbWj7OayiDOgGfg3dM7Jj149vy7oRT8cG1GH59Fu6PEN7gKD5U7l148D5HtO9j8BQGfI_4mlsgAS4EnFpqbjk1YExE44iil4NOR7VutwU1-XDmuqGPXuE-VXq41telkvq0EeGMZUM6D-Dt4ODhD2MRugDtc1YLpq-e_Ke1ARyJNTbyB4E8ZfxLiYXzztfMJUqcqoE--tDpZP6XDIOXgwtXjkBpZGpwPLOtOLdeK5InuRIurWfp0DFjMr7N4DVgKsdpJ7jjE0WCWU45vcTj21RbDEBjp0y8-rS6EnVOQzVtrRBr8BDiPUViE6bRKtAnJBCy5i7a_dfYWlBhxpXqDX80JF0eisTGPcah",
+    "status": null
+   },
+   {
+    "id": "msg_032238eb081a2ed9016b2656f5435487d0b06b7521d7ac5f34",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 17800,\n  \"tax_amount_printed\": 1068,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Durian Shield Insurance\",\n      \"insurer_name_en\": \"Durian Shield Insurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674742.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2490,
+   "input_tokens_details": {
+    "cache_write_tokens": 2487,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2487
+    }
+   },
+   "output_tokens": 767,
+   "output_tokens_details": {
+    "reasoning_tokens": 278
+   },
+   "total_tokens": 3257
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

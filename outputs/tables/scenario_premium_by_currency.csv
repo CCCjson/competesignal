@@ -1,0 +1,10 @@
+currency,lines,lines_repriced,quoted_net_premium_repriced_before,quoted_net_premium_repriced_after,expected_bound_net_premium_before,expected_bound_net_premium_after,relative_change,threshold,reading
+AUD,17033,2878,47905817.96,42630930.38,83431312.28,88725138.68,0.06345131401,0.05,"modelled hypothesis for a pilot, not a result"
+HKD,8521,3481,59012900,51098737.23,44562792.65,50798107.45,0.139921994,0.05,"modelled hypothesis for a pilot, not a result"
+MYR,8456,2034,27707546.85,24444324.63,36683137,40247275.41,0.09716013142,0.05,"modelled hypothesis for a pilot, not a result"
+AUD,17033,1609,27962454.51,24031830.48,83431312.28,87258985.86,0.04587814177,0.1,"modelled hypothesis for a pilot, not a result"
+HKD,8521,2385,41468400,34761994.09,44562792.65,50212962.29,0.126791193,0.1,"modelled hypothesis for a pilot, not a result"
+MYR,8456,1215,17116698.12,14574683.78,36683137,39414215.51,0.07445051711,0.1,"modelled hypothesis for a pilot, not a result"
+AUD,17033,774,13902636.39,11500805.97,83431312.28,85670609.47,0.02684000924,0.15,"modelled hypothesis for a pilot, not a result"
+HKD,8521,1550,27461400,22310356.32,44562792.65,49024517.09,0.1001221911,0.15,"modelled hypothesis for a pilot, not a result"
+MYR,8456,655,9481509.55,7777687.061,36683137,38462200.96,0.04849814134,0.15,"modelled hypothesis for a pilot, not a result"

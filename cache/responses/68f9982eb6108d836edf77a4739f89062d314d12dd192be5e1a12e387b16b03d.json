@@ -1,0 +1,100 @@
+{
+ "key": "68f9982eb6108d836edf77a4739f89062d314d12dd192be5e1a12e387b16b03d",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ef71540ea5f76fb8e40d89c8a8293c81a92f0fa564f851c1536c8458b1fe5ca9",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "printed_c15adfc1ceb7"
+ },
+ "created_at": "2026-12-19T09:37:21+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Silver Pine Apparel Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-07-08\",\"date_type\":\"effective\",\"raw_industry_text\":\"corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Silver Pine Apparel Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-08",
+    "date_type": "effective",
+    "raw_industry_text": "corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2741,
+  "cached_input_tokens": 0,
+  "output_tokens": 678,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArompaQWiG8rjozCNLW",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Silver Pine Apparel Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-07-08\",\"date_type\":\"effective\",\"raw_industry_text\":\"corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2741,
+   "output_tokens": 678,
+   "output_tokens_details": {
+    "thinking_tokens": 380
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

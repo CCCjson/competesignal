@@ -1,0 +1,10 @@
+Field | Value
+Underwriter | Koala Comfort Insurance
+Insured | Summit Hardware Holdings Pty. Ltd.
+Product | Public Liability
+Nature of Business | operates a group of casual dining restaurants and cafes
+Territory | AU
+Annual Premium | AUD 9,000
+Limit of Liability | AUD 1,000,000
+Excess | AUD 10,000
+Effective From | 2026-11-12

@@ -1,0 +1,10 @@
+offers_used,country,offers,median_ratio_to_our_net,median_ratio_to_our_gross
+template rows,AU,168,1.091506449,0.9922784509
+template rows,HK,106,0.9859969855,0.9859969855
+template rows,MY,76,1.046438264,0.9872062244
+primary set,AU,168,1.091506449,0.9922784509
+primary set,HK,127,0.9910714286,0.9910714286
+primary set,MY,76,1.046438264,0.9872062244
+primary plus tax basis not stated,AU,196,1.091614516,0.9923768116
+primary plus tax basis not stated,HK,127,0.9910714286,0.9910714286
+primary plus tax basis not stated,MY,87,1.04452541,0.9854014599

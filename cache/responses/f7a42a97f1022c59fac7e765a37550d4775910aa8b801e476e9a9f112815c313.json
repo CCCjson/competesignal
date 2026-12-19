@@ -1,0 +1,147 @@
+{
+ "key": "f7a42a97f1022c59fac7e765a37550d4775910aa8b801e476e9a9f112815c313",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "438fe44507309900aca41f93eaf75046ac95901e198b199814a719841f83894b",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "58f7a7738f03"
+ },
+ "created_at": "2026-12-19T09:58:43+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-87794\",\n    \"RQ-60843\",\n    \"RQ-96513\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-87794\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 10700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-60843\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-96513\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-87794",
+   "RQ-60843",
+   "RQ-96513"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-87794",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Sunrise Trading Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 10700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-18",
+    "date_type": "effective",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-60843",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Sunrise Trading Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-16",
+    "date_type": "effective",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-96513",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Sunrise Trading Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1756,
+  "cached_input_tokens": 0,
+  "output_tokens": 833,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:58:43Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-87794\",\n    \"RQ-60843\",\n    \"RQ-96513\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-87794\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 10700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-60843\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-96513\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3vXUXwkUG54vfjD2qVcnf7iWpaIBfaIKa+omTH7A6RG0pHDFnq4vQgLGZZca4RG5sSzhJ1nrSuqMBJXpUiSsO12Ke8MWEr8rgdlgBktf5qOP6vwS/FX/aqGQbsjg6D7+gJ5DUL4DEOCEuyL4pO+wi79UH9ISbl28mCI/WUg7cgxZkOaRePRrXyuEGT1Jp5onqgnPNFwWM1Kihv9Aw==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"broker_comparison\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"RQ-87794\",\n    \"RQ-60843\",\n    \"RQ-96513\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"RQ-87794\",\n      \"insurer_name_raw\": \"Bauhinia Mutual Insurance\",\n      \"insurer_name_en\": \"Bauhinia Mutual Insurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 10700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-60843\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-16\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"runs several restaurant and food-outlet locations\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"RQ-96513\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Sunrise Trading Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-12\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:58:43Z",
+  "usage": {
+   "initial_input_tokens": 1756,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 676
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1756,
+   "total_output_tokens": 833,
+   "total_thought_tokens": 0,
+   "total_tokens": 2589,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

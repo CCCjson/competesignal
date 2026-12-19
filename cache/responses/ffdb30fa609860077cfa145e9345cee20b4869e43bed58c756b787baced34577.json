@@ -1,0 +1,103 @@
+{
+ "key": "ffdb30fa609860077cfa145e9345cee20b4869e43bed58c756b787baced34577",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ba47d60a2183e06631367dfee780b6422178da987ae807fc7d239ddda8c5b686",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "0be2f5bfa567"
+ },
+ "created_at": "2026-12-19T09:53:07+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"JUNK BOAT ASSURANCE\",\"insurer_name_en\":\"JUNK BOAT ASSURANCE\",\"insured_name_raw\":\"Victory Hardware Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":13400,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"11/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\",\"date_raw\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "JUNK BOAT ASSURANCE",
+    "insurer_name_en": "JUNK BOAT ASSURANCE",
+    "insured_name_raw": "Victory Hardware Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 13400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "11/08/2026",
+    "date_type": "effective",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium",
+     "date_raw"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2939,
+  "cached_input_tokens": 0,
+  "output_tokens": 881,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1TSEFdmavnkGzKbkV",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS3Q8KEAgkGAI4AUIIdGhpbmtpbmcSDAURqgK+qFrRZnVbgRoM83LT0goNJx1Lux7LIjAa6zTikq8yCRthoCUtzBT4cF+bPVNcNtzgULFPZK0UPbC/n8vsUUW4gJxNApfHDZ4q+g7gGYb+rMobPUGLKtgx+rDpWWJMumexD8+XTcqbi0GMTHcZUH5UMlHtRz4m9SDc11U/pUmObpmQN+ZYDcfa4xUY7fnbiiVY1AiNdqRsbDawuuLJq4VXreVPUq7OGgiaDY0cVID3kVt5tUXnV0/qVT5EzxRrJRVBAPztujv67UAUnulLtok0WwPqw6cMqwjlPxvogpwoot/0bLYL0JeR0NQYDgAgMlAASmzdS/1yKQksAsLOvVS2K9aQFUW5ej0O7lvO6h80xhHUvJrRF2gzKh0oyIuaZT1bde6reqnoca8APwwNtsN6T6ja7zy+1Ui/9Wm9WK3CLb3DV3O2R+69NsWust+MMzdWqZN42lKA0tZeZM0RfUhC0Y5IX2BswLC4sNv39/hztPONOc8pRPxgJUcEiAUw40SUJQ0uDZvY4hudXYxpZf4TftW5u5BnC8iewA8vGEJ81JUDKTWZo8vkhUDZqfOE8HfAHoN9Sh4S4liJkxS/6T1YQEleAtSfn7gPSbYSLyx9alcvjzPFHo/AbfaiZ9K9ASgaRLayUfb8WqpdO7LhFSjRtivD7hcyT2rWhnBpwbsdJZcjIP0dePLW51TL9mAM+Baki+FDxNv9FLH55MmNJ/cquYcQMqxJLTJnjfRXNz9jZJJ8In2h+WmvA87FXLuo85xRBraoPIs8Q0LKYsJ7foGpe1Gs2Y+1sEgEsaqYenJJY5e6gDvDQVkZqBftzIDxrbZ+Hi+bLzaUt+lA8rqm+nbNhFuF8SMwCKb3vwa2onNTCEuoNh8yVfnUttMQ2hu1aaeYrOx4ncHuelddGvHgipCCvzPqhTtV8/L5lCTsdpDG6uE0QPYzAJin3jTqQfidej1a/tPVvUtqZD62agcz0xbexWnrTo8FXOQZEBFfw2+4C7mMAwCdeazSIMI0V1Y9sX8j6DAEXu1eWSHJuH9qU9SFe56qY1PXGHyOGcQiYMoHomCfvjN2FMjDrOQvqZwDyc54zMRVRDz+zJMmNjVtL2/T6Dk9TWU2hrzn6bGO/1OHty3JF/fjaupnwXuRfR/1IoNVLIxdVjaozV9HbDp4GdtHIaq3zCW1yPkonZ37WCRbAvvxKZiATj7/VxYq+uKRZhSx8d8rlZz8+VBRQ1Edk5okPOlD8rtPo06vHZ2kpkX41knIrA3VmgQevzufeWTDBChRP8CrQvVflgr7Jx/7lrEAlnIdYRhtlsSC7qEV4AJHE4ccPz+PiMs1DqUNSzSRg8wWpGbJjSH7Cr5VCGPo3Kic1MSJvhkTKXfjV0rueD5UFV3VaCxhqkAi3oZLbDxuz58PsfTtR8HNrRolhNEw0m5ncVWIy4L6OjegFkmRIuk2AxngktVG5WVGL92tKBz12ZuN/s9FHeF/dfsftfocFqwtDlgoaw51XBvUoKlyv4GeK8WkcWTyIe130EW3tnXWBIHdJ01E0I5686oE9C0NX+rbCORG8V07vQH6hIwAi/8OfBDmB4B9ZX5sh4KYNBPqNchXYosp5b74RK+GDzijzcvl/jtFXhHRiMx2Srv4+GbIvf72MOC/4bp+uVOccQ/P0Iw8J5cISFCfLDPK0IXndk6c722OLyKeNuZd8KJ5A8mG+ZqT0LoX216MB5/dyAxpAm6JwdYlJWuHioQQCdNBKfducPMeBUpZp1syzVcNS9eLGKzDz6BIIHVdULqkRc97Ssmbq8ZJ3WKs3uOXBbQ8TzkgCngqQlHHKJfZfDyuLEv4W5ClYX9tjrQKhPTVoycV3yFr/ZcZr7mjZXBsBgeEC7z/Nt9MKCfcqpL4Ym0rEf/wy1Of3TqshjSNuw0He0VQdnn0WkVcxP1S0o8jJPXgHRdqWA8g6XlQWUOBpM3iZizYtnGd849ssxoSTnB6FyrzFf401RTM1KMyADqXP7xGBt6Pge682hftee6LzT8Lh1yXwnpQJNbU/oHoSXtHd3Re6GZUezalG455EtSyLg0juvgkaYZVdaM5qAjZxJMTx+I8+r1FeTrxAlYeH5TOMDHqL04wqjDNnPoOD5vnYYBg+TIZB8JpUbJL/SPE1iC8bwRA89c+M8p0Kcp9WLxFPsoIFJ7D8f8xlDVyOI9KHTOkBgbhjEuuDZzu5ImlI++TSEBM8HulfTYIgBbRCBT5xQ0FzBO9o2gjqSYGeDU+vh74d+Jq3z2Q1jO80AKb/gP3EmFPMsbLoRDZnH8oqhUbnt1bc8ghUne4f47G/KQGyp++ik4jOquP3H3LVDvOWo+xLxW5FONw44/N4HsMFXtE+WfNuXA+CjsSA44TNtirjhN+heTxIzvQSZrvBZqgp/cRqplyNmRRi1qZbGa5WBWYb93Ir+6lVjqJEpXfNmeGMbamTncFwqedZUZ6J7/9wpmKL0bKRm3Xhj+mIdJyYc6cq3L6j0fJTUB9XQMWKNZpJf0GccmricUe54AeRqgYXUnjnMWCUGT2sJcGIzX2qz1hj79uQk9KCyLVseTtd/qegtl2cNwPLxHOWeP7CBhM38fuHmU4HvOFJU51Dqe3xtQHvwRiofVQoVzENN4s7FkIAl6p7DJMWxEujhQYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"JUNK BOAT ASSURANCE\",\"insurer_name_en\":\"JUNK BOAT ASSURANCE\",\"insured_name_raw\":\"Victory Hardware Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":13400,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"11/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\",\"date_raw\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2939,
+   "output_tokens": 881,
+   "output_tokens_details": {
+    "thinking_tokens": 566
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

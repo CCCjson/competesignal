@@ -1,0 +1,407 @@
+{
+ "key": "056a0d346014c968c414146cf38c31af84a831d291af619dc64c4b180de1cc7d",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1057969b475a02902e6bf5f8ba51b5539076c4bd19332a7a1afb8df8aef12924",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "262de491c909"
+ },
+ "created_at": "2026-12-19T10:03:50+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 36400,\n  \"tax_amount_printed\": 3640,\n  \"previous_policy_number\": \"POL-AU-413579-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 36400.0,
+  "tax_amount_printed": 3640.0,
+  "previous_policy_number": "POL-AU-413579-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Eastern Printing Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Eastern Printing Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 7000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Eastern Printing Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 10300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-11",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2706,
+  "cached_input_tokens": 0,
+  "output_tokens": 901,
+  "cache_write_tokens": 2703
+ },
+ "raw": {
+  "id": "resp_04800775a8a7194e016b2656819a6c87d0804f0cde0a00fb5e",
+  "access_programs": null,
+  "created_at": 1797674625.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_04800775a8a7194e016b26568354f487d0889ead0d1f8e53a2",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaDIfmy1bPG2KjeoUu8tWqW94qfxu6j-T0YUOydVJ4V52VmoIy_cbkB7ypp4TkEz8qiUt1OtWu2IMc61lRzJ7IUlUy3A-ntkEMPIc3U7fl_BjXSdEdAHqiVjrDYgRRGCivNqLGe7uxWn4GPvrRX66CdmRdRiQT9fb1XpqjreEzNgPbKKQL9HoLl05itlm4sOapFnqTFarGhgGQ8lm7O3dRMlK98t_5yHlBGndT4rU_7vZiUZPvUccHkDSDHvMKHJDFVLFv0SjS41-w04tcIcnkJSXWdLe3b3MZmhHyNOQqS-pogHI5OES8wPErX7IAj90FxHJd9Er_VFnDpQLUer0MZwpY_WDtvWAciRiOjRemN5tnne6hi0a4oRtaH0Z5v87_fPBh52ciWMmjSmBnldZAY9ohp8oJWrpe_sVvX29dEGHR4zUShePImdgqKZ9_aFd3AGkkdmjmQG0iw69pJzQgzFlSkOc5xYsJoL7xm6bWd9SBNyKiqdC__nysgGyrvQMRS70a-WuVBeP_dtlD4VPbpbMTMG-7dy2t0Z2mDdM9yFCYfGpBMpy2vI1gV9cwApDor2ek-OlgoA_xklWORlE1rp9m_RuQMdTOvPOX8C2owlWzyWx6VsyeUlNSk7nW6PQjM2PdWG7-APBQk501Llo5shjc3Bg_mn0vE2j0XA8Be-2ze8jmhnCSGvZLjIfw77scPTOvxgUgvLEtXB6TEX3PZzFs6QLo8eQEXKhVAi9vjzd9FVVhhVKXSoN1AOhDexGHvV2KvDWqKEMjgCYy1Jl6jg7kYeBopggSLqERGXPxlJu09e5T76TOmhjrg7fHz_66wUC7Fzkv4B0ZqnpkwPjTC4yNIMoAFAE4RF6V5nUreyp2Of7nlPFjOVAFgYDSZ7SdCyF1X3gsRQO5Wl5s9CfaAGUqvT3H681nPxk7lTOYoSYJ_4Ec7dBsWWaWu0iGMSKhwFPLNyKLNRZVhMsjXlbS5JL0-9qh4Bbdyx29_qDSxVQ7hZUwX2p9BvrmSfsA6Cf2Z6bdra2FaXZWoQxKzjlYU28WYgbyqAkyGohOgsZCrrG6VPvnZ1Q-w8mAMkcS2E5UWK6Cl1eX9AIUQDGs68Ccnjv3zZ_boRXDGAlH3h8kt_WP_Miob8DdRdHyb326h8YHTTZOh_PX-_88Ho_BrcmYT6pUUy9SSTle-eCIyoVe-yB0b2thIQOM7ZTmaXtQKRDOHAfMDG_gouNUbVKvr7zHlHFFlTTFDa5TPE0gyyMjaJrXkeEKcd-AF3Z76TMTyraipLMGqmGMhQtpsRIEsxhTcL95urBNQJFBPiFkUWTllFCOFiZ6FEse91FL83-T1NrmjiWAgQ2kSawAyDo_Nybb3ELG3VmQMRtnL7aDi1zSeGe7k55WXq7wFL0GlzpTNsoepPtQKvzDpTxeQo0efiZ5uhd0W37Q2FbZdJxIJ6l4UZUDvFjdafJHz8YqnmE9DXlJhyM5Yr9u2MFesdsJj-hLbX5GbjhV4zHipT5r7WTXu9_EdCHA6p9gkDNqQjkwPl79UySAJzNZHlVmiis6m_uTWec8CFXW_HNnC4d4QXTW9gBTBKuAsYROMt_X50_5reOeWYgU3JzGwuRmKSWtQDPzofdo9maVz36dvNXeXdzj95DkD3PeApm1E4FfV5wc1Q3ncUKHXBq3JLK8QwskHUQjh83zHfLvzl4oBCTu7yUeMdMqLPuNg3Dobe8ups3JwNb2LtWRJw3RWoeTrCX7fwB6Y9kh1aOdxkFomIfznuMwvoqYPsaIe-cIvc4i2vcmKpyl9KJ1a_CNbQZRQp96iQXhHZvZ0uU0P8bEfxzqaEGr7NNz9oe6qJ6mK0uvqNIUrzWCZ0u-rAx9kpSf1E1_kRHDQDiGLpeh09finka-IHWBhmtI5_eNMP06WgCI8UHDmnQ8jsoK3Cf3RSgsd0WuY-ZQTtPhSsg4I0XFBikrAaPOen_5YdQyG9oL8wCdtSmSiCKDyNAKAqVNH4nyXEmSah2jPcEk9uccEfS6r6AeKBQJSFURsnT_yD-jlz4U64gl6Biihehe6NJ1TL2EogSM0rBYCei2BDpZ-ooQUlFH708dWX0MWr08TWHDbgHG8GUIA4mKr3gXPt6O1sVzIwtHLJZ6JS-yLojO5uMWhs25m_OvNhOXCbiBVAWGxCjf3LcaVWxh8qe8zPCEJqLaS7M5V0MBg7prulxwaid9fLtW-T89W6vdOfILb5NNjdbXjeCS2ouxqsmkUTJbbCBxFpaeeOMMV0c0EonHoIrf0G0tMFPBgStAigVDlFUlJiyEq4RIQ2s_cZAk_427OT0hSL7wYxDGQY-DDW_U9ha4pKwGmt16bJtSlpFKXO-Myegbblnstovue93noBCmtcvUquRx_Vt702OEOuz53a8zvxKM2WrVBwhrmyuWb9gYtLOJ7YfK5W0DKcFqYwFMfR5NInx5Mr0JeVAS4yByRLzgtuzfmWvKjG7P9ZPZWfGbQfhWaWPXUFm-9Akdvt9dwMIfvvBad3_qUO0VWFGUSh8oKKFfLT7Khq17Yv7UmKokDEcHFffOt_MFgUkydFFSkVcumUWML0-p3zLgFBsvUrYe2IneNd5JW9NCvew5Fhz21udGtVRlYmvwXDeKgXdMIt-BYGIABJeGJFIspBQ2gIrcE1NmQCEB4hyKvWahIK-t2jKieXOPN6ghHJdPRaH4xru2Ihg1WlC04wC-mRWHY04XAmX7bYjSAp2S7O4b9OldlGUx9YKTU76-DlLQXB8T8WQxtZAjf0QyAJDtEnZq-v6vFaB-Xi-isy6e7FPIGFMwoyL-IGpAoY502lsZK4WcIzhJXnnUNarAP7LTTmkrGj6lLtbnnph3EzJlRi7b4mQwfHwLOwZnkWb3_oEE62-P5PR0Oeqrd3d6OjR_jW8YPEEhADoC6tFvm-9EvdErEjZNSYuK-wO7SEvRQLFEz4ukOVed3MTB7SrqhO8xmueBoiM5R6QKh4BRC11Dx5DwJk1emgEvJpQEzO4dCFHR5_equgIFNKjgw_xHlsVBfGnVmFabwTjcl1Ma_FC9MEYpEBWP9MzlldNRIQfBQp8mGo08mVxkxUhOVOxLxV_i4sU-XZDATCUxnGvcDRBjmM0kf1aw-4hU_W24sjDalG9Jz7VRktZPB0lib1KfOQnxf59LNCzSIm4dYMovPbM6fmmImCkc4oP7dOV6qKrkS-o0HpstXJ8V9njmIqQV_pG-bJY1mccLQZd_f5YWXUfG3i1wn06DF1qWQ5qSRuQlAKWljo9Wo4DojuCOUkYqwHBUQgZ14Hsu6Q4CWY_Rd-RRmqh1YBQMauvRVPJ2c1UfoR9lzolMcBOTsryuXzmveENFGxhu1W_cvm_U0VJ7c37ErfiJjHvlCBEawhzjVzh8C6nVhPpRVqLnfqduGackenOQ9meGl_dLIeJKByZNcyU434T_Ikru1gif8GgQ_W7Nsge0cABwSnYmd3YOG5pA8xllpRi7wJWXm7abafJmtnHLSEgJeuL7FJDg0Liy7W7bEN0tfO52khEf2w5pyuipoFE7hcPgN3If-xrni1DPjhLRobIovmmTc-jcL3vV9i9c0IkvmYjFmmmn0areIwc0ndm_Qe5LfNv9E2s-6gbmjHoi4j-StbSRgXyUQo-tS3cUJXbmcBtE0XeF5X-Tv5UyoAgF6lUHqQYV7UcoxtutmdxahgfYKajEkbfANy1p1B9KujnMPUZQpqhhFQjleQ1-msPDBV6_I-zuy_MuanbTmQOdvikSd2HOa5IHOdPgBetWzj8EWykLEwWaZFJH0IuUgZuh-jjq2iSy5nL_-_zRljAABdiqezVMsJzidFxk_vPxwbItncUx1XMp-S2QqEPzTGqO6R4VgVRyb899nscbgmkdrMaU-EMvYzE5JXU-fB7Q7qhONjx2U2V2LHcU8Nim3pyU25D-Zm-Z7wHNZ1AH3gBuahOlO5cg0heNk5svyvLIadqFXlzmqmdI3Nc-Yt1h2ctZ-R4DyJG_zjrox7WWGLvXKmg8bRUyJ8IIf35yE0chXnsqOLyOEhtSXUHv8QMEA3Ql9q-WAhAGYNvWz5KXvVGJ4dfb7nxf_Ah58wiR_wXtwGju9N_EOYlRh5wUJ7UgRUaEz4PeM_HzrJokZMXVaDUJWvtnY51CHSNpO0uP2XH9zJrcgNjipmHsTXhQECyyt-9P-nTh52gwoLMMg9Iz2hcXRPR9LSGh9Y6boh24NZF-7JCUmcKhFo_kQIa82YVxBcn2mV_Av434vfE9iB5JvR0v58tQyTSmTPSzZ1d1gbTzvoiov2kR4uivmmKpnHIL4PS24QkRKyvOvR1dPFx3XS6u7EfrdL9G1fw94cg3DDflwX7i_iP59BZIjXyhlyGx1cYcU-vGtR6IMtmmg_5nmjI2kBwDdsVT6kQp4FAaLVYppDyiluKpmBGGa2oxaEyUTdcgy5hghWcAs1dnvbYdzODrdiw7QqD9Y44ye0F6bh-HOoN5F4d7jKMrcHzMBJdY05RKLWvfxTDn480iWrvTgotz2TYQG8hS31RBfSk_XcUsq3Hb1pKr1-VTP05WEpVc2LmO4W8VbAnuCKHVSpOXjA0lPLQom157uwIWijflQengsA1PYaDEc9GL-V4JD1j4y4eGq8KJ6MpcTCAtV7IIKQb97QBjmXW7eIGQryJeZdIFZkcsGUaaXIVopuO4Pes4NASHLUe-q7xwnhqjJpGYSze2aG-MsjH5u0zIKTW0U716TiiDeAJDrNBC_no1sKfoPlAwwESmJhovdaC_By5A74ZqBwO4bscLUZSDTosEnNIu9OvCt37YFkqi56zpBB8iWwwFl2ORHLbHW-7zDtOE66e3Iv2AgLcr1o2li-HoXWnJEe_H39_mkNj9SwoKMx5rLJdLIIth-D7NjId8fVD8kbgoIEfglGzLdxy_JuGhxFo9TqOUe5ZesrcUE6RRul8tXAuU1EROTY5zP1Ix3XkYZYTfxNvsszNfxg2ewpVh1JCzgiE5_p59BMxwNdUP03lDrOoMg6ktMOIkPpaGUpHlO9gGHENFIzxibzw-SSMDL_5nTFGaz4lIsuYNiWe2HtUwx2I0bzCea_xE9t-DHGsYYDEwiTLQXHR22qggpoU3Nl0d0NW3BN4IsxJfOK4BBekEIQgrIpJlchpqlNQZ8_Sv2N_VMDcV9TCQsz-xtd85gdB91SOtAsqjnlJi_w9_lfgKlr6kFEwaklQ_W_Z1eCP5jwou2ysn1-9Qq8SHApgVdPJkkKNyWn2Xy5r4SPYtiMZOoYAiaJGKpGi3qUDOhP2aGHAEaH3N3mP0prfbU-H3rp8Hnuj6EJRgHR0H45elr3NpidTeBidnIzVrIq1xyZj-r3FnKY7Ne-x5m37UkNdT3hEBMM8r7vyvDwHQkl3pGXrV_ocOZvRsbyCXkUczNifLNsnyMF-HsSdrOERwYGOxCBGjM",
+    "status": null
+   },
+   {
+    "id": "msg_04800775a8a7194e016b265683792487d0a599825919081f9a",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 36400,\n  \"tax_amount_printed\": 3640,\n  \"previous_policy_number\": \"POL-AU-413579-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 7000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Eastern Printing Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-11\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Horizon Insurance Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674629.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2706,
+   "input_tokens_details": {
+    "cache_write_tokens": 2703,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2703
+    }
+   },
+   "output_tokens": 901,
+   "output_tokens_details": {
+    "reasoning_tokens": 230
+   },
+   "total_tokens": 3607
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

@@ -1,0 +1,428 @@
+{
+ "key": "a04e83b140429a6f70fb6d5e3547fbc3118a48eeb747b86e22a0df2f77c13592",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "11a8a1c8fecd798ce20d241aced13ad02d9296bca06e6e1140525c57d59af60f",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "8461e9cddc2f"
+ },
+ "created_at": "2026-12-19T10:04:02+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 59300,\n  \"tax_amount_printed\": 5930,\n  \"previous_policy_number\": \"POL-AU-216661-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 13800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 59300.0,
+  "tax_amount_printed": 5930.0,
+  "previous_policy_number": "POL-AU-216661-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Furniture Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 21900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-12",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Furniture Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 8100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-12",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Furniture Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 13800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-12",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Furniture Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 15500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-12",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2776,
+  "cached_input_tokens": 0,
+  "output_tokens": 1087,
+  "cache_write_tokens": 2773
+ },
+ "raw": {
+  "id": "resp_019fc51d369340f9016b26568d97e887d0b8c524e9b7d139f1",
+  "access_programs": null,
+  "created_at": 1797674637.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_019fc51d369340f9016b26568f2c0087d0946657140a4dcfef",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaPdMFOIfJIzSAKFTqc0GhnOnkSvnFSqsbViKDDAZASXUi3sFJsii-bbgw_nSt2iX7HeSeCnfLeRxctRIR56229w_alrHUxOiKedJSfZ_qWyIDM3L1UFRMr4QM_HPIBYjO2tUNHRzm_ntteBGQuwgnftxVN-RmQgmQEyIrPNLtWMp_TZiP-PL7avV9FgRjmA_anUY8IWNlDK3VOr3_PsZHZvgWQ8g2EhGiAFln9nwR04VY9-DIHMORhXe_NEeJLmmNC3ICD97765amG-xQ4RTMXHbxAqu6RSNzhPNnsirb2qTVXxRx4M29b2yIBZFkjX0RX5f4dXWV4o6OCchURZKsAH8lJdBXxOQZeZr_H3xu_28WYcJJ9yrUIqoYBDWjwSeXn3BaTHR9-biBAq0aabe_gCGJT1LStCt1aMcbO15r_uiVSE4JTYYBww5BWFtDO-PSx17hK7AAYnmwrERj_FLUT4wt3yBAMAz-5ri6i5_yHwHo5nmjDxEX7YKYaKLjZcYTkEGzvS8ta2gI3t7I7nonTdgMYtSmkSvLOcaQN4vmh8ORILZWN8jQS3c1pAujKIQ9IK59opVDi1_oCjqJudRKB_66s1OlvlenTpnS7Op-S-xJrfKFp41BUwzZOb2pu_4UE-xD86XifzyroXdIMZdpd1Il6jRjJWznR3hqCc7xFrOh9ZhMSei817lNAgpKswez8eARNRTuFMh9kuw-l8POpXdw7iT2MxDcDi-jcY1lIoyP5IXAnDNkxdXeUbzfNHChAbUJsp6N3n74zEbjd8eBdf1773AA7M5RdmwONFQQVVayTxmwjIQV8WXxxJaVmrnnxG1rMnDIIHwRUuU9bWMH9-hsvYmcu6Urr_vJGmbQrXGR8uxyamrYjt0z7TR0nEmtppauuGdD3BlbnILCABQuR_4KiUu_ya0bCN_TU_tRtMKYnESFm2OZiiPph8A5q4lKyrvGUe90p96cegraV2KGbKrg2TjlH9y8e_5bsP7O_s1waxQllcpgJH2ahqiFMYlD6U5tmSow1wUb96XYU1M44xkWItpOV1b3BJktR0JXSAEQn0sQ_4ZdeFrZNJUNNpUsKSr1ansO3UG6nxGqXcWXm59SKse2Uob3BLZvNhIxh3WbWMwpuo_bsIXQm8iMwZ10ZKSECoseuIug6eZMalt4GPkzKS8H35EnvCuDkXZYxIYq24oJlyyo8dJ5oIKRTwJg_F5SRqCp6WvynaD3sOzo-sDUC3lA1EM1ovgG6lQWN7joM8Ywc4dw5pfBzPesAymGXgE0ju0Pp7ITbX2ZU4eOFK0cunbazIyFOG1PX_5lv2NiRnCC8WZ2OUU4NHzg0eaK7QHIMeIoKcLSocYJyovpPWfkmrE_TyezmvNocekDHmCHqdM6shplMgp004zg2HBSjdIroakZiktGrQ0LZH0ZBfNd59KqyrivdMASChXoNyX_HvZCo2jbBKjKnW0tXVt3iYCU70ywQ7umo6f81-oMsHUhGvRybxxDaOohCkJ_vK4cxWqgvfxEQTNV4lVjI_cYqrhc5rfISY98Bg1drW6pMTNWuNW7RGonKRIHBja5wlmjcK6EJsC1PvJgwhINpfrrD88eVqJPgLJL27bjTaTZKdpWbKoXKXooypPIMo_rEIuHrpO7grW_l5uNtYww8yF1hKTt_8aCH7SI1s_-pTmuMXxSr7SgURqH_uf1rJWqKThT0UaIFwB4AiB09-NvsCsUqxiaKPC7VDL0pFl1xYz6sOjyYWkOnBD9go8BHI_Cw-jg3Czp-poqAellp-m7mZGZi26FlTxIqHCabYc4ZDy230JJzyi2K89Tg5Kb2CRuc0yWG4oakpXxE8HC7a0A9z6L8Xog2cs1fhHqU51T6-mdoedOCWsnTIjSw1s0lHd0tDIGL2mvxsb_qVUJQ5n4xjHgFVomXnUuKpwhLr2CLDT1iVemFk15pV_yN_UNpZdhRYrtl70273C0neBvezVvbnUlmKmTpG_hFapbDgWxAaeUc0qpjU0DFz6wDec-isAB5JrS8WPs9dIfM_t3HHXF2f3qS2-YnIu1A4OG0OIuhEi13DRxGEfXt0w14nYYjhKZBtC1oyFY0UKjVXV9nHsLc75Wj1f3ioXSZYdoz9Hm1c2n-m5TvdqIqX_VsRlPuys8lqEVES2MpCG5bodVgpJHgE2A_J8F_ENal63OsZx2WDmfdb9rYCyLcMn5ToYaooE_URW3cWmUA4KH5u20qX0nudMEM7ci0Th924n3iuW_BIGYcjZu2n-IhDWP859Sg-Gy6h9kVXv8jex_S3Hx7m0mqV-iksH01dHidrj7Qte4bZKCW3FDylyA7RtDlVe5tDWoc8bWvwmjBBrcvsCjwdJtq2xwwmHEOq3WkoU5zQSBrG7-OIiwxhOayUAoHdNK1YLXWHxfYBR7QS3NrJl5y2ML3pAJ16F7PvbbI4K5NKhF1QaHE-Exp0dGyXJ7kjjBvvIsRMHTcLbV3IexFWkaYMXHOZiPFz8JRcYWQqJG0R-cmA45C6YHX0scSuRsXND6qQhvua9zNZXZ2RSfD9aKMz2q5gL22Dbe26vmcF9i3AkPs8bd82LTK0maCDV-bhKIuTo0GhS1gGqs7OoDRIjPFkw0SL-asTjPk8l7WcUzGrE6L4NddVZvjOo7ecqz_VViyUR3qKVAVXws74l59fOFHSqV_dSorYJZiiU01q7Z-rrAibnhNGzTWIhflFLj24VxHOhpZUpEuU5F_P0PQZnHX-A22ndtoFWYU4OoRtOCdiWxb1ZB51_c78LLE5rT6gjoJIvpSZoUW77YS9LOIdw2B0Np6byAiEq7FBb8uNfYrSxmU5p0oaTBUTUPyX6ShsxJtzLKyZV8QNSrlX5wnZvsYkwggrJsc-5UIIszbhJu2Sd6dQwsb_8yCz99mXY-3878-9USagfsRwghYJZ6NZdQbNIk61gCc31vubFmhxr2TlJk2KO_W-DDzHM6o_SAi0ys0akVm6k30xcIDjwIgBYVG-rMFRcbKH9pvCckzFczB3k-aqRF8fr3gANvy2FVjJ_PhEdXn6UrGPj3ZDuzK-qw99vk64G8xW5_p2XtP2-_VribiniFoxZOQ58ivgCVyQTwjE-j9X7D3cXPVadIoY6LTsCBqjNcpTg7_AUhN8-p4c0N6wpXmh_XDSsydbF1wTtExPV2azD_mNU4poTC57tyNw83R-jAuyDlR7osUScy4XC4EyC7TBPBqokgX6Nn8GZ47Lmn1M15NQqjw0_i2ZLT3q5YWynav3roqx7HzW-1YlmEB7C8iqmwEgA086cKvqjSdc34F4n039hh5D958UowU34iMHinpaynFGAWeVON3F4YLhErYSVTyhE9Cmp8X0gMSLZuKbkw-RFsm7pOCA50c2LesNU4zvGCEfU0ekhoy-F5mAEnUHIwiAQVFLBFA_4k0gXQ8SkACFsYiZGp4tYVBxbNYpX8Djmtx1OsxBK0UvQN2OL1uVGGp1RlSbZkh1ldLjhjZnMN7SaIeYsasLsksc6w00zXMUbbZVoYoY0ZWQ61LbFhEYxx9bCxPd2h_h8rM84LLs0BONIoMzlPg8jTt95A0f9ItdkqVSaWu2L7LCq8yolqNrvsXtscDxxExOsSH66ZyOkvNosk3Qk_jyWpsQ0u2HtHTavH6RkykQRopXwWNdCQfX13BI_4cnrV_z3ShszTD-6GeKTvw0lzIYky5j6UsROPZMNGfNrZn-GAuxEErZp_bMPjMUO87itULvezDL_budAGJ2yY--dq-N75PBrXJ-dmWjJton2txk_Hjt5PHZvLsSPYpNe2WN2ztu9kvrAi5v-hzFmwgS6_dyqMQsUiWszmfZuqVzdNhXjaiHn_hbPAkNHFoZLjzTVudFVdrbSZ9SLXjAwP7xbUm2uY1L0VRwpJl5-hbjGru5Wq-XVgtzY1Zqfn0b-uFeR4ThShUES1rgSC2bu9rgMfzaETS-kxc_ueGgQ413A1UC4PV-Kf3KhdHUI-YWl27f3ro2ZXEiV4m_Pc2pi49wmyykPHHS0mFjtsQyAaJWO5PQfKJDKZcXnLOVHl1iab2xgR8TyNfSnMm8a6uH82xb1wk0a9PYebDKwgSk-ZpGjUj2XwJdoiNU8zMHrCzYcz8fu1v6vsiEdrgj4Gtd8sQIbxfxYNP_dsfWGyHhP_q0ZcLv3LYluJBiwc9CaGG9UfFCa-1fwfwjcP-p-ogks3xl9P17oIZ20Uy6LjER_eiYktARx_bp14iayXk0PI3XOpdGY8-e-SlDpO14_5QxYIR0NPLWoeeehxEkqi2mqQXHqYPSorOWMsCt1RRtl4QZ_7K2TVipSZq5DgenlL4ZwPhRFlLyAG3ESaOIx6F3YYEXpsE28eWal89jZYj6idy9xsV-8IH23aEHzqTEe1upXq1hGrHkAYzpOnz2NALJNHTofTxccVii6X9w0s_o4Vj8QYRAJRcVA0R-0sQR5rgEtRRcCP-Ygx9zq20DpgLlLXPkN6ogC8OrGUnuyHkKdmO0w_C5b2Hvlwpzswbf5-t9XF8h0NrdxNTJX5zmRL480HspmL6r30lNYX5G0UimE6RUWWByjpvBbN6AKRAlBDK6wwbpZVA_xALZh19UxMpUKMypnGV7ejwf4tGYNB754pWmYFVnrhsTZz7p8bGLhAg1ImgctojWUczIvijngJjuUZvaTiKyF2yM38b7hQi8PMUu7iCcCBj4gcVWWoso0JhEvvYzhxQhQjHAde7BaKaORes00tmH4lJUdM0bz4RuNR4viqg6Ytq_LpxolULKs6TKm6kWnlfIU05gFEbk_MIJtDA1KDxP0UMPP36WPyKqf_BH_GsdRCgyrrLQvWbaO0wNBVyfStA8EiLrCmb1Ujg5-avzh9hXIijSUeA7JxpGXPK-O9KUIUPLZc49GdTTzFP7N6ELf2hoxv-1Kwyo5BWkVHyrPD4dr_ikcIvw90nnmtv3o43a2E07u6aqTlR0vk14pLMjl5XS7pYv6IAf5d-k1zoBtwvpLrL3FrKPnGhLPp69qub6GvuL5HE2hI_ednvAyar1ZU8v1rxgN3pbLISD5kKJ-5I0QqTsxfA_ELfOhvJJhaCHD19nuy3pNzTB1bDDSA9BXK3Veuf4lrY5n8f1rLQm5qvnfoBBdbKyEbdhcQj3EEREmmbArIwOx3O-CEN8uxKPSoufJTqm4FyFJXpK96kPYqbPAhwTus7AVS-GKKVdDmUhNLM2T-L16xVQ7WrcNvQBCSfrciHoeXAwWhN",
+    "status": null
+   },
+   {
+    "id": "msg_019fc51d369340f9016b26568f4d1887d0a1e523c53c2f38bc",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 59300,\n  \"tax_amount_printed\": 5930,\n  \"previous_policy_number\": \"POL-AU-216661-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 13800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Furniture Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-12\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674642.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2776,
+   "input_tokens_details": {
+    "cache_write_tokens": 2773,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2773
+    }
+   },
+   "output_tokens": 1087,
+   "output_tokens_details": {
+    "reasoning_tokens": 216
+   },
+   "total_tokens": 3863
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

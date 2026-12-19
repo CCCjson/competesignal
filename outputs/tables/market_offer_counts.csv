@@ -1,0 +1,12 @@
+quantity,count,out_of
+competitor offers,410,410
+eligible for the benchmark,410,410
+primary set,371,410
+template rows in the primary set,350,350
+tax basis not stated,39,410
+insured match: unique,410,410
+insured match: industry_conflict,0,410
+insured match: unmatched,0,410
+insured matched but size band ambiguous,0,410
+cells with weak support,58,120
+cells with no support,15,120

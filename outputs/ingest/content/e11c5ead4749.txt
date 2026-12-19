@@ -1,0 +1,112 @@
+Batik Pattern Underwriters
+POLICY SCHEDULE
+Policy No.: POL-MY-865677
+Period of Insurance: 2026-08-06 to 2027-08-06 (both dates inclusive)
+Insured: Horizon and Partners Holdings Sdn. Bhd.
+Address: Shah Alam, MY
+Industri / Industry: IT & Software Services (1204)
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | MYR 500,000 | MYR 2,500 | MYR 11,700
+Section 2 | Public Liability - Legal liability to third parties for bodily injury or property damage | MYR 5,000,000 | MYR 1,000 | MYR 5,200
+Section 3 | Workmen's Compensation - Statutory compensation for injury to employees arising from employment | MYR 1,000,000 | MYR 2,500 | MYR 8,300
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Office premises
+Construction Class: Class 2 - Brick/Masonry
+Item                                  Sum Insured
+  Furniture and Fittings               MYR 166,700
+  Machinery and Equipment              MYR 166,700
+  Building (Excluding Foundation)      MYR 166,600
+  Total                                MYR 500,000
+Financial Interest: Union Capital Finance as Mortgagee/Chargee, loss (if any) payable to the Mortgagee/Chargee as its interest may appear
+Excess: MYR 2,500 Each and Every Loss
+Rating:
+  Basic Rate: 0.59%
+  Discount: -5%
+  Net Rate: 0.56%
+Premium: MYR 11,700
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 100,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: MYR 5,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: MYR 1,000 Annual Aggregate
+Rating:
+  Basic Rate: 0.47%
+  Loading: +5%
+  Discount: -10%
+  Net Rate: 0.447%
+Premium: MYR 5,200
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 100,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation            No. of Employees      Total Earnings
+  Security Guard       17                   MYR 1,642,812
+  Cleaner              11                   MYR 609,422
+  Total                28                   MYR 2,252,234
+Policy Limit of Liability: MYR 1,000,000 Any One Event
+Excess: MYR 2,500 Each and Every Loss
+Rating:
+  Basic Rate: 0.585%
+  Net Rate: 0.585%
+Premium: MYR 8,300
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 100,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: MYR 25,200
+SST (6%): MYR 1,512
+Total Premium Due: MYR 26,722
+Produced by: ABC Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+G101  Sanctions Limitation and Exclusion Clause  (Sub-Limit: 100,000)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable trade or economic sanctions law.
+W501  Premium Payment Warranty  (Sub-Limit: Full Policy Limit)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the Company may at its discretion treat cover under this Policy as void from inception.
+P201  Communicable Disease Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense directly or indirectly caused by, contributed to by, or arising from a communicable disease or the fear or threat of a communicable disease.
+R701  Riot, Strike and Malicious Damage Clause  (Sub-Limit: Full Policy Limit)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-MY-303022
+Debit Note No.: DN-MY-209191
+Date of Issue: 2026-08-06
+Name: Horizon and Partners Holdings Sdn. Bhd.
+Address: Shah Alam, MY
+Agent/Broker: ABC Brokers
+Policy No.: POL-MY-865677
+Period of Insurance: 2026-08-06 to 2027-08-06
+Description | Amount (MYR)
+Gross Premium | 25,200
+SST (6%) | 1,512
+Document Processing Fee | 10
+Total Payable | 26,722
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-303022
+This is a computer generated document. No signature is required.

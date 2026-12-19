@@ -1,0 +1,449 @@
+{
+ "key": "d0b77fae721f85b7353f9709622eb7f2e0474590cb706577b0e6bd3fa0023be8",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "9fef66c1f8829f26a998fbc51471d4378bbffcec8505eee8301edc4ca873ab64",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "47adb235510b"
+ },
+ "created_at": "2026-12-19T10:05:30+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 67700,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-383901-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\", \"Section 5\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 67700.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-383901-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Golden Phoenix Apparel Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 20300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Golden Phoenix Apparel Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 14400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Golden Phoenix Apparel Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Golden Phoenix Apparel Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Golden Phoenix Apparel Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 7500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3313,
+  "cached_input_tokens": 0,
+  "output_tokens": 1295,
+  "cache_write_tokens": 3310
+ },
+ "raw": {
+  "id": "resp_0ab4544ba1ce9b99016b2656e6143c87d0b8a200014b5e69c0",
+  "access_programs": null,
+  "created_at": 1797674726.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0ab4544ba1ce9b99016b2656e72bf087d0a5ac0e4f7b69e7b0",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbnrYtXbojKgGAPWUKoqJx9As_vcs3QD93XuepHKR3k-bhRMDD6Qxbjp1IqPetf2tGaihm8OBr7DktSklGWGyjbpXENady6S1MtY8FxtVPmylM82Drd5Krr3lxyS4XVr6ajLsFT51Q8mEuEfb4zNeknghLWqHQLzG8gHCz2Jf24-twTxZ1x0MgRJwkg_--YEceSQLxXMeibuhUvDHk7mOHJkM8tzf52GPlfemxpxjRhQjtnMVYwH58gPUvipqUVfWmUc2VSGvbq-RLyRHWuQcSuyxFO6GtaJX1kFHZqdc9_4eFD62waQpcL9jvO1L5bjfeeaE3uJptekOaEA628wWLA7yO3pXiRCH_0jDOEmHEKe4IXjLUUAg80-XA0l5ujJfbwiKQk61pxWTiLGinNz_xQzsEJgWCYAUKvvMHwRnNHIAOpJdAx7i7eRCCB22ZYxXfUWubF50r4pWElxeoikKlZbGTk_DAPt5l-ftiBMr8y2-4XtSNWWRVeV8aYmFgVUSAgnmU051Dz-aFXYPYlKRbFXM2tGKNPXAjwDPkqrcr07R_IUzdgNC3SJRRZ7KNTJ7Yhx-gTuReGMUT125SgfT-51Fx_hE4-9cK5oHn1-YE2E4mLjho02U9-ycj2s_1th6HywblX8p5tiiTP3p26-to8Ez6ZTWNd4S6P4qZQgkvxRr__-REzx-kSWlwZoqR2yDpI3yKNajIdk3gguCGiveB82bYdnErBR9RPwjytn2CzuMprkd0u091xSLxwaeDHzD-H87jl1KyBmodMsCd0vsf0E1IlSryis1Oi0F-wOfV7jMNy_pj1SyKC-jv_hwehvDDrYAN2iRs9oQNiFtD0RPvw432kged8XP8E-BdKpPfSpSjkFlAcoRIZsgeU56PQvAj8Aw9u0f7ycB09_crYKCF4ScQ6uZGUJXl_6fQgRdMV7Y1JzU9e692ue7A3E7SiSpXhNfUge6cTE-RHB02yt43Pj2mkpZ38QH_CmMxTl8CXq4xYfYz_XBaLGghSc2Y9pVZk6X0cmviX7HXq-WtD_74Eq2gwp2-5r0HvrMjwRwpXN9d2HppZxKKYjnf0gk3ToBAoPqhl4buQzsHivwyAbOiQIKfzzZqwS9fvXeZ6t9bqwXmKVPpcrEJyfziCDzQsDtMD1ss9j762zBnJBpI6VsdQ7Oj7xQ5v-tn7FTJkKFlQnxn9vVc74pwtb9ue9hlWeDCDGXz_iurl-WKNXBix2C_DixEhAXHCwFQaWUSB5RyiXCxOxOLmClbHr6hSjDClTS-pVDCToqywt6K08Hd1FNvgJlRhICSz82h1ttUev9LQTnYI0XIllqo8naf_MPh_kdyWqHjmD8XJDr4x9f9jKyPwGRtmMIllAJ7G85aQ0CXI4bIkK831wuCQcRtpUhNHsO21I1nMvjlTMafHtZnT_PPUW4c2rAfuspfXg2TG8BT5BIxNnq2Y2P9i7PDCuqjJWX6txyKSqa-fmaqbCffzdM73W2VlIKGS25ErvNe6meKlmXSMIWfX0XzeIdvM2KENmzK4DrkGJySiQzi3b7MKAyfyUbQPIU3joKrTUoemKKNg5g3Zy6ZnwpcVqYYLZJWRMbTb4Od-3nvktprQq8CUR04aNytb2Dqn5aQmJrjoFmK2oSaLbIETILrbJyXcMlqH1PmzD1YmDpDaAa2z5DGFfqb4oduvkdX6em6OWDROUqXgeHyLQL_cxsMVQgNUS7BMcUHfsxcD835YGoaBngcyWk6sUpPqBT2wZUCXmH-1K_3gMQ9ThVoXjK-Bpn0jEcgwgAjtbQrbEDIEsRxBpp9fdhK5qOHpfIYm3lzfviCsf85APu8yw5XjfXK3pKuS7NME5lTSvKH3IgJyjOyBmW0vkk4PUSvh3jipRhHILgcZKl5_C53CisFzUy7ZEANMCFQBDW78qdZOshFzZFGLj_rMc6rqFFwP2JhuU_gr3Hv09Upt0avkScbwbiLtPCpuEqTwPF0QBvB5qMOJ9y_v5O7GLc2_ARE0eW9RYUSoTmRPuj3doMtWSIISz08ZUUA66ZKKd5uJ8l_VjLneEJxSYEP7TMdc_1bb4h5Rlqx7eiHXAzpzGrpEpBpa0myquRL3OibNLMsg69XYM-EwKaPfbq-TLFgfFyl0kem0OWuuQHK_pkODfmSo2XD_XmJURi0wd4vxCP2FUaRNUG8ASWIyfyE_Ub7DJVA5JCwH02MPY_kB-0DqW-9rx3Qfx1Esk2zrw3I4cIYM6HwV-h2hd3Is5SGIpny3QH9CqJzFP02pubBif46aJgZrt1a74xmRWh3GU62SXEovYLKLUaSWMnhVMDgQoX6KOTCgH5jc_bTH2rQwWrTDhjsWRKvRQgxHPkOhiY51H2_QmLZKB5kDoV7Ai3bZbxKCfYnvp3StGQSY9HFtZHW1FH4k2MtGcdgiezAI3PrjIFk-Rp9V7yqqzAP9DVyonKbUEnvIpp_qps2N-RyWXuaL3xTyuGIwixGlxNKdlTKSu__3tBmhVthqa41yrYT3Y-c-ch6zampZz-cWphR5Sq4dvdfa_O9e9w_McrRHLMqNtucu4nAA_99ZoxIvnmz3xUEhb5wDSkXxLLBNG726HMwt6HbeetZErLyH840etZK7ONlQ6F_QOay15Zc1oa-th_hE-vU6jzL9s5d-OzXKnkXTHmRvOXZDVWTd6553PTnu9z4guP6x6IX3IawFgIsbCbca1Ddh6yZFggOg0oiWC35EpAoekQ38tpYcO5k4a_JtBqz30LgHBMBSh1MYgPM2cZy3tFK_WnpHx52kSlLVzh6qIWxL-ZgD_-fYVlFXMnqDLlBdTeVf3dmG80OKodNFZVowzad_sBiIbRpKEAGBB3k2te4ASlEeRRhCYMlZEzEy5-oKiiwLMqPZN7Dz3it4tSEcvNX5Fn2_4pLFVZHEcPDFT1X1YOIiJIrZDf1csLhlvTrx4Pejpkw2cz5oVhdUl0a49-kE_cRqbFs-cH1mRagZ3-25kbrugCDqQI8gYVkYwDoXTQ0-WqK-8z8A_kdDCqlz0b_uWcn3btCFii2u4X-OuBDW1MF8jf1zJctS-QpIcnMG6hEAhRBYxvojZxKFh35dutKa7VI2eP-7J-f0TD0wSSJ5KU7FYuP_BXuHTn1rNN2XPtiXdZTG3zVDnaCGXxDtZ02d0cl6gze03lN9FQL3ud99V1YKFExlmy6w89x-wd7lBWiO93YyHIUPUS7v-DWLQhWfLpdXNmWIZ5gcPp_EwLBbPfY2mQ5Y6j5DrF3S7Re3mWsY-f-rXUrKILJB6So52rasx_losF9zNbbRnF0z9Z3XRZW-T77ZiOG49zTRT-602BM-wV9CBM89BvTBMcfP4afjU145Ft4v73obeMcjpsvfkm7JugCdVAbk5rYy5UXTn6q5ChkVWud5Y3ngKaFDOlomGyq9oTd4ShkNcsXTux5JY2zPqwC3cEhEoFzcImqWJ1xTHfdjtJO0GrJUvKEcQd7LmNwSmvc8r87Zx0JbE9MQd0sxevLjMSgZx3lVzvTCYXNbtHGGVapXqsoGavEhnx36CnN1FU1AxvHC6isTR77jGphpz3XDWfmdRHWDZyulvsYuuIw5ahCIR3xo9W5nuEzkPG3Oo9wPnTrJBUdsKpRsnsmSzmWgAeQEOSsrJBt4Fsmv1QUb6B_HHC9aH4OLe7E5hptfECSV9VmLWwLYp2WLAlXWzDeC-ijOqnt1K2tL_AZNMG8-8OuraY6gp1Ty3qAUZGzS0bMl5UUyxSoMXEUlkPerergoMceGRu-1GufY0l2dl-lMySqr6DdRDLdoUyIFRoyOy4VYvawHBOUo-L-wiwSCe0Ns6tqgzekYFaPCxw_-YVPRYelOiB-FwJYYrovMNl3HHschN45OtuAJMbs92JOB56nPMobfDQK0H8BaigsVd_VLSOKkSvuE4Wnh0RxpCjEL7SxxMjC9tIEFKKZ5yDhFaoTpwnhi1S2qBtuqhKQt-bjdMdrFG2i62ZRZt1qih6lB4Y7vfU9papj8UyC9-G8noLAtBiA51CamCuKEdqDqpI8alYdfd5KoWj8-_QOY6Yyler_30RofArTd-sid8jfIuHEbiUrZAJqND_vDMCCeBMrW-7iNimetbmsQjW5TGfFaSwvqAlmJTHTecu9PYpgoq_mrp1PdzdGpFvIWihV2JT3dQXmSBTp5ObJW-ffIx3dtvU59wEFOqBKOQfAfoA6MapwzxC-Pj4fBhApZ7Wn3FaIbFUkpq61ZeZ8Iso2RXXxKoZR9T7DWxBzhKsPqTC2BtEoVk7c2-pI3zOkOaKZWMrp0vXZf-JKb6_e4ITsQEXnwMjHTuiaOi26cF_P5rsL6nMcymIE4MjfCRlUjXGun7k8Hslclvf636Pa1gu49y3cNb0DDt8FrNyVM0hpJjw-d2M5hzbvwWplxOgVIFv2Dpflzjf7EVTVfjfNtufntQRQfW62oeKx8_FtEU4zRhVuO4sTj-8fWuqi3wGYxQ1LoqUVTIlT3dCBnWMNmoW7hQnt5DbdoTaHSQAhrE86VF9DxkGmoRLRwxyquCobuSOCOYO16fC7fbLaoG1T7itjsLQCe9BJ0feHcIt66oNUgRclcgQcIWkyISd6yA28g0dRhUSYg2LPEFSI_lahedOIv-N7c5pHTRcH-qLryxJ5rA-LblvNWXWQFtp5ejyK--_xLUmokkjVW9pTDuFdlNOFVJX44zDg1HfRBz30HefN-NUyHGDaR3ysyoTW3o8Jjx7Wdj5zIK79nW6ZpG5R7NhMJf_tyBFXmeLbVcaXJgMT0xeYzEWnlO2Rek976qorLqWFD93kXu_dF9AMnjYE6mA70dD24-eIdi0rmC0CxvT-QB-L7oi9ripPxXrfv4bgToDOw4rPhqtwV6KMTBIBDNy-8dvSiN_f3tGuqIX4iAUuUrsbVybf0s5f05IvW1MX4Dl0cdzxjYIgXoB7xSx-jNG6zAz-UVY6xuJtI88YoS0Jrf7y__sHFi6_GPGv9wJfBXWNW1-HJKcytHMmzga0diODXvTGK5Etaq0IPOXwwBeTppgd4RY8oN86CaH5EyySjIAGe39fbz0UYttVsa1zF8McFwcfDdsmcNepQtzDKwsT-mo_Mnmzw8UXzGSyjRC2B3N3TSu3Gb1O-qlf3ekUPWCUAE1JWuJWMLbV9hanYCBEXxR3rI93UamckZ3HibMkG1tD_55bTpD2DP-rqbds2ywuYwPW1LdQkzU7o7EU6szr8hX0tZdOgDFu2UHWJJ2GBl_bOHmTu4Fup66NpNQh7_-YgZ-j6bPFpkOVXOweKN9FCoTkaiKWmnxSf__DrCq1NdL94KwHvle7eFf_zDk7wVHD82mDENYuqj-FIAXQMK_GQq9nBew2fNP4xyVPyLgdfjPB2bLtpKBlfYJoysKuQ7hDW0IMujMXWrnTNOngFxsLtOUGIVhoazGItbZwjpV4F",
+    "status": null
+   },
+   {
+    "id": "msg_0ab4544ba1ce9b99016b2656e7354c87d08128758753394e8c",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 67700,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-383901-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\", \"Section 5\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 14400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Golden Phoenix Apparel Holdings Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-07-03\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides freight forwarding and warehousing services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674730.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3313,
+   "input_tokens_details": {
+    "cache_write_tokens": 3310,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3310
+    }
+   },
+   "output_tokens": 1295,
+   "output_tokens_details": {
+    "reasoning_tokens": 236
+   },
+   "total_tokens": 4608
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

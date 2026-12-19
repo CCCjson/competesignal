@@ -1,0 +1,428 @@
+{
+ "key": "94eb487a658e1fc230eaea50fbfd0b8aa061b6a434f5e9ceb0c8e42fc56155bb",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3e320b320268cd82f824d0677dc0301dd3d7d3f923a3e0e8a90351c8d7ac80f4",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "1a9b173eb64c"
+ },
+ "created_at": "2026-12-19T10:05:21+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 42800,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-492181-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 17400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 42800.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-492181-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Wattle Pharma Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 17400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Wattle Pharma Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Wattle Pharma Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 4600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Wattle Pharma Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 9800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2934,
+  "cached_input_tokens": 0,
+  "output_tokens": 1120,
+  "cache_write_tokens": 2931
+ },
+ "raw": {
+  "id": "resp_09c510a364413adc016b2656dd9d0887d0b9a2f7991e2ee55b",
+  "access_programs": null,
+  "created_at": 1797674717.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_09c510a364413adc016b2656dee41887d0b501662747a8da6c",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbevlHHQCj9vyGLmAo3GUpVBMLIGzdSAccV2iqJs8LuN7MCY17zhcAlyt1yt81KzLRjGtq03QmW__zbULGKioJAPOeVJaDORJpac-f6DoV_BGlxtddCajxJcRXr5baQWiqW7XhNZ0Xdb-00VroPda79dPcS7mCAT88Y0Y6UE59Req93YMbxs1hEbKQsthYe6FukZMKf1ZKvuHjT8AbsDJQEAvKW09xhM7WSCndosnYvd2V3dwsxRmORW0VzRZwbjdbJsx9vYXOIYCHshyJf8wrq754agVlOycUiwmOoWqeCYOeR_VgtHcZaRhnpKj0r37rTKkWZfV-LFOIzY7MZKMFSwM7_TIGGIwwyjKxjGoKUxS65Q7O-AMCM0gDAoGS6cR4bfG85iOkX66qwqUsJ_vQaj_N6Heb2XqT6uSLk-MF599yoeRdApdimLaNt4fPs0FA96cC0hmD5Jw3VGMGsVIamDwZH3xZR7QjTAoqzhpFK008iogH95tZMRaKusD49xcbqEJvu1Ep1jgZn5yskfQw9d5CxAZnO_3_hUcHe9VqzIGkbS2H5QL7tY7ZdaeIKgQ5xyOkLE8ubyZZdIbHNRKhFa9dwnfgyxGEiBI8nF7s9p0j8ShdYiiPIM0c04EX2eXkOL7_9_4VH-VaxmzlljlVtk3Gc2WnFo6BnH-Vtt_ZjlEwquOVfUd7Z61GOyWYBu3VGH9z3uQU6-BWnZNVv1RZ0H3jGtxANPPjm78kx55xZx-L4f7Z5BaMsU-GUX8GY4dFhDvfpKdUpTafmExsdQvpEPD665TxZGw9l83LHioA78kxcNKIB4ctxg0IBCTpvS-VwhRfbXYVakrojtln3i1701MU9qQhIvudLHYM3nWcJ2596lviMZXwPa1eLS5X-2ET7XJtJme_An5_nDwq9Q_qBI7XVx8wr90mucES3gjEoCLwanEloHNiRHlvKbUz45utQQuTTj7aBaLJD-SK5rI3ACm3SopElU3sYWU3YPxDDSGq3xFYIawDgUUvLvKrLyB-JeFHRhcpJahqvqXZlQCvSdm5prxJXP5e0bBtkfPY8Yp6IicK8cbSvAxK24934jV_XOv8gika688thHRt9rhIviYcUbLGPfnL-zZlcTwWR-hPv1mTWxdCox3M5yCpyjgQ6U-Q5YZp4TlNFiY8Tcq9E6oJgMsioZ5NwARfKxcu2KmlYl5kT9BYZUsigRyTT23EGsKMvfLndDqJSnE3huTK7yjkeq5z5k1onPYLzIq_qMSf9m17vjKR1OgeqsyjZVMD3QfHCwMWBkG-jhDcCuqTXfQOievyEmvdt6qmue81fVMpLrUQu8T7w7hsumTzb1_Rh_BOEtucSn4hCeUuvfSOZmU8tQQ4aD-61fqXZM2l9xmDfbGIR8uY7QZXYBrE-xsfBxgOPRDN8sG5dFhM7AJnmshkgWY4Yd5TfNucNkWFmnL8rsrTuMMWUtPrz0JZEB-BkahtDOFQpecMWctTrC8ACbfXRK9ay3o5306tXy6z-P4k8dgGyoEoTEzqWjOv6PW6joLdqumSH5s1VQ0_MN44U5ZcWjTOyG1r-2VxQEzsOVxwm8maeXUA5DAlM_Owzu_8HqKqSrtaFl5NOMgG23vZgnIjfts9HW6z3xDlnMZuWW-7JZHsGjPH3wb5N0IsO1i8EBhKfFvkDq_Bh8xAcj1dikc4XceEjvOdJLLlp9eHigVHwDe4Js6lNOBEHTJiFqdxtLyyed2Fg8OWHvDoN7GR-nlbJYM-FYqXwiROalbzBOIp0-SFd9o9cdPZOojtqZ8F58KLNxyJVk4DEyBdw-EQER6yDoJhNVuw0jmpitWv2qXhyYPlxF4bkr4g8qPXqwofyz0UoGuDkX_3UiH9IV-Kw6J0HOVxzAza615ntTODqhoxlKY0gxeFnQw5wVCSX5cbvbXrvoJn2CoWlVki_tLPSZpr7WmSwujpECl53StHrBxUBGh8BGXE3JndYZ6Jv9R4vTYkZZ5rVk6yNAvkPmLMeNiHLNrpHIDArfMZBq9dDkSovmi-YluGpYHgwQHpETZwF0Lg3hoVZrXWK3A9dAaGv1WQE1D9yBHoIxVUD20NW_wsWJwbFY-BQd6MEwrhxRqoB5UnmwfGnXS-6RztPG6Ew6YROT4br533UHnMOyuUYGBNfKdm6eEZXdvMWQXiZDByNq5ZuzbtTNh6b2VGzdEqcioi3ubvZGvHyqDKq_JkONZ0t8Ys1y6w1L9iy2fqpyzIZ4jAPptXwm5kDAwW_vh7qKzX7xWnxEoS7I24wmERf0tJHXrTqUnxL1nCvyjwCh1HwoI286FZRGuvzf4sD20KCkwMnmJHZRb4qXKXRibGX0fetmSCfIn8r8cxijKHlas3DznM6-9JDq8yDBIlEL4keAtBVFAwGdu-dDG50BcEv0nS0ksMI8g55Byr4-aiJQ6IWkquk7V5FUTnLqtrhxTOMIqCIMH3mwCRu9rjeJVQS3nITxJ5m9ciYQ34JpvSah8jnufO9mRCpbHp0YPoXMsacz9hV9JIJVsHE5Fg7_9bV1qba6LqKWULC28kd0emyMi3MivTlaJcQc-aBU2p0Foc9jLwBYDQz3eng0qLSqXZRCEWj78Cs70L67haJs61eL4G4_MEuNtR2UM-EgGMmeIeEHLweah5jxRhdyXLzpSSlhJWPhJ3DjrHgOea2o9XsWsexuRjFDCygwaM1hgXtZtt7p5r8vhxNeIm7RGQn4UUPVEvRvlHiRXAhClfJtcn_jSPaHiEsEldq-n0MLQBM6wzJ_N2v3ZsV_DevB3VX1XZhx4_25eU8MmoZvgA8dDhdysaINu9-N1v7h9wjg-E_UNzKga5tuMcfF3Hr_oI4k95xwfsE75xO76JFP_8YF5ivfarEq7AC7q35OV5NtMTESlT8shiQb6DST6dlz5ThOObdjKhQKBFwtFDRJdy-BN_KejrBptR6LEDIiT5ozkfSz36NwjwDuGpK83f5LqAEcdSKH_MIiYJ913numyOLGuROCPKbL8A9smyoe0uRhOqlAOVPc3hcJa_4W5dEMPeba2paXmD-ug1xPLP49OpHk_AkWnOnI3nAvfnmaxpNLl-t_0LkclHtcy5EGMY5WRyZdGksmqsP7gtO8WW-vXtD1dfh7eQoHSIwhM-7cBOP16Cm2NOsV2cMtIIBEIuTsWj8aTZkM3XmXzzNCUIzZYt9UIZqUfyKSzaUVLv_xB0Ihu8Mcovha5KaOqSRIkJN74TUyLtWrj1BkT9J7tr2xmgV8FeAo8CBiY74ZloY8r4kDAdZwrgJ_8zMFpGdme-er3i6Gv5AYrTW-evwOj4dpm2R0kj2RELBYL5ZFxmcFz6Ul9RSpKV4e1owK25ZM1y3BX-G62d_IRIR588DI6a-tz31x-eUZ1wXQ1a0uA5viTT96hplCo8izVWIRtLIB9tVYQ8eTPXaMvixVMEZ3nqm8e_ikK60Ddip8_AbpTPnyH2r-ShFAGcWIzxokSWJ1TbDnldPclYzhRfPC2noWU5JDNm82yj9lnCzYyLBjT9C49F_8110QcUOXHh_vzj1PhRhbD4k5Tq8rjoyllVcb0jyUCUm-g65FwWKCbvdBbez1iyDX0yvLvoM6_QtgSv3zwpSGCMfpLpj3BKh5qzOm-aZ6IzyBhHbCoYRo8kkUmRJnG5B-ZVqvJtxe7mT2b3Clzf2vjd14OaQLXt7_PQYYc_42MNDVvr0ZJYQ4r7TPgsGusMmloxYqRzsdn4QJ9lB9961soILx7GCj-d4Y7J8RzJ1eu7Ft_cb4xHfkl2KnZObwZJvRlWPz8c2qZxEZxkjoEpAKTJ8cXKiNznOXsDzj8V8j-9d5MC6wxgHJpQH2ymXGwIfsc9xkK0s_RQjESvkmyTFbV30WiCrclSX0jxdsAqp1aqNfTZXDicD8dCjSbiUMgJgzvSAExXO5dF824DDjc8osZOqHxSGyYEKJf0A43TG_75bnQjxqfW2GF_RowD2-Da3HqBsnKrzPTj5n_sbD4yhgIraKIxRgeQZ-77HhQHVe-QGO0jzQJ0-RA0ZdffQ1SspUn6DF4M4z7H4E5KkJzlrvg-NmeDq3bPldcnoqjudlZsJffrMoVlOnhft4ucTZNtBuXYVmxtcbUuPyCn0e6lew6KEVbwaWJfO0hVWeFaLlk1rNURRGGCT8PRcipSTCEIsWFJdxkbBCL2OzdGJjNs4F2ZWRP0BUU88NKZHszqVaXckfQ_VNjnk4L0R_bhzhzj1_3zP51LBbxqIImae1xrPC40IOhhbKiTkXAz2x_kSwWqn0Phi2MqlObI8sgtuKktdE1Lgncmy5qCV1z9oKEq62NcHEpVE_lIqanfxpaGCVrTwS8Gwii238gMV4iYglz0Vq4TMxuYmsMLeSU2kf9h0k4hTsBgzL6y7GoF8AAJ9SZJd9oclxjTkAc9_RMkJwAOU0CqAf_0jnX2ZptTQ6bz6-jupbzqfFYBUuqO1iQPsgfFN2fm_tbq8DfSgQY3Ye_c0tnisDe5tQ58e1hUSafV5UfcJvu_cU7SVZDncJvPRVzSxIHtH4DfA2ON2eKW17dGSEMr3eBsj7lYA1yyUndO6slVLl-Za-tBQiZQJaErjUF6whF_IyNos6sgc5kNxilHNviiOIDO9AUOnvt2CpyefFGa_u7tkaoHGBwwyxpHYU8XDQwP66v1X7kn-M3fmBHbJrO-qV2Qr_l6-Gh2zh9nJMNrtGSTwwVxgVlZGq_x6FnYnWClH7wM2FQ30woXrJKCDgA1h-DaaSmdixY8kgiGqA551E8g4bwJA643H9cUKxmho4UE9Yht9WrIpLhfyfGshLQu8TqOSGACGLB_ooNZul3yaEWu6b9isonxLzgEJaW5sLSa_Yfoib0ZszoG4ZTDpJCEVp7FGI9ybDidGH7Q_yXUF41ZBiOy-X2fwXXuA8HlB-rzWopu2fXzaluxqKIot5sY7RZ_9HeDK4MYqOV1gRDmEcRvhZE8z-4UNnG_iyItYO6kYcb0Xb02_1iS67uQwcWsRPrYYCrKqqyGAeStleUw7plmkkEoGZhkBUCPNH94Xd8dUuRiRwwClyen6Uq4dynd2OKUX69x3CJ3FzxG6IP9YL6TkUgKI8WrfFNeg4mRxC4SPV8AS8rcyilVxT3a47HOhfa-GNCwEXKcaU7HoHTwx9IiHQk7h3HEWwpbjOWrvGP1P7amu_zF0gUJqJZLd8AouEbs57w3xCF6bcDAQSaqlkmY2m_xsaiNW10S6-5AF0n60ILQunp0dzgaY9XGDINSnQGUV4SrQUbbkBVRthbd6pMv48d5z2an4VblHIuUR-RDZMO5Jmze_8DPu-hj3NL0ojmBAviMQy5lzZM6b-OTqatPLmu7DKOsRWfm4MwuIIPTNh_Hu4QKwV9qu3N50gHrj_ofilxu-GJyicUPhU5Ewp83zPw6gD0Hykmb8Hc4NOLCljz9MY7L2pqo3rePh-2MsKGIVZORXePrdudzGk_K68KGYSD_H2UCCXWGn0gTEDBtAFYZBZuf39LvUC1MqTHy8ORJ6NOtqbPciLcxAnMr4jdv0BQLbR8oNPd6b5PySHRWfXGZb3H0920Udt2N3RVGq1CLaPA==",
+    "status": null
+   },
+   {
+    "id": "msg_09c510a364413adc016b2656deed7487d0b030fa34ff8b9e46",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 42800,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-492181-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 17400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Lion Rock Underwriters\",\n      \"insurer_name_en\": \"Lion Rock Underwriters\",\n      \"insured_name_raw\": \"Wattle Pharma Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674721.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2934,
+   "input_tokens_details": {
+    "cache_write_tokens": 2931,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2931
+    }
+   },
+   "output_tokens": 1120,
+   "output_tokens_details": {
+    "reasoning_tokens": 254
+   },
+   "total_tokens": 4054
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

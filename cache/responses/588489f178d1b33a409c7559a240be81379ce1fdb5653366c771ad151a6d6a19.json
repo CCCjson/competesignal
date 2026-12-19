@@ -1,0 +1,142 @@
+{
+ "key": "588489f178d1b33a409c7559a240be81379ce1fdb5653366c771ad151a6d6a19",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7cf72133322ac0d5ca221d0b20c51063eb14ec40922e3d4a714fa3071c99ffc9",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "4555c07a39f5"
+ },
+ "created_at": "2026-12-19T09:53:09+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-37597\",\"RQ-75334\",\"RQ-76460\"],\"rows\":[{\"source_ref\":\"RQ-37597\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-09-10\",\"date_type\":\"effective\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-75334\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":10900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-08-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-76460\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9100,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-07-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-37597",
+   "RQ-75334",
+   "RQ-76460"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-37597",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Ironbark Packaging Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-10",
+    "date_type": "effective",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-75334",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Ironbark Packaging Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 10900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-06",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-76460",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Ironbark Packaging Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 9100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-14",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2735,
+  "cached_input_tokens": 0,
+  "output_tokens": 1219,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1YbHwZLomKB7bWMfH",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-37597\",\"RQ-75334\",\"RQ-76460\"],\"rows\":[{\"source_ref\":\"RQ-37597\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-09-10\",\"date_type\":\"effective\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-75334\",\"insurer_name_raw\":\"Ding Ding Tram Insurance\",\"insurer_name_en\":\"Ding Ding Tram Insurance\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":10900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-08-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-76460\",\"insurer_name_raw\":\"Peak Tram Guarantee Co.\",\"insurer_name_en\":\"Peak Tram Guarantee Co.\",\"insured_name_raw\":\"Ironbark Packaging Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9100,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-07-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2735,
+   "output_tokens": 1219,
+   "output_tokens_details": {
+    "thinking_tokens": 400
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

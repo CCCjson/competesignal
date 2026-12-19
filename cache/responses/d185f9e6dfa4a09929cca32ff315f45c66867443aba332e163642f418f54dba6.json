@@ -1,0 +1,407 @@
+{
+ "key": "d185f9e6dfa4a09929cca32ff315f45c66867443aba332e163642f418f54dba6",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "bde7343a6813c104ffdd387ac66b38d544afd587597e77dd33b6d089b218073d",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "3e182f92ab5b"
+ },
+ "created_at": "2026-12-19T10:04:07+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 39400,\n  \"tax_amount_printed\": 3940,\n  \"previous_policy_number\": \"POL-AU-818948-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 39400.0,
+  "tax_amount_printed": 3940.0,
+  "previous_policy_number": "POL-AU-818948-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Eastern Bakery Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 20300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Eastern Bakery Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 12500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Eastern Bakery Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2768,
+  "cached_input_tokens": 0,
+  "output_tokens": 945,
+  "cache_write_tokens": 2765
+ },
+ "raw": {
+  "id": "resp_0027fe31f13fe039016b265692ec2087d0843a99d4964a2265",
+  "access_programs": null,
+  "created_at": 1797674643.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0027fe31f13fe039016b265694da7487d095bea11c22e5dcc9",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaUPEUgF1YFyGCGKP5OHD8xg-g8Mx62K2TA9L74NICqkNAl5_gllFl-DNn8II7XW4NRBPLrAiJl5c9uT4FxrqoMDsxYnDH3DfL-Gl7zmhnSeEMWvpZJdCwkGhqaCP0W42KU-tg57SpuneTJt8gaNwja6jf_j2fmp8bRBUshidGLdre6uWYQMfm628Vh4k4_Gm0e6tvYML2i5wFt_suxnQKmxjxmnGgv44vgP1bx7Ecq22qZCV7mcuaMTnx8S9qqMUUASwXVhu58-ojEkTBYXje_tD3py4xHBzl2flNMGr_ZT7uu6nphYUuiSuQ5WG7wrYIQ8WAavWwVJRwHuVkq0XoenrfWZuSZ5mUP8IlQcpL-na21Y59diQKwQO9G-dbAq5OwzlDLMYHup708HjnTJ4lTfp3tpHodHcsFOwlpVagrBg3jtcRpdQ9-0Lonl6B2CazFYoJsYKmgnPqPB2ptm5rHhRTkytuTUqANx0M33HZuL95oOP_U45Wv6dwqvePDeAVwQ09l1Zq2a82n6f46JB30jd1LVS08eKOpuWQVhvvgexPlVq_tU4xjOIu500kvg-E8rA0tnhIdDwC9uszwv_wstwGIhNFevb_FKRm8ZQCsKYgXYNWQ0osha29O0zZwqH9czOEmKxcz8fYPE820s6oTb86OaE_-YviwVZRqidCCAMp0IH5iORVVe1Nin0jf1JP_DCV9rGWI7uwXAcpusJw-nrZ5cJ1jbPC3tH_oTyLgz62SBaCt8Z95BWyyzfAA5Jmto9060B4btCNGWclSVYJhuGdkEcNpsMDc2s3M_GaDC0K5YLgqpxLcER0Abm4dVMrohB0sdYx9UAwKP2-8eo7MURnezX99eL2DDVvBbBt4BPM7DfTAmSXiMzScd2n2QMF2mvLG7LTzU3q5F72NQgrL6fig0B0Z2s9YdLQdIODF4crfzZnvn8ejA7g5USMu25aRKOTt8_DfGDCCjCgZWZurqXRom71V-_-CbMyoJ9qaNSU-i9R0PKosUc49jy-u0AvoxozMhjpEnwphMQYjSEtA_ys6ZC3VDAVplrz-aVegyAvXC80S2nvjcd89fJkO71bfCgSNOX5-NQ_TyWT7CCtt94O4FdGrlKzOUXM3qv4gBezYXKwXkvLFCU1_xBA1tEbXhkGl-orCDngO4tDHsWxEOykKHaaESbEJECIHGDRMCtdxCrz2yjDZsfVz8Gx_LYhdjat5J1ZLzFNawUS-fDyAnV8QSDt7DKsGHMQx-2COBY9tCcC1jXwQvl9PdYJsJwJPR06ZzkwreUQjZ-p6Hk0v84yidPZafAQGlRcQ11fxH5KzTsRk2m8aoTekMG-NQFazphXGROCjlLEJ77S0ynU_Kiw5gwDFSRMQ_XKPU55qlaRix65RvU_zbrZe-FDCRVXu2NcXhffXvXWGUqleyvUCEl_vSOocxjuJrxpNCKCqg4BBU5YcFV2LjOaCPMzqaa6P2_HhWy3SwyzY6RRl-Mm3840_rLz3ANgmdzp6qh_f_ncOY1QmMMf0b1JNjJeLF2pw7iYbgPNC8Zt8lUiiCTTMTOczvbpYp4c5dbPJCeLR2Ls4i2jKg2t7hVP-D28ZXVaFe4ywfplWxwL3farUBdOMymAGEEZZs07TyB7o57X_0DaBDwYDfEEgMN9EDnz_dLn4tAun5YkzS5RbIHDv6BXtKoKeJ5sq_usWPNRKOoESKIIJ0Maba-x8VEKNx4ZiOPIhAAHwSMPVCKdC_VUPvO8zWU7c3GPNA9YTn8p0Dclxp_hflVrOz8Yom1neBLnZIcCucN7ZcTrgILpV-XZoMtmXbZ2h94GkNkGWnvOEAIUJR8qQCmWAPmBWhTGCGjxxrVV3A5-eZMKGps8xg1cAr-A9nr1MF5b0OIStkNEvoet1T-kT-j9-jRhX2EvYo7lZFjvHZPMLiZqfAYVRm-u6TWK5IICdPmdEYftdd6HfqPQ_M2MPokRgzKHBBTu-1uE3GFsZeh6WkZUz_MRwGx85ecLeDGz-Cx9QW3082yjFam4nOvDztQ4i-xC5tiCB_r3Xe3HAjp__sdAAUT-H8COfAeToUMxXxNkW2WUkPpxLJyto0_co7Q9GGYBsVlJ4Wz-r0Sy34-HJf5Pc5Es3kvYdwkMy2du9sHQRwM_LtO-URNbNf1EXJySbpeBwScqzxPGqqxTk0rTfwTC90csIW54druGUYLU6XZ5lPqtwqzJaBtEq2yn77U7vR1qOVU-cYC3mcM6l4C7ByZ1maCq5Rs1dD85rkoMpY4z2VLgC_8J2Mif1W7YWju2X0aMMZddpGDxh04q_Q0TZj0p1Yr__HywgdJyZuhXfflmGAZ0TjjW1-TW8Qz69rapIAe0xpNTVNPCDgKd2d4SY38LmmQ2jmq3HKBGqRGVhpCaL1IfvRIILRVj0kM4bymQaNs2OT80OiSsMX88izoj_VYRi5QWSpO94CclQVcqO3U_8wtLTG0HaoE5QTAOtOI9kclTUBHSudE24Oyl72iCbIbBbhIlhLN8Mx9Hfa0zvHKYFaSErYdybjPF7CkpxfMo1nHRWfL8Dfk1ofEQjoPNvPr_7QOIpOrTCsm7kCVJt4XYWAasYJ_uIGTpc6XjpqJGGcA3WAfaM1lfECr-L_USdFfuU1OYbDbm0OoPcQ3FWAoD_vfAViCw5SevWMPDNCFWBg-N7Fv-6ph89GH2RLRccur_OKwRGfT_gbJJNOJaS2qtcQYndMqGAyZCR1F6s2e-LNT1FPRy8BY8LZCWQhIaulnM5iwDfYrFwI1gNM2EG0MLoJK2bPM7xL7Z5ZzZTe5bg-sZPJR2mpb5tIGwZvC3LdIIle_O4h0tvzXdc7GE-wyo9LouHFGl8_ckxlk8XWYZHZfAI84MGM1GzEw_8f20LTwoKVPPz4ZWh-CKeFyU906RrNvjg-XgBx3ucHk7pHeD9G9GlLLfigxsGoJWc2oN-0Vr9fd8vPkLWmUg4J4EYmFrFXR2dZYgz_QihBWtAFe-ze7G33l82bSDyweQT6jFZFkpRus-Xj-VBRq0OC3xR4ImTugc0hwEb_-XcgUe_4tnYR8HFaA7MT9JxsyLF4m3jnn8gzCRa05uSoaM2H2V1Od_u4GMD-I5AuFBPwSjKHVBcvKB39v5M1MyfVvvRGtfK2ZnfSaqLSoFmIJylHnI8LP18dh0Nk6ChZM1hw8S6SSrQl25OvLLVZKnw6t8p6NGpasoAgZYL9AHHx7E6M-bhsFl0O5PuUulGOXZQk8DuJ7Ks3RxSTpxyGc-YPP87zhChSKnUQHdPKOHnRGcfG7i4ci-61_Cv8xpv4QefQZsmNcs20oVc19JIxG84T1gD3IvvrjvAxOMw1JZmBY5EC0ZEWaCsYGC8D8nzKIhzMi_j7U9LID5WCz9z64hBpMF6u33jfpo2c7v2fTyjTXZ4Hc00mya2hAhLP7AtHAHw-_fm6ZkAcgahtI-5zo0vHE2C1CwJx552vSLbKQAoVKeirWInTadjwNDFsu8iMzmJVhwksCXeZ3j4bwDZRgbN6UHGikBpDOePwLD18DI5MH9HTCIKSSYRrDFGZN3BiZRpHEkOananL1ic90fiyPQ-PqAgQcD-vXu-Gj3F7EhK1KsXy0RS-WyJW88KBF3HUBZFdkkjjRHAxx6vKt1Ak1qk28dLSEWd7nQAjZhVwPMxy_n_e19vFyCPzyzwNb8cDoeeJDRnOEjHSIJ7OzTqMKZFzY6uEulc1QP9_Ys__L_ndwYkAX3lRGAyDU06rryTzMKvf761cJdAt3sopQZCcMAiU6ApdxiUfzm_Lw13s3Aaz22wcQTml8-rzH8O8yqnHSYbV9Lsdi6TcubIgjRIZ78Et1Ipoh9GRtBnrV9wUFiEzE6aTomsHBmWNB1ahJEkdL-y5WvpckuMfX41lWbG7o0PQ6ls33ym0ObD7QIfnmlcUyhUdKIBGaCCVhKw30u5ysug8qyf-r-uoZTvDTma-aBsls1dBGkdsKyNalmMM115pa-GF4XY_zpSzMdlGIOtr6bqHOUtEtAcvCdnvrCRHDruQdKx1tz_5YKFc628GsU6nzsrKDpaHXStOuuP0fYarfnbhJNvM6pM7M37vj3mQaPPhhhTygDTGJ2LWkQ-6p6DvBaZmCF_6eRLY8LGVnWzuky414g8wyjS6uIc_uUIjL92j4WWAqfyDhPkdR9kChI_rmcuOWLtno56Yed1IkYNLzZ29YDinnUd__Nli7zTBsD8baSqIgYlQ8ECDqKd2OKqbK6MpD36HByXa3jr5pNn4p5Pqg1DUVWndbXj9j4XNw8YDdyf3vCQJ2YsS9PtQW1vZA-Aess87rzKGpm2lpxxPIqkamutOmj5PJjMIr9zpHyi-V8vY7Pw6LoeK2MrdTC4_k6xL0hKOJZ9mrvGjHLn1az2fn39YXGLx5_8cnC6a8xaGZ3PGoTLVrr6WYlhg7d-yE48rkm0h4gc2c1y5b4b8EZJl7K6pJvhboUcu6xmQMsTWcm2jCsC3ioW63L-vPL0wsxzy6qp2NKQ0hPJnQcrTH6DsJIGBY3c3y7cufsu7xT6GalQsCyArdWscgAHCi0I9f8qhLvJydpqp0JEFxPse1jiUGjmgXfBG4jLlm8vDWJLIL5etU9MOhRk3_0LL56X8lIV8Kuw0WlfgHJFbyC5XKOC_jLJUpzNCgq52-8eiJOqaT5ih5B8TfH_wTarVzMjvY6WYOlWTFGvOlgl_IGjIQF32Y-GlF68Z-0ZJRBO_TvEvtkpwtNCrmnxVGXkp-tMiabRFk2NOBD6yDbLQSZf-kKeBX2izo3ppo3tI3uIFr7VH1WkdWqse83kng7XUJ1JdajxnCM-uxsnHPCIuHlw4C_WVr-jJJfGTg8JOQSaf7xt0yEgiHLnzABeC9Lvi00AOlQy0h4oHC_6KioALjUeMgmsCvtAKzfL4YLfh5POomtwfnmLuKg3y9ZwtOoEoBj5FTCe8eF27PpHlJHEsi8TKBmVfoUW64nKsPg9mzur7d-JdWRBHSE7_B-6geezuz8Wn5qama6PcfJGNgHM1RVS--Bpw_X-k4wU6mtWCwBL3u_9LpmXwYDHne52G1WBtW35-f9N69D14LNhe264P6J9ZOEU-TM5aGMEYA8o-9gf3vIfz8TZykgzG31JNZriWyWJGC55jBWCh99nE-E9UjeLewIAa6nfluB6rBErj0uM9_uWee2vKf9E-nHI8As-vpPDOmqnxdnHk-YtQtDhXLisEqsIr55Zx_7vnDY4mb14ZW1Qf7UqprB8kIQr9_zSAccpFyHF5E1ppwsNH4brTvEyTeAPaZS0KPh3ao7KwxI8SRrAQcs5cbSWhprHxEG8AE21ozhejz8Hf-0tow1XTW5k-tb3qkKi1L8wM57qJyhuLCy_5wlEHuniZRlwj7SsfKQmm5WiDPvvQr-TT5QME5wWaOYtpL6I4Hb9X34jFRM8zuWVoSMbyAtExjnDD2EWGyc5BHDRZD5VF4FLmwEGppTyzdW-aYScwJ0fXQKRNS900Np9n3qZ5LsTVccNq0dFmdpwXb30iOLY19o1DWZEErF5puECkjQncZxj82Xeb1Zn1P6pGbuSQYj0mZwF8_UHeys9gDCU9pQSZqSSPXK1Q4F_qw5_6g96li22llL5qcX_1Vq7uIYywWv3-7vTwh7x4txgtx2o3rLjSLaugvima3WAxcr6O0eyY3ML8pmbJ5e6R3qGMYpPrkhg9tXVimXovb4LuBGN3455DT1ntOlZRkQMhrHEaOZsttwV4LwvSIdaBQqHocMaR6q0bRguKTxAlaIQQHlWfH6nbvACYFBuQkpQi33KzhvguHwDmyN5SCV1DEop3EFzGr9bLXHAvukNeBcZNqEWdu-VgIRl6HLmSd2e_7WtE7D5-uIWQuVp0CaODGJhEfxjvSJdz_xmPxm269P3Ho_a-NkBkwreV39__6D10jQJ6t8t0XnHdQzxLua1XOMb0pl63KsGYYrjLCqwE9Z6pa_fvb6Vrh7Fbzglq4a1vSZWFNantyNWomJwvXrIOx9J24f7ERnyLCjTNIfaXsdUND9FvG1wefpmhao5vwF3mckM2scNSnry5_ed9nWHa0rftSZc",
+    "status": null
+   },
+   {
+    "id": "msg_0027fe31f13fe039016b265694f91887d0b69a40f583eb4410",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 39400,\n  \"tax_amount_printed\": 3940,\n  \"previous_policy_number\": \"POL-AU-818948-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 12500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Eastern Bakery Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674647.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2768,
+   "input_tokens_details": {
+    "cache_write_tokens": 2765,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2765
+    }
+   },
+   "output_tokens": 945,
+   "output_tokens_details": {
+    "reasoning_tokens": 284
+   },
+   "total_tokens": 3713
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

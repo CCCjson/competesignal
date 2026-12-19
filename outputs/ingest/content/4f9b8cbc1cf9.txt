@@ -1,0 +1,10 @@
+Field | Value
+Underwriter | Durian Shield Insurance
+Insured | Jade Motors Enterprise
+Product | Public Liability
+Industry | IT & Software Services (1204)
+Territory | MY
+Annual Premium | MYR 6,500
+Limit of Liability | MYR 1,000,000
+Excess | MYR 2,500
+Effective From | 2026-10-14

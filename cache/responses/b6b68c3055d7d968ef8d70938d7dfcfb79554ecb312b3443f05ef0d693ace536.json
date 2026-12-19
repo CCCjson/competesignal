@@ -1,0 +1,95 @@
+{
+ "key": "b6b68c3055d7d968ef8d70938d7dfcfb79554ecb312b3443f05ef0d693ace536",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "e97226985db78bb74128653dfed093869a6458fca3479ec10f3e12b6ef0754c0",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_07_comparison_1_jpeg_q20"
+ },
+ "created_at": "2026-12-19T10:03:00+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"B\",\n      \"evidence\": \"Property / Fire\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"19,500\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "RQ-32315",
+   "RQ-95276",
+   "RQ-58959",
+   "RQ-58233",
+   "RQ-11516"
+  ],
+  "fields": [
+   {
+    "field": "product_line",
+    "choice": "B",
+    "evidence": "Property / Fire"
+   },
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "19,500"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1427,
+  "cached_input_tokens": 0,
+  "output_tokens": 147,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:03:00Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"B\",\n      \"evidence\": \"Property / Fire\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"19,500\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3uiMMn1ppjzClF8sBeC+U4OQikPw71f9UP2Ol7tySSzqV3upqaDB7nvKx1SGv1PwUBxjC5+Bec8ywXdlQ0Tnmurgn+2w7fgFrW/Hzd2pLLekftlTVrgBDCIY0rSoaYLcIMvGVlmjxDdGeoIKVn5cwPcV2P0dErRKsZOqr4Wwyvhm6EHqGAosM/M15c/S2AJlDsRNS3DqSB1+IpzLeY=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"B\",\n      \"evidence\": \"Property / Fire\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"A\",\n      \"evidence\": \"19,500\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:03:00Z",
+  "usage": {
+   "initial_input_tokens": 1427,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 382
+    },
+    {
+     "modality": "image",
+     "tokens": 1045
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1427,
+   "total_output_tokens": 147,
+   "total_thought_tokens": 0,
+   "total_tokens": 1574,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

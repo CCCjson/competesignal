@@ -1,0 +1,131 @@
+Kangaroo Hop Assurance
+POLICY SCHEDULE
+Policy No.: POL-AU-873718
+Period of Insurance: 2026-11-26 to 2027-11-26 (both dates inclusive)
+Insured: Wattle Engineering Group Pty Ltd
+Address: Melbourne, AU
+Business: provides freight forwarding and warehousing services
+Schedule of Cover
+Section
+Class of Business
+Sum Insured / Limit
+Excess
+Premium
+Section 1
+Property / Fire - Buildings, contents and stock against fire and allied perils
+AUD 5,000,000
+AUD 1,000
+AUD 20,200
+Section 2
+Workmen's Compensation - Statutory compensation for injury to employees arising from employment
+AUD 500,000
+AUD 5,000
+AUD 19,500
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Mixed-use commercial premises
+Construction Class: Class 1 - Reinforced Concrete
+Item Sum Insured
+Furniture and Fittings AUD 2,500,000
+Building (Excluding Foundation) AUD 2,500,000
+Total AUD 5,000,000
+Excess: AUD 1,000 Annual Aggregate
+Rating:
+Basic Rate: 0.392%
+Loading: +5%
+Net Rate: 0.412%
+Premium: AUD 20,200
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit),
+W501 Premium Payment Warranty (Sub-Limit: 50,000), C601 Reinstatement Value Clause (Sub-Limit: Full
+Policy Limit), A801 Asbestos Exclusion Clause (Sub-Limit: 50,000)
+
+SECTION 2 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation No. of Employees Total Earnings
+Driver 11 AUD 934,989
+Sales Assistant 11 AUD 853,171
+Technician 16 AUD 1,551,696
+Supervisor 1 AUD 101,104
+Total 39 AUD 3,440,960
+Policy Limit of Liability: AUD 500,000 Any One Event
+Excess: AUD 5,000 Per Event
+Rating:
+Basic Rate: 0.224%
+Net Rate: 0.224%
+Premium: AUD 19,500
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit),
+W501 Premium Payment Warranty (Sub-Limit: 50,000), C601 Reinstatement Value Clause (Sub-Limit: Full
+Policy Limit), A801 Asbestos Exclusion Clause (Sub-Limit: 50,000)
+
+Premium Summary
+Total Base Premium: AUD 39,700
+GST (10%): AUD 3,970
+Total Premium Due: AUD 43,685
+Produced by: Horizon Insurance Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any
+claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident,
+including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+W501 Premium Payment Warranty (Sub-Limit: 50,000)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the
+Company may at its discretion treat cover under this Policy as void from inception.
+C601 Reinstatement Value Clause (Sub-Limit: Full Policy Limit)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or
+replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of
+this Policy.
+A801 Asbestos Exclusion Clause (Sub-Limit: 50,000)
+This Policy excludes all loss, damage, liability, cost or expense in any way arising out of, resulting from, or in
+connection with asbestos or any materials containing asbestos.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error,
+omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any
+question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the
+Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or
+servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the
+Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details
+of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to
+the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public
+enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-AU-340389
+Debit Note No.: DN-AU-854256
+Date of Issue: 2026-11-26
+Name: Wattle Engineering Group Pty Ltd
+Address: Melbourne, AU
+Agent/Broker: Horizon Insurance Brokers
+Policy No.: POL-AU-873718
+Period of Insurance: 2026-11-26 to 2027-11-26
+Description
+Amount (AUD)
+Gross Premium
+39,700
+GST (10%)
+3,970
+Document Processing Fee
+15
+Total Payable
+43,685
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method: [ ] Cheque [ ] Bank Transfer [ ] Credit Card
+Payment Reference No.: PAY-340389
+This is a computer generated document. No signature is required.

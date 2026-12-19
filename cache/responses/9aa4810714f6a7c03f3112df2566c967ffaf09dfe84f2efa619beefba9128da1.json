@@ -1,0 +1,102 @@
+{
+ "key": "9aa4810714f6a7c03f3112df2566c967ffaf09dfe84f2efa619beefba9128da1",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "c8682a399de78abf39cebf624d9e325f15b9688c3dc545bdb89d80e7a3e10298",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "00539b91bac4"
+ },
+ "created_at": "2026-12-19T09:52:55+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"OPERA HOUSE MUTUAL\",\"insurer_name_en\":\"OPERA HOUSE MUTUAL\",\"insured_name_raw\":\"Union Marine Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"01/10/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "OPERA HOUSE MUTUAL",
+    "insurer_name_en": "OPERA HOUSE MUTUAL",
+    "insured_name_raw": "Union Marine Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "01/10/2026",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2849,
+  "cached_input_tokens": 0,
+  "output_tokens": 665,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszdNW4PZNyqAQwotaH",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"OPERA HOUSE MUTUAL\",\"insurer_name_en\":\"OPERA HOUSE MUTUAL\",\"insured_name_raw\":\"Union Marine Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17700,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"01/10/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2849,
+   "output_tokens": 665,
+   "output_tokens_details": {
+    "thinking_tokens": 362
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

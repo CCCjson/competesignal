@@ -1,0 +1,86 @@
+{
+ "key": "e82ba68c3d5fed7f25fbd85e1b7cc71bc60656da81b6098d483bef0600b1d5a2",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3c1c7c5eb92a36446923af65b7e7a5f56933ca8ee118057aa336bb94d80d1d60",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_12_chinese_form_e8641bb3c68f_jpeg_q20"
+ },
+ "created_at": "2026-12-19T10:02:52+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：AUD 1,000,000\"},{\"field\":\"deductible\",\"choice\":\"B\",\"evidence\":\"自負額：AUD 10,000\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "保障限額：AUD 1,000,000"
+   },
+   {
+    "field": "deductible",
+    "choice": "B",
+    "evidence": "自負額：AUD 10,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1420,
+  "cached_input_tokens": 0,
+  "output_tokens": 211,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkmoybjJosdh4LzPwH",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSlQcKEAgkGAI4AUIIdGhpbmtpbmcSDPUc5fvJTuTmGuT3MxoMb1bT7yxaEt8TFAisIjAUioK/hK0yc9MeQYdvsoQGNxXoYZZPJ4PuK3M4PEOmknTaKHFr5FHOKi2uUBqJIPAqsgareEGa0kYpmOCR139OpHrG0sZvmLvlNWUPKq8vo9NmcWd/1mgGUS5+GsjtfLCrlYFQjLH1ozAW2DC8q2+QXlVXUKqwkhU9hUEkL2q1Oc2XUmFQwFMDfmKeh3wVhJXc/yiROIpbK+LlKKzaTVxk0KYWd1DDzD9doTf6BrrCpH9gfM/+CfbKPRuQ36FGREraPaR6eTgvMJ8lkisTL+XOYKlmo4k09xgZx9q9E0xKzGwqzvd61Vn2lNjYT723IOmeXDtLfr0p8zG6CDoBYsPu2LpCF4i0wrYEPqlyKlAhYGHE8UzEwR2eBzDPGqmTYf4SNieeowfajmPivRYLesETc7iLgR3ik7e2Hc4zdHSJmhdLTQDMTG+ExlUgyEod3H1Y74yUzuDpyzKUuNugZVaIgHDozzujvei3Zt4kMPP/INozTUmAZ7DpcJuQOYQm8Ox08TCtlhtX48FkeIcdDFUs9w2xofQ3thjoR0cwHbtEOe/e0ph4GGnTx/VRpScFDghG9oMCYfsOfFvhPrt2b5GRMbhdCAe2wablLwmExP7IzRZF8xW3JTQpXi3US6ERYuAwatocueyjeDv013PCZ+g3YiHWiDX3IgWukzZAg3h5E2BK/5HUWBA3zldEFBF2P3rR86hN7XM+7KVOjfmlj0B48OphJae5zfJVDKMbdX28Utwua/uN21DowvZHqd7Iz8g9jj1vT00p7HciVToTyJpb6pSzTTXQ+e+hZnBCY39q0dAIgdC892NASfsbbrqa/eFGke4YWU+b6j4Yh3AL4Qx8ft2ETOtS4701vPg3I008brbNeq0z04R17m6oSkFowF6xqmlN2BX2lO/caj0ETruYPHyQf/jLnXYCwu/gRLasFbrl0ObEweeMa5UJ/OiIP4qU4PI6ppwBOVK4gRWPERLA0BMeoiwh7Pll7LDn7hClFYVdw03egzJLt/3rbf0vCMAZw5DJoet1MDL36qWzUsgkT5OUQpDB5I85CxS53Yqjr4JMjl3EACP2PW2fBu1pHarrCC+BwmiaaL8NuEBkoTWUNuL7V/dRcufrjDbRD/Gu0mGoBE1qjFm1nKQ5l8903N6jAwh1+hgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：AUD 1,000,000\"},{\"field\":\"deductible\",\"choice\":\"B\",\"evidence\":\"自負額：AUD 10,000\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1420,
+   "output_tokens": 211,
+   "output_tokens_details": {
+    "thinking_tokens": 120
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

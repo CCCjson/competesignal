@@ -1,0 +1,184 @@
+{
+ "key": "ab7b4f993f2c01b403a8e3cdb2d95a98c1a149365dd907bcec1469983149c891",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "d759e9f025ee2f6b7157f62e7ca864dde3994b74b5f9616ac93f375c463b0ac6",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_degraded",
+  "doc_id": "comparison_1_rotation_noise"
+ },
+ "created_at": "2026-12-19T09:51:32+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-32315\",\"RQ-95276\",\"RQ-58959\",\"RQ-58233\",\"RQ-11516\"],\"rows\":[{\"source_ref\":\"RQ-32315\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs a chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-95276\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Cascade & Sons Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58959\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58233\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Jade Apparel Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-05-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-11516\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-08-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-32315",
+   "RQ-95276",
+   "RQ-58959",
+   "RQ-58233",
+   "RQ-11516"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-32315",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Northern Produce Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-19",
+    "date_type": "effective",
+    "raw_industry_text": "runs a chain of general merchandise retail stores",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-95276",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Cascade & Sons Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-22",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-58959",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-58233",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 16900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-15",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-11516",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Union Agro Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-08-06",
+    "date_type": "effective",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3389,
+  "cached_input_tokens": 0,
+  "output_tokens": 2724,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAst23pDpihcNXDw4RYX",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSmh0KEAgkGAI4AUIIdGhpbmtpbmcSDPNG7eDIHQviDFeiDRoMw+CBlRRR2yXCiw4cIjA3j6uUvtVTWlPcqureQBdd98inHCo7a6zXKAuuTH0mnjhVdK88lXYkfzloLRu4S5oqtxxpdzGHSP7v0lx3gd9CghWTNDZcNaqmW72Ozbi4EUz1OB67cxFJA3RkHQjFeKQaFb4IKXLyhbEFyxkuIC7zxuaMb0lsft4L9QgBqFw+frRUrzW3dVbCas3xhndPdWH4NBWrFnj2EFChdrxAE1FxPZ/yruVLLxPVGV4sfq4aZRE97Wi6KCiIvXNYaaf1V8v9rbCmZoZxD57Q6NkP2T7028IWKZa/UQ45KsWgTq/VvZL5lmor3WoAUNCLiGHCD+lLmIbue3A8igrB1OlGw24sP7MFUwqC3V5aA7rG+agHmAu44Q5AXZTylsuWeJ8q/XllOwKjAvg1OemX8O8rSOMmcGiUrLJDjIBb0RTEg5enhli0T01Joo/Z1xrWgTgqq5yVK7jL3Ve5Yx0sddf47DWm7ce+LX6pasSG0aRAtDA88KlJosMxRmLtNSJo1BiH87ViD3LeFPWEkIjC5Ah9DEILCTMjvjzD88aM3KX8BXFiKTD2ph7U5zzvdspG+LJO6BTxh4xGDJxGmWITRYL+2TeW2hNqtnEnN2f+e6fHKlExvojuGSo5w3XH6WQBvVldWgkv+p0j/HWxD9JNdCN5K4L1b0B5xOjMUP5DRA15xLKJHhRvnXaoboBKKV0pvnhH1dLTD8uNWruErpYO7QiLBE1MekmsTKSrLriYyWNPd5t9wxbY0xG4sPWhW9NjCd6EXO2WiAKrHXViv6Amu0GD9A34bDtCMKsqGW+/hxNRRWHRD/ZyinGQTWLUW5m9nTor1gwx1pZom0YmHUKW1os8N8mTtvrEflHTK3yLD4EUQe8b4RSAjxy2F38PkFbjL204Ea5MrVM4HPPsvthbh6rXUWyyD1lEhYvkUqLLj22GwwKbqb9S/sClWvD4twIG1xibIWuGOFI55y/ioENh9T4ng9wgD4gr2T3EaI+BP4OThbbxuBp2cXSbp0yK2hRcaNDMqjVJCefvoSZcIm+G7SySKxsL5wXxxr7+8Ak0e8rqlmHwqS+6QVl1GpzZ3vgFdfKnqi22WkmK10DYoh6OPRUxmZ9eC/grFJ0/vQJfcT20XYXvzaBVS4VSoMjqqaI0P+Za/qzcTlzCtG/uo4hD2Pvp19lP5DxwO8q6y4Fwe8Krc+QFlwzFEAjSByGDflZezDUbwi8UYxACNVDzQWNtVIQsIWIs88Q3xAYHvIjWawFTadSO8xLa7lAJbQdll4+eCLmg3Ptijupxtsu0RLCt7KgxS21uICcaTiJQIGBGj9OdwgbMTuGko5xpubn5DcjkqcvWV77w1ovsUBJTl5TFznE2JpmQyr02WUIbcLKtCprH575/J1HFLujY9oUKzxuH9zT6KcvNIE1MrGqDuvL0qRG3vS/kkLKj7bMtjBXCFqw3u9qCQhVVbbrhplK6im+y3+Rq3pXAAu0zRQPoqEPlo1P3p+WRT6qn71ycLrT1PCuTYABTneGTFrE5RqBOUdXA9tPuTBHPP3ionrqgeIAxI0ipNA8I1/SSkNUUnX//O6vcsHsv541RUfzql2ovdQk+QFAHYQV8kexynlimu6DAURpo02CLbFf6s1528Ts8Lokvf0aBSsVqMjYg6kFxmshLFcJEGdUDDZek9QAKHAEYzXDocDspVEK9HOJ0S3PWk67b6to0XC0hCW6OgFfmSk5pwVzl/Cj6mHkTPSlZX99lEGhMVdZt43OgmtPCembkpyNeEOtec337/Ll/rqpNJMFZgDdahbUa325rbR2u5e395yBalzHZrf5yAgcV36q03lEOJ5Blv7676sQd6W1KYJ5vAmFyKhFV4qcUOsvZQaiK+n3ktCLUAnojLj7GLFKr1xoVJmEvgVReAmDEof2YNdblDIKNJlBHvzCjKIml8fxzxllqa/EjxosIUev5k3Lm4ZxNTakPH0dUXkvqRj0qPd089BpRZIVYkWk4ddQkyujEAEf34mGUqlRXHym2tOQpfJVbu3LRmDzDaOZERR8h+LtK/d0dvQrOnVMRQwF9vKikWqAT8pkALemEfzVu4xFkJLONenR3v/TCsdLZOG4zULH29Do2c/rU1/nbF4PUw6Y3RlmQlofx04gANsxtG69mZOwwUNSv52XfoWYnb7aGImMZmSau7slxca/LwMoxauw/zd/2426PagsmFH844aVWQYES/XMqrjYFEDq86r8wexIxRxiZI/rEsMG4uheB6Jouxzaxh/uX7gB0D9DuvaAoDZEB8AXAf8Q3pH2GfGmdGgh6Dnz4PoTdhFY10m3CVRiiWRITl24aF5R7Lv0f+aJ0oEVZpemdcOFRnTMHQVCq3cYWrDrboCLr00+/hOwiLC/RhmaJq7GmSrgpV9e05WnVCYjI60BESUFDmWzDcd+qF7lxi3GyixpO+AnQUYcA/oBOE99HVSmDlLT5zl6Cy7McCB/yWs4lUsc54EUzYaiNh5nu42LjR2W9V+zrc6sUxuKahJr8b2StjF25q7DfukGMBIlh9la0uZsShKIM65x27MpEqQzg8SR7A3Vf9btq7IwK5ML8mxV38k3zF3FTUzMbS1WeDFqtn9SvmJquISsPjvTsGs4fMZbiNFNYt+upu1O/dG3WbYmplLi8Lgq6D2vZYwzblVAGVZ4O4cZyo9K6fzz2P8U4WzoNCHPsPYZCJZ7FF/qwT1EyOrSaAMrLpf6KnSQ5w67IKpr277434yCT4lV9uN8uQ6JFvIRzshrGiNag0MoF15qe8vhpcLismm2FZ5igeQKhZ4Zb2TlfRnjJjlqNltrw04/nC7c9jxK06/lMBzW91S8jkt6fpgEM/5YFBC8mjxzk5Fw+h76DrAXNNvvRgqCkXlOvtvsstWSIAmbMsO1V8+3n/O4ZjlaxF8bUWOdI6kGIm/k44g8/d9Ae3+bmQy94WBAOvt7k4pV7LOVP5MHAubtzZhXKnK7Jy3ftcL8hSXmVq8ztrt8w+J9ujaMQ4RBd5e7amAo2J2n3Ne5qTRdV1FhvYeSjB70n2OWQw0+KhUYwR/mIY3Cbkwz3EEFlFk7iumgWNkaEhl4gmaXDSGSph5GjSA6QPMBKBsO1C76pDFwKj6rT4lRVViI5aIBsZgH4vM9eVyBXqceOEP3PETNTzv6tr2p6S9mIvdh2cBVMpdxLCIg8SGX2t99p+CXa2aQo29rfwogpD6Mumgam+bmADCCevxzs4nBjWp9fIbZbm0pTk/nwiQ9ferildfPxgdhLXEB3nWlPsJzq7xo4UybygYdvrM2slQoGL3aA1TPrN5Ca16MowM6jl2vgrzIjPmPQ2oXC/5Sl2DlAHhoJAxqOmzGyll9BOfa5KuTZcw46+Z3t96NKC8eTO7RRkgYN+NxrC+l422XI+Qezgi3zMcSZcP/XjDspP/z9v6ybQ8u1h0yuJPRjo/i0qxH/Jd+YdkMkFJmm0ZO8UlUozxfwLog9D7tFeg0DtzecSRoWvbbyxSlEHS6XrD5jOwc5/Z8OZ/j54fWgPg6pCxHi7DIWdoYBj3Jr7vSY3KfZmgAmRp7oYRsG4yYhAyV/VS8QzAAaHvFYQXeRwOcjGVLZ1SIfZdyPFaXsguZFs7OFrDIdF6BswJbiqxY+pZtWadAivVQEkYcmNQ9SvbGH3ReMSmFkElDb59rX+3uHg9oDnx7gdZmIc7JtBFVXKD1+ZDxhY+eHiybEIK9HId3inB6PePlFm0xdtaqFhDN+X0lAEAuQEIyVUQOgD1YnWLfDGAlm92F+kuO+pteLuyn50Wo8Q4WTPgmJV8ObcWg1QL24PJ/GUQ/DeVs/2qPWWXC8jOFmCA0tghIzhpKbMtacUg1nnWI3tKIOv/rf836cdTLAKU1/J1I+v96DweTwWB44ye6RTI0RjFrhPIL3B46+dk0+1cKz3NIjT47OqGLMU0CVo5YRmo2ZUNrpthCQ5Jsu1H4sCRAiEnZ6/b7fxwslsPegskJCZe94DGyDaWNn1dZr4rjD6+KS/EgTBJHd5XiDEQeTDgDS85eqbMQ74fswZ4x9iv1rElBF7qqTaHagsvKQslwQZo2NtYiN81xovNePnarZJcQmOhtNb/o5TlQwMh471kyMVNwVMCvKDkI0YVZIY2TAD4cR6ds/Tgf4nLzWj0MqiXtPvfrsrlXO1YLRp09co1FjCpU/W9kgUxEHwE8oL9S7Azu4i3x71trF3j0z+g7vEcQ8PS2Qau4FJQ5HxTcQ9jfcE1xvxzWsRr8F2TRcsODGiXPjgdPqyWjx98o7f3Nb9cYq8HNIPD2J7dN9UiX2Ef9BrFGK9Doxv5nT2kM+sldwOllQGkgGSrlvHQdxyCW4dyEvped+0mEodrDKbP5WBE8Inb9thEJOweHB3JtE2ZyAXo/wn1A+EDnvi+e3bJ2u+uaA8aKs19Jm1Ok+0JjiNsk51Q91g4I8MtWLy4De/k8afo1er/4GdqkLgolagbwb7p+hOu7Nql5cniqicm+NHPcxG0mcF36xQO/iGK0hWxBNISUIOv1JpiZjHcfGp7fm5R2QrvOyHObCKKdLSG9i1JwAVqXr+npvoMeDXCwP7fD2Zoe6ZoLD9Z+UB/8ZxxGRvGUGcyTHdB3S0hir7TUo6i/JDetQ1O4QtxciV9vUJRAm2jGTnreMu6yMRFKu+NjoIiAUrR2i6Q6YTojYxbthRVPK/5a+nYzq+FvP7OyHJdlEJ2PEWnWDjGObTz943ktH2ZwZ6sabR+BuceyDsoE7p/EgTNOAfqZf7k9ZZUTPmmE+AjoExd18cDRzSxTHMMaaQxWrxvKhVNisKe7HlF9a9Kp4tGQ5uyATwYD9Kd25/2WLL8t2P9DLsrWFPotU2yLoJdflujgOT4+lhdUcEEshBIV4gnpY9CsGAiEnQ01McHlodrRosjHUBgQ1i8vDAlsVM54YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-32315\",\"RQ-95276\",\"RQ-58959\",\"RQ-58233\",\"RQ-11516\"],\"rows\":[{\"source_ref\":\"RQ-32315\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs a chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-95276\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Cascade & Sons Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-22\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58959\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58233\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Jade Apparel Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-05-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-11516\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Union Agro Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":17200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-08-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3389,
+   "output_tokens": 2724,
+   "output_tokens_details": {
+    "thinking_tokens": 1372
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

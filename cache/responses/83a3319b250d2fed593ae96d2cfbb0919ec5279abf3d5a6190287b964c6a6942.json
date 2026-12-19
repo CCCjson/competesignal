@@ -1,0 +1,105 @@
+{
+ "key": "83a3319b250d2fed593ae96d2cfbb0919ec5279abf3d5a6190287b964c6a6942",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "7119ed645f288090ff44fb843192bf9ad9d5c24743c3fb8585b6450c378c3fc5",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "1a8f18e04657"
+ },
+ "created_at": "2026-12-19T09:55:07+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Teh Tarik Insurance Group\",\n      \"insurer_name_en\": \"Teh Tarik Insurance Group\",\n      \"insured_name_raw\": \"Vantage Electronics Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 12000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"01/12/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Teh Tarik Insurance Group",
+    "insurer_name_en": "Teh Tarik Insurance Group",
+    "insured_name_raw": "Vantage Electronics Enterprise",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 12000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "01/12/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1780,
+  "cached_input_tokens": 0,
+  "output_tokens": 321,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:55:07Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Teh Tarik Insurance Group\",\n      \"insurer_name_en\": \"Teh Tarik Insurance Group\",\n      \"insured_name_raw\": \"Vantage Electronics Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 12000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"01/12/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3uf8YEveWhjxqMuOttGdyvffq4PKNPf2FsHXOFZSUwv8CNeUiHby+S6PVakTxdpZlJr0VZ6gcMnlqyGy0V4SCkXQqFeCnDmzFnbEC2K8KJYbCxXs76Gne77UcWqEHRFmFBrn2g1uPZDyi+HniB2tcKfTcU2EuRMJYEUSy+dAKdKd8d9TlwcmF4PZnnq2bqINGeELetrCW5LPrsqXVs=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Teh Tarik Insurance Group\",\n      \"insurer_name_en\": \"Teh Tarik Insurance Group\",\n      \"insured_name_raw\": \"Vantage Electronics Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 12000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"01/12/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:55:07Z",
+  "usage": {
+   "initial_input_tokens": 1780,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1104
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1780,
+   "total_output_tokens": 321,
+   "total_thought_tokens": 0,
+   "total_tokens": 2101,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

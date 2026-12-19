@@ -1,0 +1,105 @@
+{
+ "key": "1e0f1732ef95e673f99b0855996bd433cb5640d0840f1e59fa4d50b2cdb9da29",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "17f2735d1e17d755b1baef59f90863c8ef67a9ee410b2032baedb42d03562195",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "e86196475cf0"
+ },
+ "created_at": "2026-12-19T09:58:36+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"旋風集團保險\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Apparel Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-23\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營診所及醫療服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "旋風集團保險",
+    "insurer_name_en": null,
+    "insured_name_raw": "Silver Apparel Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 11600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-23",
+    "date_type": "effective",
+    "raw_industry_text": "經營診所及醫療服務",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1756,
+  "cached_input_tokens": 0,
+  "output_tokens": 298,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:58:36Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"旋風集團保險\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Apparel Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-23\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營診所及醫療服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3s+WIDSwNnLLtMcwc6r6C3irmNdcOJL3nr2ne+kgGvOd6liE1PsNysMvFCKuZM7KDaOoJTaDH1y4Fb03IyYJn+RXwDlFmEh7OKN7ksXDCGBuMiktj++2+xeHcQbuNHU6QfqypouI7TqFJA60PkSzng7QkLmDhPXiXkBbhhJJPxLavqq+mM8DYylnudhLD7tRtKn+zlkdAv3USNbwxo=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"旋風集團保險\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Silver Apparel Holdings Ltd\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-23\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"經營診所及醫療服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:58:36Z",
+  "usage": {
+   "initial_input_tokens": 1756,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1756,
+   "total_output_tokens": 298,
+   "total_thought_tokens": 0,
+   "total_tokens": 2054,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

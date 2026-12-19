@@ -1,0 +1,163 @@
+{
+ "key": "71ee513b816e98862665f636218911bffa24646ce3d7bd663763b0af97368cda",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "049d2d120301389aec2549c44a97ca1f07bffc6cf55171dc0f3d8973b6c10870",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "d91147e9374e"
+ },
+ "created_at": "2026-12-19T09:36:02+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":41900,\"tax_amount_printed\":2514,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16300,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":7600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":12600,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 41900.0,
+  "tax_amount_printed": 2514.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 16300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 7600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Highland Meal Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 12600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 5372,
+  "cached_input_tokens": 0,
+  "output_tokens": 1836,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhj4DQbKktxkcUBctn",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":41900,\"tax_amount_printed\":2514,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16300,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":7600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"Proton Drive Assurance\",\"insured_name_raw\":\"Highland Meal Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":12600,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-07-31\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Retail Trade\",\"industry_code_printed\":\"1106\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 5372,
+   "output_tokens": 1836,
+   "output_tokens_details": {
+    "thinking_tokens": 801
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

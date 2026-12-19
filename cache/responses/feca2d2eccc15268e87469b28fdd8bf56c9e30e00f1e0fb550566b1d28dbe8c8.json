@@ -1,0 +1,100 @@
+{
+ "key": "feca2d2eccc15268e87469b28fdd8bf56c9e30e00f1e0fb550566b1d28dbe8c8",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "972d13501198a4a6b6e401e9c5660d576b6963a2e3f48d6cc18648e03f81ed7b",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "bad87bd7c12e"
+ },
+ "created_at": "2026-12-19T09:35:46+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Jade Apparel Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-05-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Jade Apparel Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 16900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-15",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2455,
+  "cached_input_tokens": 0,
+  "output_tokens": 738,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgnPMk7Q71Htpm2ozs",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Jade Apparel Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-05-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2455,
+   "output_tokens": 738,
+   "output_tokens_details": {
+    "thinking_tokens": 427
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "f132fa143ec92ff285322d7f32e51073466451037b0a6585d7c5d418a5b50938",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3a7c7c728085469613dbe9a2947fe4f5a273f98cdd486f7ad2219d0b0c88658a",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "963fb14f376e"
+ },
+ "created_at": "2026-12-19T09:53:15+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"VICTORIA HARBOUR MUTUAL\",\"insurer_name_en\":\"VICTORIA HARBOUR MUTUAL\",\"insured_name_raw\":\"Lucky Printing Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":20600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"22/11/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "VICTORIA HARBOUR MUTUAL",
+    "insurer_name_en": "VICTORIA HARBOUR MUTUAL",
+    "insured_name_raw": "Lucky Printing Holdings Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 20600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "22/11/2026",
+    "date_type": "effective",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2705,
+  "cached_input_tokens": 0,
+  "output_tokens": 788,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt24kWF51jM6GEHJE1K",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"VICTORIA HARBOUR MUTUAL\",\"insurer_name_en\":\"VICTORIA HARBOUR MUTUAL\",\"insured_name_raw\":\"Lucky Printing Holdings Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":20600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"22/11/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"manufactures packaged food products for wholesale distribution\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2705,
+   "output_tokens": 788,
+   "output_tokens_details": {
+    "thinking_tokens": 469
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

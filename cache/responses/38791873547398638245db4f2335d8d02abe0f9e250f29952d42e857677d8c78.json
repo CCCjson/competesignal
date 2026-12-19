@@ -1,0 +1,102 @@
+{
+ "key": "38791873547398638245db4f2335d8d02abe0f9e250f29952d42e857677d8c78",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "708b95556bc29e9a0447ccd44aab54c78d66c58a323eebe958bbd4919d06c945",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "012188a739e9"
+ },
+ "created_at": "2026-12-19T09:53:02+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Victory Plastics Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12400,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"27 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[\"industry_label\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Victory Plastics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 12400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "27 Oct 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 809,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt18XSHjPh9fwJn1pfg",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Victory Plastics Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12400,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"27 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[\"industry_label\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 809,
+   "output_tokens_details": {
+    "thinking_tokens": 495
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

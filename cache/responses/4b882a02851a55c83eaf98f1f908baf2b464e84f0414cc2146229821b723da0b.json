@@ -1,0 +1,428 @@
+{
+ "key": "4b882a02851a55c83eaf98f1f908baf2b464e84f0414cc2146229821b723da0b",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0e8ad65ce12cc4842fe55c2b304600d48b1e2978a6bee6279c82939ad95cfec6",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "a2ba17cfcb12"
+ },
+ "created_at": "2026-12-19T10:05:03+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 70400,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-541050-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 17200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 70400.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-541050-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Wattle Produce Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 22300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Wattle Produce Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Wattle Produce Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 19400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-08-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Wattle Produce Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 17200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2748,
+  "cached_input_tokens": 0,
+  "output_tokens": 1064,
+  "cache_write_tokens": 2745
+ },
+ "raw": {
+  "id": "resp_0839b07202c7a4b1016b2656cb88f487d0b5573e823386086e",
+  "access_programs": null,
+  "created_at": 1797674699.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0839b07202c7a4b1016b2656cc93a887d0aa3e4f6d80bbc8b0",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbMCbWW-c3b4VVhyGoj6CFVx4kXlQl8NqtenxsWwdq_i1WpB9-1RsoMfsNn4uRSs2G7q3yLz3FvXv7Us6n7MRD4MML90v2sDKJWaHcIaQUBEKV1cH7P9dNlq2Bz_0lZGMB1ktsAW7TFTW43W6g9jD7KTcaUhHb9esS1x4G1v_CFq1F1dscYEBUUCLMRh8D05ie7B2H4TrfbDbzJ4tj22Ytxpf3JuNH3fFRskimPj0lSkOqH8uw1ix9Wh8XgvxxZ5KGovSuihJ3Ow1flB-yG0lBIku2jzuwEbev2LaTAiOif0sgQK1Yy7pFfhVpHk39rGKPcrTcWKQq0fOJPXFlBVmUAPrGpS82ONZaCC-IJPRoqOAWWmsm3ry-wGp0utkLtb--l02NOwso9SypEG9fP18ybkPkb93S3pMg3-nOg2895KegUoYy0Dgj2jxHRYxAqtLMR2UrDuIoLSY7JNhvSnYc4XQT1SzoL6qrhP40Oewn3BJATnWZ-bK9_9UhNRwk5QpO4vHKcfBs47ujKkpxd_lpL2ASRUmDIi0NUlCx940bXF3fqlC8l4T81XKsMNM6M1BEjXH6qNKEPSW0CajAk7vumw5JTEbWIYAErZqVq2uyQdQCCLg61Owl24BhfYEZNHhvWOF7kwnV6geVgG-ToyqYhg6Bcmui27A1-A6WAdWaxT19yta94JeTUbU4bj-xMq6pqP2bMyFRQ6YDINmno40NgP57hpRIa7XlV81brFTN-THHMxmmqmdmgSLvs7c1kwTv6ZZH8dUTILU0W8FjaGiqBbGHklfrfKyP5k_7KyQis9jbrFoZM_n_5CE6WDlJgGs5vqt3P-vzgWDmp1j6-StiG8sSiu48s7kXNvcHFWtWVRGGFa2chk6-8q0e4zsoGM_uMnzdBlq9QyURxDR1Faxhc4VEJH4ej8uaYSQlRZwsppRu_qZgfHolGQLgIEd0G2z3O-ZlkxmX-Ef3rWyGe5-UX9J6DH4oXEfkjtIRxMyoRmxh8jyTga2BTCL53_W22inDliHYO66ancbrGjY__1L0wGGIGhFy13Y3kRnV9hRpzfQJtFt3_RkW2C5WXSNMiIgS25Fy3DDoJblgN7_TWiJ5Qs3D11NOhN7nfNuT5uM2dRkBJpS9BojDAePbVyHAU1WsWgQhSibe6cU4FXMUg_uqd2375ztD6HwP5PHpJOrAuMfIbuivBwM1JKc2ZA66DqZmhmWfuM8w0eg6nxw1FeiNrSeWirGqwQc4mT9D1BO0hOvJ8HjIw6hYNsPeg0whzVWlXa2aZksszkYEyNaM38Fb8LRSJecPIUgcm6vub2S8Dt8xjNsm9W_nn310kA6x7c6RptYrKbqwOjxJQZj95JLLXBBWEEKSonx8xVi1SMnrsHNAJ91sh4bGjrYk89vN5zIKOWdjZPzGFAfyM8dy7-xp759RbVmAsNkz3RGioOrwNJwNyQt71aHt5piunlYxx5K1ibQiZL2wmQMkZTwP_Bs74rGKL13Si2WoC15UStGnaG2QqmbtN3x-XBtmNBXPW3DFi2XProB1G-Q-M-gLY2NXSJ5EhxIWh5vTik5qQB8bseck5SQ5MqGDexcs6XB9rjkjDFDK45Q8gZGJEEfnhxKAe6KLd_5DmuGprxYDoXt8VYLEzv48-LF74hSi9f-cEFuKX1h41--lWfQY119RYYkU7ItDILFKDvkUkIPN5ZU-NGZi6IOu7aodblwJnfEot8Oqn4Ez41x-fwcFs-klqlT6BKoz833iEydCDBmfOHjD6rtQfbpb1l2dgC9b4m5BPA3BvQzeJ7Vndv5daVKMkZsm_iGm20TT1-Jepk_lEpcwW6cglTHF5dDFN7r8lS7Hwjy8qD5Ba20bV8Hu787Ij4de_U2fkZlG8xNaZXWmmpXly1F56sHUyPK7UpuPdpTfhg9XG6ZAP_Glofx8ZOmXMhz8TfcdoAROR6vNu6aMczrFtvD-uGM3nQ7OWy7VM7MqvakwXJkBofhAABh_i4NqYbyEzOKb-KbuPOu5swRx-3sSdkJ9rPAipeWw0CWN71PLqjG0mxCiaNNYe-LYrGKwqHhe_PDVNR_HoOr0DWOjhFGbfDngrmbh3yL-SDUIGJBrUsEcufAPYwAz4fFSdJXD5t0ehrPASCIMq5lU_VTom1pQB6uYAg6F86m4YJdjLhlZv4l9wM6k59Tn7169kzkxkDsIh0qGoEEGzaJMRv87wtUsV9hyqndadbESCCzFLHOH2nss7V1lndAQePhqrAgG6hy-cM3dYuHGsf7SQLN-uV4jyEdztuJP3TEhwJEQNqUJyu3A5UsgZJTt1cmokd8Ow_8SHjEtKGvvLK_Ujp-4bIHCOyxdl8MKcDVWUJ1vQqhGiUtAct1seLAUHp74VM3PpBZNv0EPK4muTLryHIfDFv4V2hPGVIOEE_remocgw8wD757DCKb4EvYfMoqBhWyz1TPiLJ8GhWormnyd9zHWsTXsBfYgwKPBj6vRv8TkZ7xHl_t1xZochXi3pQkWL3es_h9y_QO6mcRCNwvIxLqnPfErWEMhZZ70FPpeUd-4LTJWbrHm84Uqo5Vn_BTUSg0cYNlMJtobgymHp4_L1jNAFht5WeFPYK0qJseaxfYkNP-SDSzpBog2D9xUqjE5P26CmpSHuksRwcuAjdlJA4beDSFCEDd1RtqQLx0580bSmf7EqXk1_0B2Q8VlYdZ2MPymdpXyySiLijiHdhI969eHZAJkkISiBvxMJi8hgjfew4sen5b-c6iAjJMxa7cgsu1C5Whb7dshxdviCASsVfuIrn-omRbBQQ0AzJHKgUI7NOyXQYVk0enXYpOm8GcR2nAhnTawFzYISxvrNLPx6PLBf6H-2uxUlFEOUZzImRDU1JnNmGouhG8w0tTdF68codpG0avtF1LMI7i4Pv5ot6Nj2hKtqqWREPKI5tVvLGnGPHI9BTr0q3JMUQX2e-2Q2ewmvJUnsU3wGuSVzFBK6tfAZAxCvKlcPYnfCQZs-Ev6zHdXxsHJsG1Uyr1Nyroru0wo9C5CQFCWivaOusFbtBMMx7X9CTJpghzqIOYRVWwASZa-30YCx5nOzbAfkg8tADgtI-iE27Db1I6gzf3FIno0l1CMV3JgaZeb3Yc5Fu_VMB07OxXjqphoOA4fVkmIeN3iM5XYyjWbw4cLFDjnnXC40trxcI7c_g2wuNK2LmlWOpE-Msn0y3xcCIdVwI_VlIz3zWsmMFhGyWug6o1dUYNUmHULm4t9yn2fKEgrSe6a_Nz2sORqqm_UyR_zuDZYbqBhfr3PPu4D9irCTQ8C1ZU0Wp8M-NPmxHehpzmnfsvgX3tlI4UyItoSqFDeL5lq5pFrQJOBMh6ISghzHZBHfsG-XZ4gH5Ut-6Sw-ofG0jLWbR4NDbnQVxEiXvswFFtilgltFVMopR4Sba410nLPWMiN93UDylllnDrqylyiXYVS58CNN0V8WEi1WzAFbYxVO_dZGqaqafOqvHBF8OfyScNlP9qS2QKslSJC3R2S6N-FR2hwP-FYRljWYZLMoIkOr_tvHPElfHNoJ5uwYsWoN0X-QQxuEkooeq2_-GMO849jJp2Pqb9Iqkjv0GgpVcw0_UFHE2IjSUrxOlQB7XJjtqLQ-N6wXOzZN49VwbUNw2MikovyvOhDW1MyXibYzpEMSV83Gy-JP-QvLrn0TBlcBY8y2gDKOJtGVBrFftHdpEwrU0ONmR1Zm9UkQ7SaXk6uRApzYOyLZxl9J1JLGLKaeHb1LEdZ4yEVS9VzD-aS-8eMkAzI4ycp6ALUiD6EVf_oqTzwWdRY83mufoGK6dmVQoapf_LcxpjhYgnd-0UlWeVPLgellXCrzCrAA35Mi7vfBFIlYT72UNH3EeNPhuVYvczALMo7gFIit0LMJyJuQJEyODEfhhB66DDQro-vaz5w_V7wMFcUpbnYfaFj-yZ1bTvzcFj94xM0HDTfJfs_eyVNiVokIMnTZGMubmWMP4D4LbqJvNP28pt8A_y82skCpfFreN97_ryfb7OIt8Kr9R_KRpff1Z2pEP3NAZ4tiNlXsT7jMwJDxVVHWfGa2WR486H2AOIgSv0d6kwZYnA0YOwOrmuntwVJ0mwR0--sJr0cg-6ksgLAB_6LGAhHkh35gcSm7y7MGgbD3kS7psRaWXT-4zO_-L2bI7f8rgIvjtbqs6cwndkvS0XeABrOXAQ1Sx3qvbOHiyebYgbC5_OC6O-AFjAoShz4KvTY2A6DXDQTZx7QQDRbQtZlTW5JypE9EOo3anGneb3EVihjyKjo045ba6JCUlpVuUewuD70W1b0rTiJfV8RQGxJ0mMK4kx0e36d_qxaJre9hmHKpPfQnJ8M4tEGuHCQ7mSVk2Kya_JcGIAN6fZanP1TB39fj07brgRgZeEZA28u92fwWNL8JmfD9M_qErA5j4ZS5ukNWv8zBW4l5lpRK5B2XHiYigedTXSIqNe8DJLz17d5G2dkoim69tK7QczCdZl1Bu2XXQNyMxAJ6ED2kE8DA-Z2gJQfS1C_NdamkVnovo8YhIVo_NJpQImnNu5upVJuwzrn1w8rGK6xXNrvy3OKvBcPoggy-w89Qdv8Uap6l6lF9RpHtKpvuajq1z1RMxxScGUQhdgltEAywWGP8wt3fWk75ttFxTzwk0yfGYRWkUFlaC21ELsY-rlepfqi6mXteXtBcFrZTbEO2_2ngk-TM5TNNyjwPiuDlos6tQZ-kaELgy9pSGS-4VJvtjtNMUgcbu76LtaszqOx0YHv4Rm_n1-i6KQQxptzCPFnpbFurExgB3uQ_sSrAgRt5M7msdOtARFhcUZn-yp3CoIW83YIt8C3VrcL0NcEd-Q_K4m9nZKMG4c0jNAfWH9wu39xE9tRjSxgFb9Kk946KbY0z1d43Xq5S3clABMjJlkzMjaaGGX9dX2vdVo6DjaQlQp-pQLWs4M-DmPJS0SRt0K4sEtEzuxgsCJ6NfBAqaO_i_9RNLfuWyBW-75flLIQWKi0X-MsaDJlYWagfsET2FtBVwynA6THUPzpyAqrfD1pGIAAsbwiQh983vkuVqK2tM2uXlP6KTYmkJlET_xTGhPQwHn0RHkytJop_AIsNrkOzg4_I3Gy62dmSAf3KiYtayGrCMLvBk64ae3nUo3xCKt-CfSrTpRBGbzerR6cqly-a32SwZOnxatmXpw3tx1p2J7GxPPoBxfXfSYFhqrqghKM6avJJhTCsXe4Ej2qux4VUHqhGjUquOveiE4Zz2dXiWhpXmjJ4NDPKcbB_D-9j3OvNkpGp75bcD7HhgfSM2qa6mwv8ao5B7fwiIx1fUVzuC_XuDT8VzdL1HVhxSvJ6Zuuk9g==",
+    "status": null
+   },
+   {
+    "id": "msg_0839b07202c7a4b1016b2656cc9ca487d0895a63be99a6a75b",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 70400,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-541050-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Junk Boat Assurance\",\n      \"insurer_name_en\": \"Junk Boat Assurance\",\n      \"insured_name_raw\": \"Wattle Produce Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 17200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674703.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2748,
+   "input_tokens_details": {
+    "cache_write_tokens": 2745,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2745
+    }
+   },
+   "output_tokens": 1064,
+   "output_tokens_details": {
+    "reasoning_tokens": 213
+   },
+   "total_tokens": 3812
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

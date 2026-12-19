@@ -1,0 +1,100 @@
+{
+ "key": "14333247111449e3e20dcdc9da649abdab1191acee9b06cdeafaccf563a071fd",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "a747e68d6855a89a7a7e03fd3e67cda9b73857bbab23984d25b6bc923120e79f",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "bb4ce493f582"
+ },
+ "created_at": "2026-12-19T09:52:55+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Prime & Brothers Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"27 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Prime & Brothers Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 5400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "27 Nov 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2777,
+  "cached_input_tokens": 0,
+  "output_tokens": 639,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszenaUp7QkJeF84pKw",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Prime & Brothers Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"27 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2777,
+   "output_tokens": 639,
+   "output_tokens_details": {
+    "thinking_tokens": 330
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

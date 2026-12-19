@@ -1,0 +1,105 @@
+{
+ "key": "3104e30cc60068019ae22cc311075613d57fb435d8a29f6c2ebdb4468e6c8158",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "bf3aba917d7c34b8d402362495394eaf6305b76f40f8987d17dbbd8f9dd1c69b",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "chinese_form_4f9b8cbc1cf9"
+ },
+ "created_at": "2026-12-19T09:38:12+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"藍鯨保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "藍鯨保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "提供軟件開發及資訊科技服務",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1726,
+  "cached_input_tokens": 0,
+  "output_tokens": 301,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:38:12Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"藍鯨保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3v/etXHyOu8UWwaryUYzVSUkeC2MnclytOfRIMcniTLkOFO/4+QdQZoGLOaq3ofrF5CROSwgpgf9g/Fvbbx5Yltt1JlcvkR+cCxrBYtiSqMjFOMnOxj1vsCWTRib4MOZLus+FLDDO4GlBxb03cFPWkGGwHiwrbCpE7OlLCohzVnB7gsjkO5s2npewCdvV1y7pS5XTCQWHU+uOcUFw==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"藍鯨保險有限公司\",\n      \"insurer_name_en\": \"\",\n      \"insured_name_raw\": \"Jade Motors Enterprise\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"提供軟件開發及資訊科技服務\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:38:12Z",
+  "usage": {
+   "initial_input_tokens": 1726,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1050
+    },
+    {
+     "modality": "text",
+     "tokens": 676
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1726,
+   "total_output_tokens": 301,
+   "total_thought_tokens": 0,
+   "total_tokens": 2027,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

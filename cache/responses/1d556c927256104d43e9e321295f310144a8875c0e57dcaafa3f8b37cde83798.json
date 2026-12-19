@@ -1,0 +1,105 @@
+{
+ "key": "1d556c927256104d43e9e321295f310144a8875c0e57dcaafa3f8b37cde83798",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "1fa3371b1916033b6aeb4484cf3187d84e296c674b2a551720807f5482bc4dcb",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "36758287fd8b"
+ },
+ "created_at": "2026-12-19T09:55:05+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Kinabalu Peak Mutual\",\n      \"insurer_name_en\": \"Kinabalu Peak Mutual\",\n      \"insured_name_raw\": \"Sunrise and Sons Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"06/09/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kinabalu Peak Mutual",
+    "insurer_name_en": "Kinabalu Peak Mutual",
+    "insured_name_raw": "Sunrise and Sons Enterprise",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 15400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "06/09/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1776,
+  "cached_input_tokens": 0,
+  "output_tokens": 321,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:55:05Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Kinabalu Peak Mutual\",\n      \"insurer_name_en\": \"Kinabalu Peak Mutual\",\n      \"insured_name_raw\": \"Sunrise and Sons Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"06/09/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3uJZ1iobPTIqgrOrRB/7d2kIrU2h3hPdZ/weXEEe0YV7pHJyKPH52xZvhe+wLhXdciTTA/BFSyYLjlZYZcQPi5udRVMuo9y06PYfDyrOkvwNvQqKEUCbxCL1/8xWSOq1e8WO8INZW+pCf8/AdgJov4GjxF+exSmD8Pkgil8+kilINgroWeBleGHfYpON1eRHHjRqAvsi9T5J5t19OE=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Kinabalu Peak Mutual\",\n      \"insurer_name_en\": \"Kinabalu Peak Mutual\",\n      \"insured_name_raw\": \"Sunrise and Sons Enterprise\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15400,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"06/09/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:55:05Z",
+  "usage": {
+   "initial_input_tokens": 1776,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 676
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1776,
+   "total_output_tokens": 321,
+   "total_thought_tokens": 0,
+   "total_tokens": 2097,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

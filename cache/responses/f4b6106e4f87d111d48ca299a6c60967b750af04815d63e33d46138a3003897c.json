@@ -1,0 +1,100 @@
+{
+ "key": "f4b6106e4f87d111d48ca299a6c60967b750af04815d63e33d46138a3003897c",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0d3f6ac39c1b26dae40f7cb21d91ec322be8f03c820d75cbb781ffd8dff3aaa0",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "555e6d2b9a4e"
+ },
+ "created_at": "2026-12-19T09:35:50+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2454,
+  "cached_input_tokens": 0,
+  "output_tokens": 609,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArh5Rnf7Em7PqqGM264",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSiAsKEAgkGAI4AUIIdGhpbmtpbmcSDHFilm//WAObfPerWhoMo/OwflL4vORAs+QHIjCom+k6rA2hHl28FCw23TxVbB0MBLy9lIhn6hB7YMv6vbq3ZWe6OTK6hWaVQh2B4skqpQqhOKi+pqGAm8pgnUXALiEl6xZ0kYxOepXnH1tcB3f4LJ9x+rDKcWTAmx6lPzcMrFppBp4FovPEhDmLNNFFVjOC1JbQiPYVU3Asa8PgPNXbkf+jqqmYbMwqBQSFuLgY8sKzpXQNlcm3MdpWCVeQ3pUnS9zY3Pyode/79PWqdLxN8d4yL1TpMqqf25hTDZh75HkCsuQKU4Dma8VqFivZm3wfGIhef4hA7jQotuy/qzGqYlfU8cainOHbi48jvigrqy+vxUqS9IM3QnfcOp2BH9g6HXJ8OMLbgVEsrhARcxHKuFE1dLqJN24AIcdRGlOvjymvCF+8pfs15Bx5/MFVYazi/3YXcj6zewiWqxjhtv8bbcNCdPBrBcgbRw3L+7W+AnPzba9GlRtKU8c4pLVbRJzhb/MDBe3/BO6BE+/qygZepLu0utIkySwv5M0cJgknzr308e8kaPIGfuYwCkzqvNZS4v54sdAwFJ+QGq01DtwJ44bJ+xUjUDG7/N5ah2rKFzNXKXbE0/gntsYN6KamxFcxq3D5uBnTJEuFEy8GsPTbXOh2pBKoVgVLdvXZAYQlsKc7kIyFpqFe5+Zdek4msPObzR5TQi8UqkJeJiVfHVG8LPAH+RuZ19oCHFffJX0HrMZXerZUDk5/yZBffQQAY+OUtClHkhY8KyJesXhG9RzLhEhTJ7/ipMEn6eF6AV+6CbrChXjm3ulSTQk81F5NPF8A/LZ2fpKNcNc+Zhw4ZNZS8/Oxt5cKr/fe7FyZHIZ/q8Cf49GEG6/4FC2x0xyHwLazNemmWOiceW1sMBlAdwog2y/19Hw+qYD5VChHW/Os63HRAx0512VDAeU2O1V1w3CpxNlmsakVJp6v4+P/mZU4FhToZ/+G/LAYkpZVKNiZeZIT/08jZjcmAMx1dlGOJFEGGd8aXz/Oxqxb4w6fXF6Qu6OD5DFSfxRvFSQJ9oRlDcCmuo9EH0GhFOQT0gb/wanVHsNrCiZfNQ/jD60qqLjurraqQ87pLKHkASsWeENhM717sk6aaUsktB+4e2SN1osFpgOXxDIDypsQFeF+Xirj6oO+zBNvy0rkDCrG307Aq/51oJZmXifnoSIV1sFC9XbtnpZcvNh7k/VRQRc5VJoalKTOk4PYpdbNEVzd62NgXoS7ttjyvx2hyVgQPB1yc1zn9tFlhSOSB2YEaGe6ZiYHoQu18+JG4ZCFa4Ba2OzJge/GL4WmkKTAhJx/OdoT5fzY5nKePxH+p33TYOXw/jc+0tTwMtEZ6hCqcSlrrYCyS4AU1YD8gp1bn+QQGyLQgpmr6/yjetJ5+AUdg6XyCiUvHCndaJEkIsHT1o0DnSyrR5PBxTVSP3CwMdlQyDyQN73HVQJCu/vYTcrVGSoaT1RuBSqelXdf15NFxg/Mv2W1oTZ8/DE3ORvbi2HrqBi5G7TjVFIgRMp0y6wjmMpoKh5z1i79ODi93ZULVG8JVQ8dIHHsP/vhyW5jBKBWyb5NXBqneA1DwiBVG144UU1gxy6xGTh+t9PjQxig3/6d22xQo8+OQEi5gK6DujvBQJKja05HuEc3cfC5nmXufImKDYkxDNaphdzQnbXJgKcrMnG6jCAWT6+Iz2OiRjn51Gym/MUuW1tAQEXk+8BngJtV+/wVAx9Ly9qSimPM8xD9G9Y2VfzdH4pQ6SZZf3cCgrin8v3X0TNqY0gpB6w19NoKdeR4LDIjpRhXVNPfxQl6rJTklV+rRQoeGYGRE2iOHc6aTRBoxM+AC4kYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2454,
+   "output_tokens": 609,
+   "output_tokens_details": {
+    "thinking_tokens": 301
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

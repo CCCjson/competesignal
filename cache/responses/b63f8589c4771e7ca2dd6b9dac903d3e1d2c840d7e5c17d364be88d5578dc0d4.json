@@ -1,0 +1,407 @@
+{
+ "key": "b63f8589c4771e7ca2dd6b9dac903d3e1d2c840d7e5c17d364be88d5578dc0d4",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "2960f1ec27cda9829e36fadf94d9807f5d70bb08a4c1caaecdf38708f2375b53",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "4ecfd3b144b0"
+ },
+ "created_at": "2026-12-19T10:05:01+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":48300,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":20000,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 48300.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Summit Contractors Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 20000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-20",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Summit Contractors Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-20",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Summit Contractors Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 16900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-20",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2683,
+  "cached_input_tokens": 0,
+  "output_tokens": 661,
+  "cache_write_tokens": 2680
+ },
+ "raw": {
+  "id": "resp_05fd6f33f4aae44c016b2656c9e52887d0b325103ebc48d2f9",
+  "access_programs": null,
+  "created_at": 1797674698.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_05fd6f33f4aae44c016b2656cb411887d0bdc822d2106f42a3",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbLMxxZQaIfhuCJckePnadrTiDS2f29--0C6XbCaFXCOZjMhu3QXk5loBM8e7nWLM0U5ky6_NiFcIz8m8GhIoi0mOZ9ABhTHpJipWVgqr-fSP_NUa4HmE01MynVOf0t2Fq3uNDCaXDeYDm96Ktj7t32nftm9neSzjKCnxqU9yoLXrVrwEYJDeeWYAaeSLg1UlfA-6eGDl5xOttTAtbOdA4nKpIbHuK3gWtVWeLksb-ELQHeM49bskDA1fORxT3ISN4Z9TFxzD3B-fLzZtsFlik9zOvYGDYoR14l_uJEoE0qHk_2HZtPPSW9f5f-Fbjrl3DF4IbzrWNkcE97l7fFsAYs-IX8Hbv-Zt0ghk1Aa_JP4WG9GO87VE38CRus2AhJ6CXLiP39R7YsCNQmsX-M90KDbTExZ4kAefTsiU6gPQIU-dw_SPmaiNog1PhbyI0YWjeZ5YIUddh9PpZtYZ9ofJ05UKi-dyfuV_sV4qUM7dNNLbwmyaqXFJd09_4iHYUSdCptiZU69M3RoWej56FI-DomjuH6znP9m6UttaJY0ttxp2wumwrjq1Xp4IDFYXirMvRykXOKLo_-16OxzWm-gjUAi5e5yeuG9l-Gjq0X6ucR82Bx8HLod5rCm7GDBl4vTqUQWTVg7v5ygbsZgDVgLdU3EQvZNm0c_jladfFd0be8eT3Va9Fb_XuIVaFpabl3igN-wbduynY9sBuW1cL_Nf7AFyjDmAFtYLwzZ5vkNJ-u7gT9l_Jk5Z3o9czpOa-z40X-reOqnRt1vaoBKjvBkClu88jl6tYAUZr4ZundufxhEQLfwdOvhz9DsGh4ukurbf1epRFNJuHNuHlNUbhXojy8KH85D0DvaQGC17hK3wei0z6mWNQp_EO3xaCZK5UQiDyOjNJ1XmAwjMW1qUaTt66GbOc9s37gQdLAEF1LcXAtBExH4ikh0jnYpaJCZqn61reEw5FNtAFlOosqU1T6QST1T_cGEp-aL_Jx-614zZMjJYhb6--BS_p-8oVKmzX9F3m8-NoVMkgtfeVkMyShQ3xrvuiruHLKq3bu_JRs8h6VnnAKzMp1mb6BjLe3eb2lUjN3aOwF7R7amXyonSxKcP6SZleZ5oBKXCubGKF7lSNmPWQskJV_8cqsCqK95fOWjwudJ_8oEyDrnUU06wdY0CfHHCT0751jUtjoi-jHJ5LHaltiYu2TYZ-4oNFysSK-D5UkgXCQzvqWu6fZz11-OcEilDNytaQCXPnJsufWHc5SO3sph5vOq7M3pO8QHZXEJOeQiHGYcj5_gHQ_GK7wsdGzquvI6Z72K_tBRUvweLybCqo9fdvs4qKk1TlxvHL9gTCFOMCuNCPcY0sqeUeRdHINCBQgRk2e6SdCDO3Uv3qilPyzppPqZwURuGn3M91Y6mevG5DeqYrUoWx8p8VreImi3ghag-nb-K-Lt-ErINZpHDE1E-2OQFgxUTw4D1jicE4zBIFSQ_PUTKB18mM5WQpU0L-zPFSFqoBi2oUa0HIs1eFF1n9jP4gHghBgWbC8eKtgFkzrgFBSdjRenb7qfCmnimPM5PBuLJDeMH66V9S1ALhURuggJd9VyAG0lYfaSmdqWuBt62_i9wgPu5wIe-EComZjxjx6GfMNOhWKDSHF-wTGfIO8_cYC3BfypQSjwmg7jkP9Ud_12B-8sELQuFeWdAZ7Zte16jPfSq8M8kd4vBwPrmmR7kKEtN1wQJV0FQ_N5R8MaqTyyxv8eKMK8TFrmH22UP5qNDvE7jXnwG5C5fDvt8xJ4i3sxJf3cn8SezhFTtyAydGbP1mOjP94iGC-_bS85ex-gjwD-tXbVKmuRtrefMFr9o6TTQHcawChhNve0BnoEhg6w_m3Z4OSdR266KjTRTchDT0r5Tp2kVFjeo9tZ7QdIBKHMWAgvLcvGiCCX6OCVHoX_X0360qQojLEXTc2wC6IZPuJ1bHfPcJpd-oUc12AH6h53w7hGwSJ4AUZYDmzU-iKNohuoSKNMQsFu_ARCFN2XMSAHX1wbeZkfJcfbhRO4zMgAzyG7tdx8pmBoGwcnafHkoc72j0pKDXqV_R2SCX75A5x8qDBgM466tIu3Qj1mcwXGeyJx33cepb3wSkqVaTbA8cRqGvX1aSNALK10eIYeJ9xkCaGKmHrWCPmlvYJrIOwW5xiPkxW89PatxyZv_ZOmVLcl75OFRWYwkpvWOgH16-hoygLDKgmAchp_D2DtnCFSUXstxzOidDf4ru_J8PiCHPEdjcf_-jWp2Br_qoqZkPvqNJRgjTeeWjOaDh-RyZ8y7WAGEHqNvG9XdeR691MWPVDeTpLYJKIEC7Rvw3GDl_wqfyBeWFzxV4Cby-y01IlZC_D_S3mszCabdIbngGieAUmHNcEZLjVeGvqVe84WBuP70VKn6UIay1H39AK9x_gLQOvBtqopLntkMVDn6gHcJ8Q4JdIQRDsuF49ZocIaHTD6CxSo0PL2mizbqiAcOl_m0bMOglsFBM8n8cylg6Irl76Mdmso5fXrME6ZoQitMJVMw5fAHSjKGwgvpIGE7kzcb7ejg-lgsMCjPVvpDikqKmWV8e63EzTp-ZktRsAoAZy5PMQqwKxflesnwEph5SVStpcYpI1EB4Jay6OuEY7GDnQEJCxL7oaOyMUtLCAKs58VeIkL4hPTs48fwfeLVcajIQU_DbVFYUN5g4Hy_SnuZLuGjFnnSzcn6DybQlWbU9pKvPyDZQhCfK2CrvQ62lC31C_GBlp_owiDMrrSUxwzJgME6zwktDai_Sw7AuR7Rp8F2WbN74edKWwwyezvM3jGFXbExzFCjUvJ2m3oOJPpqmQDQTlwNtikjiK5PLp0Xua7Os8BCCIij66xreva6As7MCgQcofJUDJ6J3ijg6i2d2i9uC6DtWQgBiCvASDMvpEcwcB_wGPmO4Sen4A5QhDOWtz-8J5ccWEvFgPcsjD4ftux8gSpCvD8EEjhPOgGnPw255Rx-_pv7aL4cSi-abh4YYlDt4mvb2OOTrbzWbq9WdCKTFu0NwgPurLee0ZqWZbLHRmmdwvf1TLmyZ13NbHqGKEMwcDAu6IwM-vV0Er2-mBO3zXS1iHHmaDjwCIPMzqNyt2eE3M663Xjy04L1e1KgnacXEm9-E3-s0jmDRi4lATThA0I4jn0rwjE1eGjABmq7shbY5Ai5QXjWjTEq5I5bXzaGS3JY2gcDf2h2tLPhbhKJfJmsBLf5G5HZ3mpmA20YQwUVpb1M6585tXGRqNopKzkBaDXK6WTjPml6lrN9PRMc6ZyoPC1NsOLSbb_PNWzOlkZvavNJwUMPgUW-d846r0cebTF8hWMSa2Zn3UBwGvXL6rnrhluK896bs4LaDrzTBfCZjWelUewa-NZMakB5NEPLa172nV50FOgE5NEZ7ArYagmPrwrB07UoVGOSpYMbMNfBitWKJQNj_msbCLyUV8uwXRoy6OMIEpvB9MzWa8xCaph2nkGp-pRty6Rtt0XkJFQpb5Lqnsu8XO-6vhO9vuDgdMyP0SLLItlDjxldOchoIR8_uYhuYFbdRy0ZF_uxkqejv1giMhQgjkru43P7HAGpkTPPTQcJ4kxfGYWuB7j4_t6vBKEDhAZWk0kaddQsxt-QZ1RAi-NO--zD-nZhsH-ynevDJCycK4OV_QYELcEQ7DByU7qPEov0rxrnOBSee5HprfkWjH3vZ9sY9c69w3-snjWiq83fLdJ4O7tvkU2ul6cqCDCBgLt3x_Fh3XBjEvBHrClsfLOYAk1pPe7rrS5WPrGpiJ_nNcu45JrwCFlT14p3cTJrNS1pSMt9ylCxPqQgsgqxPEzGz_ZSg-WuPMbReOfiDvKLEXyDg9of1zQrCp6Rf1W1GmEQ7rfo6ky-lMef3OEzjR_qUathOw03VSq8nkPiH0HbzdC0Tzb7kNN3xuH2Amt55HMXa4n0_1lGgoyTSzGd5q8xLfRhw71Bvn1MAlsZjjslqKwMoB_2LnBEbqsl6sr_iGtEJcVRpuAN0iYq6_cZ2L812kFWv5QWiCGnMuDKwupcCOJPueduNRFSftVCym97CbdbD0qfUaR0cYsreJxssQH2QAAZUfMF1oKcRWe_2xrla7-z4kA2nG9ow_FSlYemezkjQHynYPIiO1oNPEvXmgntREjfQL4JB_S4U5g5M3HW3v73QWd_d2Ok-Yt9vtkOMQYuHpgmy2UCP0KVBStpduqnXlRJITnIms9Xzt4v6uxOwyvBq2uaVtQ6PD6F7yHgpKy-S5NXkUgST1ZZsfGU9uJ7vhjVL4BZiY2Piffi2xuZTsGPfkLbeo99pMhhtvQBLqvZntTmr4ujWghk3nB-1mGieOypgY9Lq49GZvemyecalQ9TqL1zbDkph-Y4wEQSg4NsbdsdNzgfJksiPeF50AWTtMz3D_tfG9XedSiZGNTAH4hzhyBHWB-A3NdNjTIQ63-8AGFogcy2hUNjkFhCPwGL4_VdMVLfi7iLvwELsQ2ssWCW6E9wJjsv2TqshZPicx0BraJX8BULaMnJnU5HWGg0NUvXIF6D7_x7RsAKaGEE_CRxh_7PV8HP4Kv9LksoFpSd3lckb8Y_cX24VX-v9LM0bO_uK7B66u1m_cRyv29no0cR6osVHgyvJq3cp5TAry9ZPuchH-O0dpOF_SGWN0b0v_OxAnYIzF_h_7YdYsfKiJLIyIl_Y1hUI4HfOTG4DFGvPduh2G0kIBjMppVTT0jNoz1Exxdy0C-oW8puOixpBdCcyRfXfG15h4iMfTrTLL06YZxWBwyn1hQEB4OQu7yG7OAoyUDWLWvyNR6TcJ",
+    "status": null
+   },
+   {
+    "id": "msg_05fd6f33f4aae44c016b2656cb63f087d0b0e44d0f5530efc0",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":48300,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":20000,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Summit Contractors Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":16900,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-10-20\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674701.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2683,
+   "input_tokens_details": {
+    "cache_write_tokens": 2680,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2680
+    }
+   },
+   "output_tokens": 661,
+   "output_tokens_details": {
+    "reasoning_tokens": 183
+   },
+   "total_tokens": 3344
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

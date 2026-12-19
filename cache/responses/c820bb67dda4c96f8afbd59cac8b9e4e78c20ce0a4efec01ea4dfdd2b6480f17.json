@@ -1,0 +1,386 @@
+{
+ "key": "c820bb67dda4c96f8afbd59cac8b9e4e78c20ce0a4efec01ea4dfdd2b6480f17",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ed4006bbd3f373993c5a4e8b3c8bea790f9753304e85812b1a51a0027eb73baa",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "c7df65928d70"
+ },
+ "created_at": "2026-12-19T10:04:23+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":30900,\"tax_amount_printed\":3090,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Heritage Pharma Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19000,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-07-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Heritage Pharma Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11900,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-07-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 30900.0,
+  "tax_amount_printed": 3090.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Heritage Pharma Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-08",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Heritage Pharma Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 11900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-08",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2489,
+  "cached_input_tokens": 0,
+  "output_tokens": 495,
+  "cache_write_tokens": 2486
+ },
+ "raw": {
+  "id": "resp_069b717398bba59e016b2656a4c0d487d0b229fe46ff0a7ae7",
+  "access_programs": null,
+  "created_at": 1797674660.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_069b717398bba59e016b2656a623f087d0b9d9e7ec1d5f589e",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlamyTJEwJUpl6-ZqvEDqcU2BNtjq6rhwg0kRLX3_2GULaaTP0Clww5e9PV-aq5hQzcxPOfrXI0D1n0JfqGk3xX3FeR9nSbkB26rM83v6Rh6A106Zi3CpfDOvcQkkZshsLikdFJ74we6VQfbiT7Q7CebaG3dAKo2gijnMwJ9Km9KAdpVnFkOlFu9yZ8KnerEiPrUIkVlHsA8Acy6rWYZQ_l62g3-lac-l31_1zKZaPwltY8xdkGQ2eYqvpLIXT-k_xiEjRdeZiTysY0lEkl_-ToUwynfcSQgd3beXdb2zUkZmB64D5iqDq2mGfrHFflTtJ5drpkc-pMEHQreq9uFiJLcoSkJufDZ3UDJEKjkrzLSw0JlFsXDI7D_mzPsp_L1xKyGNKB9vB3XZbq5uPEP5WIwamGlluHLcEwRqi8JzK4y8P12PeVXwVhDbFeot9eHYet3jR_PBcLYSxW0fvdYHnMnuiXvqAcRrbLx0UuXPaOPjzcEP2LSW24ejilWSfZesP9TqLoAkUQrZwqDwoxsh7SUspSeucEFcH3TzGp_wZlFPvUDHEX1JsWdhvqFT81sOcBjhT8ldkqeHxjVQeR0Jj-6NRJrMy4-ergJThjmLdMQjWm6_58tHHAPsBK_lcMSzFUr5eJ0kob-Q-hAQF7aaQy1-oBYc2GDnLwiAiIkLzR_OP0CvT_i2hL6Oa6o7dvBwonBK6kuP1d5FDjJenwpNTUiGMMuXDC2f1X0xA0-mH0HUNS9bUHp9hTvjFOuWGYyW36rGyrhw3vSCXF5jpT5i-lDgupTg5AqOnzVkbkxLIUGmRnCSbrGqiijJDf8O_XpTrqs2ciOrr_sW9E20a2FI5sUVqAsj-kwyipYU4_PpproEPV_jV8N4650yzA5ZoC6iw657nxMSO8ZWoeHXkNf7xIY2SZGsFF7q-ppYk_6cT_OIEpXt1Zne0BUP_HGfoWmkWkRt4ASBPLEUvu2dDS1pxBj6e8xd2ejHD6784Az6ocUMlUyxcPmL3lAywrlTnH8vSqLqfTXAwyIxhw_AcnjDKYu6MS0cPk9YNzu8SFka0eT6xpLov6akih1LgI-UmnrWxbBzvgtjL-ry4T0bvV7Vo5ZyLYdJxr-26t6UIP314z_SCZeQ9gLRpAQL8-u_CXN7HuqO4EfX8e5cHjkmxsojkKxoxtrstjPi8uGpj5yrjVMJEiq-KTmie1WkORPx1NYAYRyAhN156c1ThHVkuttlm2qeBkBNFyzH2KbWhQExzaTjt2SrIMIaSNxsn2_TdTcPIdoygE-db3pza3kfkVBz7yqD6NVyilxI2OxTozgYYDymgSKIMp35ejQWm3ZNxnD4UemEC3UIYM3mWC2scE20QarhM1Klo6kvDL14IdMcOL0mqQBKuyhAthQdcsTZsG19QNEhr7RhaLIYiXNXr6d2E01Az3NBv95AQcWgbp1lF_H25p23ojEXvRba-S8r0QwLJD6qsWVWS5mMm2VRus-Lbq_hscSHwssuIyxhX0PsPUS1VNiTy2fYr8p6i9qqGTKqRtgE33NDjgyufQgMREAlrNhS13ndfsX7QautYdgb1ldzJ3uP54g-XCIhU0rRb1Fq53wimgw73V2B9ZGgNIe8k9VpSfd8Ymln2UvgPcwssm4yiDKcykpUZbY0pl8QlSw2Mpxlx3YfDw7BC0Wt28lltVwVfDbKO61k1QDHpYIvDGerinLL-ENNiEjt55jGcc5SinG_y7bYVsEWaEHhWZCsXDSEMrpA-vZo1Jn8tBxeijpqJjhxe-vY8bhh-NiHRIxQmNxx4WE0DoXWJx1od3EgbnJbMNpbgCkMCkOrueHU6c7SNxSXJiYkioSaVRYsVVpkZIWoEKx_Lvi_LZSLRebfczIVle6ih-4LM28koRJOaSvzc6kD_-dZQxPApbyHNBRgNzaW2a6ovKh3Q4Brr8iwN9Au54Lt7BDmmlLUHshRav83atLASHk5nYK7OhutFVHFdsoVEtpWgTr_4S3_MqHr83JohH-zKqV_ygVvrqxxOS_626Ik7xc_UWdLxn6lBmiMkoW2vz0PLyQMWHxB5SMEhF2Owb2ReeTyT0XRXqCbBZRA4suI-qZS02yBDObspIOT7aBsNqwJLF5IuiGZEUl_5aPQKaw72_ocvDuLJtltpg073AeYjk3xw-kbXoEHB-OSzSyEROBk1ahIZxSmtpiS6Fxf4QbiMuClKLAsoRXVZLB23-jV6N9nvB2HMbaWzAHIqdA_r_gWjcCNSbqt-M67QB8DTlkOGxsul5o3SQwY5_uJolYcEyiy4-Utc5LIxRn0Qib19ZAt3HGCo-HQ1_Xa1fcJd5nwGsR71JisRPl6WhX4GNZs2eBqAARRw6H0sUUE0nwmDpyhQUqeEtVVHj8Y4hKECRBJPywc4JMGjplJoleRincVpP0zLGAaGGfMog6Q2FdTmTYC59n409UpengSUIzHRRGBtggP1wGrsdIT-P2b-2On_uHwTvNwCIEJqOSia6N0RwBqmlIEOr45q_G-bweiCyemFI5Go0kYyIE-IKeBtV1gD5tfVh7QpxxXmDfw2Ed4KXS3jrYbP-2zh-VBGtDwjO-6ZZJNtUuILn0JP_cxCcxilLFz2_ENiFwKMcmP3wVk0geYJk169wUHMmckFr06n6JqCq9wfXqsvBvKJR5d64pz3_0rUiu9jVXoLiYDthuymNzn2QmVmZZ0E4BC4Ok8a8BZxA2V-zh3WjAwoESVV3g7LsfvLqANJRM8HBZFkW6hgdJDr6Sf46HTnVTBmP1lD3I4X5kjV31icIpCIPd1Bn1rcjrmzxPprv9xaIfqYezPXSBIPAOd7gshqsLmEphUVb4t8Wlm6bRitGdJI1m7fg4hMVAy03Gyc7HSrjZ5eZ-A4mN5e5R-A3FATaBD1cDJfDUixpqoHWdWMRah2PdnulF2tHeyxyDKHZC43V_yvk44ifIvCMxLz94f9-r6RrVg4U6tpUpwdQlSdqdt_pOKu1NkKToVj2_gRinsZAwSEcJVxWyrm-JzhJefZviXs8UnbbukPtGtcQLokephXTfMLU_XeC-38u7i9DtKqqtFVhVX2MoPukk0xjO8pXIwHSTS0TSuK2YoQrxp_l3UMl64pXg2yEXDnCtlZ-I6rN95ipmb7-obcrokBFjxQFaI0wCbaQSTuGEIOlUw9nU-y4A9IP6DF2pG-Y5y2PTzN30K5vAd7DRGFFojjJ_QKj_ScsHYR_vgaKIiLHuzIfTLCz_4lyyscaqThu4kXifP2pdijc0UT4lEAyc-Rr3KsmiYOgTixXNcPoXD5JmOkk9WXhavc96TKTmV5QMwEXS_t3B2Tq0uCvlLA_9QAXAqtJ5En8Z-M48SQXKVA0jNZLS01fSr2ISs2w8uPiOoTgOvVSCNC_QvYitzvF9PKRpvB0n7a-FL7YNR2yNTovvKNnLyOh4Y85sDcSdZsfOXeVCVKBxIJqubFqdO8jj0RN2QMNPf04qd5mMeuzbFYFD2B3NqVCLIaHjtoKx0HiKs_X2vWnpQRI2gRsndWFaJNw9hdSgu7tCiSftXLa1WiiNQW7tycg_r7gzCWDU3Q91WksrrnA1cqCv4cjGW0OL2hFLjo3W2qRI1Q-RebY3MxPaGcg35ZJWEwo4IT4-nwDEtq73KJV8FArF9wQJ0B1UjSPcTSe0HigBGMdoBbNRrEFMFQ9cRXSZeRBiObAgqQ5o6_WbInN5WLHGr965C9ghykNZEOKm5m_G7GRDk1FOuIKTeaUKUvmwWKONMIhh06NZ8ini197cFbatLt2AUfvaVlZPL47GQazTtlscLgxLUjSC5NvM7N4_oqHz5VxcclfR_HHzm3nJgdjU6gSKldChulIIbQZoP0SY3WIYiLcGpqlROIVxehaCGOh8lF2pukJKDamnDH3aOOaaFCjrC0IaBjgZKOjQtDYTLwILTrFcNnjGQfqApKw3Qdvs8t55Zv5kVJtecrZy4TIjqjyHh8__6nKLvGfARESbo4lwK5eZ0kGytLeOv3dUXG0bXyIOvqyDky0WWibCc6KaSE7kKOMdC5LvKKNC8v_o6ahvNlqb-hOEcVDOs_0B2NHlwTJTImojv4FxpdkX3n5mvbx6q-8EthSKFO9-NlOdjEsY45HXsqo0gQsIVz6YWzQ7WVd3iOdqULcbUw2jfenGQlq1kAvCKB45DySI8WH8bX7kYIYuy-BYoGOSqt2yCoJOfd1HwT17nYBzlUvdwMfPQN5iVdWIndCpOaWYmpH6SBrt5C9iWSI-JJFJS3lbeMNS876T9Y35SCPLGUcpR9fyWpUdzKDXLRX37U1tVTk3y22JWI-vZlfdukNnFS3mL1-UQrcRHsOsmSBPDcgxfE9fdYGXemRqtKQV0WOPxnkZxkFX6MTChKXx3NYj5KHT1ORdu9NKZeD7U5yH2Ps6uOPZ2Af3TUbWS_kbvSKkhBoX-LArH4iDwvqf1aX5CwVi18JWo2VpKhC7KBrnbzVQAsHVAkB0HWLiLbRGd2PR15qz_20yPQWdp4_4jv4o2Fy2e8jqWxyeKQ5-kzwZycnkKg3t",
+    "status": null
+   },
+   {
+    "id": "msg_069b717398bba59e016b2656a645ec87d0a48d59ab79be2f19",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":30900,\"tax_amount_printed\":3090,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Heritage Pharma Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19000,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-07-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Heritage Pharma Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11900,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"2026-07-08\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674663.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2489,
+   "input_tokens_details": {
+    "cache_write_tokens": 2486,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2486
+    }
+   },
+   "output_tokens": 495,
+   "output_tokens_details": {
+    "reasoning_tokens": 164
+   },
+   "total_tokens": 2984
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

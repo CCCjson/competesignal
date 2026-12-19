@@ -1,0 +1,158 @@
+{
+ "key": "85d0ac7051b7db58577b3b058f9a5d6b66a14f0095629e6c51dceb7e55a4d30f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "d7150c425caaccff829a25b45e8f306d8edd35025c2f41bf636a48db021f4785",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "fa919667cc94"
+ },
+ "created_at": "2026-12-19T09:53:19+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-63406\",\"RQ-62586\",\"RQ-58795\",\"RQ-52345\"],\"rows\":[{\"source_ref\":\"RQ-63406\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":6200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-12-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-62586\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-13\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58795\",\"insurer_name_raw\":\"Batik Pattern Underwriters\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-07-02\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-52345\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-63406",
+   "RQ-62586",
+   "RQ-58795",
+   "RQ-52345"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-63406",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": null,
+    "insured_name_raw": "Wattle Packaging Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 6200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-06",
+    "date_type": "effective",
+    "raw_industry_text": "Logistics & Transport",
+    "industry_code_printed": "3106",
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-62586",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": null,
+    "insured_name_raw": "Wattle Packaging Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-13",
+    "date_type": "effective",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-58795",
+    "insurer_name_raw": "Batik Pattern Underwriters",
+    "insurer_name_en": null,
+    "insured_name_raw": "Wattle Packaging Trading Sdn Bhd",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-02",
+    "date_type": "effective",
+    "raw_industry_text": "Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-52345",
+    "insurer_name_raw": "Kinabalu Peak Mutual",
+    "insurer_name_en": null,
+    "insured_name_raw": "Wattle Packaging Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 5400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-19",
+    "date_type": "effective",
+    "raw_industry_text": "Logistics & Transport",
+    "industry_code_printed": "3106",
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2948,
+  "cached_input_tokens": 0,
+  "output_tokens": 1077,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt2PWNJf47uGMi5NTzL",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-63406\",\"RQ-62586\",\"RQ-58795\",\"RQ-52345\"],\"rows\":[{\"source_ref\":\"RQ-63406\",\"insurer_name_raw\":\"Proton Drive Assurance\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":6200,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-12-06\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-62586\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-13\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-58795\",\"insurer_name_raw\":\"Batik Pattern Underwriters\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn Bhd\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-07-02\",\"date_type\":\"effective\",\"raw_industry_text\":\"Menyediakan perkhidmatan logistik dan pergudangan / Provides logistics and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-52345\",\"insurer_name_raw\":\"Kinabalu Peak Mutual\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Wattle Packaging Trading Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":5400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"Trident Broking\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2948,
+   "output_tokens": 1077,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

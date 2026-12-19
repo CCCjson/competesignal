@@ -1,0 +1,122 @@
+Ding Ding Tram Insurance
+POLICY SCHEDULE
+Policy No.: POL-HK-577254
+Period of Insurance: 2026-06-09 to 2027-06-09 (both dates inclusive)
+Insured: Landmark & Sons Ltd.
+Address: Sha Tin, HK
+Business: undertakes residential and commercial building construction projects
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | HKD 5,000,000 | HKD 2,500 | HKD 26,000
+Section 2 | Burglary - Loss of contents or stock due to forcible and violent entry | HKD 1,000,000 | HKD 2,500 | HKD 7,700
+Section 3 | Business Interruption - Loss of gross profit following an insured property damage event | HKD 2,000,000 | HKD 2,500 | HKD 16,300
+Section 4 | Public Liability - Legal liability to third parties for bodily injury or property damage | HKD 5,000,000 | HKD 10,000 | HKD 11,500
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Mixed-use commercial premises
+Construction Class: Class 2 - Brick/Masonry
+Item                                  Sum Insured
+  Machinery and Equipment              HKD 1,666,700
+  Building (Excluding Foundation)      HKD 1,666,700
+  Contents and Stock                   HKD 1,666,600
+  Total                                HKD 5,000,000
+Excess: HKD 2,500 Per Event
+Rating:
+  Basic Rate: 0.236%
+  Net Rate: 0.236%
+Premium: HKD 26,000
+Subject to the following Clauses as attached: A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: 25,000), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: 10,000)
+
+SECTION 2 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Warehouse/Factory premises
+Construction Class: Class 3 - Steel Frame
+Item                                  Sum Insured
+  Stock in Trade                       HKD 500,000
+  Office Equipment                     HKD 500,000
+  Total                                HKD 1,000,000
+Excess: HKD 2,500 Each and Every Loss
+Rating:
+  Basic Rate: 0.281%
+  Loading: +5%
+  Net Rate: 0.295%
+Premium: HKD 7,700
+Subject to the following Clauses as attached: A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: 25,000), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: 10,000)
+
+SECTION 3 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: HKD 2,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 12 months
+Excess: HKD 2,500 Each and Every Loss
+Rating:
+  Basic Rate: 0.598%
+  Net Rate: 0.598%
+Premium: HKD 16,300
+Subject to the following Clauses as attached: A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: 25,000), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: 10,000)
+
+SECTION 4 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: HKD 5,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: HKD 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.414%
+  Loading: +10%
+  Net Rate: 0.455%
+Premium: HKD 11,500
+Subject to the following Clauses as attached: A801 Asbestos Exclusion Clause (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: 25,000), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), C601 Reinstatement Value Clause (Sub-Limit: 10,000)
+
+Premium Summary
+Total Base Premium: HKD 61,500
+Total Premium Due: HKD 61,550
+Produced by: Trident Broking
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+A801  Asbestos Exclusion Clause  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense in any way arising out of, resulting from, or in connection with asbestos or any materials containing asbestos.
+P202  Cyber and Data Exclusion  (Sub-Limit: 25,000)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident, including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+C602  Unvalued Policy Clause  (Sub-Limit: Full Policy Limit)
+The sum insured under this Policy shall not be taken as evidence of the value of the property insured, and this Policy shall not be treated as a valued policy.
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+C601  Reinstatement Value Clause  (Sub-Limit: 10,000)
+In the event of damage to property insured, the basis of settlement shall be the cost of reinstatement or replacement as new, without any deduction for wear, tear or depreciation, subject otherwise to the terms of this Policy.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Debit Note
+Invoice No.: INV-HK-741961
+Debit Note No.: DN-HK-669437
+Date of Issue: 2026-06-09
+Name: Landmark & Sons Ltd.
+Address: Sha Tin, HK
+Agent/Broker: Trident Broking
+Policy No.: POL-HK-577254
+Period of Insurance: 2026-06-09 to 2027-06-09
+Description | Amount (HKD)
+Gross Premium | 61,500
+Document Processing Fee | 50
+Total Payable | 61,550
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-741961
+This is a computer generated document. No signature is required.

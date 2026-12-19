@@ -1,0 +1,100 @@
+{
+ "key": "5ec7d2ac622977823444283c22fb65ec5874acd409eb6fa2a66dc3cf4c737e8b",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6608d3205b42870c6c341f0e8e3e3c79bde961e356a994a1dd9af4617633fd08",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "44833b9fba36"
+ },
+ "created_at": "2026-12-19T09:35:46+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Eastern & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-05-29\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Eastern & Partners Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2459,
+  "cached_input_tokens": 0,
+  "output_tokens": 710,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgkXzD3GDL7nFUn42n",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Eastern & Partners Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-05-29\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2459,
+   "output_tokens": 710,
+   "output_tokens_details": {
+    "thinking_tokens": 397
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

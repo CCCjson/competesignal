@@ -1,0 +1,428 @@
+{
+ "key": "201fe4c0ea7576cf6b72185e3d8b9afcb5387ac8ecc1df7c7bd3cfdc260571a1",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "bcc05a4f9e3a42fc9cb636d86ecb458d2c2b5040f8724662daf50f510a2c27b3",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "c195f6f1f3ca"
+ },
+ "created_at": "2026-12-19T09:36:22+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 47900,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-384000-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 9300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 47900.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-384000-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 16600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 10800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 9300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2817,
+  "cached_input_tokens": 0,
+  "output_tokens": 1028,
+  "cache_write_tokens": 2814
+ },
+ "raw": {
+  "id": "resp_0c012c8abd8b68f0016b2650114f9c87d0ac47583cf59816c8",
+  "access_programs": null,
+  "created_at": 1797672977.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0c012c8abd8b68f0016b265012c0c087d08c4318473727d85e",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlAS8YlQOeFVtEktJE9qk879F_K0nja6Xp50P6ImihuqFqgpPn468yJhxYCO1CvaG7-sSLExz32nrXVy_w08gc8xCG24xpPAtmVQaTzgNmkTunP81A3sjlXXwexzSHX-uuMpg5AxRf9YEHcR8LojDhf55KU1nwuUAvJdbRmajhpI8Wv69MTQKZXeqoHEtDrf5EXnaGy-fIXR9-w6twhhDUm6xFsgGHn2Dgw54y-QZplUvM1MuS739APXvf56Gw46-scZ3183iW0cY6gEjlCdaJFPFztPGfCP_T6JT6We8SSIFl3-VH9SjAF93zuYP6IPxaw_bP5Wh4XJfJbKee47pXS0F3SPfzy7pdukImI0FbQbiwC64vb2tp8SzN6vvZbn5bMlwpTyxPJ1dzuqlRUuGDGd6DFfzVcpgvvuTlFvA-9yYUc3nlL9NXFs9hy4kXMwUiaq45pHNObYlULtmrbHdRIEoOIq5xLNhnJL81UqU6uo-CIF0eB0HPA2ks0Rbuq5sl7hmaTGEGbslOiEB-2_gozSpg7StsOFFg02czWL3UScblt6_HCx8IZQyTZo2qKCifTecwGLi1WueAC0beUFf3TosFJEu5N8sTVVx0B5BtfDWZ026av2zQAbIcAxYn3RyQyF_XuRs6aOKFJeRIF5Yg7ul64UIARGFVk5UklFCiiVOTp7HQqbPcI04iei02vItwA-WmW5ap7U6fiZrTFoTtrBDRODX3D2byYgwtL0mOMSn-J8Yfna_tURgQzSC4OB31V4c1BdsQoO4FutdAapP4dGbf6IUpskk6DLLZI70anheqGp8KhGkWqPKTvvjraEzSrYN3ljkHz8wrZjhuohjTlz9zuQo0bnjGEJFI8vSdyVk--4ilYyzNm0zNzsm7QN90NG_BcjrM5S83so1_9zOarlGD1PGd-P4Z-Nx5ba_yfqAj5k9VfXzRfAMcG9Ze4jSXyzsPHNOmQmFnl49dwdD5SkEFwhpfC0s6M94xb2x0NLzxmALcIV1DIu0CpEEyq10kkc0DMqErtunYaBCKrMXZlFSiMhDdqwQTRGQA9k7pVGScU9eyLFLG7e6qjaSf4bI4kZO5faB69jsn8gS9zYHrREOJiAIU1kH3HMGMG2AuskJfPvIhxWOPHfFnMsBd1NjC1EmwhOeO7azQ4VprElLeQkHBUhwvhti9H9IAr1qImICa2tzHtOOPiEIFlIjAdkhyOXLRUZMEr129qLuSbPN6XwzMF_p5HZQwz_pCLCpw3LOwzvKNcmURsROKd_HtUmnUHAogEyMt6PPk8cspSYoIvK3UHbOClMpJbdk4eb4ZDtfUQEZCfoTZHL68rlGsoemEsg7m7JyaTBZ24rQh8Wp4Thn3TPwqa_mtAcCN4tqFviWjTz-yH7hdZpVMDn6nyM2PQ_5fkwnJ46-g0yQ2TjY_94n8yocA-nRWnVe_8tmwqmm5pn1XpeWm1scdSYETIL-h2h5m3Be9W8zAwDyVrKGmC7Jq0c2gVPADXtFMdCgI238KGNL7C5H2c0Mt1Yq9n71hSRq4TomX3OKKfJYHY-5U7NXWsYC-UxqVIfli2x3nwldmiSuYKBI7u054Kh4nP_nwKWHto01RIessRGELSOMY6cOgZjsjTckAvm_685wiM0zA1Yk7jSLEEHZaLCFleqhlZk_kCq7qrGPsfz3m7xi0mKUkapY5xaCsa9FyBB6y5W9bZwNSY4mVY4C8_V4uzIObXz4g_VegQnderp97ZEtHh2I1k3o1TSkPm-3dKCDZtWwr6q4YFUwTmyY-auRATZ8kheQl-NKA49GXf2kgi8TRbkhLdMQFcAznOs0adtthHutCqlX5UP4rO8eAiYKowNZv_0PyEaBZGzJRdBagM8jBQAquje5t7npxOz-vDDaXnCyev6s_txK7J6yQH4UkExfnYoLiJZZcxEDRvP3UjZM44uWBpc7-Q1Yc_kFOmXJxLTgD6HBswEBr5FYFhkAWZlH-TNlmpyqyE2WlH2xM-S-dcqM1E60F9FVu9JilT0xO-Naaai2xNkRfygHMic33ArAiU9CJ2kN4ZsTqoexj_mQ3HOaGpDr4Nbb45eHGb7Vvlch-ORgofYSQPeXqL818BuLsovCr8YXoIboXzx8LjUbvS-5mXgkWZ4hC8vRhzOg7oE-4SC5RA90L3rYIAjSJkS3L29jhSa2Mch5D24VQjA1dJbFM5cbtCfn3a12nC6ws4vhQUk03EGQTnZpLbVhZNoZExM1Oq-iTwR0cEIrz-rRNZRDj8dJNBTaV1fRv8oGUCMu_nqWgRH9RM6shO-Nzi5_gAe70DA00AWRO8f46ZlTg7CAvgqWrgWmDalvnn1fymvMD4ezum9HAvrmGrYw2V_0nqS_xbpJn2gwyT-LPOx7uuskX0-l-al3Aadlf9b1lkhNapKJ24_lXb4aq30sqNaSw2FXHLzXcqj1JdCBtwN_yV5Tsk8C63KJ7q15pgBnqoexiIeB9Iy6a50sZ38k3RPa-2o-MUoC-iQFEPF1GBfEBg6ZuDjmuebkG996WKl5wqHi6YH2_1pqob64jD4hVYfTtahim0-tgDPQUlmENnZazGhdqVs9eyjHIA018Rs8GnmbIMG-pjHCehl30RuMrIcg5E8-gyKVgbo6Cy8xRyDlqXtE5PN7sq90kynoxS4djG-kT0bbsi1y9-TJnZy4XOx_-20HZbZlYx1pZqQfkZFF9yktZeB8FrVRqUeAPm7GBh7VWqxlqVEuxwBkfLygz81KMiAeDrzDG-bbaxgFFD1FRS8jGOe19KwPXB8QPSWr5lI2qkPZoKMkMczESC08KM9CAspVLbt0s24BUmC5XzEFRaMPHruTfVaECqJiMsZk2Tu9O6bYsYzf28NqLHNznBd-c_MvIIyLdKF0BfOhsPO9AxiCHn--QSgdEcx-xBL77Kv__bG3ariERKJZDYMoBBA_18a-5uz6JeiQh0h-c6xyg3EIs1xIFSBssAOn8vdiAZqrm9DfHvpj1FI3ro2VRSnU-Z9KF7gpRVMKbTrUy4ZiS3HprDFiEUxVLWr7E1vyRTdDYy6Kra7pKtkLpC2jpx_eu-S1cJC6whcWYFveDj4nMyQj4sSpTC12o4ZToKaOMiczL09EP0f-2GXs3K5NTbiCteyb4U9DclKqrDP8B64GExoOiBoeXCI03-l7h1zph4eQyqWMm2njXl9UC6kdYW3XkEYNQjjXcpsfuaAP2z1jWjQg8485uwZ8Uu__gGiufZOrlOwPpdYAxA_Zb6rfIDeAtfEJ3nfzONEmpqxPWGoufvDtlejy-XdX6vK_1aS4_FPbbldWqaAcCW9c95yBc_WXr1kgUrFJAA2kkEXs0AYgvxF2xluYdR4Bhr5UJDCLls8dYTBVDKnzkF6s-KP3LtJFZum0s_UpQhAme6dT3bf5PNdrAb_4LIhD3-3HT8qpbHxJnJ6m_qmHAK7RLG-lLqF2gjp6uOkqmO1PjwgghZY9lCbdrWvlPc90XirY7Q4ppsCt2qe63YXLLfYmdYsTj24IGbObxHUwF7Lqgyc8-N1Y1Mqsu9zM7Q1PQi-MWsZhoR5QMv6EQGQwoWEO17cIrXyKT2kQdQ1mMEfEYdyaG9geWYd_QWWjLlJTWHkUfs4BQ56dPIyVoSGjGS-H28qnn-SpPq8O-cETKGty9qzbtzjAV1hk-SCErPLN4sJ1e0sMU_F8-zY1T_HBVVFm1PV1MSfn2EP9f1RaEqEcL3moIO4FGooG3hv3hIjdsLxpeUdtVE_vT4avvZ7WCWx6rDvC8Zr-fS5EUJAEi1kJmG_NuSielpTvXh1FvnbRuGOhM2FA7yZ_AQbhn50I6WDjn58tC7F9zlyqStE2s0uVPGPidwp3FT78jAssoCpTx1hhUOVp_w0ApGlmydmk8UgHkWnKeZGna3jPFP2OobrR3C7lycVsc5MB-V6eMlvC7RZvXCtoWCjCa6QiE6VDeRpai1fCuj6negtj0HkWVjITwHBu3xBlkWd8n1wiSjHyADHnKaFJe3J5xZmD5bytNHaoH_Tcto0MmPj-J2wUlnBzMereyXcGFYA1P7vFjsAyoepwkc10K4blCUGY_2gDSsj6tm2MYu5lAJBFx39dIky693aR0xmz4klJkAriSHYr7az-kZpUUCqMDOTwRdLhe9xEi_H8PX8jMSQwPy-PGNwRIrljENKB0MxUwss9kRELP-jQU7NIDjx19vtm7GFsOGHQDoAvKFLl_fJ6rbQ69LHztWolWFW6CD7XR8uZuRVLw-7PvTqXHym29jjwFRa2Ep24JyyLcQxop173YYRM6OVYszDgXsJHMzBMepQ-NAS6I701XvKnOFeg4uqJAhOKEPtvS3Y8oWNdCs_xk0FF6rdNacS8yywPyMPpkPyWa95jkazx8Hhu2I-GHDztq39a3Pu6pUn1lf5tDAj7gkcRWRjMi9npXVQkSwfSfWelqV1HNBL7AKeFY5i9zphP3340ddfEIbCkxAPXA6zI4wxk9_VyxGEdz0heHX0rL3Mv1w558V86Z4vVIjNA9t0C3zv_HwQ3ltMZPo76FFYmNEtTOcI0r7ZDIs-NsEtjPfzIRbojdEtbDLh1aKHwatxYXQpV3mKKdNRs42DENLm7H4bblsMi7owI5m7Z97B2D0fb8YRpDgEXXO9XTCLt50eEPRGJLPNhSQg6gaIfYP8zIY6nyKa11wGmvYoGFj8Dfa9vCDG498Xcbn2TCLxWUs=",
+    "status": null
+   },
+   {
+    "id": "msg_0c012c8abd8b68f0016b265012e33487d0a7cadf7a96f86b9c",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 47900,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-384000-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 16600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 9300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Egg Tart Insurance Group\",\n      \"insurer_name_en\": \"Egg Tart Insurance Group\",\n      \"insured_name_raw\": \"Northern Hardware Company Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11200,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"offers financial advisory and wealth management services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797672982.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2817,
+   "input_tokens_details": {
+    "cache_write_tokens": 2814,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2814
+    }
+   },
+   "output_tokens": 1028,
+   "output_tokens_details": {
+    "reasoning_tokens": 176
+   },
+   "total_tokens": 3845
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

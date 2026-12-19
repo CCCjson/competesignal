@@ -1,0 +1,407 @@
+{
+ "key": "be4d507fd7013775b5855f4a81645cc78fd2a9f1ae86aaa890ffc3ff89497e46",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ef34fc3c6d64575b1b3c0f1eecb1ba3af96bcb129d75f19ff0cfca5732ab7988",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "ff0268979035"
+ },
+ "created_at": "2026-12-19T10:04:21+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":41000,\"tax_amount_printed\":4100,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19300,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9700,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12000,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 41000.0,
+  "tax_amount_printed": 4100.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Sunrise Logistics Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-10-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Sunrise Logistics Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Sunrise Logistics Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 12000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2566,
+  "cached_input_tokens": 0,
+  "output_tokens": 679,
+  "cache_write_tokens": 2563
+ },
+ "raw": {
+  "id": "resp_0d2d1fa2c79764a4016b2656a130c887d0ac34e8bab70b06e3",
+  "access_programs": null,
+  "created_at": 1797674657.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d2d1fa2c79764a4016b2656a2b83887d080e706568ab147ab",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaiQkaApg4Gv7SzfOQ_VlcadFTkhJ2Gp2SuFmzRyj9o9t2iwXGRde_LHc1rwqHe6KFNmWHHlgteXSGuu10Kyi2NDs1O3k7VZepdXRRVo4rzGeyxUoUaGIFUT2pTf3JIccJLRYzCU9UsTEDgMGnWoSZ8BzJo1X3aQI2tdocc-DvC1lA1xbNhfeR2msHdiX6MAtowlUqp-_t6MjuycJZlDqZXrRFZ2ZW9la0t321ITUzR6gZd5lE8BgJRg8--bQ389rXKfpzCoK9ldAnURM4QYnTLOG4-AclsNfwbnGzkbbz4ZRiwss4hQm7_ql3XlLYH_l_NpJ__sZngK3Fydh2ok_0TdbqxhxIessWTTM35vRYqKLcfBj7a-g5FRQh4T9_TCnbv79jv-wXqER71T6UFG8jFCHPek5ORVaerJeDle4Ri-FHvcbKnGc7Kj25bT5zMFqaJFdsXM5UQ2JdDrs9Pev32HmodhSNqGeWUR45pZ5SK0n6uEdgMsBcOYv5zHQB5hpdXcRjN8hXCLjsRx39w3lO2GQ_tpyLmM8jLWxaPG5dArcLToDq_6uWgZMpHyZI0l6Hednybddg1X9BHY3iz88wzVUpxaWZjZqS1jfJXnntYqNpihFPSkDK9blhGETy2r1zbZ9QPpeBYwUcsplk1McteII97OKn3eVSpC_xECbQ6e87lGU9MUkl61atmumdKpb74Lp8unbWsCiFnA-PzGMIOVvS5MEWEW0iQ-6w8yPJ5nihWERucB9nrj6z4AJObxy2Ve2CvvAKV6w2Ojm8V_xQu69ebg7dwm1TKdj0S3MgO2hjBWgHhq-2quUDmWr2SdIPw9Z92p-lJE_bAR21O1zKIOLOizyVoSIoMLuT1XiRGx_aeqg73dqbvbk4S390cm6ENrFA744j2HSuPHlbDm7tD0dDlqHoV8tMEFZhf1RYCNIEwn1YISnw_mfG8YB5-XUlU85puxs-t7xALGtqWMjDv38OBm7J-7BSElvAR3trEZ-Qjz8dWCdYE7OdnETJpZwyWHxH5k2zuUQHMBJWIdmY_aZNY2A2jqVoYG6Rds5zoXJlIrwMT8iHYBTB4V9YxANyIS42c_Mnds3dE_9NuBUbJkqFYLOjTCq2LnzcTjTGGCq1d98R1PEi6o8HF2qz33k64kW9BW9dfIf5xnZbYc9ODvww4IuotFdK0_eI6AHod0T0s0NsTgEMpY1H0JVWLdM3dqAkgWZjcTj25QzcdGqUES30tLP-d-EsiEfec3_3YTWWn98iDHrQaQyGC5pyXuoSJS_hRDo99ok4qBUYgh9uibz6OOIhb_3JfmKxR2-IX1nNypdJiJRh2Xs-kySpfwPG0QkeCa48lq4BeHowkyoDQFJjoYHe7ETGyD0bPrDm4Z1kml2rO4JhYR7uY2KmOqMB2tyv-GENY1vnu6cWpoe1F2fSCmbVh_4niFe3xUpNNRqEnZhmA1vBBYYK0MABDKA_K1JfpJI7uqAtYjd2XZhtSXlxWWfSjEMDg0eNM3L6hXs2gnAK7kKKvya8wXexx-veNj9pdmpDw7laoKZYCUGzCGsKBmVLBPfeaPbgrONq4tsSCTBAyMAasWtDprWuMToAE1u8V1yKuFiinwISUVZ7OOCuI8JaEYjyG6AeMdMYfshwd1nsjXBZFF713Az26UmzrWLVtirI9lSqAI-lXXy7fUBd2lE6xQfMBOXNU8rRF1QDmCymXVtDbQg9NrIhpTZ9Zl7JjqqndHolqERvf0TYCArrZIMQaAIavZPAXF-gYmvMx085DitQgeqSR-JCWm6zQF2VLz93urBCqjaPbiqN-KVQvG_0lax8JAM8UyIPFSog3bb6gAe2YtVw26ID2jXqLeNfHFpHlX8MzZTa7DydckhMtwZrqHvj4viHbwkMF9QSjyNIXLTYJxVeUe2yjUn4nW7V-92MXY22dXdb3_q5pyNkiSOdH6qWk97jhGFZ4dBl5gyEP7wEpCnzTTYvsF5hrtowrPkmyooMT2PE5iohHqzdAir4q2c7N81jPLB8MsyKWrD67A6iiHIyvDoRjW-bWzs_cOKuScdPV5YCkrYxTc5UB5x6q26Mv08i3XZ2a62YjVM6U1z3gQZBgqPP5htkwdIFEFE4Ksr-fovMN1KyG180iAOy1IyV12a6IUEVXkrVeU2LfCWxaeHRdp7uUFKhhdGUfM66P8Qsj3m6yy19EuZ-ODM8KVj02TMshfRsQztFo10xO9seVTYZS8G4BhnXVEIRNjukHvKEumTdQQhjBSj-xsukvlZ9xSjEW6MZ-vNl8X5Gnkr_QA3aSXU3FS9XMmqh6wV1GxZrh-p8GdYc0OVd4lC8_nqFh0PxZYt3bMNM_tWmXDtuzdGqogB86BqkcOAyFSWZbFALKpuWUP322xCFejxHRY5ybsnZ_lodJzc4wZ2cJPI-Opug1pp9PIAnVMUMW5hjKb33XIqBg0sEeMcxeRFp33rE2h97IJ4TDkxJUp61Vy7MZZDahrp0g-ibHeyDCSL4BsXzxa4POr_jpHhZExWkJPULYG2AGA6KzYvhd7LQXXtHwCO9pwhasuR-EyxtlH5nUUMefX5Ci2z6szuM8qfPYKwAz9RIkeyIJA0eVVEs5TWUoiE5ozuceBF-kCIOWGzJkEKTTNRKngJ_sHqH5OsqpQecOOA-yb6S_JSgYoaXJxfXMNx91zhvvNj7gm66IPCaEvnP8wuex9K-3QhtzuFsoXT8o4bhI2_y7Y3_6tYIAqaaiBclgawujqPPQfejtCmyanGzpy-XqeAgkYfJJcYArQfOlmtd8shES9O-93mGRSsGYfoIZgwWGy9n_LkpqrP_VO7LTL6LmdCLm6kMKRYU9HkbX2mS_z9JcEV7lzho24CsyVc_BwTDfZFbdmBazh1lPa0DCR_mRNUyo_OHUU94drPXH-SIa43MxUlqnZbPqc9RtPKUhY7lJeyxaDXhvmUKBa8hZnYMrs8-T92LlSyPzHgWcdU8Tz6VLu7cR9h8i44wYUT6wt-nOK2DNED7qPnnaTeNRdMY95ztwlzxjtFTdMi0LdKVIWXR6SF0rzdeurOthPozbmXZ5XPWdtmgYvmY48ZWDrARwVgLYfF_aYxR8BtPBPAY7AYbTq-1VQYVFsmupjC-P1OE-_nmOhBHfuE3fYiZUEE5CSWzk8p-MeIF1EiB5HDN_2rWt9We6lrKOQoO663c5hjw_Mx3uJG5ITTC90juen-3h4J6dNPR_8HgDZhszQkwyvltV_J-FgpRm7zniOO936OB4lytNDBOHeBauIWkYOt_mrCfVtIJD3Iyx9By2AdOA1Fox9GUkmeprgcLYLZlcc1dHzn1pfvydh1K9ClujlMxdDFIprdrsVsNpoezr1z9viFMa3KsSretxxtR2SQSc8HqvpFtPgmvnp79nK5996u3Nzz1Xwa7ARKYB2oJI_o2cGyOGhAZHefSZA9K-NMt8Q9Xlyjb5Vx_nh2RcqBfwrF-mubyWpkXsF46r86czvCybTosCz5Bqaym99A6T5-NDWugltMH-52S4HqfJN5gmj_mlIVT13eHh5BAetvTIEdaUlzwK36HqWT_J5O04LFU6PAYJOCsAtZ-PQ1kFLbzpSXMuSDN_eh__aQ5m4ibDTjYzv-TWBmhiciLU05o6E3brDGgrvs477DZykKCg1X_xnLrQ1kLUZR5c9OZfnLMXH6EnBOj63TGfXPXMIEQYXyzaR28wQe5SESIj5uqKtuKy_cxgAkMdN8sUqdodyNvKTp-TxbLuLqBZoOrtGbjFdwVWuF4f_4h7Ss0LcsEQclEnUhs_Pkiu63ISytLaMHgSemi340s8qG-Faav3-Je45CvX6uwmuRNw9JSRhGzLW4FiRIJ6pTf7V2VLR9K44T_R57yv1rfnnh5ZHVAwNeFdRkbDCYSa7d5iO773EmG-L8RErblB2_01BAazMMRDDZaN3f67eMzJty7gBqzdeomGBFXv5vpBNLBxgTw2wrcGpZQpRTWBRZlg4IIi_78G6cbcqR50AScywQbH0Q1kQWxf5831ff9zNY1CqqVYyyiETK40FdgIu0nB4LkY42085Pq4mycIMr_no_r1wRUJOHQIVMKdJJYGppFBowwsj2p21dUJjNd2wNnzZyQH3uS-vSINQmDe1sA4zwziXmu9lNF1uO3Oa_Px35gzzrHh7CloM1ADzQkPhMdLeymY-_wqmK7sYlqqbN3Bwtxu5y1uNVfBNQz65koGtZvkdcqpruCMUceWRdiZXx2UbhPRktj9qX62aUg5S_A_O23fyx8VmDo-UUZaA64DB9MCGonnn_YpxBkTFtLFDKz5tD4Ubp5vG4y1OFIiE6VbkvTY2_dEapbcLLyENdRrEFjK3iq7jvjomFxuvgD8XW9Yhll2awViOV2f1rOCUfe448OC3pFwgQC_43-GQHlgMWlVVQaprUsbvvIO9rWAlBf1MHaapjz0EdlVCLdO_xgilv008YrMMqHQj8hWYY9E0N5EKgTbLpSLoDQlF9FxOh9Ee835KA3fx1nWOC5S9QHY0yIsCsf5qfEJlPZl8bjjZQh9SgKquPXDkVZQWM20XU64jK-RuI_iD_BpuyhOIf4vknUFQsu_9EiIpjzR8Z2pPll1z0rN3ty4FEPiKGIXMS4mdKH-EP2-X_Od_EgmKhCiIxt4FQUUpPs6sAcujVs-u8MxInNV3XMLiYoC8es9yhYeY6W47CjYwB6SGtJJKE0O4w7XxOiSkMa_lnZZNlfFRVTAUntMuqMOy2EzU3kbNjvro96w25YvkgUBJln8SSXXNzZw27v7VVZ8IejngwORpLFEY-tFPbLYcHxG34gO9GpywQON8og9SOGNiqnOID_EXJS4RuDGUcTBdsWQ11QmL8LXDH8PvYHffUxvXHzM4uKMNJhMurGmpAfYiOVblWCnCPDvQ9_K4NfZX8Mr9276AFjkhbvRi05mHHlQgjn42xWXw5VxdbKaTNoElsrtpyvs1OA9N4vMllGuzBlBMJiQakrhqwjRTEPO74ypR3QCsuRuLLJNVGid9jjTES4pmzAzXBVCtZOvyttm3g4cjnn283tLtBRx8OGz3TFkdNAlLBd-FQ==",
+    "status": null
+   },
+   {
+    "id": "msg_0d2d1fa2c79764a4016b2656a2da0c87d08f664e52f64a21ff",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":41000,\"tax_amount_printed\":4100,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19300,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9700,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Sunrise Logistics Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":12000,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674660.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2566,
+   "input_tokens_details": {
+    "cache_write_tokens": 2563,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2563
+    }
+   },
+   "output_tokens": 679,
+   "output_tokens_details": {
+    "reasoning_tokens": 203
+   },
+   "total_tokens": 3245
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

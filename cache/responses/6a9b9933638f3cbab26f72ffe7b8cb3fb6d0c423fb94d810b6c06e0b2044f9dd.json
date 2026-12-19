@@ -1,0 +1,428 @@
+{
+ "key": "6a9b9933638f3cbab26f72ffe7b8cb3fb6d0c423fb94d810b6c06e0b2044f9dd",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "d275c690e49384958b56c01725b074a2710e9ffa557023e2ea0d48f573f6e98c",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "eb358cfd02d8"
+ },
+ "created_at": "2026-12-19T10:03:55+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":47200,\"tax_amount_printed\":4720,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9200,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11500,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 47200.0,
+  "tax_amount_printed": 4720.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Lucky Furniture Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Lucky Furniture Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Lucky Furniture Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Lucky Furniture Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 11500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2810,
+  "cached_input_tokens": 0,
+  "output_tokens": 840,
+  "cache_write_tokens": 2807
+ },
+ "raw": {
+  "id": "resp_0d076f51cb576cca016b26568727e487d0a2378000583fe50a",
+  "access_programs": null,
+  "created_at": 1797674631.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d076f51cb576cca016b265688e73087d09ead98fe4b013fe1",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaIIr7lPDFde_zMYRXD3ciRDOrqdlwLAt0AS2hhN0SVQGy9euE6pLrDj6yigqF8Lg4MolcrHlQhWtUUOJgYYwtFJrj8oe-onY8M7zo8YuzgyT8vVp8cVwXYrsVmEEZojN9EulrSFR4bMTKImDf_mn553oKfWZtZaGTuje-6mwy3tyAzKvU3kCsyoHwApoJDAnOMTNwxTLBb86msd3r6t9m9GAAv9wXPEvNTcuWLY7niWAw_Z8oi9CMSm1TDb_fSuSv18N5jbURTIP0pG2ZaJJhCWb-2kRrc1wXVMkA_QDovghlfKlI8jaMWRZX-_jSHdoJrikYmwXuGtOkCcaGTnbVsZrSzXpwb-3dkLFuNCA0zz3NRFJfXGKmc7QYXbKx1pFMTLJn6a8hCvEpIKgKHjxucdSchpHqVCsH4Ga8xYySnGKIn6WEY2pu8RospwOwnFQ4G35OGITTM5howwitWutzdV9Evxefwq2yI3-RAN4CU06Ek1ZB40bjSrdsubPRt2GoJQEKWH4lTbMtJYjQD5ZXTDVF1LIsf_9X9sMvpXYM82aNc7mjJgaTEJidXekyxRLFmxrozO42VsJDH__heVsHANURvhFLZdrtfbO0T_N614nW91RgLGpyNwyis4zHXrHu6UHd-5Jpknh0hvzbOxfR6lYNB2yUu8m6hrfJVXWSjFoeua-ToIkVuTOHGVYv8LwGVEGHePOjGmf3W3pFCP_ICErjxo_V4pwhEHsbVKVkkqOwNJaQxTNj8h59wkyp_ZhT-HwuDpGHgU6R5ZJiXRi8TTLuNgo5gDMdir8A5EvzXgowbB2Y4Xp-sXRGuZNPQ3yiiP-XyBD8z0yqb8tljoGSxjLKiyggd0jSkWGFrzc-JAVpkSGQY-vIYQ--xjC0wPhWSXYAzDzS5BVWTwlPJcgnQ7QKGp18qOBe_g8OIl0WAKx2c1O40kw3y5tHCdSRDgQnlEnBay-PvSrM80n6gZAFttMb4iyLhfq40UAjgv2NzptXtm3qbuUgbmB48bWTv66VxsVjjJzVfy9mKbt2X3jOQepPQbQUq9j3JGgo0tFQ45CTGZZuoxhjAF4qwy6ONLW5B2s_1CxarlCCDY2U0mZI6zxErojkodJlRadnt8j9hm_IxPuOsTcqCGekZC8-3pjqxK5u9kbwXQUN-ua-YdzfIndj8cErimoRyVUrPGqxErBaOFdjmQmlxaZRGMqVOIaoqByT9XQq_mMmTNFxh5HUxv4nhydZbfzR-QZoRPLiCBzhNNPg6iO1arDpLV4eVLNCxGHRrnC43RmDz7xrqKY6YSMBMybB9uXEeyvsHlWvCwtcFyz5-mD24fTJaLQWMhWYt9XNThAcevDhpj94thneVLVjXg8Z1e0ENoqBUOn96MesQuH2an91wP9DX-DNdobQJpfeKM2HlMi2PToiWw2oV_vZdjMd8_M6WnMuxClaWx3AsXd8IZVeiM7KutwzrWqLqJbinMGL9uFvCszgD6G9-8THq7lUK-rjY9-W1hW9MNrAigrLAzqWLjlhqWs2erVkj_YWcCLeMfrdWeap_rJpji2Kw-JSdp8tiz7tQk0rhZqNc6si7-TAtaWteB5jHfISBtdX9AIAnE0n6bQx-02kjej45PxKBF1T8utAg8qXlfupWLHfAWsiz9uP2vTbi0Pdoef6o4p3BiGLDYODG2oZiNBd9PJYn85wkmGOD-LHIIDFeGP4x3Z6tLM-yNgPXsl37hM4YuTFOkjpejlHvwjgDKVsYRyg0fbjADL-ylnYGOLyq3yes3T_sHUzKW9ixpwKOGBPFxrTfiOQyoRGNKXj6e5XNAp_cygAWqXb64uVzYwMN3hUlQ1wkLIS8PqH_Wm0TrgyXoyMSqrXa4PYP2ZjL_zJkcfAF6Ky-G0T7qMeAbOaVUi4U1SaYxo3AAMDmzzqwr9mG5EjrrYSIbwVsBtTEcyMqyw37JfmUjJRPTbgo3tAMQvb4L4BhFpodq1zFO-WF7RJjWRg9l-hxHyeZPMPsKoy-oDOMOY6eaTQc002y6nQgtFcYcvE_8-pX18kW8xG9l0LWffdNZbqz0jbcF0WqEHDQRBEkhYlxGXl9tksx8yqPWfrw47ARU7rZCtHPWlj2iVZlGC-jI97aHPAiuJ2UiX_ZyzzFCeHSoyQmcVzxttrXzlqnajkOEJsZG63RjxQz1NqcsGPI757uG6L0o1ePQ1tJj5Pumtni5Ejg10_13VISDi-qkiYqwgBz9esV-X9qBv4fgw2zf3Y52W4ouqCMESR4q9qmihPm97ygkrAczR5F2fftO5ULlvN9LS6H7I3R8e1anAmUiLuiYJDbLoUurr1qKAfzSnxy-g5Y1LL_TTC6XkiWjAOewmncuwTmYf-5Wv1JMTnkvsvKOYAiJ8MmIGMXX2vb4LgJzE1ZMfq-jS1jbROmQr4SedQ8-H41UYryKWGAnkte4ZIU-BAiCoZvoBRBBS4w8FcxuQFNZiJT-HEfiRAz7Uw0O7d5J8p2vJoaiRgBQbrr-1uSUihBrINgW_FZipXOs_6oCaA4lR7B3hhBs3eqfsuR1NXrgln6QTNukIq8iQTZkm73F_FeAFpALrI3eETtfVYqYJtN17bIdUi6dvlhJj4Ql9_kP0mL03mJAyGS_OJExjhbRm1D-LPRkvzCr9y0UH9jfprpxraM_kvLTwts5_HmFJ4r4JagoSWmIyIg8dOVmCqdORrYvAX2tN9M17UcfiQS4Li8De6F4fLNx1uSHgbCStSYHjjCkrpIC2qdaQk-jmIrVP8CI1h9xIV9i2ckwsw2PrB2sMoUUgv1_yY0j0TYCDDt5PMAZyaIWoiT7KobRvZai6qWUipMslx9cGrKrpZO74tETUTJncpYAUXGzBuEjfk8RDjQpCje_9qpU8pyHCIy_wlqHewp2bi1rroTUnK4jKSaaP-HrqNGPEhi65XCFFy1Rfg4Lvk0_xuAC4GeXhCRuVhqXdtJNDpfH8ej9I91v15om6RGI4z8ID_C31fwiLJU_S9FoAY3wVKWVmyAu3jp5aiWpSZq2H6GxUzU6jpejiKQsq4hrAGY93AkXAEZRZXJOIyqPlR0Qxx6BeaYEoTIHkVZNnl9fqe13uK180PnpSOdDA3CdGsoihEQOXrfDYSDXo_F8Nf67NcaH0uDYrrvk1zQ8GNIJGNuvjQHIFKjLHqO6pukp5EJSW6YGZ7PKgkp3BYEQhnzwcvQDVL4ntfyfDTH2IF9ZLYm55crkSF7XyTN2BjPOb-XjQ5gs20whH89QIc4Zb-e_eXZGhAxCyyqo-_HMjkTEKZAeov3HvkhdlczHSy9bW5vkowCh4fLgn4ymMAyFn4kP4LjBR6iz-ygPgyrH-vuJEiW5oUMBW4sSkMsY5PWYJY8JMDSb7id8MkWfGKexsQb9rEKTl1m6eokHG-DJVT452bMFucz2IhJA3A02z-1PABsDqdFf1Trbgh1xPLsUE5SQurFVLs5R0j-Pnpnvt_iLQG6fVnP9tkCCpTAWvi3gcaoBjmMWDOivjeOTaTk5PbcHrlxmTclHjmzbIsE-FrrD3N5t10Dux6D9FtCQWxirF9d3koqW_f5WWJrkQ8RXqGyYxsN1JRQ7dq11GdjrORA4TNN9L7rewqaIaOaqWmeV9qXiltAst0OMAaEAk7WuMmhFtCA6oFxbdJAxvoFWJgJOHti5bUVdva1ZW2l7fNYcgu3rRk8HtsUvxP4lCbPl_2858CyvulhfOD71l-wcr7VPUC8sTdY59FFXuEDMUM7UFiXKn3_BrjbL2wAA3y6PLm3FPbHFCZ4viRjneCrdxF6HjuV8wnpAkpy6b8EpJ_Kad8Qqslx4yMJ5gB32OXKlu887e0V04D0_h6bWDqecZf53c_Z9Z-xe2K47EDpYsZwp-VOmpHKBvMaT3NDQD9kbJ2qLmz-groxeqbVxNBn37PZzLiDVZ-1g-nd05-vacX5-o3nM9eNCTRVG2K5NK2XPy9_mqp21zmxjoKel_RHDSnW3kqkYJaMKr4rB7NLs_PRclkzSfIuvwJprvysexJlPsWOyj50K70L7WKqag9-HrtJMGb-TAXZX7Ij3Ma3pavZcTt3KCbzAPgIIm_eSgddK9NhZUD4r3r9azSTnlYhTZALn-V2U3N9sx_5_Lp2qUK6scFhlJ00Gh7dx4wnFiJLgG-E6gPNHLNelifj02Fe6_maPuH9LKcBu36dscrTK0wFYgDuyfuTpjqSDr0pMYxAp6i_kXLjEn5OkBlHXRb2sNcuGCtgJmY4BUN9W0pNz_UaZp_nB5yGVQMCmUen4kldqfZ8nrFe3HG2XUiszZLJDwl7gJ32VVOvwO5BWnmzFe3qvmapjeNJ6E7mhIgSotfUaziyRctyF_Sc3TWjId_mD_UAxjkaEFhczdAiiPx9PG70bA4pyEIhM8a4ukzWsd8x2t7r6Ko0mYs9-40-PwKVlsksou6NezagukOojsVV1PhS9yHpvzNp3iGQH4HrcW4uOPUC0PKhuGxvzwu7jwPrWtBbqqhxS_mQviK_vL5s_8_MBGssspN-bnaxbzjnuPJSyW_VLXjaZeuwAPD5YIfFayL0a1ZqFhzHTcJO2hfJNIpeDE9iWAIAJylCwHVYksM79qHXt7Uh1WRq57xD6h7tjgRxHK3iPf9k_ClNe21JSb985lkKur4l-LfLQRG4qDok9XP1zerTsba5gbiqX76IVUJKJneFiErPZE15FejSPXhxNsXvsNhDt79u4bivc2zVRCVGddyoJaveMQHmHYnMDjIwdK_4jZvgTBt775udSpCYskRXmj0njZjApkhCyBc4OxErM3VIxahFApWKQJ-jnlVK0MTKXfULgcARlwphOuE_6PN8erEF7kdbDsCrUE7TVZupsf__WwCELRNC11YgME6EeFN9SIt29U4jvcK0ruXivHnCKJyLWrQeuIu-ZN-YNvOJM49zZY_63k6BNSuvGhRbh1-1p6taxSFJ6VHg30XUYRwCqLOz9O0xUYVkQFP99O_yj8KsGOJQkBZKgSEI_iTqIqxszLuKNAo5_ooQ4MaCH3MV9XB-ymmlraHUfFkUW1jxJRspkpwhVNuKEWol2ydt7qUC1Yr7MjpWZ8QW9HEM-pDQ557_33lu2Jv3wqvavccW9V8g54Pt1KetIrV3sNEXsB2zH6bzBCT0wTMOKvN389DELO-KUtKGmji-kTn80pLhH5VjiZjx3TYdaNeocXIuBY553dNsUx0o-daZcbMYsGnAvDTZR_bJ5TIlEkypMULuaHgltBBj26AmiYk-mwOP0FDBoC2vamdkV-PwIdmeQzjIr-hXILOMXLnSF8tvtDNUHshSD1VMVcA4X8hzdTlXUlZNI1M7kyVwv_aDaXBNXkKRmGRPQxJcAJRWTt3r2BAtagtYzBSgLSOdKUbyHa2U6rKGpG6J2OmW9-IiTuIV67Vy0cO7aT3ErwoYIY3lhVjI",
+    "status": null
+   },
+   {
+    "id": "msg_0d076f51cb576cca016b2656890d7c87d08a30a681f17382c5",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":47200,\"tax_amount_printed\":4720,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":19800,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6700,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9200,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Lucky Furniture Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11500,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-06-23\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674635.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2810,
+   "input_tokens_details": {
+    "cache_write_tokens": 2807,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2807
+    }
+   },
+   "output_tokens": 840,
+   "output_tokens_details": {
+    "reasoning_tokens": 229
+   },
+   "total_tokens": 3650
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

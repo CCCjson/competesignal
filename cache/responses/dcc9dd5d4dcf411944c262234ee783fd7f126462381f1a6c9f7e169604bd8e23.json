@@ -1,0 +1,100 @@
+{
+ "key": "dcc9dd5d4dcf411944c262234ee783fd7f126462381f1a6c9f7e169604bd8e23",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6da257afbdd836ee5b7ca091350febf842787cdbe32772d326f9ad66053b4600",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "b326c57768ba"
+ },
+ "created_at": "2026-12-19T09:36:29+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700.0,\n      \"tax_basis_printed\": \"not_printed\",\n      \"limit\": 1000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Diamond Contractors Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": null,
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-18",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 777,
+  "cached_input_tokens": 0,
+  "output_tokens": 315,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:36:29Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700.0,\n      \"tax_basis_printed\": \"not_printed\",\n      \"limit\": 1000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3uzcv+mvpU0UzVJX1o1HY4bwQoDTq5qHEn3XtSfwcNUqc0SZiw9pRj3NszJOQtdm7dTHsH0rQIVHUoXHn4cxUNVPbDfwFdBFS5Ck4IBwCJ+2p1TXl3wKUCh3YTHQyv6s13UqUHJgYu22MOSv7tf6hXPqcuaA1V0jAm2+ixORgOCZg5YFQjjgzGMxmXa4eAPK5sFmZD8sihy3fI3ig==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Diamond Contractors Co. Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700.0,\n      \"tax_basis_printed\": \"not_printed\",\n      \"limit\": 1000000.0,\n      \"deductible\": 5000.0,\n      \"date_raw\": \"2026-07-18\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:36:29Z",
+  "usage": {
+   "initial_input_tokens": 777,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 777
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 777,
+   "total_output_tokens": 315,
+   "total_thought_tokens": 0,
+   "total_tokens": 1092,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

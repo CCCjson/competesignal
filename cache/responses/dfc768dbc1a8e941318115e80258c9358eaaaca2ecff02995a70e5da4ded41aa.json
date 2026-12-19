@@ -1,0 +1,100 @@
+{
+ "key": "dfc768dbc1a8e941318115e80258c9358eaaaca2ecff02995a70e5da4ded41aa",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "010c2a2795586fa93753a702c6c80a9c1ca7b1c22f1192c8d8874cbdf5b00272",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "8bfbc567202a"
+ },
+ "created_at": "2026-12-19T09:53:11+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Heritage Textiles Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":27100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"17 Dec 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Heritage Textiles Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 27100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "17 Dec 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3009,
+  "cached_input_tokens": 0,
+  "output_tokens": 690,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1ou3ThApsDK3og5Vr",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Heritage Textiles Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":27100,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":2500,\"date_raw\":\"17 Dec 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3009,
+   "output_tokens": 690,
+   "output_tokens_details": {
+    "thinking_tokens": 393
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

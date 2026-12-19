@@ -1,0 +1,142 @@
+{
+ "key": "857421e510e084620c575901abea79426b95abf543d5a039d2c9c6856f0389b8",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "abda5b142b07717cd80c7894d13e50176ed937d0a31274605cf5cfd8985060fd",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "e30d598a6ffa"
+ },
+ "created_at": "2026-12-19T09:05:40+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":40700,\"tax_amount_printed\":2442,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":16200,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":7600,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 40700.0,
+  "tax_amount_printed": 2442.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 16900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 16200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Durian Shield Insurance",
+    "insurer_name_en": "Durian Shield Insurance",
+    "insured_name_raw": "Ironbark Textiles Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 7600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4955,
+  "cached_input_tokens": 0,
+  "output_tokens": 1616,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiApPGHQyq4Tpug1P4cau",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":40700,\"tax_amount_printed\":2442,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Property / Fire\",\"premium\":16900,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":16200,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Durian Shield Insurance\",\"insurer_name_en\":\"Durian Shield Insurance\",\"insured_name_raw\":\"Ironbark Textiles Holdings Sdn. Bhd.\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Burglary\",\"premium\":7600,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-05-30\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"Kontraktor pembinaan bangunan kediaman dan komersial / Residential & commercial building contractor\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 4955,
+   "output_tokens": 1616,
+   "output_tokens_details": {
+    "thinking_tokens": 715
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

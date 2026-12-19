@@ -1,0 +1,100 @@
+{
+ "key": "37e8caa8638abcc455b3d32f6aa004802d6719760044a2641d778e48a722664b",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "a7fb662b82fb0da8fe02bbe6a53e0a9cca58b8799652f552b17e9398223d5733",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "9e9d78bdc488"
+ },
+ "created_at": "2026-12-19T09:53:12+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Victoria Harbour Mutual\",\"insurer_name_en\":\"Victoria Harbour Mutual\",\"insured_name_raw\":\"Heritage & Partners Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":13900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"24 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Heritage & Partners Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 13900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "24 Oct 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 632,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1vcN6bRhsVQFeL5EQ",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Victoria Harbour Mutual\",\"insurer_name_en\":\"Victoria Harbour Mutual\",\"insured_name_raw\":\"Heritage & Partners Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":13900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"24 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 632,
+   "output_tokens_details": {
+    "thinking_tokens": 332
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

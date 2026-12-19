@@ -1,0 +1,186 @@
+{
+ "key": "671ccbfae362dca082bbbb2fd5904251701a598532c7898811aa80148e2089ac",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "2f8f40bb74038026eedc3ec0c9c0e005eea6c74139f176b7e66b2c1712813924",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "c6496ba98c98"
+ },
+ "created_at": "2026-12-19T09:36:10+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":58000,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":17100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9800,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":12900,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 58000.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Silver Wholesale Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 17100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Silver Wholesale Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 12500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Silver Wholesale Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 9800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Silver Wholesale Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 12900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Silver Wholesale Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 5700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 5765,
+  "cached_input_tokens": 0,
+  "output_tokens": 2437,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAriAMEWSbh29pYTLTDi",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":58000,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":17100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9800,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":12900,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Silver Wholesale Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-05-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 5765,
+   "output_tokens": 2437,
+   "output_tokens_details": {
+    "thinking_tokens": 1120
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

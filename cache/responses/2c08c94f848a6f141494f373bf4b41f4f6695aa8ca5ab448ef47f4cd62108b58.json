@@ -1,0 +1,407 @@
+{
+ "key": "2c08c94f848a6f141494f373bf4b41f4f6695aa8ca5ab448ef47f4cd62108b58",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7ca42bd9657f34d50106d8f97ad4f54083bf2f60a8fd49799f8892668649ab96",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "ade6b9c7d011"
+ },
+ "created_at": "2026-12-19T10:04:53+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 42900,\n  \"tax_amount_printed\": 4290,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 42900.0,
+  "tax_amount_printed": 4290.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Lucky Motors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-18",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Lucky Motors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 8300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-18",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Lucky Motors Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-18",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2694,
+  "cached_input_tokens": 0,
+  "output_tokens": 822,
+  "cache_write_tokens": 2691
+ },
+ "raw": {
+  "id": "resp_07f3bd055d138c65016b2656c1266087d0a7a98145d3e7e8cd",
+  "access_programs": null,
+  "created_at": 1797674689.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_07f3bd055d138c65016b2656c25e2087d0bba7c253f04038eb",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbCKGmbU8H7oZeFjVc2VG8Kzqg6SLh8IM3t1WtpiwUJWXeZieGFFc2Phnvm0Fff8A1XWugE63dIRpN55FeS4a3rGI20CGHkh7Jcd_wN_HbrG3ZZt5nzYBvc4yRFoIG_BfNv6tpB-Pl3FDyucol63PJhXyGBhZtDfn8MqqGvm1LoRCkYxijoKg54j93AAH_A7kgYUO_X703gGteP1mm4nyE3vYjgwKWgl_0J7zN-2HdMTwzZg7KBK451ltTVv049Te2jXxUm0jXD9Fq_qsC65TSmwcsu1MWbH5lsP6yza8xg5cySGaismgN-I1JPwWD3LTrK26M_UZPiadodp-EkOd2JfRZTCAHZs9NUvlTx0i8KCcsfywP-zfTAA30pGr7gGmON0hnoW84vUNoflz84HMI8AgGrIZmTsP9diY414nyfnRQJSwX5uoWAvSRMYJoco_HE0f7mkGTwbrbyA6Q7vh2IxOtI2kFpl9vBMVdm6goVaZmidj8OL4aXuP6YQuhA7vwyH6Dvx_UuYKSkXFX7ovEMMfMyrb-nBrex4jLIy_QHqjawAGQMNGeTqHTv-6fKm_LpwdltRmTF7AJ-LzX3C0bMV2sEXPSQNRbPo36T2TG5eiWOcTOI5oVnBtpGdjUR5HTv0JcTPsHvZ4HbITzEb2bLIIKbvNXlofgqp9RVAxTFVWjinNfAoQrg8AGMh5601OCrfKIgCZg4mwfurL8SV-m1x83q_D2xvqkve--fPbnDD9-YkGpj4YCcJAbgVfJKFAVyC70YSPNQq6RPVyCaf6Auq0H9qtSWbKsc0wwSQTVLIsbAw5ncmh1hLqNF7pIKablxoDkEjwB8lZBTz3GSaQfUtebmfU168yW8m-TVwI_YEcyL0BIKKTIPrrAQ2M6pGTRcBYvxN9wDjAyaORxMohSIqPV_smaVB73w1gDR8PPesAT_s9HLWH1nN58Zmb1XMRXssYeQ7nAAoNdisUO38zG5dipy5Sz_skFmRjcLgiPBtiBhPG0ILj9dHPmxZS5wtfUr_VALNVASi_lFBN1TrRBua5BoLoPqiqU7NGJLKKTobJQEyGMtvyNcmmTTIh0b7eddR_NDmtjGFgBq0PZchUP3V8P-u4VT9xlE-x7dSf4dQTi2lL6uHG9_wMmIeFv7ILScZeXT_OAG9LcAs7ZIFGZNkMe8cFn9eDThwc8ZbH1p0-N4IJf26Gs5fVOqzQBztvy8jtZ_poTyJHVJJLFhj7sOB66RTAqJ-1AwPrKlCztR6_YZZWtdg64u4yVyfesavQBsr_pKc8mNBf5CaR6GHCmiXj__wDISCoXAN0aT1RtWNjg845xVvjuZyaq5PomfmFdZTfmWSoqUQikYhmJMZP-Jb1A3h04csTv_tz2zwcP25DNtyAnq-LXikXPcYqfFMQan4tWoRdCPy-OIliHsr2wrTdE2vBXskzLT07IfGe6vcp-zngTq7YXiQC7rltA-g-3WZxMMiA7lCxxSTt_fF6W0ohdA7yNae5Q8ev-UDbljJMG5mf37WQRpCZuKg87eV2lSloa4JjhTyMrHtNsYkQOtMPGE540r4EpDEYaKi1GBPHZ2phDYWYoVyKwaQku8QzLwcCI3gBfn_d3hbPchZUFLsteZoehNeZmRjraNL6FAVTy1rsDwRo3bk1EQKeU7qD41pc0c10zi6fZ9O2481piNcYV-aGUuJ0m9xzQGdN9aiOwC9gBlacwMXOGt1ijk4Siapjrug0oapc8-Yw2JORl8iiGS9De8XagGNQlse4faqs18h6i8x4A7jIOBEYEljqjVXemhb1ghOZjgxFimOqgFaelaCJL56YDe2ZZ3g-NZKAcZ-VxJ_O2ehDBAG4miFHXmgGhRd60fYOgCn1IZSL9VJohFzEb_NNej7MSD2xwW-FzeM4_B3PwYaezOzq0y2VtTu8XagWOQ7Cuc9UNOVwbA0wdjPs4ngmkx__patmUxmuw1xU-C6VdEN5l_S7kCD8f8ffZpitIp1P9SDI2Au_-bYgN08ihlw_z90nuTtdfK9qDLDW2I5uSmUloS5IKvaa82fvDFwjgms0Y2jofed2sAERE5UrICejItKSg1Fsd4pKcCCHzBNG9fmxx3O0cpr_SjUS4__rPCRZtYHxgkWElX6eeE2ZxyxdO2m76c57QeSjBC-Fo_Xr714_NpTAqqoM8MotfaKL7oXH9ZiwepBkJZ3iYCOKBczCM4_O9uJ19gO4bSKGEN5wOpuWqltikbhz10q1c_sZXr2rPNlJh717bWncOrKgLBdQ5LWfSRPZ9y0pACnsE6s8AfZmKuKeLRHTHm2VFaL_yhu_b5sjZs15Hqx8WDIuEqM3vdkuP7voHQyrZkZeiYiCIIkjGWp-JdFdddtfTT1nqDS7wygDd53IiPnDTPhmBgfMiyUxY1mbGDBbrQY1olKnGYYcFAIlkoBuJAWnvNELawAXeJZFqX03IE3jwMmOu2fWftCxI8cxKIrXXf2zM-giUIre_1kjyjs8V-tjXg8yw9vSLKIgSvv14WAxNNTGtRBkc7eKqKoPottRA6Vo5ZGCpHYwoYEtL4oH42kD8rjC5TCb5MxP06uPIlrp7_etDdZbj_6n03pVY5aR2AHVmwUF2W08jVpoMuU6pTmXv7TpkdedjibXbwiZ6IohQgdvR-R-MS54dvd0VYXyM6SSeo76on1ldmTn61PlLYQEdyfX02Ef5Cpzp5M8h87efBp4TJ5gdYKvsteVsymSzoCjmSrbCrCLtssu_RwJ2NXCXxPzMFhkGDVXTaaLWVEk8jLCTP4T_EHa2Bx1PTbzl99zuWJS62Ir8IiM8UAWRlycbG2FKOXKBPat-z_V6XZcCSiZyIxlcNi5GvkfzaMvyTFlp3vlM5Eh2ecY9nmJJL0d0UtueUicdBwZMYZMkn_yLdtdxFDdT28VpUxSxaCXzl6ezBtUZ47VcOnLgzEb8SqGqekmPqMJqhh3nl8YCrZfi6zJ2EbrUhb_m1WdLuvcAnspHbSMYDKjZGIm060qA3ovS7nLe-yB089nsh_KHVWqrw32f6D8FgU55Zp-HLSSdcoVJX7ZsUhJ_m2w74Z8OvI-k9i-7fSfuKcuyHyhLg5jqEpUag2fiKUVO3clAqb3_GDu4S_MShU37cIPpNGBcbBxk1C2Z2nbYUihMjfZJWuScHVpeZ7TozEz98rhL9Co3VC7R8vx2-6GsdRijKiKh4HkCOfbigCtfnuH4qt58-nlSLVsSf84sboOHhQsKK-GGK3bA1VpcjcLk27oSi3I9kNHDM97bbq7-pKQnmSdWeGo4k1upwWMMarl3FkmObzntLjTVDRwYZfk63XgoowV_I2TM3WZQNyPYXQgRzzGsTOqrAgPX9rcW-xPJ3D8Z5-yfDogqLiX2Od8ZM_RiA74cP4siUAiMB5Ylmlfl4RPrHcKWsNwPsmshy0ucR7ufhq3kkGpxYJe41xlVkXP5MX6xjetm0-EEAUK6z8WTyjIt2SB1QA4wO08SDfOrS9mJeEqnon3_uxOTgtJ7zcgPuAQRIkYrf3sUYOnA8pYNXneIK1sKMR4z6hD3I5JtLzXoJb8ddmwFgy-DbF4Ejj4WBcF7ofdugw_mkobmL9KTQ1eqvm9nXhTwKVsw6NVyyYSVpQ6PAuhgrzNko2uuvlOPd88j_YvGE1cc1puJ4hQA1Wowr9oErum97CXTW7pq9K6ZzB74m5JrSncDKmV9Dkhh2799aeTlVw8irbOkUwn5mxPDWEkJddScp--X9iOG2jpGh9k05MAa0TcXO0LsrKcnVlzdhlNiDkd8fQ9lE6kvjI7J0pj9itikiYyFj1uAfJ2bQfXZHLAQsXGLUZ9MJLWH54w6RGR5YzHaq_tRSCmL2PHOzmQdBertd70MmjX_0uH4uIdwi9OwQj9I2dTOKlvGe3qJH_pAlHHowWaaD5sREip1U4CdxtxoC4j99dzejDXgSVkr_5nRseu5LcYF8W31QCIb0iwdQWTBwnC1WFEDurAteQ2RkKo_Ve_oYASFqVx7MhaJN-yMXHNA1Vpig4GlxdByyjJETBPrKiphVYnO5qTvba2dQ6VZToVfosT-J4owpSaRoOcJ7mAlrZUynKgJ7OZ5eEwUlVgtjQw5g-N1GNxnOFSfvW8g0oWnGqZ2RFb-vJyDVbQz9JzU0-7A8gxXnrxnikVFbQHj-T6G5L707IGaL_rRmjap3upYgGH-PAPq-tfdNZEBMWGYdznmIN7aoN4VO34vo5rbxChAhJTRfSzbP9rfPVaHUUsuWpoV0fYqlXbsHUzCcTknQw4V6bFgEC7Bjq-7yU6F3EvYDwf-O8Qf7lFwYFQMnlS-24uKKZtUF9SmVqAn9EX2BThNw0GlYOkeoThdNx-_2vBtG70hBfwfbN4nSzBvu8pssYm4QB0MtvJEgKEQXMAnFINbZj0VvCK_puZzBgsmazu6YYtB3hhr3RDXk0iSsRMemDkqBU_W02GkIgLyDR2w6_z54TFs8cAhH6ehLZTyceFD8qIPUyN9h9f31hZ3_fWuK1yElqHHZk3ozy_nqGnspNSw7na29W-zBp02JPnN-3oIb10TdWSELvQ==",
+    "status": null
+   },
+   {
+    "id": "msg_07f3bd055d138c65016b2656c27f1887d0a667a7fd49df0478",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 42900,\n  \"tax_amount_printed\": 4290,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Lucky Motors Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 14800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-18\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674692.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2694,
+   "input_tokens_details": {
+    "cache_write_tokens": 2691,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2691
+    }
+   },
+   "output_tokens": 822,
+   "output_tokens_details": {
+    "reasoning_tokens": 163
+   },
+   "total_tokens": 3516
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

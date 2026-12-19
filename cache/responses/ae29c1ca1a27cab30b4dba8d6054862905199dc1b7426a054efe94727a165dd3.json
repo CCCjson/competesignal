@@ -1,0 +1,407 @@
+{
+ "key": "ae29c1ca1a27cab30b4dba8d6054862905199dc1b7426a054efe94727a165dd3",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "328464360b4edceb44182c14711e0b78a8e934c857637fee770e9820d89bdf61",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "06eb3ea39d74"
+ },
+ "created_at": "2026-12-19T10:05:19+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":37300,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":18000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":12300,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":7000,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 37300.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Lucky Packaging Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 18000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Lucky Packaging Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 12300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Lucky Packaging Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 7000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-11-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2546,
+  "cached_input_tokens": 0,
+  "output_tokens": 629,
+  "cache_write_tokens": 2543
+ },
+ "raw": {
+  "id": "resp_0414623b20af0fc3016b2656dce38887d0b79ec20b820fb38a",
+  "access_programs": null,
+  "created_at": 1797674717.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0414623b20af0fc3016b2656ddc11087d08250939d2cd069fa",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbdTX6cUg-DYkalM40Gx6zMPaEE8wEfZsihD7yTyMgHk1BQ-MVLD43IHngNMH5cOPsqcRnwVVTo6OA6U0pnQD4OaaA7lE0BMdGmwSUWxQX5FdOyZSHPybvNdQ1QppK9lhERK_fA4qgy79ld8hnTs4bb8beCko4JujYbpwJXw_wYAkC0bDn5ve22hN_2dSGwobbh0tuTuQyGby-vZuATNJfZ6JQURDMGkm7H7V4GUZgSz6Z7WmQRPgvm7fFYIhmdoiaBetgxZ7rI51upqE98DvzO0pA9-izdwN9_8jPu1vzdEw_CVRFnnjvImqPyX4qx_pqS9y_u8Db3mt4e9s69QGZXzQgy2Gfb71VkNvGVGhe3g-DIuhGU2BKYS8rarRdlerBwXsRQRM_17T53mihS7T7PXIt1IeZ6_7b5Ib5K3vF2jqI9bi8EygpUDzpBKiZscLyWczdMoX2OzQOE1jFo43qBHkeOVA3tz-wDXDz-exlzVDzag-heuRvDlvczyWv810Dx_3O2pX9MDbah5hxU9FKtAmRKneNEayfbPA6yEoLMN-DZ-6EBIGFw8nL6Clo3Ept50yE2KnoSg2qLxdfOyISgcHZId_2DZEsc9DEDTKu2VL_V8WDBCfACSH6uJ585FRlZp_zv9O4QX5KtszBgLl0ZkbOhk7D1rrtzDYhx0Uhq8zheIKT41IPUtOnw3bOxc-HWQE7I0OM0H-xO7VsxSC4umsE2PX6J3ofIlpw4519guTdjjB5u7s4qoVX6hLf2cUvX9plZ3VpHDfJlFhZUUNUVAkJeSBqKrkBUT5ngaNocxSOPnWCo3p811aWbvptc8vvPnXteGTICjsKI7LvSj6Tpy7p7fm9RxhRPPy8GFr7glwSk9Fc8qwudnKx6EXUibrcBxFB5_r3L5GrFQ2yIVX33_w9LOLZ5NUWN7rdkzD-0_wTKPIZDQiM0j0SOLPDbNx7lanRQwZxzuxXVofp38tRhNnPiD62VGlLsWJUmqFe28V_1IPpB9B3xO8sJro58YjR8CloVkNmn1Vc75vDQ-3Qu4yYDlKjYjT3yInrp0d_tHqQFCmRfX_OUQQOBsRtVac8ebMfwhI5b_oLzFtJ0j_RLBKgm4RAiwUy6GhBsxOtSHZwHr6ba-dnyItUfqzIaiVCwzMXiIs0senSCXUZ4acH49VOdlMnP3nL_HEVjv3V3V8ZKXMl1qo-CAqUand0IwIdk_7y-hmAnRb67BQgfygcJk-s5RuaHIhMFDnRYtC7U1tgCsujB3_YC3JHxzt3NhSSebZ5qUuMDWDvi-OyElJHlwpengqkl34uVdD7zjHj-jOV0UoMnZSqm9Lhchz-DBDDAjWztHl8f_9N35Ok9FHMS9V679t0pGPnrGmILbHkAFUOFm1KF2uzlDhzCYS4fv0t70XzNL_1Io3IhMrlIF97nMo3PWmMSVESq1wV7-DiLbsUWkUODHcovAnJ4AhjZZ_K9pBQf7KzIiqH3oJmbIOqh2fHDeF4V9tJVq3yvRQyenm8kjNx-B0tl-X7uPT3Knnd857CqzVnoKt-wv3-sA1aYntxyi729DWIs52gFb7G3jEfh2D0D4TvcK0lm5srbP8kzGIg6460_0Iyncb1wlnL5-89ydXrgf41RzRf8x37-TywHwt5ACJLAX32NAo2mayMwj4NsTNzqHRm6qrMYzGM7g7cskR6GvZopTg1_J-6SkcHN0NcjkLsOZ3ZYn0KS5-sPxRruq_TgP9GUyNS9EuwxiqzrCWd8TVWC1q4yps8HYSaEK9kfMLWJlP7mufdILa8d98bWI7poFwQR7qBFpITej7dXKUv1Jaea-tUR1RI7fiSj5rNx-u6OWRTeXzoOe2OH1uPvqgcAaXztN681PSQ20pdpC_Q8hNZ3BrOtLf8w1cueKPyv2RNBtJ5V-K-t-J-Nhh_NAhRTBicmOUau0bH4Ou1MxrBtR2zumY_sSnyseSa9Ab56M6EH8Fqzei_0HJzAXCdUOb0QPUUugy_KQ6_YWnP7wqq0XBWftix9xEfeOHpjxhFYdLuFL194TM4YN38ChgtOBjcKOVZUscTLTxf6DRWwh6xQN_4UVXfZMryaVlBp8DNo196H1YVF37tAc7TPcY_UnZXE6HRoBAaX6xSKSc3OQX3-NpzVBItW_0kJldP0nnktNTQrclUU0ucfb9OVzap3azhZcLr47nU0OVBMe4UsjloagB89fW_pYfPafoGCqHnNLlK4bA6Y4g5hZTfeRAMyekdVpdfvJW3OovCJvLvCRgSCNnM0PHJZoZwEpKbFCo8eyC_IkAQCtqCqLOhFuZKnAzvS_CK-l1Gcawrzsubc5Z2ICOV_Afgd_06bA0i6N4sl0nTXRIDS8O8vtjYcVNyAJKy0SY3VJeBctPU1CEGjaLTcr3iv8D3IT5jabaY5pom5V9Nfjh1Fqm0n53AUZzJ8zl4it8MGoS7N1lETkEL3Xp4J4SUf-BX0b3Zb5I1KcTKDNjKkeFppRSjWCcu2t6X4g-n7w1D-65VH-jcFfeT24rYHo_mOSJfonJh8nXQtUUgy8TpUmVFFLhUAfWfRU8XUy__-kybYSbYd3JxFR05CCHkLwSFalB0k8amRv2XWhpWS5rbdjLHJhuW9pUgWyOccfuJtlcQF6dr2OhT47Fpey4TyxalqGs8eV1tBgdabwj16FNXyUXu8uA_IGd3iMIpR3qJNWhrURtwpABC_7cmgfcObkZdIGnFrfhLKSMoUUcz7Ab3eLVPewytBZFNYGOK2FWtdDLAKBNA4DJSKr2oSgg4PyWfpWBm96ZwPw0QDFSMhPGL8rG5MNOBv6DBfOb_KDygflqgQmKiyRAHihSHeaI4wepk0t4piuCm4KEJhEh0rcWvK4UREh-jujKCDWPE2xw5R_Zs1UzfOUjY8I9oZ7aWLy0fip9FKeddY8HJUERUtUL8G9-A8zFrjNlagcGwvC8TgS5PHOGYHcszrjL3h7KhLFE9GE1xd47DdtJXl582KV1c7POzteVhM7QO5Guthe16nZzjOmmpsTTZD9SoSHhson8FCcXtNmqYq18p1Ig4BBNO3VnzzCbJbWi9IAlXQL-yHKet6HdOfzJmVf33oW489H6gb1W1mRAGIkScJDzvgDQ9UKdhDSJTp0pSDi1KbIUmNaLv2u57suWdpl75oyYiSABXmpFxz5QhgauazJYjo2PmEtTFlx4QwBmVaceuHVxX2Rgt720MSW-RtVF2H2eScTSYEhsQOGP1wkblKueZwN3Rr9oCM8jZGYOogwKThEWpWdNyW_qf1S2E3EfIMG6m-NC2ugt3TR4m7W2nZcmCBohET57oy0xtBmve7_GbSb6BnfYpSD0P5K4bb6sm8vgI5ZHGHZRB7D7eWhk3I274Tjdd8P3nEkvLrcYSx5ZhEUm54HpXyXM7XkNcd8vzQFp5AQ5q1xDPPgMyO2Y5c5bkjL5oNN1-IKrAni2z4f8bP17fnv4Ckfkr4ZbDzaPGDn9RsguWfg6DIRzWVBvWlylxu4cOU2ypqxoBcjnPHCEWglQH_e3HarWZOsBrvqUEp6pFb1G9vmlMpneT--sGVQ7VMfj3RHzuC19WuwFqn9ciu7Pkl--yrP1l-iYS-woXv27lVNpCcpwV94cxy29Mv2i8H7qykiDvR_6BK43ZO4Ydw48JA23es8QpjSAYm8HfQ1WwwQlGrszhyi1rNNDAh2uuBIrewxXn_XC4xqyRYPk9NPdi7S2--UfDaLyA7W-tt_ESpNLFmihFHdj-sPK7g6quQGqC6lEIDkPjM8VGnl8Eace04LvHURyW29bKOQs0nd2YMviFeH_Jhr3OirIjFnejwlxAELml_-7huG-iTTkoqQL6zz0leAFfGd47iA7-8bADDuruil36XtcV1krW7Gie5Kb52OPQRU_tPmu81sPa99m8e24-aH8smk38Q9Qt1APtT-bNl0B_2xyoH7e1e3Waw0GE2bIlyZmp8rxUOcIYFbdg_K3d3FTBBJ6YkhxLhaWkzk6948lan-JuYaPCx7YdLGkAtaX2t_wJ4dao_heYCf7M8cVkZ4a1qLq54Lcl3hdezLDROH43GclYJI-pxkM_PkQiQgRasVxzs8-zzj0qF_1EgxOmHCTyM5R4WOcWD3GXXBxNHtQXj2Y0L0lS_FlYo2ymAPM8-x8F_Fb-ADZk5VzuEtDLlZtO5Pk6tYu_8DV61_KO657ofOeuV7WInu2AHIXhbs5ID2D5ZJing5oeEgZ4f72wGku53l23fD5vcUKBPdEvRApAOcA80TSa39M6Zky9KacPHw3OKRhq3tvpisoPcIiTzH7ED48LDpgC43AszkaWG6fFl_xR5nHd9WB81eX-AG0DoKEnXc6XhZ_tOOvvltVfNS_6mxw6flaK1IBLBNAgNpWhIUr5ZGOhZpsOw8Qf0aLvstA0pnxPHF7sbQvfqzc3de-hB-ZO0vPKCooi-MRfCyR35qg02CjyzSSpbkQqFVKVWcaDV5hnJ8nse7t1mCoKPqxQLBy9F9_J-jk1s9eG48slFti9yUVinjW60EvduhSPQOKMx0v29mQqe4c-_RHAka6dwyfwxl0P1jVyHxDC_T1Q6klO9HtuHaoD6Qn4hkui9UYmHteAQCyUXugnLM3xr5ubvQ0ivyTESgEPvUTTYlAbKHCKBfl5tKgMvAaQAJRPUuhbJpLstygquNWUeymI_bzV8JVzYsh7CkWKloHHwP_i5MeWCUFcTgkUsEdCDFFVFAugJgugY",
+    "status": null
+   },
+   {
+    "id": "msg_0414623b20af0fc3016b2656ddc9f887d08068f68d8e023180",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":37300,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":18000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":12300,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Lucky Packaging Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":7000,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-11-09\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs a network of private medical clinics\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674719.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2546,
+   "input_tokens_details": {
+    "cache_write_tokens": 2543,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2543
+    }
+   },
+   "output_tokens": 629,
+   "output_tokens_details": {
+    "reasoning_tokens": 174
+   },
+   "total_tokens": 3175
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

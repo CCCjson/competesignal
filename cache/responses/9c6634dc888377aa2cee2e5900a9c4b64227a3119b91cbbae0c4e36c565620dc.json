@@ -1,0 +1,102 @@
+{
+ "key": "9c6634dc888377aa2cee2e5900a9c4b64227a3119b91cbbae0c4e36c565620dc",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0fabb9d2775e04548ee417b4d2204d2f778200483f7a9b00ce84aa83aeb937e6",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "c162e9218df3"
+ },
+ "created_at": "2026-12-19T09:34:56+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":21000,\"tax_amount_printed\":2100,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Golden Phoenix Imports Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":21000,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-05-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 21000.0,
+  "tax_amount_printed": 2100.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Golden Phoenix Imports Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 21000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4217,
+  "cached_input_tokens": 0,
+  "output_tokens": 942,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArd2HQwFVzhpdyKhujL",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":21000,\"tax_amount_printed\":2100,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Golden Phoenix Imports Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":21000,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-05-29\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[\"industry_label\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 4217,
+   "output_tokens": 942,
+   "output_tokens_details": {
+    "thinking_tokens": 599
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,428 @@
+{
+ "key": "05ad3f5412af0eb7226b39716ccba2a3830cb53550a0507dc7ea228730fc7902",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "da52e006753160a2a3f8703b94a0d25174d928d2cee4e852f979041e804f1667",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "b156f535112a"
+ },
+ "created_at": "2026-12-19T10:03:57+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 57300,\n  \"tax_amount_printed\": 5730,\n  \"previous_policy_number\": \"POL-AU-339675-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 57300.0,
+  "tax_amount_printed": 5730.0,
+  "previous_policy_number": "POL-AU-339675-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Northern Packaging Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Northern Packaging Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 15600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Northern Packaging Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 15300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Northern Packaging Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 7000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2766,
+  "cached_input_tokens": 0,
+  "output_tokens": 1096,
+  "cache_write_tokens": 2763
+ },
+ "raw": {
+  "id": "resp_0b6d1bd8c34d1eba016b265688511087d0bbd9c1b2ad5fc6ef",
+  "access_programs": null,
+  "created_at": 1797674632.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0b6d1bd8c34d1eba016b265689ebf087d0bd6fa5daa21790d2",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaJNvdKhEqMteXSRwXNqSpKF1qPwcF21_wbmbRrmmPfuqHsEYKQxcSjnuUj63k6CYHbe2LUZlcXyXD_e9xc428FdydZU-U4Q0Dc1FphRtPipMs-T2PcAnDqk8P0gI6ZMzBe5B4Le6vguJwXvYUX3aqqlDvdFSpUYH48pa8xCsPrFumQfgJ1E2miIsvIi7-H9j0Sy5nXaqTmm4U6Y9EKFNMx_pxONHfwkf0Gmf5mqDTL_FbmTzN6qEw_v-d-MCISaNICTG56vVGim9-NGyore5nfWoGUau1qpMhGVvt9JyX8brRwsUPupqpRiuiU0b2yQFZDqmNPRfhdRl8ICojnL4dYEObvQTn0CYv45HN7zkDZXh_L-Wu6SnGW0TrZLliS11hMCjDbsPE9rPmQLX9Ce5PhyZ_45Fwkn-923f4IrflqwXzF0AGhmSYLkOME0wDdf3CAuJv2Nwe9pu5YR0e--uFtw1DJi5_EMTiBZWTZT4K3jBggXo3oL6inW6mbhTk4UAR3Jt5IfUTtzdWYh0tiRbZ-6SVjx6XHartJECv09IsrF9i845O9RBTMCNy4a59BWJcC0EzT0kXLzlRbwinml-GARdENZbvJH30rA1Y8xvDhqBz9Xd0jOIc-fyNg1vHaU73pGqUsR2xSVsT7bifJ4WKKwPaNqQ2Bmtanpw6dMZgNkGPAx8_sTq1LD7R33F7fAG3Fj6pa-tMxhNy0ZeQ8jQxpps9FzIWfOkaRHx12kNdPF9_3RJAddP11iPqU3lC0B6PJhnbqSyVoyc5Sl-w_A_v3RB095VIBgnWC5drZxvbwoNHOnl85g8qCN3WwUFVoCwYHM7TjeSEJmN0RjvYHycM-TKAGA06TvdvGCPTR1ong-kC9yB3281_vsqIPqyoStpWWILG0uRV51fXbvBCred2s_F99rzmmhzidX3Z1qirM7XeZJVKwxS0C-xCAvIczvwGcbZwGhKVe2Sn5BbfzWaod3r8RjPcaJEFmZ8-KQDjQ3bl4sEdLWpk5XsWLJLDbDyn5Ta41qEviFktVZNVDENs-lTBKUydJXCRN3HP3CpBxJqpjxZLRTsizevu8eBQnR05NO59rPqZU9qxyPawF_XYrWL_xtmWQsGOTufMT321f_m69P-kSqAnlAJ-cSzQfVrBWnstHcyxVta0tQopmX3aiKfM-UytivYiF_hvpn31afC1VJ-BstLOZUPX37366qlWkdUQsUJDNfFfCkCUDTeBFLLmxLm27nVPZbkK4GaCZSLtuHr0mP0qk-hJ701YX0WlIAmA-SUxSGV_Y1IVLvDa--nLtB24ZQZrcOrczkL-3SCABbdvSKeUYc74N65srUUByC_Tnu68J7kOk6vBq2btSQoZOF5j06KoSNRKsCKwHf5KwgBW4lgh2UJXci078p5lYW3ISlLETWjFLDuZS5JdN9IM6XeZfBX2-HWw-qj2fglRLPytKG5YTIbhyhUiZ7VJ8k0uUzZAlf4OW8PTqc5etiISyUtareybMGz92lXWPHiIbHD7ChsgQUJCSQlE8R_iK9puj_zj0KHn99EqCmokPpLfHPQj7GQdCtpMzFi2sMRDbLcUzCwLz3NXUsxj1lpZ4sPnYSKPoI8lrSJn-Y6Xumb-dL8JKe8RRH8fOPipcWQtBBr-dt6wou__IB0GmebnuilqaOrAyA1xEPdO13xJuXev4lgJQ7aXayNsFSwvCTQl7X7PCTpuKKJrieOXjFQVkcMxZmEt3YF2eGALjQPVjNu9l8QA6alcc20leSHw0XqqmBvrFD0kKLl6nWwmvfZVQmB5GTWpkPoITGuAuEz1IGTWwejJnVVtVaeqy-XATwfpIr0XpyUI3bM2GiyHLEsyjuTUqn5TZ9BDOb2PBoC16HFVutAaFj3LeVka45Fkcb5LobCTkMQ7xqoZwgO4QVSCibvDG08SgTpz-Of0tkt9V12WdVI8zFp1rSQeZFkAMDmvWYiyHGs66KAYHFWL5_gyAzaZQ_ScAlPAgHwtKx08KXmQFDciSp1ODaRoY1EpXz4w9lctuWjGjBc7EtTu71kVcwP0yxMLV1yExDbXim9btLz4wQ0waM1JjjmMaWtQUpiINPTFZWw9JRwxEiQ7zHW8-F9ds0wkxjNmS6SekYflkOePzGeJAuZAsmgUjWoKuF0CwJTFpdZo6KlVrnRS_9337SvHeNk-DC-l679Tv7kl0ErcMOgw1veYzBOF5rT_3-Aem6ZVzRH4RYcCmM1W8gRxz7ThGaO3BBrNVkzshFnBjjkxyBd4GEmBn42ETGodqY0AmFXlKN-RUhTpd_fyp_iQiRgYZHOyxF9msV7IoDHju-FNvcVYl5DJi3wVG7hlFWqO7nZeDmDPcDNu9khRUYz46IxFwTtvyTUqFeoxld0EPDCeAfWOXkDvFQ_gFjZ5CV_kTVbsfgrhMtTTlMjeb78RLc6ZRO46ZRTkcFDgHNq83wCzCJCS-Q_ZGT-klVezF_hrMKDjX3M8rxhLOzcRORkp37IoTHacrpIfsQchacDCv_bHfN8lNqAV1V5vNZR2fLBmRZwFZOMlwKkiN654dVW2vHAQavnVX6-1mj0uvcz_2Iry0QnntxmrifwNsNtv_EfFS3Rc-YvVNwnYpOzWWeoEnPrxxggyVlKIsuLSzelHuBalNfSAZx0D8wbTwkTCq_ObPpOy88UKE-c63sesOfKPgoXd2Si6PR8N82c3_l1XJ7L8Cb_QaK73yUDWEwdRC4PwWIee3abEzYHVDntOzllx-cEgUorAW17l26skBX1en1wkFwzbuJnxd6VtATpZxFkfQXInGBERNGUAFvzFND_2TfttYTn6ssRwjY-IQ0K2BEHnRRyoGNLtDZcuNIT4WjJyj_4hpO7cmWv4CfpasJo-wSKZLJD7ATskKFCWjPeJdhaSew6Wla82keqVaW1J1709R4O1Pi_Rqh-BbGxAU78Up_HkPW5oIUVHzcKk58bAD-ehbIBJIMhyAqWpXhk2GRmzcxWo4xjxEkGNzPv64cWnGDryxWfC0ZnuvpynYFCFTkjmiXfn06igBPWiax7SvbtBjv_urVAWD2D_XwICBQ1tUOZePyoPGbDg9C2H_eVgiJDT-29xvHAgLm_29WR8dyQrwCpIakzaI4uiaHEXp3Dz3Z4zdK5_UUR33YZIUzmjIFqP67ag1Om0YXwAdxpsri0AIIQQMnZ71NW6s79iCJWgIqevOl6cmlN6oL-_h4WO9oU_4k10PCWh3vWuCDCpn8HgvGg7oEopVbAW8Xc-mv1jkOPySJyFSBBThr5IP_IkKRcWhUwCY5CshMLpTBvNL0V6JGd5L-by3EE9QAmTT5a6tHyPmuU_UfWgmNn7Ntl57z6iQbCZeHCwNjvW_pgrJnyuMwBuilobJYYS3vGHdbVCq3OffPAkaOPKR7KZabPBFjZW-D2q797g-yDlnmCSo-R6Q2f9vzaXPvV6jQNk5vrj8pVUvPR6NL29R16lAAUpUW6OgLFjJQiJF9X8HDebMAhpMcFykDXAkDRf28NilDtK7gASIk_loqDMswj4ibB0f_sqfgkV0_q1y6zNX1w08q09iBvWJD2Hab35-RwbanLGs3SOlRfBjDzMH1B22Pxa0wZX3v0-mJwNO8mp_2DV7geQEdOV4G33k8bAnaxq6L6uZurxvgBJCeImsEpSBqI-JTxQazeWZX1Ooqvq0CIYlVLYdvGhgKwJAMkwhbZsFYYOvajypwxnIXu-jLvXhpMObkB2tQhvjzMzk6I9gZnr0KVfPHxtLgmkGewZrCe7CclOiE5F3bmztZntUMf0aJMGxwbAmLtHOtX0u_TUApJGkD90i5TVa-8NigK-vhvsxVKrh6-p_GeHhNWvY-SFmbL5lLhRr6WFR6dBeWTu6sEzI_5xRvhKzyrbs0HBWyGSDkaP6jXgdcwI1wwOzofZVzcOc_lBkgFVAAE7Vwv_llje8jKj-BGS_YPMdBUpBmrKx_c_IklDr2Z9p3qgRMzVyUMHWNYILLN7AdCX7sMNiTA6ofZ3nka_RYGYHghszB7rnJuUyw1dgvSMrnP5dq0HBt3g5sc9LDasehjSL9Y4f3WJZ_5ox0StGJPzepPa1DSAP_VY4D56Ki-G9yyaaxtndcPgf8sIwuQ5VXLWZZA6bUKQe9mQs5-RoF6W1KIqRmOOovhxU19mqjQTrSJbuLpAohj1mERiZkPCqyj3yEMzLFFHoxYa8SR3DpQAJcVg6JxtaZKtWCPR8yPqF-4I9GXc7uBN8F5u52f82izLuMzFdiGy7uDwYbKQZY3pTX1dU12kmflu5kGhr5ZjCYLvuiRIyvFcAMXFT3FgsTKzuPSA4toFu6Al4jtHJ4yWydUfKRlYr06XQ_nBXbPMEaWJkhGBxFKLvQLO8oZnv1AEzSvwCq9LEaoGfhWnupdDkFPOXalmhi6cC5OjnT6QPpHY9I9O2j8JURT7FfuZIooEwYTGuGHIdebNEs0c6OS2wSoQ8_Q3DlzaYWtvO3L_9FXJPd5pWjR2u2Znz6Ocfx3IGqkTDO2LhKsZh-eH2Td22ecQoAeOalLCHCoDaRsmsuutII0DdgxdVUacWZjFNBwbppIq05Vlakea6eiBtv6Kx4r5P3EFJWBotw14DFhLBfB1DjfWqOn7IqgBZDN5rJ9VnHm6q7R7Xd2o5jSv1QtdRkNg4MeTkjcyz5kAn2apuBkPKiwQdopd6Y8I1yJPMJUqphR0bgGji2kpl6453BgeZvBY3eYjhUampGQfe741om3DPDH-JIG9WN7aw0yOLzvg3MKQnGZlCNdymuXhvOz_SHWhOdPITbktPaMsynds5SXSqM_JuTBqlQWmTiLPAAwCspCn0fhA1VbESoRz_tusMQur7aId0diWHgkEGV-nBl5qAy62MzRcWld_j66Ia6ChNIqvcZSQpg6hRr-acgR6l5wjj2TbFw2mWoENK2iajlm8yb_WfXHirLX-zIvSfQuIgk2l9wyXlbxJFypRPvFZCw4RnXKzDZhL3IyniyN6wferhcWeEjKYBGsnpFzdtR_NxSwfMTQeppF8VHmR3dpZI0dGjxAv5v7uwdjdGJEMBEvfsGrfjUtfHzwfDn-XNU5eHVc64u3w9l7LRGjH5oIRQ-QbiuRWumy0pMBQtK8ojhjspii_yOKYYfgyRAF3WRgU_tweX4xLFoINvueNPbPpaUhutIu0f8WMq",
+    "status": null
+   },
+   {
+    "id": "msg_0b6d1bd8c34d1eba016b26568a0cf887d080ea350df51a943d",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 57300,\n  \"tax_amount_printed\": 5730,\n  \"previous_policy_number\": \"POL-AU-339675-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 15600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Northern Packaging Group Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674637.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2766,
+   "input_tokens_details": {
+    "cache_write_tokens": 2763,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2763
+    }
+   },
+   "output_tokens": 1096,
+   "output_tokens_details": {
+    "reasoning_tokens": 221
+   },
+   "total_tokens": 3862
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

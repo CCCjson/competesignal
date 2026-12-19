@@ -1,0 +1,105 @@
+Durian Shield Insurance
+POLICY SCHEDULE
+Policy No.: POL-MY-531178
+Period of Insurance: 2026-06-08 to 2027-06-08 (both dates inclusive)
+Insured: Diamond Supplies Enterprise
+Address: Ipoh, MY
+Industri / Industry: Construction (1402)
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | MYR 5,000,000 | MYR 10,000 | MYR 16,600
+Section 2 | Public Liability - Legal liability to third parties for bodily injury or property damage | MYR 2,000,000 | MYR 1,000 | MYR 10,800
+Section 3 | Business Interruption - Loss of gross profit following an insured property damage event | MYR 2,000,000 | MYR 5,000 | MYR 12,200
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 4 - Timber Frame
+Item                                  Sum Insured
+  Furniture and Fittings               MYR 2,500,000
+  Contents and Stock                   MYR 2,500,000
+  Total                                MYR 5,000,000
+Financial Interest: Meridian Trust Bank as Mortgagee/Chargee, loss (if any) payable to the Mortgagee/Chargee as its interest may appear
+Excess: MYR 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.376%
+  Discount: -5%
+  Net Rate: 0.357%
+Premium: MYR 16,600
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: MYR 2,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: MYR 1,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.411%
+  Loading: +5%
+  Discount: -5%
+  Net Rate: 0.411%
+Premium: MYR 10,800
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: MYR 2,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 24 months
+Excess: MYR 5,000 Per Event
+Rating:
+  Basic Rate: 0.273%
+  Net Rate: 0.273%
+Premium: MYR 12,200
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: MYR 39,600
+SST (6%): MYR 2,376
+Total Premium Due: MYR 41,986
+Produced by: ABC Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+G101  Sanctions Limitation and Exclusion Clause  (Sub-Limit: Full Policy Limit)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable trade or economic sanctions law.
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+E401  Extraordinary Weather Clause  (Sub-Limit: Full Policy Limit)
+Where an employee's attendance at work is required during an extraordinary weather warning, injury sustained while travelling directly to or from the place of employment is deemed to have arisen in the course of employment.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-MY-882175
+Debit Note No.: DN-MY-725945
+Date of Issue: 2026-06-08
+Name: Diamond Supplies Enterprise
+Address: Ipoh, MY
+Agent/Broker: ABC Brokers
+Policy No.: POL-MY-531178
+Period of Insurance: 2026-06-08 to 2027-06-08
+Description | Amount (MYR)
+Gross Premium | 39,600
+SST (6%) | 2,376
+Document Processing Fee | 10
+Total Payable | 41,986
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-882175
+This is a computer generated document. No signature is required.

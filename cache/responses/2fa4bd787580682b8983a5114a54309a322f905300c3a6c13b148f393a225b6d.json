@@ -1,0 +1,428 @@
+{
+ "key": "2fa4bd787580682b8983a5114a54309a322f905300c3a6c13b148f393a225b6d",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "3beb0378717e7abc15db36f9423a964e7ae10ae21148b2b6063fb3df150e58f0",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "4c413caab24f"
+ },
+ "created_at": "2026-12-19T10:05:23+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 62000,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 25100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 62000.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Northern Furniture Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 25100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-08-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Northern Furniture Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 7500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Northern Furniture Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Peak Tram Guarantee Co.",
+    "insurer_name_en": "Peak Tram Guarantee Co.",
+    "insured_name_raw": "Northern Furniture Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-08-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2964,
+  "cached_input_tokens": 0,
+  "output_tokens": 1125,
+  "cache_write_tokens": 2961
+ },
+ "raw": {
+  "id": "resp_00eb19cf14aea486016b2656dfbff087d094573bf0c48ea047",
+  "access_programs": null,
+  "created_at": 1797674719.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_00eb19cf14aea486016b2656e10aa887d0aeb9008f1811b1d1",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbhhhrWg5UpS3sZBj_MKgfWG27rdpRmsbld7SeDdhxTiTAa1USFywcRV0ezxiKIG9cLtr2NwbX6izOVCBxqao_CcQXMnwoNt5A1NYnhP0iUoFebH8s6XVAqOWfjrydw3yuSVPAQCQqZ_bqLRRnosKizVq4YGee88uK6P8tdKRkPQY5JbsqxxmiDYcH3plyn5PGxxvUSz-b0I9PvmoHak_C639ogOfI2-6vyNUR1n40arUImBUUJcdWTvCsJi2kfHlmskARENBsRltugWNeVYu5W0Aff8uhZpLuNAgTXy4q8x4WONW-lCYNHBIEvaJkXHI43AAtgPmmnoR0MsLDF0hPNkizjctPjrPzOzTAmt0uKUKy6qhDdOHkqnDfWR37oFSxFieu_7xcOTkMRWOXLnInlhqPo_S6RnRBrDiUhUjHRIkGSLWL1nb2bhuVq267TjsD3mCvqNapd1ndTNJRM0OOjsz3HTMTbkw4JiVfghkOKrYGH1LuhozfEyQ133056xP2ENCxN08f9OCxbmzDTNI8AI1ueUelVJD3rS8Yi2PVM2t8g0JhNC1ET59WI--kwvtD0yWD68pkctQvBZfjXNNrSzcu7znN6U__68pi8kbsRxhGa2rfJdksD1d28176JTC2CPOKl9Hvl2c11ijyif9ySXNnY3fcYGr7GLOhehJN555C69qk2aZs8u0eTe_336RVncfuhOpKv5of4MGw6avpRaBMcb-rb8eZJpUPopzxQfsb6q3ZyrlhwP2mtZcp_MonufEOvojoj5nHEIKVPve6ypdGM429eN9rMApJAApvO9w2G7rkg39nnaa_M8PwCz4eCoay_Nxxb0D0M_aFJujr93sNRQL-orejX2XDgk6SVRE-J6b9_ASjcvUG8kF_KKUwIGY6WdS3L9iDQIjfiuMPuXxis_8JEU2SEzNtAoJyeFJBldUiGg41ww0DJQdyYeYHDZhaRn3es4WTmyIcb72BCyEa6CO8OanF7-zS8Avl4eW2nCk9C__20G79CKvv6aXxKWi6KlmWELRUPYUXrSaLCcnEHu4mCmBVd6S5JhKJpNt0xhBU_coQ5XshRzah--A3CvxI65Dg63IVto9VeF-E7CYHecuEXkiHlCTJ5GqtqyfvzF7wrY9aXoZkYiNxKi50QkM5qUKL_G8x798ix3c724YKMg2iqNzFjgJU2WlsKNbviz29QtwsBfsbuggnMiV5XD3T3610yPz3uJa8fPruLhq39-T5S48SPdD-Ub3_4C4YzDI5YsrkHC8V3KSmhz4_s5IfrWgwc6evAcWW-3lnVpvFg1-p7fwt7cBdkcIQlEN0Q1I7PI_JTDWrKqV4oxmWpq6HZcT5nQ8XcoSP_Yq7e0pr6ruzkUAec06OwUHRtxHmVz1VUBsvkroBeAW78JoLdlUldeKc4FDq53bYQS8xKbCGHl7_lva-2DdzxO43BxQ33zVoZCyM8_9gixICIl_jqa2NP7eTGFB0PdhhZIU--lxDcEpu6kA3LumiPQleGp4-X_gwObdPbK4-rKwcabJfJaaZbyeOXJxr2Op1R0c83qe-qNByxd_di8ykCgq8OkHAVVUa7PuwwFY6nDIESsSG1_AKxN3rfR4BUwHLncEZKJ0AL9CgQMu_8kTc_zVJj4DoMVnzkoK20Nubdh-1tb26710Bhu5NINlXfZL396klYuF2FA_6zewFalqDiZ0gfDk65EgQHhJgvS3mh3yaCOsR-wwtmavvRYhpUnFFIKnWby-E5OfyU0Xk5CoXj4am4-wnyQJ5EX1v0fpKfA2Q22SD1OxoOVh0jBjxAc3t1ODqcktGfuUqM93r9r1JPc0ehdCGyyne9N-bMJxXmVNMkI4h8DquPg3Ksa3fCvcLzgxRa1UMioUbOyPQffNuXxPoaBZNGWA-0JDjdDjitmB4CI1rlxJargGxfgz-qFRn9x4r8LyhnAzqDyU88O4J_YnZ_RtWvGRC8YA7fw4qQFz08K6yf9ijeBdh28sEdvznEfpkXyHRRLbFoBW58MRypW7OflJIn91O0mQkvTzFmFCuWizh_JKCk070mbiAAwp4qHl0LKEpNfSbQcyNGE6oL7UQaIyc4mzvZb6BgVXlfIvG14qI9R51qtx9OLG3Hy-rE6SLJFVoiWH6AcP0ZL6aVbWganECjKvfZOB5Q_nrppmajLrU7SxAAapqiCezsZSl5vhxx9lLJok4PUfpvrR5k-LWwHMc6fqulx439oSDXruEaT_0CBfDnmSikFTyxS86XHToFeS8xD1bTCgmw3fJVIilio9RCCzAkn1dCj01Bht2N42R6CzUToOlv7am6HIn1sy7qsWXNYCbqm2Z9DjDuNfFQkhKJiuuFUQJJz4qS8xaRpdi8OuFYUbse2LukguMrRp-wHdU4wVFnQn0wKqFUgLuce8HVu49z_WXSqNV2joUPsC8S0vbkSiqSZxkRx_9_radeeS383eLYOUc5oTj1wYAFpsP31_pF_WqLyMaFHyjZJPemwIF2C7KJkZ1xNO7nfTzTWkzSRgh8_2GEO-zxcfgKlNmhF38Yhn2EBAsGoeLgYvESxcoM7Vl-kWyZfFuaOv7FHZ3iGd_hbhZF09LKblN3oCnQIscd21HxovA8Lb6NYNQjMDVPayK6DvWd15mV55hN0G_vTXJK5qABJA4zPd8xHsXtqNhlSS8GQvcRrHR3XpZfRhhkD0DaAHh9y_POCnbcH_wS8fVkm_lH0nHGASnKa-VsWdiPtEDaMCrcebjPG-B-ituakjd5Padvj78IjrjFkRuX4mWW34RWeEpK8are3McZWUlkgMU3PCoYGX4MmlK9LVv2GXZaUQrZL2y_zM2PSaEniOO8lUTOOdfqI86lf6OmNsGgnokc0L3pf3Q8lNc2Z0BZpr5HyZcacX0qAJMZ7fk4o6XAPT79P0Xa7NpMbLrhe5n3Fp7bzF0Zcv7xNU6ctK63pab4mgjJnsYAhlH_Asb2J-gI1mMBscTBbKgpqipLYRqTLs9iTm4gA41PuRXrByM1H3GvgB7cT-itZkiGHEobrn_yTThGzy-0EmRgR7VSgAa4pDbmY5MHXAWYKJtc6Qh31ZyhJCakdPsWWpYFs6lPLaWV71-kuK9hbeiArqf6jnC71ZTGPXVnjhmZ49h7j1FQQqa9Wd2e_cPKRCR9m3BGT5UUD1gx92PLcMa1vG67R9zsB3AEF__Bh8Sam7TfZA7hyKAO4LlXewBvlFh2BwlVak1yNnOH6bYNn29_e28-1mw-x4bQcC3KaatJmcabIgNWHFiYQtwO2Ck6JnQ-KmCxVJ1mJIorcCg-K6b8KXPj-wNls2VVJ0ONWO1Y-W4c4BsEIZnd3_lBGELQBxY-wNovkopvkFJ7hvoua5gt3-OsEpreEE9rQ3NO0rGcJXUvzi_1FgZKpGRs5z9yNfg1xNAwPjWAcSDMyiI1-knoMQLS1vZE0tv5YVXnUC0Rna07Svtj-Wx1yQwFZSlX7GgmrH8a4zcrvuMPuxm-oz4Ry4eIObwh7A3fdaSVItBA13NwbRivNXmhwTaA_arAinbsYKIHT3G1mMsO1u13rwrgCpacjzCcWD6yvcGXWB4-MMccpklXejGfeOt-IZpEQV-a_rh_mdo1CfU2DmxArSsKN2P3DNl-dcl4c2AlDLvntT1PWVfWS_6nylfgI5FHbqGkuWzKPmTfb-O9aWjfCvZItX9YW4bSDJoymgSs0JEQnk00qZo0xrQIWkJMkXyDCEkCM2DtCgGlNEHzToXMzuiRaCT4fE6Xg5XweTHmiTQMRy-TiVHi__H37K4JZt5ou8XO53g0qllRlEXN6RQrVj5pqjL_aEaE83SSDBc8OkWyUXErUqu3nVhUrNV07xDaeUKrfC5q-MPhGYVnlMuEAfID8slrzdnyFvDMLOZuPw40XAP_bdceVcL66pAphmun5B94q4o8MV-Imndf-T8k_RYZGiBMrDUgPtVVoXLIb2BQjZd8nlvhUhg9KudhV7zBxW-3q1pcTSVsU5dMQ1D20V9Dy4UCr-JUtM5ZleSb6C0nnjKCMCZsCCaPg9UW3YSf8D1cLYHOidy6cxSOSOn4RGat2M0e2DZH7JDRvKqej8DWj7s-HJriyn7wKAzR9f9INSs9VOf_xcrAfMTP8A4gRsosRybaoJK7W0Z3AL8UL1xxP2pHBslm3F5F4b6Z4ZgEvLP5oVs-IFKHefVwlZvB8ex_QfT9K62PYiCC3mOFlA672XKSF4V7kFXmWHwQGlnqHuXngRqfwqEKxznz6Ba3h0U9lHY2V2aC-zKdn9Tav3MEoZ5oR_OvF0I0vPoEz8C1yzrB8-DTHHo6IdfrLy-bXcm505FxyIxYejrgL84r3SZwnJmAkQTk92wWYYXn4BCePiJWJ2xkmLXxPwixGVMpRH4Z1nFAFy9XFdQJSNsS70aQvKJpL7dMvALg5AYb0PYao-ySJcrfT1jQtPe03F5bXdIo65CTuDkL3pw47syBUlw9CBnc7UNxRzewc9jEWJLXE5J7Framcb6loJgCuHlIGTapcqpbtq2VXAaCkhlOVDNwxTQqTpGlpbAkwDRrsIOm5zBJnhJrLE4LEMiMByWSi6EncG_k6bobvE4K8-n383gH593Lz_7xswEYon-KFDH8C_m2qfhovl0nf7CVe_GtzPNuggYcweeND0m3eDdROdkrmfyvbm2ZFzYk0SNY9i400eC05p-q8vmjHIaEzD0PxV1dyFvq-OZbEZ-QDTiSmwUI8QyWZrUZThLLNG6QXS_Cczb17fz440moGAnsLUvJ43YFou89Gi2ZuRvsh9RwGEw0bFhzL4jur3QyaRlzGBtPgADPSCAbvQ-OG4MDSQy_9iNfX_INFjau-tyXFVtpvbF469KiqvdEnC_bF-ymjAyGToOwK-dVm_9kkkD0NNnwnL7bq4XN7amAeRA_vulySuFYpp5tCQpuT1TeLp4aWQJ1T6bBynugbSgv72gUhTPPUQNqA-QHun4RniZvPjC-B3O5kkThCM3HZrR2GXVYak_ADvfmwTA9w3KQ8ezH-8qEC1-jCy0XUg-9OUYgJcdu2ReOAugFqDjdiPSs1oEcRnTAQcB8LYKKMQnduZdWXVftuXqoCHaagwghZpFLfKkzSCOfKSgzuC8V4OIcuR0eWs3jH3IJOFj_4gsl1CBiREajGNsYbJVKHhWzcaKVTDqbLw6xnKYRd3rWM33-fIJuavs7Bt5plrOUvsXairNSIHMwDE2ywVs043FuHYFtNPbC8NjF37-b5WX-UHPR4oXidZFLAe9kFNfsEPl_6OsakkPSi9uKs3ShbZOZSM_ukKSdYwitjr_1-HThzWtQxAQ5oCA7agJgZ2nMyB5MrCNDDH8BmIp4mqWE1V8I8IOZtEOr9dALwHTyOZ8If-s8Kk_1ygJ-3d2d7SmpC_Vk0rGiH8-wfH8jex1GQuzgKVB4G2W-rsuqFtNbTRQ_MdSi4YSE_tOqUaAiYpXcsFFBh6w8M6Di0agFLT2trSVikuwWsdx1-bTfA17m83gM9fr-hFCeEThlcnt8BMqXZJUf1CC3IphLQNC1BR2H1yig2cu0D1pIK6fZwkGg7T04eUzQi0PuAyTEVnDuUL0SRhUMMiFqRJMP1JbHtgdUkn6-icDNsQGXJN28Dp24J_q1RKiLU1M_gZU3_hKFh4lCcQaOnjhs-n9R9QzQkD2_lItNzYxH8PAvSxxDFsWguZ7NWrtE1tzmo3S6Yfal0BNbv_1LNtHnEAv6yUIeVpG0W_kgN5S5mFw1gPPrd1YZc5KcX4HRwp5eykNvIoRolTsyga6pgTAvlrMEf-q4BGAS0tXXuS4QWRuAzOU7jlyku1Yo3kzxUHTwJQp_0vspw2KcabRwRbxWENiuUI4NEh-_ySm4Yxnrrlk3KcuuMcLzagoDt6ZiWeRoSfZPH21mcUbuv1GAHZEVuvYjpXhPLUR0aImbPtGUy6ihdejcJ5D8fGhZTQucdkyAq2zryTTf7Ws8gH5ui-2TApUZBvxEZfg=",
+    "status": null
+   },
+   {
+    "id": "msg_00eb19cf14aea486016b2656e119f887d09b2cccdcf2abb700",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 62000,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 25100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17600,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Peak Tram Guarantee Co.\",\n      \"insurer_name_en\": \"Peak Tram Guarantee Co.\",\n      \"insured_name_raw\": \"Northern Furniture Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11800,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-08-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674723.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2964,
+   "input_tokens_details": {
+    "cache_write_tokens": 2961,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2961
+    }
+   },
+   "output_tokens": 1125,
+   "output_tokens_details": {
+    "reasoning_tokens": 278
+   },
+   "total_tokens": 4089
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

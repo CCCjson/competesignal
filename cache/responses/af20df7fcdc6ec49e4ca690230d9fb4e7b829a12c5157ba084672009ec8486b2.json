@@ -1,0 +1,100 @@
+{
+ "key": "af20df7fcdc6ec49e4ca690230d9fb4e7b829a12c5157ba084672009ec8486b2",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "c44f7e2794e143ee7514fbb3ab71d59f0c73a19fb94dccdaf108ab9451e4361b",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T09:35:42+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Builders Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "30 Jun 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2467,
+  "cached_input_tokens": 0,
+  "output_tokens": 619,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgWtCZLYq556EyMBcU",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSpQsKEAgkGAI4AUIIdGhpbmtpbmcSDBps8SObIZEq60VeCxoMxmNTBiHhqEVa1PuyIjB2OIZILp3PWMJELJcsSZYtHxOJl0C9Ry+BGx3+3Ser4QxDl7Ky02j38NS5Y4TMICIqwgqYKEVrriSqnn19yR3VemMj1dCAFczS5jY65K3yyrtFds47JMkdqLS2IyioHicW+kwhhkjSx0SstRftjnaTAfVjaPX4aNjluVucvz5lRuNkABHT1up1JLXm6VZmx9TucXpPzIzxWD6h4867+TZxnKR5Ed7MOGuC9laHTNNqzqCiLGb6/FYQZbLoRktJUneDluUK5Kjh/YjcT5ENht2WPALm+TdJXiY4aZQCoSoevQ868o2MLmRd+Cn2tdefv0UCfjLPBzVNE/NogceOeZASZvzYpcXrXu89BCo0xVzDkw5keX6s9nW5PcuIQpO3QhCstkWuLucI8/O46oyoBD8cLLKT+psOTaEfS50/jIJeTisW1d0Fc46NE6hQQLn7EbBvhzSim1ypT3rp3sbPJreKUi9rl3tnbVsAxgvetIHQ4JOj+ifz8e+zh9SFo0NsgVmtlpkuYDs1FuFkSfEn6PEtpqW+wt55q0SHlzvHW24RCMGn3myC4PmurD+EeZxxrHuUgIKbjWlgpD7lrkOxiXJO3f4vC/AgCsw/QkYoEwwjGboQdmloWP6QCXfPogiazxFf2p1d8VFyGwHBBZhJwXulJgef6/7SThks4XXwSniSkiuGsb+k2oRhdL8v06k9gVvmDjW9c6bOQvkKCmgWjtSetMShlUW8ueV7EAfm02siWu25PR+nqsf1UHVUa/ceUCCs4GPRmApY255peopUrYgf48iyncVZgOjfBwCiwbVdDdVz1QCWJm3FhL9uqVJNaeIBPeSQjBUn+BqJA4XGZivpouZWPdZSF/sxxTzGXmWj3Y9Wwdqqp9XOyZYkJ3RiSjx1jmHAvpmbnAywOWsOCUOAbAe0bRzbk2X1JEMEIMYWtGprSgNIf9el3QDGkQapkLadH2hf2EoMx5UwccgBeyMC20neXkooWfmRA+N2jwyiUCbiqch2T7NvaOvnuCFwstJXximU4nD23gNfm4vvupW2SMUyiq5uz5qZrETChigHOL29E1qzrELXOJHb5+d5s1GUyRH291QeHwguSWyH+cc0yxK6S06d4/CI3JKf1Mb7CIBll88yi7xqMqgkdmQ5Koy2te9XS1+sm9WTm74Aeq3rOr6qUR06MSEqtJzTlg+pJchabXl8zPrtmeldosos1pwUipJ3NjcCVIjN/4c+fLccHaXGbUI2ZeqHPSM+3z0eAUg/t6ATVeGwSub0egerNpjxqngqFdnWdg2YidfTslss+dAsuSlIjxHGHURTCAiUFkOnwb3EYElIYoGE/GHzOe39GZyF4xU1gPkcnaCffOW4rjW0KZ2XDbvTM8K28al4wSefdmtasdsCZ4gsD2AqVXyDFF4FAPkMM313GgRMwygaB3TIpagqJSMwWni7DNXXBWH6DYBkKXYgulYx4FafxGeILpat278j5FsM39yQw/Z7SnMKTJgnP1Z9PXHNTrHFZIkVzGKjreRkGeFqImXxirXL1qe9vBDr+UxY6fPJwD8mwZTh4HX9tSl6P6Qgw7K11UWDXyQUZI1TMYW/ZpKh1fkdKKlVMLJD5R2SzW14lGHR0ELi/3n70hU9uKeh9K1ysyMDq8sAd4EAGgNymtRjBlTH7v0ZYM1g8Ctu4o1ibHpdMtDtAIXuHLFia5fxL16dlzV2uXB1dy20nz6UPdJ8hn6TnEMXEn8dzN9IeAP1rUxGrBFh/ahogccuUiW35Ccz3XiuGO80u5+lyp2KUp1SaKNs1wNeb8vx4OQxHb0o09c4uoVulg07ANo52EetgCri/oWwAUZYpnqYsBe4Z1dwJaZ1Pqc64RgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2467,
+   "output_tokens": 619,
+   "output_tokens_details": {
+    "thinking_tokens": 307
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

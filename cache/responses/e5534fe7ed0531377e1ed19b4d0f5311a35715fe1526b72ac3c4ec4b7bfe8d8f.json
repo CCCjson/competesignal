@@ -1,0 +1,163 @@
+{
+ "key": "e5534fe7ed0531377e1ed19b4d0f5311a35715fe1526b72ac3c4ec4b7bfe8d8f",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "bcc05a4f9e3a42fc9cb636d86ecb458d2c2b5040f8724662daf50f510a2c27b3",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "c195f6f1f3ca"
+ },
+ "created_at": "2026-12-19T09:36:01+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":47900,\"tax_amount_printed\":null,\"previous_policy_number\":\"POL-HK-384000-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":16600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":10800,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9300,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 47900.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-384000-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 16600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 10800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 9300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Egg Tart Insurance Group",
+    "insurer_name_en": "Egg Tart Insurance Group",
+    "insured_name_raw": "Northern Hardware Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 5337,
+  "cached_input_tokens": 0,
+  "output_tokens": 1881,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhchUW6AqmPG6K3noL",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":47900,\"tax_amount_printed\":null,\"previous_policy_number\":\"POL-HK-384000-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":16600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":10800,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":9300,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Egg Tart Insurance Group\",\"insurer_name_en\":\"Egg Tart Insurance Group\",\"insured_name_raw\":\"Northern Hardware Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-17\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 5337,
+   "output_tokens": 1881,
+   "output_tokens_details": {
+    "thinking_tokens": 809
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

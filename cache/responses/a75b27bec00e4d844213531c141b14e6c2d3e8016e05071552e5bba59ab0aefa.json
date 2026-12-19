@@ -1,0 +1,407 @@
+{
+ "key": "a75b27bec00e4d844213531c141b14e6c2d3e8016e05071552e5bba59ab0aefa",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "fb64d8ed874e86aa760b3e83115d76826edc478c8a6b27c4320dd0f7424e4fe3",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "e22d6caa4da3"
+ },
+ "created_at": "2026-12-19T10:04:12+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 27600,\n  \"tax_amount_printed\": 2760,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 27600.0,
+  "tax_amount_printed": 2760.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Summit & Sons Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 13800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-06-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Summit & Sons Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 4800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Summit & Sons Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 9000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2773,
+  "cached_input_tokens": 0,
+  "output_tokens": 885,
+  "cache_write_tokens": 2770
+ },
+ "raw": {
+  "id": "resp_0aabf1d8843e8e2e016b265697a7f087d0a56027e316723a21",
+  "access_programs": null,
+  "created_at": 1797674648.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0aabf1d8843e8e2e016b2656997c4487d09c7e2a1ddd55d336",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaZ3VOp03WpyM5O100MaaI_-O61kzBmtnRtYy_41GtPqhGSH8mvASjh-o1csp02HGv5P3MR8tgW8mlPtl-Q70vcHuF5EVBIhMhsxcP9qpojoU176S3_DwrYXdp5832uZO0mOo8QFulYrRWnbHjTENJXcPIZeNXwPR4CpmkBZSdd6gSG1zr_AShOGs6_KK_UhXez6kd1f5N3-GwI4CBfiTFkZS__cKyRzAWK67sTh7iAribdVyj9Se-o1tE5jXJSHXXoRmwmo-CAcGzJztL9nZJLHnRuXenauNhhuspmL-VXztjuigN2toaSpwyEWcQAZFg0vTnyxoQnkg4V39U4KlKoTK-de83vmy73MBPhbDTVLFuo6OBGAVhXsVb_4FXt7m4JgQaKWCb9QgWPd35c4aHuUb8GNrxve9UlgZPStfxDMDF6LPHanNFpWqqVZldrbM6geahvwZ4iez0isQcPX68mDmb4bzySX9Zp7BIzz-6VaOryVnRVj6Ez_x09_ys4QkDd1ReY_u9JFE6LvSjvfTg_G6LL9EEJ2kKvLzzt7PLd_sG7ExdDlr5-1zI7o4n2JQ4NwlGC6O5x3IYk7ZAbj3XWvUEftJXszAAVvExE10YQsTQceoQ14E2O6AB2fAH4OOn6OSAEvHA2O57VQH2s3E-ehaoltuI68L6XAQorp3qmsfjEsUphwcWN_elN4M5C8F1J3tKzezVBkneqPlc7Uc1A4sCbGYS4YuFdAJF9NhIlZ_oDZaH_UJywrlY_-VxhKgFx0RXSfAC1isgq3a__ms0vCtST_d710ZCVL1Rlb93ljQQ3Cfog1aVqGh7_wxNtFBf5GCJzXDav15JaerSfKxPgRZ0tyYa5MTWYt_TOAWfzUKdWjvjqDbKCpAKfjsTdsEc_GtYqXQQGPBknR3b0-THdfOt9OYBoXT9FGJJAkMfKzD2ekjaDwT0cdEbmq0pxZ4zW3CHL8cFM6cJiVhg-2WbHGIElfvxZA9Idso84h9EIPlV3Z-PCzKWok1BWLZiZsZcjLbY-gPpURRQpJ5MV6IzdUBrKUym6MmL0DnJppH0JuIphPBAJJLsw9jgRH7YZSvA7n84NBOTg0F5p_OTZ9uOMLYLppaf80kTXqNMaAwPRt7cdFRs0czRZ5H9nzGmyiMuhXQQrHecekQQkdYSd8T1b92jOiku8UVAU4n7nqUQHQMAUg6XCwA_ercSJ68PGRsfN6JXHRniF-dIcsPPXNGk-PM2raz6ZRLjvAU6xxMBOBQToURwRovCNTOA9kKlIBRBjDhMs12P-ltrXKzAxuNSBv8PnxYn35s-mixkt3FxoC38aLN-ij7B3e4wlBrL6glEUcFyFDJDzF9Elyp0-xjurSZ7HTA0P5SS1hK6NiqUDamz1l5PvMVpdOwxjQNFv7IgJ31jBt3GoW1_5-hIh_Tzsm0gI8TDDMBEPfj9zU2to8ZSuy6Vt1z3xzx9G9KM2PcgVcyOD-_PG557KoE4fdqvM8l9Go5uK3HF8tCTTIFTu2XnqZWeTRzoS_mzh57J7LPkPFdQ3tF15qA9cNPaLA9Y8jfFgTH8f_XZ4feRjHnSFavzGBziUvPiQTUl4KrfwCLnP6dwirHxi5MY3AzW5YtHb2Evj_2kmEZ3q_fPSapEkwgf0bFzZh8HI3EZUnG-Ou2NF2ctTFWd9PjUMYf_GDNqZ8-ek7WjP7GGW8XVaBnH7g_1_kpT7Ro3ByLuTDV1AdNH3RuW5oVdwzQZJyoUDxuYdU86sE5g_lMc4YwB9rg92K9t2qYeXtV9_h3gIye0D6yxHzfEsNWEeE6_DovtgkANcdFXVsteUzXOTz5TVk38s6ArVRQlTVtOqPYCZ4xLHXMu_24zd_wHN8ZsXvG67b02y8Ib1dpcwaQ-sgXadvifdFBVCM-oCRuAM5yUv4LJviDlmQCvRPqQiDRNFO8-HNLTm4iLKI6GYULqthKXsGNn_w_BZcuZF8kTOVsqxBY2peSE2tv7tyUX1cZvJTLLvhTWOIu4bfUM1KdWSTktmAjkpW-YxLF5uVvgGHfb7SNHHnYyiGoBhjub9ovZVZkaQdDBziz2I1mV-tW7zgnSz_pyeXlLOC63fnNzMlbZEND8zTBIsccrr5zKsJDHae37Li-UaYU7LiHZITg_D_Yn35EYraV0I6aPyQtin8axPhWsGceZFDX0UK9MiqYiWjTHXfQKn8Vy6eHWhRIZyAlcwklmt6Fd0ihwpiqUR66cTwXmj6oUvZJ2pI_qmxd8wxLRIqr076pYpjG_xOCZekeL6BuHnpfcyQUCFljd6RyRXUjl8dOWB5G5iDndY41IZBI0QbHeMtVbiwi8_IwpEh00xN42349zFy3mStqLn-7Uz8XMpHFoMErSHaqRtOcsi7Sut2rvsTZ2jjRj_EN-NM60Ybduzs20TXDPX3JzsUrX8eNOJGHu4X6Lf0iwDIq9rx6F7kDQbYZvXgBZBewj_q9NpII7m2dqeNCmphM9VZGIwbUSeaqIJoF0m0VoPyd2mc9B_H2kkjM4SP0iFaK5vXntQQLR2IkHn5zmUZSTUbWCcrv9KwurW9Hwp85MOpW7x1tGE4Mq_0icDVGygYVZVpc3S3xW70a9fW0xCjUx__7l6Rfra81CJtMsOU0lUwLunNsDZKwXBLFVlUv7NcEuQtHNIzjRzzyM8jZxj-QErYCwENOGN0hh1l3QxMCTObcA6C1jQZpHqYr68qiSi0uW-X0wyVO1vQSoFgQLHnbcddv7gU4d3ofm9B8GR3vyZZpFNGNySJjnHyOQBNc14Z5a1Oth55EvnLYbsCZBPx9e1CzCQnqa29o1yneRep8IUZEEABMonUHGyT2WwCcNcTxXLrfE54XDffFSEU0o8N2YBnoVXAUabdjjYtQ7GDQiR0U8SQPjbWHGD8Up9N0hGtfsFAolBwCZblFXAO_R5aVc8UCMf5B3vGbbWkJTckYxbYSgokkhyg9HUqdeBoVUwZ_NFQdbmq85i1nDgFdWKqyZdoUpJ4bqlk-yY-aTpmN3gpQQvuGRs7Tpq0naUhRWVqxNij6dCG5rUUhIcoUHypB5YF6CsRea_CnPqf8x53wrJr1NfVlZEAVdNs2U1KYYh7m-i6zWw0FxRnN7TE1ubSrqFU8EoHh7rzCxW7-r8jwG4ar03FQ5ZT2-K3FJGC4c31ZuIVpdkfWdApiXDAQq-Pmsg9Hufz6CMLkW_D3VlEbKzVyswaFdzN0e32WEfe4DYUtF8JXq_BZPXPS5qedPDoX3kQGcabd_pjaZE1ePCQQuqHW_f0r4y5zbiKEljnlWOmj-HrdE0v3v7pAEC3qQYHZVSsC5KB_ULtrzbP8NNSl47r7CA3qqAmDV5sooXFYD1hdh24sW7ebUNw20hEsL2v3Ev14jGh_DNLo7hjbAVKNSx1azPoJM6zbvxklFwllvLHERjrUQU0nslZy8VpIVvlwiUhuA6qM18_bt0LHEZLbhsO3SDbDMoTqQu91qVa4pm5Vmq4oGBVPanwePQ_FAzrlWJJpu6IvNocvOVX5bM6c_NnZ_r3ZFQvf3lJ-5pJay_Zq_v2ZBnuZI0vgzcEzywo0810483SZJYX1rbTc2ETSWTlMvQe93Oh0YrdYIeWOFLZ5Fsf1nNlEOJrJbQW4_roZJP-Tk935sCfXN3jiZ6m8xu_yHhDOmkXfcmSumXYQhVRWCGZcKQ_zxdJQlCzur50wN9t2__UM2PDlxnL9mgiJ8ZIU0D7Eg2P8MPbqyjyc_VMSj8pahJ8r4BrgXPxrSeF6t52AFgdUUbAGaiL4IOjTPU6yYZE7I80u4tOTWYuZDB5rIYKpS6F86dW3vK6Z_ItX7KLxJZe5rf23I9OnHzTYurDSJD9U6OG0p9aVQpb1K-WnqRNKBPA3QZ1rc8JIPzRBdzFP0ZanQyrJwauJn2SN7GPDQ227jTKFxT-Avs5mmvUBwqejFzf57hsNmH696fovCEw2OMMxNrN9gB055VB1l6PEZGGkfvLXwrFQnsxq8KgeauYnT8tpTZJkRwfS-NqMW37E_PLFgjMydrJD_mSQR6GJm6Uy44AzUN5PSHdgsVCswa-pUuCAKfhg2yBPriOXvPXrixkqfl9vmHBOePI9YKbaLgq75tyzzSNxnHJQOJVVECJXyHT68R0GpyzlnYhoZ5UKRNxiZ_S8_BPMOvP1B1oq-A0aTI9a9AHo1RvWh0PqCagpcH-PFUlsk2BqaFeNguU-P9aLh4LpSK8qA1Xpsm8LtaTT8h0wR2rI49mJ4n0t9qyiR-oi97lqM-hmvvHenhmcZs9whr4ux5lMUyKTTOe2hn-3H6ng87-rgdbmAt17JzYOJpxWFnN5avbfzeXfmg_HK5UBs8zywrdnlYg32GSMPxXnZnTuOTA7cQXzJZ0MmIxcX6Cziqqpn6PB-lWrq1NpObtte9LBxBhx3XNla8YD2K2NW77Rvu8MwMvoSyADbfXzSLvacudrKZ8xNtvCK3rTpg8HxB2EIfSywqK-ZUBEMM5qyLABPJw0JqES3tbRkzwlKPaT0TPUJCs5cae72aZugCIubIEDUgHlJOf7ijsU0_J45u-yGX4mXmT2-tQdvWwqZaTuX11qUTh-xvX97EFsvSJxYxPFoBE9j195rlu05BOeeuVVEmiAGUR72WYIhcZwTRTdhB-DH4zDz_G6IeprVb2-bFIgjNDwIoZQO3qWvBKpaGOnsbl-VqQBP3WzG9hQ_5ngiL3M3G7SBOeDvj5rA_Ev1lPTQPNgd-vEj8QiDeB5TTyxRE9iwE3sYLc-4xMG7fUI4bt_KZd6paEYMDVZUsA1WZyF2GN8OeGpBQBltskDVaGz9J-J6o-_QpnHT8UV5u2rB_iglHsGdY7-MMQPPJl0omVoG1EaQ6gyvDTHHqATEqnqQQFEZTJbd2xwaOMYHifY8xqZKSu21xzsrGgN2uXWmLvwRZAzHupZk1ZyVjSTfYqN4FGYa-RjcYz8wYDj8TyjAG4Uv9k63Qr9TbEyhwoY_mEdmZWbrt6Qexsl825DD9bx2fsb7V7DTH61BmjpnIwvVnC3W0mTqnQ6ua-FCSSWmG6RRbQ2NKfWsQW5qEWUCSNwqAkEIuz-uFvxZkLL_OxirlB01yIKI5uYG837q-IRdYu1HAAHb4aOxTtjfdwYz0Bou6EUreMJ33e3di3HBEYkza1zjrHQzw57zxwMjyaNnX-scdYBQlsA8Yqvm6ABdUq5_oWe7maluTDhGarjXbMkl1t1O7bmWWRkPbmHCn-PsIjnKJZSi0Dk58c_GK6K1ySdw_fzAXFUXVgHwrdHYNxLejjbWYuGkpzfY1K44tYh8eA3TsTzoIVdqfMdJa2wPdgyDBBWNu5uBm7f0Egej7Tv__KXme9IHOI07rphi3I_Bm6aNllDyEMXrRlGobeqj4zaXbriy82ahIYu7bIeHOvOnef3WirGSq3KfidQX-8UPbRMBsfMvPz_cPyNOoY1wEqONv7JwDi4sIIMhFR3OSF2sIS1nIYdbGzc0sVoJ4MiyN0w6m3lQvMUUL-I8boJEOfddHGA==",
+    "status": null
+   },
+   {
+    "id": "msg_0aabf1d8843e8e2e016b265699a26087d0bfda33ffd3fbe4ef",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 27600,\n  \"tax_amount_printed\": 2760,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 4800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit & Sons Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 9000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides corporate financial and advisory services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Financial Services\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674652.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2773,
+   "input_tokens_details": {
+    "cache_write_tokens": 2770,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2770
+    }
+   },
+   "output_tokens": 885,
+   "output_tokens_details": {
+    "reasoning_tokens": 232
+   },
+   "total_tokens": 3658
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

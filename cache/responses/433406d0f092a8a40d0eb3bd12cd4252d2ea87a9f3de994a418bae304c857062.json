@@ -1,0 +1,100 @@
+{
+ "key": "433406d0f092a8a40d0eb3bd12cd4252d2ea87a9f3de994a418bae304c857062",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "7eefe9bc3afe795e4e81a8bcb155ffb2c56fb2f1d24d7d60af5dbb23920e1433",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "c326fbf4bd26"
+ },
+ "created_at": "2026-12-19T09:05:35+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Orangutan Guarantee Co.\",\"insurer_name_en\":\"Orangutan Guarantee Co.\",\"insured_name_raw\":\"Anchor Marine Trading Sdn Bhd\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":13800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"17/07/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Orangutan Guarantee Co.",
+    "insurer_name_en": "Orangutan Guarantee Co.",
+    "insured_name_raw": "Anchor Marine Trading Sdn Bhd",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 13800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "17/07/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Logistics & Transport",
+    "industry_code_printed": "3106",
+    "industry_label": "Logistics & Transport",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2507,
+  "cached_input_tokens": 0,
+  "output_tokens": 684,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiApPGCTHjg9FLaQ6ZkH9",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Orangutan Guarantee Co.\",\"insurer_name_en\":\"Orangutan Guarantee Co.\",\"insured_name_raw\":\"Anchor Marine Trading Sdn Bhd\",\"country_printed\":\"not_printed\",\"currency\":\"MYR\",\"product_line\":\"Workmen's Compensation\",\"premium\":13800,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"17/07/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"Logistics & Transport\",\"industry_code_printed\":\"3106\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2507,
+   "output_tokens": 684,
+   "output_tokens_details": {
+    "thinking_tokens": 376
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "key": "9bf8e9d52cf546b75969c0679fccc29ebaf06c41494e377c1944c872844ada1c",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "afa19cd90f984c8e2ddaeb57a548678de96dcbc8d62327fcac94cca09e390174",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "f044ebfbb7ff"
+ },
+ "created_at": "2026-12-19T10:05:46+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 37700,\n  \"tax_amount_printed\": 2262,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 37700.0,
+  "tax_amount_printed": 2262.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Pacific Ventures Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 15800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Pacific Ventures Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 10400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Pacific Ventures Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 11500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Retail Trade",
+    "industry_code_printed": "1106",
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2799,
+  "cached_input_tokens": 0,
+  "output_tokens": 828,
+  "cache_write_tokens": 2796
+ },
+ "raw": {
+  "id": "resp_00be9817366f1fa2016b2656f7189887d08bd1c7152b7d9dfb",
+  "access_programs": null,
+  "created_at": 1797674743.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_00be9817366f1fa2016b2656f7fba487d0b65ce32ad4c5d1ba",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb3_5oW7e7YZ2sBnZbWt82aiuT1Hn_k3Mbc41jQVsbg6dCcuduuH7A00Ois2wQvrIRE1niqkOo9umUATxYAsy6A2nddS8uimSkCXgPbuNo0apglTUtv0L24nuve1trWwXf0RjeZ8hoIdojDGGRkvFQ4Z9nEK1n7wscY9G-vvv-jGicUpRv6g-Kg2t3fxdZfFZzaICPXwdpYxWy4wgZIzUhZqOpFeB_Yq1G1ZONHVq2Wj_LAwIgg2PDzc9wbF6ZiIBfYpuW49fVy1B01rpWFZ98-gc7YAkPLnaTdJ39POFsE-6OgbVuhNeHDZLSQuCw6eoRIdY-R9PH6dgs2oygI6B8nFj0sQeEytqI7wIBb8hCI3aImEtm6nG0TpLOl0vhFYjBCh_kxhVTeZ87ACD6ZbL3A7u1CXQ8Ws03L4ZhamKkIPnV6TYW91uA9ZHSEHMkVHUX7Jcd-hZUd2uM7cBiMhC1dZWHIHzdMICfg2UWhvNf2OBtUvSqFbE8cAMuJoLok7CFb0jarsaLd3P5hdLsdBtiLXePMs4lUr2yHr03wSMF4W3BiXNa--pwAmrnNeQtXqMUOCzorbaGWiakk6mFGC1lANYzNeW8LtOjKE33YItthcsf0ib-VgzMWHsXdvbLhVUxZwF_LPOPb3ZSIwP1Y1GvUFx4NfsnAUBvpyk94Mqd5j0fLDtxBEKrYYgOg3wSCam7iP69qFR6rnKLm46jHcKntA9q1sJv0iuBZHqMb9D5X3KNunzfp5JkHzO7fo7iIzVgFIhBWWqiC89lhDbmKHTZazZMArw_iMHAT7rr6LRXZsXN1sS6hQC_7YsvJUDmtfyaMmQazNfvIQIxgLopsAV1Dj2r576n60Kxr044-blh0LcdayomRFOIwxQ8smXedHvQEN0Yw-de1ii99U4SKcsJJgaAs0IBXT3yROZ8hPz2-zhBn5lzRbMOhgUeVnptAW9fg0zNp9uiA4MeZK_jMUM0ycCXgKBNDLE-k7YbAecIT01jxSwCTWnh33mgLgCBsNyygsh4SiG565XKLH9euL2hd2IpoKUk_D0SpD3b4l8Lhw5E_0DuQa1wBXPB5_2RSAH6A2kZ5MtnXth48HbtnlaRohmKSOozYZUqJ3-LWtlP5ADDdOJaQ56Zpw-euT_QJIpG0T465iygCND1fN8XcXb4AENemy3kGyRvcrtXyw4ugiSeOumCJxUo7mojJe3ay8S13mw3df26Us-bhAkqIRa2zJdsIQq9iy1zIhlYdaBAkJ8KIgnYu7a5ywd2JkHy1lqjIrDcZMemgwbU6yLNEzt3aFS5XdZpqE1WXyHNvNTycVlxw5f_wXtZS5IVA2Y1iWg1mSyA38rtLOab-RJHXlfm7ttYlDFdPDOD3J9SbQm2_uuFXw6I238pJZnsa9TaIzR0VqgjbFzos0xyeVR55U_D6-z2uvarLclaYfdl2pqR0HNslYHpjE-267XZMMwtfXphIkMlvXHcZ2f8u1iPeFKLyub4u8PUgaZBDW66ZhPKjw_DcqShMhZaZULmHMCwjNtyGre82FnaW76OCYNzjqdiDu7jmQuQkaa6OKZzEzLwI6MS80c96gAcK_VxAByevJdo7o36zvTfiQJEWdTpgi6pl9Z1CDOehdO-cOo1fHirewOSEjElsX0VX2orAK3dDCSJXeSS-5pc4QqZUA0AFtBWET4lI7cgXjDmcpAYsXTX4GAtdHfZyw15nTAJlgVLGMjPtmO0rJ2OieM8U7Cd2MxNxWPlcHRlkhpBHaDsIQyVYN5vElq8Gf7RUBBfuLmjQ3I8rMaiucJmtPy9jORcw1bg9aH4IHn0CZ90o3Ar34BiUZ2vlUhRZvc2d8VHEae_VS7P_GB8piaGwKGuBJkKTOkJLpMnrDhYklWamrEJ3xFQ2up3lATEfXWGGVOUBUh9MHPNTmZCXnju0hJZ_Nif7rk58za-bA3K7msfal5NiIWmH43McCki63uKT2ZcBwWRQsRCrGCiaDjRHiHFEzJf4vQ0-mf8RGFiG33FR7y-f24_LNt-YONpXHiuEBJiKY9l03JKan92NmvmvIoK02x2VyuphU-WqhRglX1t97IqP0R5bjmKKgmxs3KX2TDOY59Zm6gSHF_j0j-VdD1cgZkSXmXXkAv5BVoNwkrj6-E2IMlOUo2ZwID4P32ftqvT52STb7isK3LODt6GXwp_G1laMVmQncTIh7WGVpQadhaEgmdEae7ASBXUdQPIuYGco7YsG8ErNM_MEhYDn85k-UBZCTBYbV79JHKaUUGNBkFJDMTPLHesj1-7P92Vm6CG235UvyZe1V3tdLtq5MMGfzEkhLmfWH3N8kqKfmDliLG0DkRms-oNNoznciFxkfiLS-TYEgs9iBLIgYYokWRavGiQeomgeacxjaUPrhmtRouCRT_t68VgdYPdQ5oni--vmu7Css1-YDL5lqx34ZDnDUzDZfirb5kSjX1nU19hLPMbIUDYnft6u0cjNHD55D7rHDpho4h7NFJ55L_mENNiCAOlQpyq3S1CXCHKVEjNFizKP0NyZ5yA35e9X__K1qPhZX1nJ_2gWHiI6VBO46YewEW9qy24ndFUq0tXK1opW_PzFKCloXLO6XixfGa4cSUV4s71LXbO47WDpqJ3DIbwMayT2ImIvIKAY3wEpYlUC2z3f_jMP9_CRcyrep7VK9bFgRgqVjEV9KdoqDb5WNbStcgkNqKO7rM_sC8LQcVvs-dxmFa641xu8FTmWqaqNxp1qcwu0e8ARsvHwo45K4mFpUxIMZWpCaqZ9NeGXlziLkfG1K77j4XqaWgMcp-Y5_X3PMkAQZdYEW9Fin5w4kFLz8d_9ehRo3CHpjaSLU4tk6wSZ-E1SlOQnXGvVWuICy1B3_olq0AswnexvnrWmT_WFLGcFadUW9v9Nq3ux6L1gJQ7Mn6fCHfl4HJeOGwSeT_2NLAChuPGcqUKFUCL9VkMqWG8sUrkmT8lA6Cm30AjBVdo44i5fLnX8KZBJLoB_0Rkf6RLEn52H_3LyyINeU9iIbWQUWYOG86rH9_17f-D1JwJ2fhxMXCvy40m9Zcy4QZb776zdCS2HSM_e7U7KMYWco5sTzTVUJC_FUNi5T25erHN43-KGxkIn-2Bs49bD5GKbKnZr778LaFlusXIiWy-Ar6AFXBfDDL0_NhSRzkhKDhCHQseToJVD6hHbYVnvw3p21qoT5GWTZ-9lZq1H1vO6367YyjdiTfKCdGFkMsNIZM5wwkpjLP60i1mVT8EjV8dZMKl9OlFUivIEcoQSbM2WR8NXIiD9-sWDSUu6xNkqxJ1jzd4SqQp1yc6ki8QBgNXJGUw9vCTR6G5Ycv5XwkaiVU47g3QnlbMQyE7UfDmn1JBgAUlyfT8yX4CmHPf5d6qqAt8FXmFb4CElOuLrQBiJYOfSIUBfmhWTTRffp8B6DkpDlqQPIF7j2hoqyfQsA20BvDeeMKtuofl-dJTXFvcSLFoDgH2uAcW6KNu7-7KcVzcADsnAPoptbSIrR11HV4WU-zM4CHorUlHfFBHQYLkSxO9tY-3YHTzidxsz9V90Udc1pp5NF3geuDH0UfbRkRQpOuJ8uaAaeRel-LXdUYLDdyit3HPn215HNoVnuOraupWTBlowVZmDRplQ7rAMiD259Cqia2whNtbV-aY0KeHURPhIqTU-h3GKfF1UP1xfEKEoU0qcAUefCt14kVBtrHW-SgZAOnAkPQ_v-Odkau_s_rVZz_dDBY7p0M3bxwmcKfo8ADlgX5Fl56qbvB1ion1Z-61KS6Z8Lb8H8Z2hefAphNOo81b--5Ug_l_242asfgBnkf2VAEE5f4YBfZ_6h9COfaxyjLSyTB2MlLnuZU96isE7Rk7Tyq_lglS_Co3vynOfS3uRC5iIglNk5HZizULUMCKGUeZ0Q3QM3htHxswdt6a3UYQfUv29hER0N73IhRU2mTqSaAWF93E_hQ8hlWSNDJfA83sHVDfbxou7CmH9Vl1RiPZoQZM5HSgh1As80iX2Xb1fA8nMysxvfD8nocxN4mFMf_jPatxKcf6mkheFSpn40efq3C2RtV9qMfo6zUc3AZmRfNOJr8BqaOUR4g7-2cAtdDghnG-yyYYIha-Rr7kAKjtzb4UAW9RvP_rT94Ykn69j5jnX9SL8obA8XMwLCck-C31jLOAQ_YARtEUT2M7lq0oFG6XOM1mtN0RlBMv_wTry42bjevGRci-S9DEmwmEE0twRtlyBhwN8tlsHy2HejSPCDcpaR4CdmpPUuY0w9Xzt1jC1hBySAvSKOzKABH-b8eSsOpR6i7olmV2lDxXPAp_XFT9Ko7TJMPNn3x7Q94Iz6W_rCqOuiExyjcY7O8Z_WZ3IcL7MgaSs16b3LSBRsh9yz4PUs3qXEJQ9wY6TzC6R3QiIpFs05dDXORx8tbT0QvXZ56wYvpIr0ydH-9IcTiaZAa-evTBagIis5DFogBIM18_DRkRa4r0fQyN6eEtwSGWMBR7yeE1CO1MbKIvxkXAE3aLYkLLDEir1VhjD6IVCXSV52niEpB_tlaokuMatkcw5kRrZli5lthko5G-Mji2pfcooq-LWo_np9gH1gOKq6O6Jru83-B4u1kjket_qepl-iPzPazdfuyFbhJIKeYgLdD5jjoNljAlSOV3_DmnfJHKROtcvc2aP8vq1rjEaKDxvReY-m78jsotfxBS01ILMbDpu0XcOxA6JK_vec4MEceM=",
+    "status": null
+   },
+   {
+    "id": "msg_00be9817366f1fa2016b2656f8042487d091e7a16924e860bd",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 37700,\n  \"tax_amount_printed\": 2262,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 15800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 10400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Pacific Ventures Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-26\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Retail Trade\",\n      \"industry_code_printed\": \"1106\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674746.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2799,
+   "input_tokens_details": {
+    "cache_write_tokens": 2796,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2796
+    }
+   },
+   "output_tokens": 828,
+   "output_tokens_details": {
+    "reasoning_tokens": 174
+   },
+   "total_tokens": 3627
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

@@ -1,0 +1,10 @@
+Field | Value
+Underwriter | Boomerang Insurance Group
+Insured | Eastern & Partners Holdings Pty. Ltd.
+Product | Workmen's Compensation
+Nature of Business | operates a group of casual dining restaurants and cafes
+Territory | AU
+Annual Premium | AUD 11,800
+Limit of Liability | AUD 1,000,000
+Excess | AUD 10,000
+Effective From | 2026-05-29

@@ -1,0 +1,100 @@
+{
+ "key": "482d43af3e3faad698ad77ff8bc0d359f0d983d30360f9c8968833f0d3ba2302",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "cfc17aaa0c0a4062a4f67517b1216cb095205366273e7be51acdb0ab1160ca5c",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "423a07562892"
+ },
+ "created_at": "2026-12-19T09:52:59+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Victory & Partners Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"27 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Victory & Partners Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 17100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "27 Oct 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3044,
+  "cached_input_tokens": 0,
+  "output_tokens": 754,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAsztoCB186aakrQxPdz",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Victory & Partners Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"27 Oct 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a multi-outlet retail trading business\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 3044,
+   "output_tokens": 754,
+   "output_tokens_details": {
+    "thinking_tokens": 445
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

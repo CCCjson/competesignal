@@ -1,0 +1,100 @@
+{
+ "key": "f6f9c3d9ce2b3df9408b14046b58ee66fb19ed7978b6faec032887c1ce5aeb39",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "bf3aba917d7c34b8d402362495394eaf6305b76f40f8987d17dbbd8f9dd1c69b",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "chinese_form_4f9b8cbc1cf9"
+ },
+ "created_at": "2026-12-19T09:37:06+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"藍鯨保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "藍鯨保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "effective",
+    "raw_industry_text": "提供軟件開發及資訊科技服務",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2885,
+  "cached_input_tokens": 0,
+  "output_tokens": 647,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArngFBrRMruBSvaTMzi",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"藍鯨保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2885,
+   "output_tokens": 647,
+   "output_tokens_details": {
+    "thinking_tokens": 363
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "9249688d92201d3bf4bb83b371d8dc3151cf244335c089556a8f85de873218e3",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "9d61299fff86fa2210eb90a5b93129d2a020d545dc29585f596ac8f5a1af8c0e",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "9f515e2e4f10"
+ },
+ "created_at": "2026-12-19T09:53:02+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"VEGEMITE SHIELD INSURANCE\",\"insurer_name_en\":\"VEGEMITE SHIELD INSURANCE\",\"insured_name_raw\":\"Royal Packaging Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"30/10/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "VEGEMITE SHIELD INSURANCE",
+    "insurer_name_en": "VEGEMITE SHIELD INSURANCE",
+    "insured_name_raw": "Royal Packaging Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 11100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "30/10/2026",
+    "date_type": "effective",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2705,
+  "cached_input_tokens": 0,
+  "output_tokens": 752,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1AxYJLNUZEV7TgrXs",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"VEGEMITE SHIELD INSURANCE\",\"insurer_name_en\":\"VEGEMITE SHIELD INSURANCE\",\"insured_name_raw\":\"Royal Packaging Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":11100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"30/10/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2705,
+   "output_tokens": 752,
+   "output_tokens_details": {
+    "thinking_tokens": 434
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

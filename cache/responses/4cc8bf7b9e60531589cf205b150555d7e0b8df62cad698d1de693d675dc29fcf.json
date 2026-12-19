@@ -1,0 +1,407 @@
+{
+ "key": "4cc8bf7b9e60531589cf205b150555d7e0b8df62cad698d1de693d675dc29fcf",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "9840a9a8991e71c003492a8be92bf6851c3e029958a0264f8c88bfd6d5012796",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "956582b2a014"
+ },
+ "created_at": "2026-12-19T10:04:43+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":40500,\"tax_amount_printed\":4050,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17500,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14000,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 40500.0,
+  "tax_amount_printed": 4050.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Wattle & Partners Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 17500.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-10-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Wattle & Partners Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 14000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Wattle & Partners Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-19",
+    "date_type": "coverage_start",
+    "raw_industry_text": "runs several restaurant and food-outlet locations",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2525,
+  "cached_input_tokens": 0,
+  "output_tokens": 700,
+  "cache_write_tokens": 2522
+ },
+ "raw": {
+  "id": "resp_063f4037c2f977ee016b2656b7a3ac87d08c348a63fd77feea",
+  "access_programs": null,
+  "created_at": 1797674679.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_063f4037c2f977ee016b2656b97d0087d0bbf6a58ce93aea82",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla5ezqKx4z8hovIzz16W_XOtsacoSSYb-UM-KOpHDKjM_RQdZNrt_TIXs4QJSaG03T9H-spU8riCD80glzFkXDtpnpJ1iHEWJp3Q3JdMVdsAzTdYGaxhMgg7HHiZHW1IFY3EI9vubRTYsSm2-hWYtBf1RQr1wCZB9XU_NMETCMrqTPhxOOlJLCAF3oL1lUPuh-yVZD0MB_Av_aOJPUn7xhPhFeqDqIlERlT0lExmi5tNmzXdKnhgBtLECM4aTSedcBc6OFfBnlWwAplnnF5GTosvds6siMoLOA2WEdghj0gQx8LNJKDLqr68QCO5dyGWMhKx_oeHkj4C5MjcPclmlT6QDytbG3aAbZEwwGFxhVSGOcJURGxj6JsBxDtY-TuhfRhQ5o85dpRTmZCRbeXSSBVMylVDpD9yRyUWuO6cr8td_xXAp89XVSCUrJhcTiYdD1Lm83ZF6q2SXmMsCFBgzJK0KfjyaSpPNFAPyhcklk3ObGRWVbnqfmjDphaT3TvDoKE5jcHYtZEHatROon6FCBWBGWTNrZPIuvzQuRzvC0nHy7R1k1Rs0W8zcdKM4C2BWmttYcoAwor_ZoicJBuq7AQQ3dRpLKyFoVvEz8ik-xe6vuNmVvV1M-p5DvLym2-Wq-s_3IFDDu0d6JbGYyWmbUsj1iGGKUB3u5GGMJDLnbt4o3I5fiGtS_CBmUsNpVf__NkmgrCLaA4iN3Bk4bJOB7Fuv34FhWm4H26xNI2v5iUtlurlAATJ-4KRFb0ijWjEKL8vE6DTZg7Jenz9r9xZwbtPRMPM_iuyshu_OTcYZHmY_kijNfWl5eFLjZWHo2U-3jf6Vkhlzq7IZY5ouUyK3hNEJuqv_C-x7wQ0ZpR61w8j3Ng3JgHXQUDURTjeILQnmRofl8R87bIaQnu5No2JxS6tv6i-ecEhwb406Hm2DpQvOqI9kVAR9t1yIZWdxUynNCVjf0CPNe-qd2CEZRpfwk3d3G45CCGXWVWwZ393L8xkKuD6VF7J_PCj3I5OfxjES2TntqAWKyEHxm5yo_8aeE6ISYzN_6z3GMHmmsAQy3bHQofR4awhbyXOmo_cT57VFExsBMHxYBocjwoBBlGL6clwR6MeTkqU9qGe5qec6MAd2f0IGcKTo8E4IzO2PUbp_2ea4FW3gRh0P-3ypsoSvMmZF5OaFYyljQfMCCPoaq7g2NOPBDAfbeemhzvAIqLKubVedH_CzDkiEJIdA-jDulanjBqyTDXJBdWalsGGz6v4UHhLzEEkkzYP496EmDzqgsK7qtANf9aj04KaMBCfh9BvRLPQ-5hhFsDBTCw1WmZwWba9sM5s-CjWZDcSyubcG672TwxacA5Kbk9Ie5Zt0CNLaOcSJ580g6tpekhXjrK31QdsLA2xI7FiLRB0TI_9LapGDdqsUd6xzBYpazf-nWvR7DnJAZzsi_yifPzwYwRGSI_8DBu-M_2h8G6na5vjfXf-P001QquEmtKpdkLfbZ3tBr33hFfTh9eu17UmA-VcbGs8hbEHda7X7Vyw18TBFocSXcfe-1Az0YMbuJseUqJTVhJS1JFKAjeS5SoDfe-x92kRptEC24ARgxKAlL0e6dfXZu_4TeI2JxnYu7719VeI2RNr8zZuh-Z3waKn-LgrZ2zeIj0UzECrmk81edo2aVPEtpzvYD_t8HOHQUeEI2SQ9Iq-gLdwjS01Q1SsYk4kmIuc9s_clqAMCmUjveTcvewr8vwIunQ28nImsoYlU8EnhqtbIOyRg9TmrUY95Yis-SfyZM9R0mVCnK9bNck34TvAguBgxZLNrQs_u4tMO3XR9FcvTrW1crHIZPzxToOnOXA2ne96fzIY8ICwLo68WoH8qUEBIMM6ZqnLSQrWujS5gaN9UV5bJDUkkwIGgIYbCQO9trJwe2fiNwZwjTuyvO2rzK2d61xUxKFE16iQghUnKv_ZKN6SpeXA8N_4Uf09G8k4B1GfFJIH5rlWpvY1RsGUQ21AS7Kk3RCQqLBN9Qh06XgEsdmrDKGy9q1wNtGHQaZ1v1j8UGxPfMkhNanx1UOJLlFHMhJyjvq-KT8w5iARniFwdNhPnys_1-tmxCOnUD9DhWKmrDsxIAHwpjmjhtcGfNhYx35tzVottKsZ-4LdfSutL1phEFhAOfyY4mBgopHELBA8GfMmK0NZmnfThyRbkceJCzMeqceLuzLakgyI0VfllfB-en7bTpWWbekyHg1qegHkLpezdam50ptjBXX5_skxMyV_J4PiVLFOCC7lXi-IHAy9o2RHg720C6Lye1J8tr0hiyzNQeJo5lroIkOXnc_fpkwh4SWIJxbQl2fDD3n2NjWHA5eEK01JFiNsYY683vEodOZLcxgg-71EdzqQfAY7aPgcl8sczuDx3HhzgciCjI6m71YdEVFovWtIN_vaWModBsW_hRVBLQRAQz3E3LQQI5oNxXJLvq05cMMZjZDkLd_uHN7XPCu9pRwzSkvbqJSqMrrLDyAQNajvjIf8PIXtUgY37ph2H5lIP0vpig0MaRsv3FQteoczP2rPb3inqUuWJPo9h2y_B_Ojk3AjkESMU2rjOFjZaCbNk-knEqmG3_6yWew7qkfD7_rdYyzBfbaB81FggoFVgt7d-tut-uqGj_VkLsVI6qzrTXcceFHzYRfbbJ19WcDYOIYURBzt_V3lQzhGv2D9FUsq4slb6t73cGrmI5oJEan55hAs-V5c9lLTTeGofzhA65um2MKR56UfUK1lJUcDiUpqPIE6JdH2QxJYouEq8XRsSx5F9AcbKD8IP2QFNILmvQgBy4MMyc_4yKMAfZyrwzSCMxHsPMf5adFWMdWOGRq5A2W_p6r5q8k9gdOmMWB9-_Xnvsm0FTzhedGb1EXV9qRORnH4tLVEyORuZGZPnwyXmSaG1opTC57QbvUry8c_TWd1CSzPhSTJcNJ7TMoA2YcLD84kjh0x7CJETVo4eWQ9u1j-tXe0beqV5dCRNG7M9rLJz23N752VD6M7_tlQgXji5q_JvrRLKc6-Ta2d8lqsjvwliFW7uWrRHiqCPVndOHO87n_ivJdjPnyMoFIeiO3McyQqpAORMsPbwDr-hHXmAluvclRG2BBIwYaPb5GVa185veFuxLL0AzBNMjKmHS1g7kXQ8PLDx2456xnHUAXZPwA-eU6U15eQwqUSB4AJO1KzLhA2XzsZzftJDIc4Nq6sRLTGMsfGIlvW7HweTtRAQy11DHXpG_0b4kM7IG5PclZzOPYdiqOCOxscovFKumESdxZrosVPM65vAYVGTFjV0nTsgdX7IB2QxjuAy5xu0QO3J0Pka453F87PqYuQX57hhsUjWNGNm1QMLv3n8-ZDRutF1OszT9Lse73LD2ZlLhbICgwv0d5O8gk3soLtxZVx_eN4M-DgCv6uRoJBo9oM4_9mQgBsZ-Yn75r6-19u7bUwrJ4Scf-Wqx3B38_y6idjFJq4jwc3tSMQdsJVLlI6lhl0TVHT3L7u2uWZafb6u1Z-vrZiaUycz2SBUchvvw0m42RZNXaZUMFEY0pMFWHOoCzbyYAzp9rJtgI2_6HeQ3KXN15zNg28iVr3-cdOTgQRKUcJAqtxRjPRhkKVz9UzrLRoUIJYxVug1svNMfSG04JqLaycUO_d7R32b6A4_zSHFeSzwaaSTGhGMezRUkIEXfycvlONuCeYm_1hbEslh73TSnT9hn1FiGWmInTvoLiMTvTVcGUD31R6_ECNFdtk4yhwRSf9RAJl4UanuMKxrtR1UpCuFNjxgUswkBBh8XSyZzUNJv1VrKgaEU9fvIYn4Laz5pT0bR94tyxXSDgz8VPLBbGRA0PcqIyVO5xqaU91_JUPheUEo-Svxom3UalDA0YFE3n3GYQ_MrCJTYWcJY5pBMrEitiOvxK195iC3xjKvFEbamJvo3m4a-ODwlCfV_fFEbTdNQh9fgxrOv-C-hYHT-8072T6Rlo8imXVvYZL_WHXvpF873Im8O1gjUxBXcpFKu3YnpBFB7ShkV5DZiM85faC_QUER12LERBAnEO9XZW8zSrglJIIx9MatgXTLyxYhvvtw1E1giXPIGfewzsCC6Kmvn4Tdg0lzndzLJDVBv3XdqC1-cdvcRJL-9p9Bu5ipneQiGYE90T3JrKQyQCWSucNrArgjeF_4SVrXCjlzL6OHo0pH6pwikV8p_SAE-Zx-E3VxfxzpCiEzgbIexUqXFHd7X_c5hJ4ozgwSkq1DaOvDGx0b7JmSANFdAv0fyhNNvhg2Gv6ZESDWK6h83rHzaC7yQ5UuAHKW0v3VNcMK8A-xuIR1MTcX5MrdvkUvenwAQID7QHJY5Bm4O7UhdY6NyeKDzgGKQRoQPIgpWxla90GGOeYpVFf3FyMMjdVRWYIK1rzfixvLuSamdJKJLqLxSuXTWAonmw6IYbpU1Xv2q8zrWVbR3EI_3VC7Pfr8UM34NDXms61JALVQJFS40T6cLpmuL3ug88SMRiv4eRG3_abvQQmJbpSNzn-e3K2Lb-r8iO23m3F3zzNRvfPr43LgXzga4D8sIDRWPZ7webLnIp59yV1TVGJhbsjEoW54nWUCAPnaKpLhQiF8LZBBaitnrcr-ilOEbmNfT5aoLpvC4gBS29ae_uxIYI3RJM9cOf39f6k-Y5ehg9FK7uvnrrIHB1Urk-H-GsM_YghbT6cI8BKx1NuaISbpQ5k-fuEo7-eiKcmEBOozzswzxnfEKJTF5i7go94qxTz8SxslgGRjDx_tMns_Ezb8ArqYoJwECf-wVj4HiJfZ01JivuCQF4SvLH36kJ3DrDEmV8tKcBNWaCOBwZ6LOWV6IZo8h8eeojvjWX6kY26cZZ7dDPYUnm_6KiHJybeJMOIJ8tQYmhLO75aB6F959JHoxUM42Y_SofpMZ6fkYHi9nOTb3wrZKdGcg_QR9x5W1HH2hdijn3u4AHiR_HWq3gSPknEjVczO1h6l0X73NzGIzCL1-4GNPdflo94UMUYwHT6EgEpcstENwGtO4eO-TcIpfKmB5wwWjBQr23KRBu5d708m2-K1EXAak4w5-Kc7IF1q4zvniOVakHhp6zWt-F5E5ySG2Tv_imub-xaxDfiBnZD1p7zbIJ_nRu9raebvaXONeSlQX3UWqID-83fnHNoSVa7tT8uZew8Mr8be46g6Wz-RHQkQW9sTqfNYaHiznJh5czgqZ0DmdgBlvkPB0gHNctxkt5jUlEzDluc6um6dngzCdvM9s2obAOtXg0slCuOsRcTTP9TctEJIdHXNCEdYuGULbwIXbUlp__-7uHLI-ZP0LLxelWWQ0I8GIy-KbQPc1WX-ctpsX_7VcwZLR30FWWM37ZXsoqtRhlecnolLRdyQkFylxpkJOYkFox9jBItxHmVnNygHAAf6f02XWxwKxJScVTpgwgG6p4Lkg0MzX04ocW_Ltp5pRtxlH35yncsJ7wpe2QSyPloBwoGl-OjjuGlS7X3msqkCm6ztgG53J_9aMT7TV6vfYoRAUGY4jWR1dnseZp3zN3dV3gET3VJI21wL-IdywoSaV0Oudh_Zjf4l7RwYXPLLZifCzDQllEJdzd8jxYkvHC",
+    "status": null
+   },
+   {
+    "id": "msg_063f4037c2f977ee016b2656b99abc87d09cb7121e85e8d3ba",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":40500,\"tax_amount_printed\":4050,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":17500,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":14000,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Wattle & Partners Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-10-19\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"runs several restaurant and food-outlet locations\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"Meridian Risk Solutions\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674683.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2525,
+   "input_tokens_details": {
+    "cache_write_tokens": 2522,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2522
+    }
+   },
+   "output_tokens": 700,
+   "output_tokens_details": {
+    "reasoning_tokens": 230
+   },
+   "total_tokens": 3225
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "key": "52a3630477f348f8d83a05968946922a69a75d6e9cb8d5d5447da913037db37a",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "591efe4dd853f5ee0c019bf020bc4e7aeda6f92dc90978ca72129c93adba4b96",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "33628943e4a7"
+ },
+ "created_at": "2026-12-19T10:04:48+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":71700,\"tax_amount_printed\":7170,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":21100,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":15600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":15900,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11800,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7300,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 71700.0,
+  "tax_amount_printed": 7170.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Evergreen Pharma Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 21100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Evergreen Pharma Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 15600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Evergreen Pharma Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 15900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Evergreen Pharma Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 11800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Evergreen Pharma Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 7300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-03",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides freight forwarding and warehousing services",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2938,
+  "cached_input_tokens": 0,
+  "output_tokens": 1018,
+  "cache_write_tokens": 2935
+ },
+ "raw": {
+  "id": "resp_0f12c4ac86d639a8016b2656bbc1d887d0901e5b64dd1d3f64",
+  "access_programs": null,
+  "created_at": 1797674683.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0f12c4ac86d639a8016b2656bdb0d087d0b3f746c2d5b3ef8d",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla9fsyqbjO3SG5WPX6F-yKB3zjSTejqCOSYfA5sPDVPZRd85HbJBLOv4vtb9WjT-sHo9DQsTywsGE08ATZt7ygms8JHVrvrawXx3M3pLejp7rN6_MedMIfDt7qxyq93RnaHzjOe_g_XtsFDitas2BypHkp_pyZQ-yD-vPl_Pb1IBDg16MQY3PBArkzYyIgdIEOVVFpXUy4U6qzg6acLczFTsHGCOa0sYwR6gnAmkVKMdHVmREvaD0q7NQRhS8wmZbiUtCClSFzpJjPm0dau_98fUTmEG9EFE-VckiZNww-cDeQxBgOxWCAckErwaObG45lo4k1x67xkmak8HMslNkrUbQO2sD_E9HVpTw2fpheznLCh3fpwf0TYWP68BDJPijn_1a62ys2PYKaon3NvX3kTNjvkFKWUsd5EBo5SvLWv2gko6RpcQsqbCXWAjKoyIfu5KaTxjcIs1DxiOUZPqkQvgxx6gq5dZvCovbm9TQk2_uMRQFC-AmMBtaPU9fSM0vhVjO-j8LKs-2McMyloA_SoVAC-rM4gpwoYXE5D2glWXOEiovpF7_83NBi8zQ0SC2ow3gYzP1B4zQ3MOCKJTDZdcl_jVp_7w8qA-VmqYG8QuMUECXpxMcTUO-PGzj_JN-nmnY173Of-5aErxqrsy5J-ntNf8S94esYyyY5uYYnF2cGy_jKSg9HFloWkEeu-RfivP5iDCdgQsVmFGOG68glFepVTNU6y85GJy9GCOq85DWUI9aYuHwM5bCwNFrCqPGvTHec7i_WIdzah4Pcdu9_xWNSr2nWxd8_CWZUYkzClOc9m0Lgc3hODVYcTZZru7A9Hwh0--4G6ur6PeVAx9aSEUb02cgXC-ZNh3q_-JpTP6hmbPZBkZDCDs1mMkg36SFyMmQ6brhGhnQt7w9-txskY9IC8xfbm4fWmd1gpHdj71KY9om4fBrI6kehW-Bow3dZ-qJeScI6ZivRIvHaWWi3L-dvUQ3HrgK63hnydGTGfGAveAg5YmKs0NB2Ji5aJ5IlIVY6P4Y1O1Ht2oyvDNNObKsKDjSQbL-JXt0IWcEgwXxx8pcALNtm6FmlRbg71vcN0Rx6V9wE2KavvbsPH77ntsJlmOp1vMKBgw4wuUda1AfRCAb0LErXQ9HgHfOS4vNtlv2zK8pCIxA61uMAOvO_DZpRWjpIfXeTIbOEOD9d8Skyx6B9qbC_aDBrEdMcoxFSflT2Ti9Sw5tJ81u3fK-vvK7p4bWf4050NeXzi36z1FktMHFktd6jEwXbPI2WH8nnRumTNZaBRZ-DSZJQ1Ft-7iXln3K8fPh4KQrRIIJehNmzXTu4TJY6OIi0QG8-c7LkVHvokVpcIYacZRWXM_rEIViO81HoZ6gkW1TDlLJHRqoWJS783er8vU5wO1XxLCivovqM7QaVedX82GsI5BUK1hRLz6fiZEAK-lLRf41yFrvqTh8qzlihT8qY3l3YQ17kayq3utQUxF2ZrGRh-MddM4cRNx3dpCvqFx0N98ds7J80Cs1W1l7YXfLVXsEMaBW07ZMpWj_XrErPXf0uYhxIBOspNPDG6zdj9ftV5WeOTEmaitZ27kLe0WHmGnO88tKnJSzhZbRVuAlMafxBEhIgQikm3WAaeavtS_VUjwY1sIKLtIZsZw9yjH2SvN1UO4pfJEBPWpcemnxInFhttVLdtARpB2iC2nZOhwzSYdDsyCOmX3hRZ-K_fE1o6u9EBXxb3Fsy7bHzVfiJBxjfk3sykhU79KvsWFi0EILMgJ2WMe1WoPOjI4uW6AcEJ--1bysaAnKmTkGCSTMZ0_gB8VyVVk9rCFLZ1D7L21vPzJ-N1LdOpVe_vMvV5fcUmjwuE4VKPX_VeK8PP5rOonyiok7E2lqp-Wa4OmOvpls2XYXi6J2bmtLrmtoHhod4gitJ-0P0W3Vw1aY0ONYavQchT9T1yQ-y_yHYyPVJRmh5BxW8Pj1sZcBOoXFbmtFdM6k87Gw_RqYzHMgo-u4MCjeahbX5AmNXzPj5Gw6qjlBR6bL49PPs3j9XJRb26I0NEMQpn67Vf8QMSINExt7G1WtURfOmjVV4nXJaV-Xx5oCPy1Wg7jc0zypGQoAR48VQq5kfWUkWjXrJRT9jLyrNZRSTI88bGIh_VXEcyVh-ebZUzjx6RG_n7089FvF4d3pzbWwYGRdUfq9_e2LrCggtrw5mN_TdeXhso3EZZLlxNbxKbO9EtxZMQf6ESYTnPNg2zM0JBHbHTvz2Pwv_Sk5RojnkXrVQMA50QDe6ca5acpnBPE5ozPTClabQq7LHckRYjOPL9f9da6tvV1WsCVx4g29pO6yWcZhcGWoR6C3UA_ijcYCqIbOF3H6jSYo43KBUNI1mCOk2o0xyJFfDY-HN4ycBDE4R2E5i3qhW3MFsg0ZbUan7vmsEpF-gYTWE1c0qHYytLeNYfIg1cbpb3s8X-ONLbpcFEM0L2gwDwtBskT71CL3WpWSGFijjObX6yEbNpeVsRyDIstXBL0hjilO-fvDLg9npOzUUMS2G-3seV2paRmexLlqluX9RZPysUz9U3-_ZvzukZW3QZp8rFLYmOKB0zf2BDr5BDGuHwANFJxRvckz7CF6467-atUZqHFb7I8ErsYAVW66AOuB9ri8y4S5xmfv9nnWeX7ntZPMW1aiqFmUffBVxbhogsx21Juo5Xl57HauvOLKRcZOIMIzyCz5Px_lMijiJ91jsgjZHlKSKvMnkwicSgUd5P11CgX1zXE6VH8F7WXIq64P0F7W-Sjjil_lA27asYZeQDGr-98ze-zSAfpMzMpcLjAzRnLbbyVwhZ3BBfWao3KRxleR46wurWDY9a7_7bNv4KKtvcSimjUcHYqAY70aRMQYj3XddclfShE3wCvN7vq34dca7Jo3c159qRYDL0g6K98Q1t74iF7dH3yfdjrZe5S_Wm2Rw6zKpKtUZP9IWw9CXsqt2SM-VkoP3PXJOQ302lmKKIwpGRX4wmvWk4ezK-n7NyZ9IcK9dhFLDCQ3XRMpsQXTOHY7JjvXxQzYyNc5XqBshUO7eKnk2wcC63UeuxRCgagddwS71gjlTbPaAFw5bCMGbnkuIfYnkSkerGzsnkWqRQtcEOXxkuVMI5lTSxgDMmdvcuIPwuxEcLW2Ng_7qcLE2ZK-sOAOCaW9hI9gxnjHVJxzC4bVd7U5xfkS34ry5UM4xnKyHr2tPrXlTt6kKMisyqssLmpjK6eREvNphOj3dnZ0SReFBQpw1wuAIniPENHHEEfZvdyPGCA3Qjxl9wH17xY84iScHTaWoOIOYUfELfQGejfweuv0ZFWC5J3s90oSAHy8cRcBIMwQy4RDU5r_yqM35tRTJ4eM8AGOUDktPDJ4PBf5cUd2mhsW-9uWpfaOIyb191iUreM0juYDK-dIXm0D2YH6HCukWfwC_XfTEadp_ys3p499Sphaymrj99tByc5TUe8oRPmcBHkl20BWUrppuLAVt9whZwU1q5qJRyTWJWGsXzmP1BZaHruDuYVB7JhWwzh8b3gR5N1-2CGZ8jhPjH-Gkz9nRvREeupfu9pV1K29_6ajSwpWWc-e4kmzGxeK6-JI5c40ZxOZKkrdaS4bJK_QnLGsgqsIH1Onf1foq8hq9jMvG-0SUAV2Hk449_rWxRWkFI0IBQDACuSVtcPAuQSmcLAnmjzsEWtXRQvUoG3htZ-hN6_vXEHDlwH0ev6vJj0OfAMn0OdKUYGNp8oCc0Q3x1qXxkuNJCubcMOeg_6J802BbedhYVGJNNS1fF0IYPqsj0Dez1I3TYaE_k30hxqEEHNsNQDQUuFLKox3GlsAhp5BmyHvHlk2cu0yf1ptGEY8kseCw9E5kR88siHcm5NgS-MbGmS0J2_-6BMHXaa0_KXtmUFZZ664orHuzV1lQxD-ZnqavK7LivlNFnj8mu2gARq7vCBxd1A3dAKpExTXEJcT8MT4BJN78olAnR3L0RdeJYy2XXVpkFlC3y6C3KMDwtTMp98exbB4uBXxX7qDvoQEzcpv4ZAxVUsFlucGEVx2wJtH643DQSB0DzICFJYbct9GwnBWssTD-nOAaBvXjkgelDtLBoP-i_uwzn90CXi_JVBO-Tw1sPOTGw_E29l45-8Thj0H-vry7bJqaLGiIXUv3JkOjdGSFGW8VE0XDCeRZGRf1nESBDZ5DlJCqvW3MqnyXwR7jrdC_5QB21SNiZchDyurB8Y6QU1iP_DehAuu94eNMUvOlGKlZxfpSYvhWbt97ak-UPnmkNfuHzJ7Ami69OFgWwYedRHVLbX55e4ze6fSoKw6w5UagwfiKlpIeV01GNPLZkzyB0KV2-0yLYOktBBZt9TpYGGKq3x6-XP5dgL3Lcu7Dq5fcr8gkte_IwvI9gLdlqIWiWH_wNyXBWfmIkeKpvidvUfmjRTkWwdx_RA8aZNN7QoGVcjfmG2MkKfXcSc1Zs6dJEhd5hg6E3ekK58M5LbTm791GKygCld4WusHc5rBIendgPsZ18uJrvf0tmFvDtm0bOASgeuthZnLFVTaIWuhFN-4bxCfOyLtjYWys5YGjNbat4JeQEwLOMqIRwznVZ51NEJeO_LY7NcTCnlqK8fa2XvqQFpsxa_SSOP8JaiybQhgrO3-QDQ7PBIV-a9kG82IeMfKBiMh8mQtckciv1f1rrYIyk5B-wlZGuDDIRdHrFvgQh_6O2Rjf2q-9BbsVSRYoLtJDsh9iwxdlzxoa-lR6cZAxeMBDyctUYHgGgwrLb_miO77Eh4S2fndJdMaU2DSRZK6S07ZsThGWWpuTwnUfJGS9Uziwm6oeOS_TOA8vN9cDAAv5sSzE9yNiWB3WLHydoGYzRMrhu9JXklOebxw_VgrgcoAKz1ANEzdOFGPssnNRjz4fHfZ7ZfCAxPcUxO0VDVMCGcBckRYaq95FczWtfn0H21wxtbtCLYikwLrgTRKVJYosPvnaGfdkL4UO78nEQ1gbdUik9QTG8Xyppvfh6u-ZjHmWmV8j6XOv0ZNGksnfqktdFKDX5VMDGjt9LAWN0CwyV9X4PQ8v7Ed71KXDawSEDLzCJwmxCpVDumFWCm-VdSvsz_Ow8SLlkapmbhQZkb7cRt8yKtfVJQJcN2iwQhcJUr0PaDFnLvCKyAB2SNauasclTuoOgsuiGTp5HqMsLTfvAN-YPeYn3PhlklFPZRo4U6RMxl0cO0or3lmA3igCQgGkYGqFeavMt5KeJlT28Bgco0Njn8sy5WajTvh17qICPIUunJq2Phhng2EdUvoI-TasVSfEuir8W_iD_3ZJPXK0TwLDId2goWtCtZL1u1V7KoVR8NvDtcwiYLxr0zHf4VT-zlmRSgS4KCGHZ4gwdKSjN8Okzv_dd01YbaOnFSmzFV7wJ8i9SQwoR8Z8doZknH5K0ShznJBOUVcanZiU8QgXEaHQfQ5fVNv8FdYvjDYbLuPWJhcZLUJmB8wXrReLCijNX4LIPyZu5njHDGMZa9VXeKlWN4tkUQiYWsSSpRDafXUe2d-ic1xL2m2Hvt_muYDXxz385iKYp0vtsy0r2unMZXAE7Edz3PqU-XYn1cJ7ZvIfustfJdbHWc_Qcxi2Pi31_A_y0PkmQrYZEfzfFro7_ERaFGbDdc5zVaiHySX4_xcCAJtGXXuOprYuOYQZnlTDKMHmOf5jGpaG6e5RVNf89A-cjCWub_VvC0X1PjE5UE3odECOtLctHtHCUkr-vcxShStkfNQnIu4jflEZdOPL0W8dGNu8JW3y5ryhu4EYhLYUr1ZkxmqSe9NBxBhua3aBVf9rthMaOjR4JUEXJWHVEzfCRkrc=",
+    "status": null
+   },
+   {
+    "id": "msg_0f12c4ac86d639a8016b2656bdd34887d0ac49195033142ddc",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":71700,\"tax_amount_printed\":7170,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":21100,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Business Interruption\",\"premium\":15600,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":10000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Workmen's Compensation\",\"premium\":15900,\"tax_basis_printed\":\"pre_tax\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11800,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":5000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Vegemite Shield Insurance\",\"insurer_name_en\":\"Vegemite Shield Insurance\",\"insured_name_raw\":\"Evergreen Pharma Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7300,\"tax_basis_printed\":\"pre_tax\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-03\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"provides freight forwarding and warehousing services\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674688.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2938,
+   "input_tokens_details": {
+    "cache_write_tokens": 2935,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2935
+    }
+   },
+   "output_tokens": 1018,
+   "output_tokens_details": {
+    "reasoning_tokens": 269
+   },
+   "total_tokens": 3956
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

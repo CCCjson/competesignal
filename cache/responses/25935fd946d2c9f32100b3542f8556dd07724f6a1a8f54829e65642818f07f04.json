@@ -1,0 +1,386 @@
+{
+ "key": "25935fd946d2c9f32100b3542f8556dd07724f6a1a8f54829e65642818f07f04",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1a3849e58f0c748c49932f79079f7ae96d9d985f3294e26cf9dd6478f7da2cc8",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "ad4315a36a75"
+ },
+ "created_at": "2026-12-19T10:05:54+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 28200,\n  \"tax_amount_printed\": 1692,\n  \"previous_policy_number\": \"POL-MY-748535-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 28200.0,
+  "tax_amount_printed": 1692.0,
+  "previous_policy_number": "POL-MY-748535-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Twin Towers Assurance",
+    "insurer_name_en": "Twin Towers Assurance",
+    "insured_name_raw": "Silver Pine Textiles Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 17100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-21",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Twin Towers Assurance",
+    "insurer_name_en": "Twin Towers Assurance",
+    "insured_name_raw": "Silver Pine Textiles Trading Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 11100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-21",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2491,
+  "cached_input_tokens": 0,
+  "output_tokens": 723,
+  "cache_write_tokens": 2488
+ },
+ "raw": {
+  "id": "resp_0d806863db3f82e9016b2656feac3487d088ecff9a141783bb",
+  "access_programs": null,
+  "created_at": 1797674750.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d806863db3f82e9016b265700701887d09ee16a47ede4eacc",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlcAbw9sKJPfTOFwBgn1GIhvEh391K124EDmGAxGeXpFJr-VTJWC0iGK-KYcPgDT_25ORJLhinkg0JUDvjKg6Pvnqli4c383DBUSauzeViHI-CQKqFwbJGt-7GqYAPs0SeNnjBxT5qyqvkzoFhTSR8S3ZxWBJrvt-p6ONx_3mifMG27Wri6z049pJgDT8wrfSeiGTsZP_jxHC75vaLqmodm7X7yZm3QH3I6-7y7lI-uitBgkszyI_7KDJ0MreQmBfGo7RAXqtd7Dou8ToZofd0kt5A2IRnH9-_3Dr4FpP6xktzAfkZ_XimEPazXzULmGeiOFURMStoOvvYfvkNGHONSg4YeaVuKdJtQigdsho_aqLHIqWkg3V3ZfJXQu_JhIy_EJQPqmfadBeR_aGz87vqCAmShwXobQkzzmonJzGNOXFznxIowMhowrZdn7j4_RTyPImqVyc8Q-PidQzzQBtzUG-usbsC9x_7guSzDgg2l8elD8qvrVswkNY_kkmFJTrQWvu_04aCWV_ePg3rFbZ_uWoxIW23kAYdqBO6h1BaLtMSOcecryiCAGGUtuwpFyJFJFdx-saBoi4K3D9VxrSGepPe0TslWz7Kp50odTlxoU61DgqZYOhy8ydh5J9_gVfoLDuzB3cWSt9Y0Nf62QRn5VwyYb97-ui9YlrNFRCx_MiVFDGahogfT2Xjp0suyGIhyTAVoZe0fqo_-SlhxxH3EEUE8BPZqmf89Y4oMqck2n-O16i8U48lgG9DNbqWXbbGhHBjyxcdkL8EVU8JEFD5o5moW0DF2PsQi6FgGvhlo7U1POkTcREpuVGkDariL3Ip-ZRbxRGwhCMz_uo2UFj_L8JTBBz2QoGPMYjqHU4fdATMQMwADuj7VVU7Lr3ETPzXJhTSXp1ffmcAniRjMlbOmxrYhfmtWnOJJVklmRyCIVcqCrDIuOVIplV5uB61QNmzA0d2zYD2X9B-sYHj5M48Mi2dslq0p-hGlLOQPVSs9IAg1s5LvGe_F1npwrfQD31fV1hjfzYPxFVIIn7beQW8TJuFqUTWbmMF9b6BVZk-brfsKCOwXqC5uBCdteag_FPfPXckGTpS8e5uUnE8QCL-1affGsE0WVvOEJ2fC6x05flRTJh2F0gsSoHr7tFIwPV3jGQlzxDxXs6C-yuEBX55YJ9z5q6OPOSKw5moXPx7dCqFK0PCg_wkaNJ2fpBc-4hcVEb7T3sseBi6IdmicXHE2RXd5eJAqbo35gdxOXU2rxJ1XTr9qsZfsdUndgdR6j8ldFeOx2VGNrw6TOZ9db9m5aLgdjbOfROZfvnzMtHnR2_XYBJ0YLQ79lfG45sLM1KP604GHtOT5zPjtvVeUN8kGI8gI1TeaEXTaYVT-UAJjoidS2biSeTiveClODeya40HD-OSV7wR3zJxwhmRr3rMFmczGIZEO-YUZCfcutoJ7TTTM0GhuaX2L3VBr04vXDEzUj-mpTf8nAcU0N3Huk-O8EeNn_fHYYxp0xhxPprxFnK8zet7Xr8bfZauRe8gHp9YFsDUrDngtta_08feCpJCuKpG21934UAKAOfm44jgNM95u5DoYRhvBYIQBhatiHNMjwhQKjXRMkRfIK8JRb7VAxZyhH0mMuSVhH2PoEVV42Xt1erEAenBjJqVI_QWzf8wrag3mpvmgNBACkRLG4oOsees0QMchFw3x5kGNNCjG7sbixltZRRzDquDE-mC-82I_nuelCeXJi13643AV68kzyedCpQwIvgKSo4Kq6zeAGDsr58c7udqb0KcbByw3BSUW5xiYYTduAt9VUJQhRGXkv-E_nYzJsEtkp-FzkEYEuE9bY4LTRfnJVHLy47vjVMb-Snvx9E_-WT_TsqafFRWB3qYxSF9ZX32e0CyntmZj3oewd-51bfQHgctekENET_f1Ka3ySVrsIUM5Yt_3IjL2_ffoGOMyMZTFkNw30jP3G1E-k88N2SgU9sPMPUJAAki5CARlAYzyfHhDHBNYn3nb4cCWhSII31dCd62zchvuUnl5T9E3ErYiotbmjhTfTNZ1zsywg1ops9yTDCjw4q4PNWnf18d7a35EkoBm9oApIAwe0rUUDnEjUrY3gz3raKdu6rPBNG4nW5xglsY9zVUh6q7XoL7_ce_oc-8qlxvhCuqFcu7Z05Lm1DIED9HIkh5LKZUzoGzXHg0iU0_QPqZZyBVAUqQ9z_jSYRwJOBBgSh36qktYPzATMDquPVlgFRMvKpXuM6Rzim3EqcqZz1eqA2Zf5faU4AO30UjSjh6wL4aKQ-6BWpaHTtOx1Omoi5BEbTq-ejYGbZsrEWhUb6LvvTXBVSzQY4QNdRwoY9E6R-ZK8qLpMt-1t1_qjajhxw_Mk7w_unweoHzJw5nYTyDmOIwOm5lZuZ3SiVDMS2L9GrVI7Rwib51sYDmjdtulhgjjDID6rIkxVIAG5PNKSbNpHoUWYwEWCZR0qNUmgwUOMHUS_8yRIMiDR7BwCUqHS8beJ_RYcHC3vHqVH5OeCxbGzE88SRv9cCe8aR4ZIlVI2_VdOxxkityuUqaP19AvWebhNS5hH-zUYAfwjSWdnYbL1IbDKdpvkPpzxAyCXu56jOfo0gs5fnqED_qbQ4dYOEqlblwSpz9dqWnbK3w-GBsYt852DIRC02UMrlp23q-VZr_rBsg5Y5rvd5dAsSlSGO-Ww-uOxMxlMpP58k5UZpiiQQTy9idvPXTJujvW3bpQGNHshCs3s-pytNQlgsbCl4jfHPZdT_9Vn21FyZgqUEirIhrecQxDbtmaXqezR9crQAr1W7A-i-2liZGA4lTeZVe3SKWEG4KX1z76uuwwVVuVdzRvtuzHguWFPfy-OfjnXj0G4Rilvf77xStdcBb3VlxlvU2QlTsS9Q8dEkSxRuePwxoqS_PMtmqOIWU86NFsra_bH1_vtSqretZcqwfjDodB30pzR9nc13paVvcwZzHQHBSQsJNs-apL-2aIPsUxeoe4NEcHopNgnMzcRNtL6GGKscIMDiOC6Tw1kF9QJEDjBhSEqbFAkNMrFGbPa0mMOrlvakY0ToCSipEsnLM0IpWuAv6PRm9jlk6xQC6ZOxQOyKrTkjT8j1kVtsZNH67AT6H1qm_0Eyloem7yusXDD3AfhG5l4LgOpi0d8z7-622lDEgpuLLIOpIAAHVi0oH2HxcXfSQVflNz0FIhzK-gaVBOGt0L0jpp_NfuRHksVudWFzWEhiuPe3LfEv0MZ8rewBbn80C31lFPSxO1XrfFSs_SIGrJ33KiufKLj-zN661JlLIgFMV19EW37OsVCQIJN7g6PHbQ_GHBcmzKzUJtvZpVjt3e80m-6rdFl_QOGxWKgOgNyVg3CfDQS5xflbBvDmc9AoM3E1Ms7dK1KLFAgcUWdY9-qrxwSlOlKiFo2hWW6P9GxIqSk9PwyofslUMaq0QRpgGPktSGHRHXGjT_6z_s6NFBtjhtgZ40jzY90BzCFmElXGk0dJXDZ9MiDBUu669L0sE4NMzX-nJdYG97wuG7EQWjmD0XqCWqlAm67apWOntbWpdntGAml87mUc9pE37a6QahBPbjmqp_PBGD-H_liVdbpN1IlRfpQqgWT8kbNphwsoC387g9MiUBv0S04r9QPn8qY65fkjtugUCBo6RHEniPSwK1UV3ZRJyHxG2YwizdBE2uP_aGU9ncCaRp-kXio5nvaqYSL3FZnL4EpqMX4CntUZbW_lzXNW-qHuvffh48GhDFWCDZFKslNdv7Gq2ISmccyCgf5blnRLow8GPg8VEVtzHKoU7s5uiybdBzY-BWZJE0khjhmc-QYC2rba9CNvx7QaTLxHBQSLiC1cfT9YhdQMLFnQim-0Wd4qhAa69nqk0GYPKmjkMMg6rIuD3hp6OKuSXuVuAs4Xr8kM5mOiRDzUfahTo86e3W0Ktn4LQ35mjdghAZGCK3n-r1PmD6IeSspB-d-gsPOgwGXqKS36GEsYtgP-KLSzPXL5V9iBN3Nc2GICj8jtfjfHfbijf-do3pJtLwCOxhi0UlfmARCoJY3OtE-EaRHKJCXwSmbEEDchkrts91R9ngkDn4EXwq1IkoGUewvDLNfROuT2JGh1LFoxqFWVPSgKyMz17zWJgjURSsIybEiaVnAi4u-4zT63LZ9VM6pcQR8T-vEwXscXZ5ROVZB8UUIM3514tPEdL6wEXUcUuVJSnpgF5BLAOY4wWfJCoToljQwYqu4e3tIfv18ZHJ_P9rJ_3m-WHxFlGWIG_Aj-UX9CxJbBVl9ev6EQHldsnQQa-sBv7GJBYy2GavdROEPiDlZSc5OpwrwixJy_Ka5axNKfkneyEaH8bHXdt2ZH6-kdZ2-SWQJL_7APYNf3TRyus4XYOZ0VcbM9F5xVcNn8AUvVVKS-avYerY4Bw5u2vLZ1Xvdqsf60mRo6-4SV4wdXq7KixKNpUtYMWDkEyO21SPGmF4WXuchawYzUaz1EhJEaPPxYvURy2-mranV1eHNYPUOCTgRc2MctFdHrIJLjvSnJAvAoRw1VMbU9ZPkGNXNhCAuua-62AF24E7L23_mVCWFgSTf3xSCqRfEOdcf560MlvNkliQ-ryC4UtuvoPinZ7IIdcZKkARJx3o685LFNsfjDwYlrsxPjVZE52b354hhpsyxNL-Tb4VuehkaMbyfDZYWmu_R5NbcvslPDnrV0hzLGsDHQpHT04kOEpdJmzIfo0SqMvnrVxsVf1i25zSRxC-nNI3W3HTsYm_qv85WbWYmeikJ7g9B_kTLqFnHFdv8NIWgZGvjxQLgeJ3idlMMSeSNVgSOxsZ0gu2bKVJL5yIU4sRpMujPod_Tk3y3ZUCkf1XOPVxAME8CfyycJf4W8-bXizClJuLeocU1wsfVk5O8g2bHiBwhaAIdlSNDMgBbc0aCZ8vkly--56sVOmNIAxjOGqZRa3H3MtCStkeuF7leeHghqqI3HVdI9FAG5PW5t4szV8ysdq7AGgR1IiItwIczEVtoF8alNnjOGXsv0Wv1da2vT4Pje2sRb9sOyMnwhW0ZoTuQc--GzwRWPaVsN8U2IYXYYxggy51tP5-FPqA7uIGZ4RULdUSusQkTjwvqixQwcFgwJo7FtaP1Enzh32sXjrRBlBVJ4MBm8hRwjlLAUhILPsmdefuuprQ_7aKieK9xoU5vlUEuU7w8pTAeSq0Np0kjHLClA_WdJkhULZEsjosT6X2fVmwrBjt2v9lnA8ExXwLyqJDUa0ZI_35EPIY03lO2DNnQ6MpjiFqnIXzAAnotvq9fPbswDllGfYMmuzrkNEQpIpDKLoVh2EYdPwHb47OXzP-Wc4yTkeyEguPUp-_JWhcXFvTJHN383DhdfIHG-liSrENdo9PT_4KHLU11KZ7kUS0IahlnYrDa64cs70Y5EjxY8Dn0TTosEi-EMw2VBXSPtF_0tG6Oq-wLMWj438iuQxe4",
+    "status": null
+   },
+   {
+    "id": "msg_0d806863db3f82e9016b265700947087d0b718c32047ec02b3",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 28200,\n  \"tax_amount_printed\": 1692,\n  \"previous_policy_number\": \"POL-MY-748535-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Twin Towers Assurance\",\n      \"insurer_name_en\": \"Twin Towers Assurance\",\n      \"insured_name_raw\": \"Silver Pine Textiles Trading Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 11100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-21\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Mengeluarkan dan membungkus produk makanan / Manufactures and packages food products\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674754.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2491,
+   "input_tokens_details": {
+    "cache_write_tokens": 2488,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2488
+    }
+   },
+   "output_tokens": 723,
+   "output_tokens_details": {
+    "reasoning_tokens": 235
+   },
+   "total_tokens": 3214
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

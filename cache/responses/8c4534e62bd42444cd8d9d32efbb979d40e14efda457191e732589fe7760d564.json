@@ -1,0 +1,386 @@
+{
+ "key": "8c4534e62bd42444cd8d9d32efbb979d40e14efda457191e732589fe7760d564",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5c3675b19a3fe535e8f47d6998d3d88526283772b3ce42d62695d3538e1e0d8f",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "42cd4f30a87d"
+ },
+ "created_at": "2026-12-19T10:04:17+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":28100,\"tax_amount_printed\":2810,\"previous_policy_number\":\"POL-AU-864136-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Pioneer Foods Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-12-28\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Pioneer Foods Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9900,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-12-28\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 28100.0,
+  "tax_amount_printed": 2810.0,
+  "previous_policy_number": "POL-AU-864136-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Pioneer Foods Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-28",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Pioneer Foods Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-28",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2376,
+  "cached_input_tokens": 0,
+  "output_tokens": 497,
+  "cache_write_tokens": 2373
+ },
+ "raw": {
+  "id": "resp_045c77f2695af590016b26569ea83887d0bad0c8348e09eaf4",
+  "access_programs": null,
+  "created_at": 1797674654.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_045c77f2695af590016b26569ff7b887d08fe2463872b34bef",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaf4f10kILRiLw5soy1wrxSug9Z-L_tECFKKG_JXARmdLzWBzNvgpOfcvVweWQobKWxuKlnPu7q-tMKiSFMBoWgjdxbWoIMv1UBguNMhSePVL1d6SSA_7rRI3JvsD9uuVy_g_kzBs9HKeB2yubBvA4zvZJwspyS9fgrC5NDzbUz7BhjnUeQSH_hNtynSdDCMWxpwL6ViR1km2XM57_BYZ7sjRXHqZznRhIHN0WQqSrD9m_tZp0YxAw0AajI_tatUQh3rYp0EYV2yENpFtTafa25grdn38F6bpH3UxHkr_62PsJuyXSWPAj-6QZwr-KA9GPm1gwXWPj5eGi1REGIqfddV2qhZ9FuoaO-uQbO7tOWbGEmUBKBlxdu7mIofqCUzZZwXv2L8lzI6GMHBhDFwL0A9DqKycFltuiDBjIBUOc6OihPE920ivOkV2OBYuzIs3d757sacKeAn5cCgA2cd6IC7yEX2ZuOoOeH1yXPDJfwGy4j7hw38XqlruJbDsyspewSH5xER0ynBBs1H6mHwNvSS7nDrONOAn4XzqcbDrdpJ1wyIMRVQN2UHwlZeJrASna58_pEo5pzRdjmTjGHl5c27zeiZok4VHtLH770IJgesmoWE36V_vL559XMkFgwjxAi2MbVbZHnuHMyIYd7FraHQoKsda1KXkbhiM5Eikdnv5eyIJIdTDLlsehGS6nblHzfB3fHEIzc-kdNKCMyt8EhWq5WVVFFQT1vBjuAocaF84lWTEQC45DEY_NIOkns_t53VmXtF9i2lFGuMpcmOhY6EMuaBw3BEzH1Af6nt-cVznKrCeFIMC0-dqo3zAHCsEAw3F5l4XrWXc3KBUcOkEcatof5mEWT5CgtRvJDtE7bIZTp-MSmYdt2E2uL3QYVahgjtYDBxPhY0OQFHcKw08NBm4R4Eku-CozQItySEmBA0ZBPgts8nN-tm82cKuPrycXSZBCPR73ke99KaFR88ngeN-KDiTcDSo1Rn8adQuTc8TZIaEylwfh-f56eX-KFnSzVjzfgeYe7-I4V50Y9A5wyxMYwJbOeFzE_ktE7rdnDzYubcaKTnVfdKnazJl2Owszruchw6jjSbIA52WSf25Bcn0rVsHTL903_Q6CfmZwAjxw4awZ8vE3AEGAinVSrjh7Q2fOJZLMEIKLiZQA5OLhqac-kt8JKoZi3lEvadzZCk0z9j3uxRQg-OB5kBY2_bstGR3bDGLnjsXFMIaIH6wxGF0_wEXwwpd52qSPMob9UxBRsQO8b3QbOIN7Aorw7S1snJRODHKO_tcUausD0qeDY1g53hxWiyf51tTnd7NxNbcz80KokoqGVP1z5MWjKA2uvmFiL1gsLeI77BUoq1FKySzX29q9_fIySB5aY5oiX49C8zfik9qEmx_SjXVhuYyksmf3DuxJQ3OQBJEaftLYgVavAbp0hDwKh3OkUN92pOK4PMilSYQbZm1NtS-t_8FhEcNDLrnavDdt070RrI7hKNHYdqlTXQiOmLFr4SiX7VAd2_jnb14Z4R3sBP3gYgFk3o8vKsGvpHXd4-F1cgFoZZ8wMYrZN1xOsLbMau-Cwz2XFiUXg3BC-Nwr9gbBtmaPCdxuDoKkaWgqCa-KOSI1ed_ogwG3NLUwkf9YYygrIdOSKxi_rIcZhGs2ZEFP19AisaGDPBQMABqL75UsZWEK6DxwwA94gZYhFWvUtwamEtXlXYRsJdWP2Q_dY9at6MI3UkFJWddeiq9d1AettH69IG8wPEtbhmBQQnc4dfs6UB6egUKcTr8vHBI-BHKxFo5itNC_D4oMBbghaNG-veaSO0Aa13dhBre54-tTZZ70BM8Cx7BUH7Va4XAeicffBLZ6SZJZfO7Ox7aC0sMPbGq5z5LvBqoFszFpeP3G4xqPXR6HhAidG_qvVetUj00whKZj9D8ZZkkfbW_166d79MTznoMoXvlqo70vk8mHlqk5yfKrYNS1AUxAzFrNxyZc0cVuJawNr88FkVpVoiwCYn2R9L94D---GHI-ZJramYntN0jiJiJx_ul-aezH7Tf-1K4WRytPcrT_y6JFHtzx5pGIzT-_3iFhod3YKOvCMCTG6kC_Lpcs1LDDn5GnnyFwPSkQGJEYnT2NfgzMbpBfckcfdaeL856oUmHA7UnCqauMJ18lc2H5u03yZlhN4xFG-5iRQHS8e_Sp2k788F6wM8-pCzTKizMeRkkEU0nfAiU_ZrlFzxL-FauTgt_5-EGXwgTN2KCGo7YC_TXYfwulmFnn4FX3YTB6NM-tNqHI51RMJMSPLKd3-FP2wScyxwi3JRKA7IltSiIjLphmSlbyLS1tBJJ3DJrYpFw7Y3cUCz8kSZRlhseSERYGbeZ9Rc3YnZUBQ-mjZ2vDsc0lzVTnYb6PFyUYSqe8nEn0rEHRITNjLKQgqKZAw9t_i9ikTcpQit9uFOwY4bIrJGp4GGXFsARtukCGPO6bztM8917ByeXRcTyrYdv9hqzQpgLWLlPi9QYEEPWPM4wtg_yrnn5bt-LcU_S7xYDxUyaVspVPGLs1S12yHlrxp7c9mHB35fNVK2nWqTnFX8FpUI7alyMQQs6WzoSZoVrMLZJdiIpSKNYQALp7dDVmgfbTQuiKRsMNB0YmUNovijB_2_xZ6QvuUpTelAocDP_5j6SaM3ELxGYpShDxYAzJcgeqaf2kc5Zs5bKwyBl2YnSMVq_mx7Fmll_mJG44eSRoCQ_YKvhrGjWiydkkWBWOT9S9HV7mJ7CX2G5-5Ikg9lK5Iw8xf2uBBVW0T_gR9x-etIhpL8eJzzRm1JHRhQqLK7jqmGSoNLj4CvHI86mDgm6qLYc3sp9peY7xaytz3Kp_LMCoHFLlfoqz1fXXW3Tj4BJ85amMpCMgaRBlTT1tdwKhP3KQxaBt9QBbwIZmEIA0rOixpfEqVHP31NBkvyl2xDaeSWdgjm5gsRmcnLGEis51UYfIyZOHHqEWuVtMoI9Bubm4-G7ytSPDiutV6nc66C1ypbvigV32yWBE_yT-1cNVuHZNZSXjrhSCLGoollLhf3tSMAkO4J6-zEIed0qzoYnaOUraD73XjH4hyVC92RoxaKRNxSVZLlB0Teqa5OfbsXOcD1UE4U2D96YfipG9jKTUwGtJkkE76xWZnK553RK1HDBoZ6ZoJuGZ4BIBohaW4PPaAmLb04-qWu3u7IYbUXg6MV8i3tjAwkHLU4nhJJfz06LV3LCbXM7BHN4OMDKVs75W_7HvJliReEPuldBx-xdhb_Wzj4pPiq8mMgOZuiJ-Th1vA01kbePllt4Tr-O4015Ur99spcwQE0RxIsGy3Z4PIdQd2UsqrQYPgKeWFjgYtktNqNw6MYYnf9Tj3zhW7SBM0JRtiK4ia7KFiws7PEGBd1MUIn7YDkYatSL_XKBtVYVN1e-lqrK0eenOEFPiQtuIHZUXFrIQMysx5bT90C-tFwfJJ3QL4jLnSwck9HjMT8VpqFhXCfz9lpXt8uzDIoCZ5fY8puq8GgJIpn51jT1YeCwKkyg-vdVeDgMgxHFIBZR12i37HpWZpHIxqRS-bsiDRU_k-KNo_-2BT1gxGhEtCoVDRnn7mLFltjkKbtqG_1sorhHoRyc-dkE_D_cL153gOX-b77IutTm6oEQDPWPrCnqLhOve7AVkNlFqXOCHZdDqh4b8RQsUlSC0FtFOnyCgfJnbLk-nwIUAUE291TYQIHdBK48IKNGLQPBIOPoLAvMMTJKgIVMl9Aspx14A0iObJmoNRxRlDczpp0VyYsYZMey-1LKcxyXJQ5am7vvwJmiBLpigCFEtjLGYRbzKBgb6h7qWVWe8VUki3N2y8BEbu0u7Hbkr1CZTcxeGeYEgtvtAvzmyvOeL2rF_olcr8e-ZcSCBC_eEzVbr7KbcJDIO_RlYRmsD0-vTsplzpuf7HQQAoKgrNdTsmbOBggPcSFpzTyR50fJQzME8KuNBZQx_v_O-k8Te37Hej8QKZgUwslCNO0x7FW0FePLBkeX3NMiBSr2iOpMuuu1I7m5Q07y3ez2SKKli26b23ii987_kqH3_mK2cMrEuD2NDdMeid5ooo7fnQru0drOCOwEDK7gnopvydx9JiDBFjTokY7n6lKejK45vww1QrLZpDCxjkIITg8EW17AUXvzapor8JIRuMJi4xiRadd3Li3C_Zxfr3MH5MLTX-AMaUFTR4TqBWgnEQGIPqHU18zNIjchtAXzXzfMFQCwJjBpEFAjfYJIqRGvQGxEFZxEWwbBpD2JxORXZ_Sg0f8qLUUit_CzxeuFdvN91p0RhVKXNRnH8hq2gfO700mOI0N2eNxrKWBbXiznNYg1wMGh7iMZFsg-XhfMoNVi8viwgLMGMKd_cUARFVclIym8lOqfR29GRv97CvJflje5IN7fboGSBicn4P5E2R8l_QclGHXFwlhOlqPfo10njbRrTaUzzScVwE3tLmkhNYB0kvFHPKoD9EVcajN78bSt4CWJiMRIiLGy7s-zz34iJ-EIGSdznMKhH4I98xCIbC1fblThP2AeidhRrPDysJk0kgLs60ehBL1m87ZyDfYhkVowiFd4JINZ04PtRmoHbq3HOFWsFuejg=",
+    "status": null
+   },
+   {
+    "id": "msg_045c77f2695af590016b2656a0175487d0a80022880009dd0e",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"renewal_notice\",\"total_base_premium\":28100,\"tax_amount_printed\":2810,\"previous_policy_number\":\"POL-AU-864136-PY\",\"visible_refs\":[\"Section 1\",\"Section 2\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Pioneer Foods Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"pre_tax\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-12-28\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Pioneer Foods Holdings Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9900,\"tax_basis_printed\":\"pre_tax\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-12-28\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"operates outpatient clinics and allied health services\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674657.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2376,
+   "input_tokens_details": {
+    "cache_write_tokens": 2373,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2373
+    }
+   },
+   "output_tokens": 497,
+   "output_tokens_details": {
+    "reasoning_tokens": 166
+   },
+   "total_tokens": 2873
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

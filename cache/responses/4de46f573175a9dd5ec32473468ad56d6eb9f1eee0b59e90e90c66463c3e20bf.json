@@ -1,0 +1,428 @@
+{
+ "key": "4de46f573175a9dd5ec32473468ad56d6eb9f1eee0b59e90e90c66463c3e20bf",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "4aa6c2df112b79f855beec3b82e31a859bf2cbeca6b38d1bee0da468956c252d",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "a0f34acc0c3a"
+ },
+ "created_at": "2026-12-19T10:04:13+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 60900,\n  \"tax_amount_printed\": 6090,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 23200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 60900.0,
+  "tax_amount_printed": 6090.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Motors Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 23200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Motors Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Motors Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 15100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Motors Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 16300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-10-23",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3048,
+  "cached_input_tokens": 0,
+  "output_tokens": 1065,
+  "cache_write_tokens": 3045
+ },
+ "raw": {
+  "id": "resp_0af2888d7fc5473e016b265697f1ac87d09b89550bf991b300",
+  "access_programs": null,
+  "created_at": 1797674648.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0af2888d7fc5473e016b2656997a6487d0bcce9cf3a9f0d361",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaZ7PYjSUYfFbT13ST4y7bGRKtiJGYR-afLDmQhC7tOc4-Wn6KbRiPImfZgO_GRTAlSUE_4L-ZrxrcwBGTFIfdluNFqhL98E03pL_gYoDRWtr4gQFSCga1G-uy55zx9e6oU6PRMFgK7FS1LgF3cA2iwc0lH-qxpZAjdYX3pf0-65i3VwRq9X_siUgA9Bpdr70DDvZGRKMatbJ_beNPaWXpZ0Kejkgom2tk2UVD8YP3mcfTreudFWVx0cj0HMeM8rsh3FJjhFVNefHiJH05Z6uAJbdQe8pYj0PyygziTmfd4Bvi1qcvoKSNTtyuqze3PRFzhGN7P11UlZHTdqDTbyh2EcAj15p8w3Uok1YdIQJeu547jCOM6w8TJpCFYTL9_Cjp1quLlAmFRwA1vgs-Sh15Kb_WGufr4kEIEumsT8G4BRMV6Jmvfr0ZTdcAkZHo7D5t0r-Iq06oMxDklv3fx0biy-E1Gno6_2Zc_pH0Psj03AcwZc2cfBrbpxmkMqFu3JAaZQuLgMMPzkxt9qhb5mtuLBwutsN-5YOURBPcFsI33Dgh52KiQRBOzzEELqAErmC-dVPnIN2KCgeo_1qKvNngqW8FsEy6EG5rXJVrcECIJxd9cZPl_zp_YKlStn_XxEfUs3xH3NNenPFKLdixWvWAwlUGFFJICMBK6TvhIghqlESztslaRWr0PWB-KPjqvEq_kzcbJOg6b2pGSDGRpOLhzcFDJspZmLy0gAMS_mk32L8cHHF0Wlli5geIenACnZDTcoqjYy1aUzrdTidpkUNwCnJpflSsBdb0wX9PUBq0XtxjuEPFn4-ggB-eXUOoGbF0PTJ6cYIG5AKWfmmkhqgx914C8JYTRm3wNEMPO8kiMkf6Dl_yvHJlSOIgulWcM149k1OMiSrkvIrwBlszpQUH-dCCaP_XI2_ywjhi6hbaPZf7lMoTDXcxtd4XOmfzHcli9Cd7oqfmrGc9OLGzY4YtWHkoYZTmr5qNcKEafvUwdkboxn7ZAgvHKiUzrDmqksg3q8Bv_TkZENADRwxfN6OB4WrGVAuodfGHuDdbHDpvPX0nk_PZLjsWqFOOyNfvPloKikX0Mt-DtqLblQKhYPW2KO1yP-v-xaucF-97SnYGFjuKDOEArdz21wSVuvUhZmx5g8wY-OvfHuZQTVZDgD1kXazmM6bCOGgjfO0TtzM8mZUsQef2WfiZ5Etct98SwpJRQm40LcV3HYscm7i_aVLGdT7hOfZiLEQABsCwHv2yyaE_lE2TopGvjlxTBDkUnNL9U46iNTH-XQvl-BesU6gsQEm0pliTAhMq7usxVOqH4LzW5t76_v7f9CFA1738MXTXerr2s53Mp5qV4E13M4HzOjBrcnCJSE6gj3TRb6c7fzVbBCCiEMYoBcw9Zjqq5kdSCkuzS4XlLXg9uzaibTdFqDKQZGdCmCCN5wBoCBY_-5z82fLAWBGWSyY_3Wana47UU5TA7vAFVCrYLI8vU90Fp846ciJ7yvj3TwsKCrilQNt-91BpdN2jW5vu0JVd32kV3UTbB3rX4VnFOmswKLw-yxQogfnHl68pF88efcmOCgYglDCv37tK_Aggh5tNy-ohiqnPPB0SxNP359A9xcwX3zPOMwh7oPlvewwyWstiRTilIQZwbBVunqBwIQ8lb13zfcUzDroTSfQqi7ZiQGR6yic-0g3wnZSfKnnIRHzI4_dlcReoVfTOZtOaLJeFb3u7j-8OLe5ZIYrXsCUD9FIN85KR2-RRYytZmxw-E5-bhvZVD8lx1t4JBmBDzIcMVREozyF7Qgv_wUWlv1YuNLy8vq5PAqCgnccQGo0pgwe1O0HKLj_Vz8KGZAc5ry2FQJTTvqe5Elcrg4JGFl373hrpLJg-CSjgRIpYah3_8GxZHHcrP-hPpCmMBDfQfIndrGDgLT228nJ18bFoPsIMR23HLRTLtW_GGlDYW4FFsMNO_YOKp2sDH2pTPBDQNm14CrTkWjeMQ7vtSwJPpmg37LIoMAedv5z8eRp37gSqs40yvtvQiw7IgmyTS5JHnaaZRcjEfxDd7hvrGl0PT10PB6Oz6nOoLUkGweFPCCA199oC0MX1s2-Q2j73JRqKlOAmMmqCgTJ9X7728pl7OLejcPMepzJ3cnjuWrUCVc3F7RmhJkmZ_wd3T5E5qkqFb8SnKNOxy_qj_1TOLdWzpssjsZEMo9aqyxFTw81s3Pwb4d_HjyxpXu74Kn26P8TuAT1QnI4yuuoE3AYrumeaKFKIkbjxurWMixaaPq8sOb8lx9no89cHfeo0qP4MSMZIZ2xnDwzEGPIb2SjpSYiRRCrK5BFN8vfuEYXKnHPfdmwomQb8vqp7zLts9Ks12CNBKvRVxJXBtHlAzyB244RNYmgECp_aMC7xdHhyLGFbeYv6Qz41LEBCAbQfFWtgdQfRJAYISia2oUdkeDS-PAZCJ_TsyxtxtZCZWZpfQxTZaRSIehdv8rb-ak7U9T4Hgxqa7_ezTldek4ej1z1G7IuXlf2NMxGPy1bZ4Si3mQKcTrA40Ujd15_rJDxfxvk2K4QsXYVhklBWSWmt4pHDJPkySGhVdk9golzKrO7qZB-hxtJ-sXeX_NlyftVuuRcVHGmyaz0oDlyrUokXq0haGp_gQY8oijvguahDLUU0eiAEanl3hYlKJd89vnTsxb6octWuaXt2gEiYXn88efF1He70OgCNb1Qyp0XYewsH2BEBizCHKN1HnT5caNZQvRHo6PAF7xL7CKXaD5EfVwtqyZX0r98tas60TlBw7ys_YUBdkHqqmdjh6XzLdzUFcKypJx5hafgxjkgWnP9duyHx1fztxoJmui38Gkv4sms3_38aLtgR0yd3s8dEdZZ_fkhV83notfSmxCfUmEKZa3Kvc7Z20aQ1NuFqPgN7i86hZuCGymeuCk2HI4xnMPcl0_JDS5idE667ByRvAbG9-48pz9s3GsK56fuqDIJZXW11-5TSD1y25CcgW0eqZOGSe8iCK1LiUh2d96FSPZ7nVN9eiJqnnWVzU-x0K2312yJdC9WSjSJ_i4PClDS8TA5BLNpn2N5AM3PMex0s6WbIDncG5k4avh9iAhCrG-T8tbmxBRNC3ZLuEP8xMU9lUtcf7xARM1yxXaWtaxdyoFlbKrbjNuZOBP88RkUvqbJ9pxFyiau_qqY6ShQ1gfxVqamzVtKwx5Cs36zhXS-6wGLDZnFfF1lZtXTJSYxnaZIHthqZL0OpSblrQSeRonyMCM9fCIXUiFZtzjdCGdrAB-T2DT9Sm4cD8gKmdhfJ_rtKMbediKD4xYamiqsMsL4iyoZNJd_wyLCw3YxUTDdsmsmaMgi5cw_9j5nl0EJwYWRhStimv8ELiijKLwz7hq4m86CLEZOwRIqgQfnLAUD84JcaseDUVXa7O9VnGBx5zFq_8PR0bLBXDkbXn_7SCyBWceSbd4ZVa5nHrV9GE_xCdVDslS7jVR97Mh5sy4GJ6uX7MmHuXcYxRW3lSCDLmpghWvdZ4juJEq-JIDAnpiL2Gn53hLe7ZRagxA4FiTGEpPjdI-l5WMS6zeGkO4f_vAZeScYRR_L_KGnb89wbNPZdP6z2slvgtJBcXjJCiFdBnu2Xet0T8RqHpqOgVxc-eg5euY8_QZHZktkfKxjYgPLvAGRjTjl7gfl5sxOVrPNwkd0Ea5oD8d7xq0_UCg1a_GGJy-qxSE3x2pmLYDPih4GclRyr2JyZIrHr9aYULNaLFBqaudAnjY3990EcIaHNCuqANcaEOwAOjhFf113hlfG19SUAzMWn-te3lkUErjTzhw0FjQti40lG7UvDxkdSWZa-ijoB374nXu9lQUqZCs10rlymj9L6phP0yPTKK2NDW6xrz3hhHc5OW08CZ4bYk3Q3wBzH0s_YfOZNFOyM5YfSA2z7ullIavc9E1GPW5FwYe-NqFsCXwZkkzhtaLcE71W80lMr9K7-X_MQZimbRd1EbfSeqBmFWGlMq4B9hv9VG-YBbEHL96I6-_T1uJ9QtPLjJ5lifjBpLRpYRqA1b4CUMMEL9iusZ7wkDUmVfRSkBjCZFw0V61emYWGermCt8viG6pd8GX1Ry5LXialSzmNXajS5Xx-gqNFq7h5Mv1fXUYqiOKlkcULfWsV72mSF9dclDiucx-EyV8pptzuIXqr8Je3I-O9ko07t98Q8NAsneCv5PsQlNQJFwAdeMa1pE12vPrHXsdB3-O5enE0LohlhNlV1KQ-4Ox5vDPBp4HrqG5USy8AlCfBId9gq7UoLSwtuf7IsNOA8liJwu5J2xlHwPyNAjVFoxMzvqdLIGDo3H50w01DgBKM4chSMQKUZrFjHkIU_YPZ5TLvwmLpcBV0lZS_xGZ6nJxZfzZDakxL3_qzlsr8BVCdnVgNWyrkLRNxnAjwqleY5wWQSoHYxd3pEBTCSt7nJkiuJlBALoMInX-veTzIRkmWr_hGu3jpWx8fuKCofxwQAblFRWfR9gJbj0qaBHIozqZZp4LFu2MLXrJcHZI0yNsNBLE3nPsHV325FEsgZ2ZflkIj2EccaWx_FzPNCR-kHOg5fZQiVKchITvpSMssn0q3-SBqewxzDNH9bwtiT81v0uq1jQjfvYFBC51nxZhSWZD-E6Dv6gQ8pOYj4PncIgEg89LaJd2Kh0vAODBjfeNXo0tE42HGiq35hZ5p-cLxAhQm0QG-Y4xjlwC0XHFM7Lpcha3N8uwTa-FXgsKyzTbo7hUsdX6mq5faasN_6ydavFhod1F1R65YrgqfIQeo0CPasmp_ZEj-ezfWRRqozkO-VuR_e-dlhcoWmEFANHadvvLQWAT-WHHWkPFXOP4zZwNeUFsoTvB7GtrjjYBCpl8BHZvD6XVdNWwaL6hGZkdJeSD0AlGlsZoXBloxs6p1Na_3Brl8hE-nRO0B8znAscXCeITqF1X4EoNrS5roZyle_O2-uyqZfKdvNqNRg_JaoSlxfOA18aMK5rQZzrLnKO38BmW3IKbttjjGXkNh2W6qFzmrcBxbls4CDI2Q==",
+    "status": null
+   },
+   {
+    "id": "msg_0af2888d7fc5473e016b2656999b7887d0ac57b9dc55424a5e",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 60900,\n  \"tax_amount_printed\": 6090,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 23200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Sunrise Motors Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-10-23\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a logistics and distribution network\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Logistics & Transport\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674652.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3048,
+   "input_tokens_details": {
+    "cache_write_tokens": 3045,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3045
+    }
+   },
+   "output_tokens": 1065,
+   "output_tokens_details": {
+    "reasoning_tokens": 203
+   },
+   "total_tokens": 4113
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

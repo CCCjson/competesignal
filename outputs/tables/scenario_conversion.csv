@@ -1,0 +1,4 @@
+threshold,lines_repriced,quotes_repriced,lines,modelled_bound_lines_before,modelled_bound_lines_after,modelled_change_in_bound_lines,quotes,modelled_converted_quotes_before,modelled_converted_quotes_after,modelled_quote_conversion_before,modelled_quote_conversion_after,reading
+0.05,8393,6108,34010,12990.24703,14344.10192,1353.854886,15496,9151.911364,9789.356723,0.5905983069,0.6317344297,"modelled hypothesis for a pilot, not a result"
+0.1,5209,4057,34010,12990.24703,14063.00037,1072.753336,15496,9151.911364,9662.970492,0.5905983069,0.6235783746,"modelled hypothesis for a pilot, not a result"
+0.15,2979,2466,34010,12990.24703,13727.20236,736.95533,15496,9151.911364,9508.147932,0.5905983069,0.613587244,"modelled hypothesis for a pilot, not a result"

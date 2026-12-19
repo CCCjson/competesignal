@@ -1,0 +1,100 @@
+{
+ "key": "898f083bdc5da4db7e4c7fe2eaa9957a5eaaf09220110cf62b0014d11a23b199",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "e6ad54aae0f28d268b095ff2c883010620ad0da47d8c344a21979a8913e4cedc",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "77a1ac955c6b"
+ },
+ "created_at": "2026-12-19T09:36:31+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Southern Cross Builders Holdings Sdn Bhd\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"22/08/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Healthcare Services\",\n      \"industry_code_printed\": \"1214\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Nasi Lemak Mutual",
+    "insurer_name_en": "Nasi Lemak Mutual",
+    "insured_name_raw": "Southern Cross Builders Holdings Sdn Bhd",
+    "country_printed": null,
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 12700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "22/08/2026",
+    "date_type": "effective",
+    "raw_industry_text": "Healthcare Services",
+    "industry_code_printed": "1214",
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 815,
+  "cached_input_tokens": 0,
+  "output_tokens": 310,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:36:31Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Southern Cross Builders Holdings Sdn Bhd\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"22/08/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Healthcare Services\",\n      \"industry_code_printed\": \"1214\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3stS7SboQB+ORkMGnRtNMlpna212Zj92xuQlijsUeNP6y4792KMQbyyAopiU/Z9PrQ9ieoIAGfzE60gSXTluOUttGSappmcze/V95lEjyV6KJC8cqXYKePdSUenH6Gf/mJev0k16VYd1NX/m4EaGtdFvedxSw1Dk/jyMlpoZ+KR3mZjBZPoKZH2DsZu5BPgUYRwxFo3mM9GPZEdLW0=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": null,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Nasi Lemak Mutual\",\n      \"insurer_name_en\": \"Nasi Lemak Mutual\",\n      \"insured_name_raw\": \"Southern Cross Builders Holdings Sdn Bhd\",\n      \"country_printed\": \"not_printed\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"22/08/2026\",\n      \"date_type\": \"effective\",\n      \"raw_industry_text\": \"Healthcare Services\",\n      \"industry_code_printed\": \"1214\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:36:31Z",
+  "usage": {
+   "initial_input_tokens": 815,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 815
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 815,
+   "total_output_tokens": 310,
+   "total_thought_tokens": 0,
+   "total_tokens": 1125,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "af59abb56c3881964de730889850b6ff95ee2b3e6e6ed03939b5949e11bc1a2b",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5b922a3e697b0fbb1e6077e79019316e04d039ed1fca026ee86cfab480092f59",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_clean",
+  "doc_id": "handwriting_31dcffe63362"
+ },
+ "created_at": "2026-12-19T09:37:02+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Pioneer Apparel Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":14500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"10 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Junk Boat Assurance",
+    "insurer_name_en": "Junk Boat Assurance",
+    "insured_name_raw": "Pioneer Apparel Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 14500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "10 Nov 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 649,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArnNx8MTMnnJTXBzaUg",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Junk Boat Assurance\",\"insurer_name_en\":\"Junk Boat Assurance\",\"insured_name_raw\":\"Pioneer Apparel Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":14500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":10000,\"date_raw\":\"10 Nov 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 649,
+   "output_tokens_details": {
+    "thinking_tokens": 353
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

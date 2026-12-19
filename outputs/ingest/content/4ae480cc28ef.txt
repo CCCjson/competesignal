@@ -1,0 +1,111 @@
+Boomerang Insurance Group
+POLICY SCHEDULE
+Policy No.: POL-AU-746364
+Period of Insurance: 2026-05-26 to 2027-05-26 (both dates inclusive)
+Insured: Silver Pine Motors Group Pty Ltd
+Address: Sydney, AU
+Business: manufactures packaged food products for wholesale distribution
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | AUD 500,000 | AUD 10,000 | AUD 22,700
+Section 2 | Workmen's Compensation - Statutory compensation for injury to employees arising from employment | AUD 500,000 | AUD 10,000 | AUD 17,100
+Section 3 | Public Liability - Legal liability to third parties for bodily injury or property damage | AUD 2,000,000 | AUD 10,000 | AUD 10,200
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Retail premises
+Construction Class: Class 1 - Reinforced Concrete
+Item                                  Sum Insured
+  Contents and Stock                   AUD 166,700
+  Building (Excluding Foundation)      AUD 166,700
+  Machinery and Equipment              AUD 166,600
+  Total                                AUD 500,000
+Excess: AUD 10,000 Annual Aggregate
+Rating:
+  Basic Rate: 0.261%
+  Loading: +10%
+  Discount: -5%
+  Net Rate: 0.274%
+Premium: AUD 22,700
+Subject to the following Clauses as attached: P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation            No. of Employees      Total Earnings
+  Supervisor           12                   AUD 379,380
+  Sales Assistant      19                   AUD 1,417,438
+  Manager              17                   AUD 694,909
+  Total                48                   AUD 2,491,727
+Policy Limit of Liability: AUD 500,000 Any One Event
+Excess: AUD 10,000 Per Event
+Rating:
+  Basic Rate: 0.481%
+  Net Rate: 0.481%
+Premium: AUD 17,100
+Subject to the following Clauses as attached: P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: AUD 2,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: AUD 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.332%
+  Net Rate: 0.332%
+Premium: AUD 10,200
+Subject to the following Clauses as attached: P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit), P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: AUD 50,000
+GST (10%): AUD 5,000
+Total Premium Due: AUD 55,015
+Produced by: Keystone Risk Partners
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+P201  Communicable Disease Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense directly or indirectly caused by, contributed to by, or arising from a communicable disease or the fear or threat of a communicable disease.
+P202  Cyber and Data Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident, including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+E401  Extraordinary Weather Clause  (Sub-Limit: Full Policy Limit)
+Where an employee's attendance at work is required during an extraordinary weather warning, injury sustained while travelling directly to or from the place of employment is deemed to have arisen in the course of employment.
+C602  Unvalued Policy Clause  (Sub-Limit: Full Policy Limit)
+The sum insured under this Policy shall not be taken as evidence of the value of the property insured, and this Policy shall not be treated as a valued policy.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-AU-722735
+Debit Note No.: DN-AU-848894
+Date of Issue: 2026-05-26
+Name: Silver Pine Motors Group Pty Ltd
+Address: Sydney, AU
+Agent/Broker: Keystone Risk Partners
+Policy No.: POL-AU-746364
+Period of Insurance: 2026-05-26 to 2027-05-26
+Description | Amount (AUD)
+Gross Premium | 50,000
+GST (10%) | 5,000
+Document Processing Fee | 15
+Total Payable | 55,015
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-722735
+This is a computer generated document. No signature is required.

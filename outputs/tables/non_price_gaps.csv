@@ -1,0 +1,17 @@
+reference,dimension,group,lines,bound_lines,bind_rate
+document,channel,Web Self-Serve,8073,3518,0.4357735662
+document,channel,Mobile App,7663,2991,0.3903171082
+document,channel,Broker-Assisted,5695,2891,0.5076382792
+document,product_line,Property / Fire,9639,3927,0.4074074074
+document,product_line,Workmen's Compensation,2884,1293,0.4483356449
+document,product_line,Public Liability,2820,1347,0.4776595745
+document,product_line,Business Interruption,2843,1299,0.456911713
+document,product_line,Burglary,3245,1534,0.4727272727
+internal,channel,Web Self-Serve,6830,3053,0.4469985359
+internal,channel,Mobile App,6402,2573,0.4019056545
+internal,channel,Broker-Assisted,4208,2195,0.5216254753
+internal,product_line,Property / Fire,7887,3284,0.4163813871
+internal,product_line,Workmen's Compensation,2343,1075,0.458813487
+internal,product_line,Public Liability,2395,1153,0.4814196242
+internal,product_line,Business Interruption,2358,1093,0.4635284139
+internal,product_line,Burglary,2457,1216,0.4949124949

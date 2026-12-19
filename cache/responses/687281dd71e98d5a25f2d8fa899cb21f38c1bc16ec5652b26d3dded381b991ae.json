@@ -1,0 +1,407 @@
+{
+ "key": "687281dd71e98d5a25f2d8fa899cb21f38c1bc16ec5652b26d3dded381b991ae",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "a82ee72789f8f167c9c997beecc96c8a250c442bd57b042db13b18da4dbd0ed2",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "9b2479d63458"
+ },
+ "created_at": "2026-12-19T10:04:49+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 28300,\n  \"tax_amount_printed\": 2830,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 7800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 28300.0,
+  "tax_amount_printed": 2830.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Landmark Imports Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 13900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-16",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Landmark Imports Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 6600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-05-16",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Landmark Imports Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 7800.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-05-16",
+    "date_type": "coverage_start",
+    "raw_industry_text": "provides custom software development and IT consulting services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2703,
+  "cached_input_tokens": 0,
+  "output_tokens": 941,
+  "cache_write_tokens": 2700
+ },
+ "raw": {
+  "id": "resp_0e644a6fa3234ca2016b2656be48c887d08189857387404ef3",
+  "access_programs": null,
+  "created_at": 1797674686.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0e644a6fa3234ca2016b2656bf8ab087d0a52bdced23611b80",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla_QiSMHKYKP5WIzWb86A5TbgvViqhXludCFq7fJN-Yg1yfJHKNKVUpVQA41DDxFs58kYXdZq7-SYTeko_fgJfK7zp21GKyn6CRqpVa1mgYTC8dbobrJciqYnR7CfboOvLpI_fDSxd2Shyrc5N2S1cVDU0WnKOO8GE9A37Eg063Ybp3JfkiFOrh2Wy9r1ne3V3ANpCcfxmsjridhjigGhKIbRV_LePTjDzey4KOG3x3B16Btu-cokQgHx3u7sJ1twhx9KEksDxdYyHmjqak3f8xHti0C3LfDc5pXltkWSA71BlNgdcC59ZQBnb7d0IK3M-AwigH4frkcDn9sJsSaua0eMkbp3xSP26ZhfCPbsqOgLy7Lwr_3KgNQLE0zO5sfNji2J39btJf_UmvvGl8iH5YpPzno89WG2nToj7I486jGeoIg-dDRo1ZEMETGLJpsL9QMQhm2EVKg_VCT7pNbkAmCpcKJ_BDKFGXmvxtSc_lnGwAhaukZlAOi2ICn1P0ShIQ_2-FSBJFDPXmovFK1IytBLji9mj5AVl_A_XVjrkHy9UJ_PHDrNQNheX9_1bbTuvKlKdzi4N7F43gRiaJ1PbpgDiOqanmAlPn8lC9-wsL5Ks3Xt4mq4__YxmIIMaTZXBZZprJVYI_Xa_Z88L0BEIhAPfIc75p_3T1oeDx4ysAzTvhUleIcy1F0osYRprum5GAYlHlm5FJEzycRMNOTLs6-T0SWVVJZAXK6FgEGEtecO4oqJSboWAG0_bbrWhyYwGBXECNTa-CZ6v1rBFw_FlPA-pMlZCpHHKPKtDLlGFdRfThM2DLr6LoSqSAjzjIfJaogXztSDtHPsr76JWXLfGFDJEheUTbUSxSwEaaQtqmcpuj_-1HhJeDxv5LkYdDeJ9jvMYZtiTXx83F7x2RVC6TYhuyoqoLxQMSeGh9VtYtdcFBGpiOYNZ6A9rO_mJSd-kDVFY6PyFoKhbBbVf_hBsPF4dDSswkDVHgYmAqsVQOWoXMvatij4r8E7DbWqFwFQuzjGHoNRayA1G9dcs1QyYpDxiSaqMSaFtt-vGuCQ-pzeDu8GmkBYMoGM1DwKwxhpeqFfqIo7l8UW5fcC_2ABz5JznBuQv4eGADcVW5M7UOAS_P1VZ4Bomik067Fvg0ekwD3aYF1hZWWvHwvPMDQuo2ziwZUN4KHGKgYxgAJaD1AJiMZ_DRm-6WvG-akKLbArgcw3ewxuDw3To8TLi5Q_ywK57nnEZddM25UEpMgoTXSdcFzCHm5NDWQd2irONQNpjErfGPYM7bi34C0nG8UlnONEOAKfH6QLVb0qiZkHpW1edvI4RHOikavRQkKaeend4TgkjPDM2xaRs2z0KC-OI3Z31s46esywuLNZBZySWbwU_aAaC3KSx0vnox0iNBQLBScj5D4Q3Z5rEvIZJo36tFPYbyf9v4mvU-zVeWgMsTjEQ1gVhq8plHo5ayrZuxsafiI5t5-D_b9y6Sh8MSAd2NsJD6PerjeyRfAkYomBJl3xZIN8CBStpHjVEdCI7SevfIL0tE5KDux7y5FyrJ4Saf8Rfh0x0DsFR009ie_Phuxndu6wX_sEWWgWjW_0j6URfTNDGMwoDPI2Jm0d3L9O9NHSSjkHMP8eAd8EogESu3Eo9F3Q4zrzI--G9SWBhOltohdmVdr4G7GIdrqWWHECLXlmKqsWW64nBhXBlA_8Ly-GWK99eeXKxGfDnpnEzmbZQfOjYCobLUeZhLSThjsQHpSTXlXTTOOCFrsjiIsKENjXiQ6Wgo3p1JRn1GuShDWWXZrwCR-DVkRFlAf2w7kuXwO6NGBrKhZb7oKOoFkGO7vESoIacmeNvg4vNifv5WPXEmusASdbhJ_Wk1u-rUXDEYXGEIxMXFFl1UOc2nGBCOCPm50GrVIy0OoJYfapRRjGxsL-_jpUHIV8xmgkJZFqxGJwBYC2jGPYFEUfmHx5MRAvs8J_EJ1tFTtnLHINJwA6fIQnlmOTt9BCFlvkIY-Nrv8MMRO39Mm9iSYTjBHP5s4Z4c2b1QyPI0wQBevU_Rvfab_6sh9JJBfOMJVOWAqA01ORsf0fnrrjlUBuoCKgYLGGtnRM9CUSgyNozwAivVv7gaSlf_0ZQL7ULQr097BN6MwP5h2d1i6Oa0x5Ys73Ipwih0iWKIlHcdkWoLk82HiBT1lJQEMqYIVQnKWgoWt8iWNKKHwXdjZvEQ1w69JQC_jT7GJ2YmFstB4cSqCC4uxi_J0_lSGZjP20DgXddzPU-1EkxTwYpYnp5YPncys57z13ejwtzvsgfHA9U5XfFacXULXSVXO-OVjCJ9R8NgBHBuUQKKTBFWNt1nayg662XtxegX3DkMJiQh6OKF6OGS4c-ylBLwVgWkxydCORWdzhi7vQgCVBEikX04rrjKdUgicvLY-5IQEAjLFaV9fbdqe9rjj9CppODbGc735L5MzEa-F1CHmnzm4DGIJSuw0ePZt4IMS1TyYfvMitL77JcHYY8S4btT7Ycp-o0sY9PtLI_OHqrKG81sEDuX-qdbC4biUeUkyyuF17mpIAMX4tPzfaNlJ82reM6nKGuGWf9Wgbb37aGQZ5EDWUMOArwIZnUh36D6_E_GeepkPR2fKDAZ0bdT60wEtam3L-lQyhA9CQolQY0jnOnVGvU_Vi0C32RdkRaHNq4gwICKJ1Q3r-TQxYbuuaUUpUyE9edLUH5-29fmRoOfJrhdit_cYia0_4ZSxUufMaoYGiFXA2FVzpW8P1jrcj012P5f-peYYjXgS6WQHK8e2c-M_JUhvR1e30wx0y2UMyUTRcKrVZGijZBiQo6Sy7TJ-Wl9UPgHHsiIq2dwxp2-JGE8B_SM-EDg2ruWHUeJ4JPxLtZdxfsFNGpth3aiPlyF2zK1UE3-MyPqiyhZ_p_NooM28bRm972ZBs38G0XaCYyjzFYOlMr_7BW6wyI66Gj0RRMK51rLh8_WBkS7dEjS7Q8PZBu4yPo5WPgxQeF1A2eDojQlTMFUylbqAPQCaPzPLiDlP22eeftFyW6iJN7MLx54LYlPfEovr4QrDuqcQC_HeaE2qkWUiWVdU7foSPeHKX3nYDB45_enMNSmndxXoIaflorcwB0SdYuPFP9DrWM2ftzJYpVu6rk0yX__s0SXruSiASsbQCj9qofeXUTpPYGfcy-BTHj9PW475vqCic07lIspvzgUkOrNV8QqZzTLUaI5ASE8omh0T6QkNBJL1dflTKDXx_i31WgvdwgHnM2t-Cw8vYEGjohz-zZ6ZuaPv4VxvmIDFCzlC5iBMSOXHTKa00bzfXnEk2wdrVegICVDrz5eoIETExDiSE3092kuI83_lxhzjBn0eY82Zi-AN3tTOKI2MWF3ONM3zuSnO2Qsiex7RpCkyjW93QJggVPLktxhjYRc3uUxGvxvndfn9xAzRHnR2ZSiRfiHYoNp1RK95Ipr1nfNxrpzSdzaXYpbdyV_pIDre2wMR6C6e12o7UOgK5Ct_crjl6PsDU-eAgr-rNQyeDieypGH8TG-6CIYkE9laAcdKOdFEYn3P3IDu6Q5b2gK5f6nmg8LquqBGmySJaXB7rw2X7saMjW9cG1F4QjKf-SkCIMxQGXlsWOdBiuUZRdzrujxbTzza9PqGaC3kd6_wwMk8-XjzcAK4hdoolV0LcrSo-VtegslSHRxP7Ty8KWAi_0TwhJvtbjhjwwfO6lNYkrSVWMt8sX9CoqIRY-UYkIgPDYAkVU4cmr7uGuoHT2UE4ocpi9HxGtnKFtAovrUnOTfPCfnpmfHTEXKQaxjemElIA82Ia63Etx6qpS_QzE5e40YlKIS8o_RbUr-_Ruvh8P5jD5I_mjJhrBAeoOkc2h31MI8eDEAY3PSPi6E14XXzseHkDUszu7v3jbJ7VD4eRDFsyVlwTxR7KiK2ki_8mWsJYg6pqn98oCXhr7sguuu_uk-QaXnRUkZ1YjCz7S5EMXuJqKR5H9wzPCwrmSO3vRNOgh7FnesE8RN3WQRpwEsbT7TE0ScYcRLTxbOEcRKr8PdPIKVs4MtOTxTT43cuUdStQ80Yxdd2wKXINYeYMHJcnyit4beYiQLM8x32ZvFqBwGqX5Uc-Ivktdofb77EN15PpYLAbL4E0tiBf5L8A38RLB9o-BUji017Ze6GPMHKyoNQ7AZXomHWf6eKRFo2ZZoU23nZGKTb5o3ufQdcyDUx_8zKx0CrPEwlD8Dp3fMWBiORUFl-RTRk2k47aaFTRlGrrl9u-ACz82rXCAbkXqORMfTZe5K27lvhWq4bjE-A61MtnJLfKGu0DSskTr59PDUKgQxKwthhy70uV4CRJazGZv1WqHndPdI8A0gJCcuQnGuG2H5h592INRkiBdqPG6gJMSa_hj4FJeBULx0KYvabKjY0Bkeb1WRBUx6sSTlhKg4t_75W5OWeenQWDZPvkpGdzDlZ9l0mN57nqvJ3J0MB0QE9qK2CTSnqEc0INfoz01IC7RwnrRfRMMX2SZHNvtFOg9Lvsthgo6pRzoRJEkFsQ8qdGQNglRUXcBa0c7LYwjTKgtqJVlCWRYthUgGMuGz6l2Q0Kkke1RuB9jDmxLilSuYtulnpj5vxBdVGBNEr9gRoD-Il7qXXHXq-YxIsVjxLbK4c85uxkkzTwgSaHhcVfi6j1s0qRYJxfblthXqHIjRidiMGNfqwjHuE-AOVOK-YntWoxdrlKYtxno4oHnsCbEPq-jmLXezSPX_U8ej8Kl2o4FDH_P-sYKhHVPws0GctYNMmLFEmpq_0pNdTHJS5F29255v9xJFJQAZGU5s6JM_CeKCuDC4atMi9lz9V3ilP8gNK9IYVJWe4A-9S5JUfMtCeO797Y89dJi8G6uuGY4XZsqbILVz_zEXQplB9CzxqOo3JEjPc9yaV4CxzSaN-Uhq4TWAgWVjGP_3staL2WGcO8n_8Uo7_UCeWxrhV3Mmv13niyLSrKoLgMT_PwOOnzQZ1fXq-2x2oEXho-z_qYuqhPRDZ0bqGmZLFA-FHKFBDrm2C7buLEH7yyVHjn7AvabMq79Oz0WzCG5F6oWVYQiU-xCf9XDsxRqunyYL-xFu6E2_uoB-P3T199jFoWr9u28cY0oyFZ34Z4RO8mDlb3Iy1dmB5xFlAwKcFr6ZFk8UshL1OZjb_fR0os9DuyKKI9hBAwYxW-nGZC-PgfKBpXV2A8CgkUzx6ah6VQNI29y-gqCOwFADDbKtUL0_NOQ5Pe699i0g9RJMmIdpMhRhY7dBngOyLKXLZVm4xzsQhCs4JjkHljaNwNw_LRioH-6WtLHxGT7EQW7sm7o65uHzueTIRMruB2FDefbh0hvvGGUn5DdH95AyRM47wyPMwiArZaka3ylAaHQ5vCKsEWorVklEXrZZztOdnhnIRmhSPQ_Cf4Bf4ixAEsR7CGwwAFrgq1Vl0XeiIpQB1by7ZmUMM-ZqQmsHpr1WjLg-Cke1OuwIYRKN9b6XPZIX3VhovbEfllBr9Gr_szbCOFGRFvtIhTrY3UWqBh_fB-Sb_ErS1sOIHOquGkQ8g2TtCeFGknGoM_oJ8yhqUlckzBLv_ZCcHQVOGnq6WBcH61MsgcnJDakVjV6HrcdJzHZYZygABPF9GvBDkDllHvVUe4eA-ziVJVxMJTTWXLSSkP2eO8uVJ4JREoJxVltPaLD-lnUNPss1Yvz3IgrWcz7X_PcJbcvbLG3WI3SgOzrS9y5NnqCm8cFf_Hz8PRFDKqJ-RYwPErUopxHSXaWbEfs8XkKwrJMoHEN57BxNbmT1uTsc3jH2MMUNkJrfSH9V7yUSrINumtKCo15-rbASuxZnl--cIqm7hyhdqnl6dLVpPkNXPUTFhSmOPoNXp0Fu9g==",
+    "status": null
+   },
+   {
+    "id": "msg_0e644a6fa3234ca2016b2656bf933087d0b62c8fb847192168",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 28300,\n  \"tax_amount_printed\": 2830,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 13900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Landmark Imports Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 7800,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-05-16\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"provides custom software development and IT consulting services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674689.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2703,
+   "input_tokens_details": {
+    "cache_write_tokens": 2700,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2700
+    }
+   },
+   "output_tokens": 941,
+   "output_tokens_details": {
+    "reasoning_tokens": 270
+   },
+   "total_tokens": 3644
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

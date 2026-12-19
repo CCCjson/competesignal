@@ -1,0 +1,100 @@
+{
+ "key": "2af5d794510bded91aa3a77e3efb0561deba45c93e2b9382335f47d153084dff",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6c1cc1557267bd221be65d639d0d6563133b994d818077c026f92fff99a1e013",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_degraded",
+  "doc_id": "chinese_form_4f9b8cbc1cf9_jpeg_q20"
+ },
+ "created_at": "2026-12-19T09:51:21+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"藍鯨保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "藍鯨保險有限公司",
+    "insurer_name_en": null,
+    "insured_name_raw": "Jade Motors Enterprise",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-14",
+    "date_type": "effective",
+    "raw_industry_text": "提供軟件開發及資訊科技服務",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2885,
+  "cached_input_tokens": 0,
+  "output_tokens": 752,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAssgr9uZkUpmFHnKhY3",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"藍鯨保險有限公司\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Jade Motors Enterprise\",\"country_printed\":\"MY\",\"currency\":\"MYR\",\"product_line\":\"Public Liability\",\"premium\":6500,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":2500,\"date_raw\":\"2026-10-14\",\"date_type\":\"effective\",\"raw_industry_text\":\"提供軟件開發及資訊科技服務\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2885,
+   "output_tokens": 752,
+   "output_tokens_details": {
+    "thinking_tokens": 468
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

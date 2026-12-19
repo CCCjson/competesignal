@@ -1,0 +1,81 @@
+{
+ "key": "ea3764aef549034b82ac75afcf3423c03b5039840a15a35e9488686017de74fb",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0ac93dbc86f3b39de8d85851221503c2801b56d742690e1b6e6d4c76942184b0",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_17_chinese_form_37f5f3f87775"
+ },
+ "created_at": "2026-12-19T10:02:52+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"product_line\",\"choice\":\"A\",\"evidence\":\"產品：Workmen's Compensation\"},{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：HKD 2,000,000\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "product_line",
+    "choice": "A",
+    "evidence": "產品：Workmen's Compensation"
+   },
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "保障限額：HKD 2,000,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1427,
+  "cached_input_tokens": 0,
+  "output_tokens": 92,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtks4zDzQ5QmJygkGTP",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"product_line\",\"choice\":\"A\",\"evidence\":\"產品：Workmen's Compensation\"},{\"field\":\"limit\",\"choice\":\"A\",\"evidence\":\"保障限額：HKD 2,000,000\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1427,
+   "output_tokens": 92,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

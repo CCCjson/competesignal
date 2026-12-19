@@ -1,0 +1,449 @@
+{
+ "key": "8223cf14f94358ad1917fac200092af768aafee2ba9f1d218ed3e93321987573",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ebd77be78295fccf3edec50e0509a9d2b1608f664c199f2f9bd346ebcfd457cc",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "0b10c3db6a9f"
+ },
+ "created_at": "2026-12-19T10:05:50+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 39700,\n  \"tax_amount_printed\": 2382,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 8300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 9000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 3900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 39700.0,
+  "tax_amount_printed": 2382.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 12400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-09-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Business Interruption",
+    "premium": 8300.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 9000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-09-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Burglary",
+    "premium": 3900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-09-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Wattle Marine Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Public Liability",
+    "premium": 6100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-09-14",
+    "date_type": "coverage_start",
+    "raw_industry_text": "IT & Software Services",
+    "industry_code_printed": "1204",
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3167,
+  "cached_input_tokens": 0,
+  "output_tokens": 1283,
+  "cache_write_tokens": 3164
+ },
+ "raw": {
+  "id": "resp_0b7c33246402be5d016b2656fa0af087d0b8d194fb0624845f",
+  "access_programs": null,
+  "created_at": 1797674746.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0b7c33246402be5d016b2656fb000087d0923dc17d9976725f",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb7QGCN8xf-2GNt8zZcmK8TQAe9Tw6JvbNO8MvorZYoT4wOiaaC7fYPDRUaqjPOyrf4ig-U93nDcjaODpm3axxuD2dp6G9KPjLNSbAiD6rH4SUhnU0w05PiT0yDfvEbx3krH45WkfIrhebm6GdgNbEU0dRcJ8Ut2VZefjt9lwslu0fQfum1vh5EFVYeK2clqgPVj2AFH30rxo0ThT0u09jZnMqNa1FqBYUV0vEJNo5bqURTPNUPxFIy-Pknx-8_yZpNJ2CJjeCZ6XDl7HIfXiPs3J0BTHyg7nAcKzYWaTMqU8J6CKL-RhfhawwquU9Zf_N6MafPH5NO8XcShGxU_qsBPanQWlKdvMplpgp0lOyTj7y_gAiNb-gCOIXzLn_MhPVtAPWRlJwEPiQnCz_oNccbIjl2R8RuJ5qpd5QAYm_NmaWRnwX0FOdzyPG4JEjsvek8DSaFoNTHYakmMYRxGRU3EGMGU7XpTOIiikBpjh15bV93Sx_o419n2I_c-sxuZ4gNkbWBEASld3NHb2U4nRpoUYh-a526wll_O_aJmBymqhwaS-vr5vwkMx4aLBJTRdYl5xkN1ZsEpQk4_XFIS8_9h6aiyXSPKr7mkhWNaCqFaA6EOEShbKu9Frgu-K2TOJpXdI9tX61RBTazgWdiIxa_r4lddtKsgK6MPsxlO_eA_ApL30IGLjzxrv55mq5tgalrbwJU0T8kVE-Oz4qmvT7ay8qzT2FaMYJqBQUsvu41mwtA5dipLRLqzrfPiQivWSCrPJ8l8T2_g2ijWJn8wHqWE-cvKF1wHSRd7v6G9VeDeBKL4Ot6RNDyKuUFfujXfqmEFU8RSThTLE68IVC4H1LOvXJ6jpf0WJE4QOGbvxTIFM5zPJvQdDdH4-r6gQCGK0seiRrrd-p6y8S6ikKRQ8eTTHnRS3f_GwYCgF7QBT2m3SH7OWTJrEL5QqeZHb32kKPtN16YA03V8WGKDkksrKbsd3LIrrPouOE-ciGsyC7w-_45xcBMpUWPDeFxJ6JBrk2UmtngbUMEaCiFWcstug0Ceew00iU0t9OvMGcREY98wN3-9vc-bZkq0vJlfm0dFBxpbeVA6w4kjmLggluSkuFnVAipNBV--Jyt7RSZ9NXzbzKJjA5KoZai11Q7QUJqJQjkm_ajayxfleKWDhJpdwEaZZPc4iBUtFr5nN5V_-qDqx8hy_pYp73gDc2WdDX0AUtFOjlphOZceDS1Wbex--iJeJKxbhsUO6fxCIa6foucg3eTIpZ4NEzfz9oxpQlVCqMrbqWeTWQMbnLJJ1swrVvezHdme2dJMGYZCIsIgWPMbseoPCmjmEqIKxwJgCnlldAG-_qwPBhhH49rz6lL82-pdy3hn_zgn_iVUFMCSlcaVy_kjeIePDECb0FM8uXaDQbBAX6h_lz0xANXfdtbJ4k42fgci8Wv8a45kvApgA8REmAPWCUI512ave3PcdR1xf3ozmq8OHHhs7qVP2lTHXOt1vMULuEJZR6VIepWasEgSZ2jE7R3lC6j50p16TRlbSk_tyi7rtc8Op5LbtecLX5aqmv05VTNditmOPumwcGOR7MVZkmmSzhuordPI63uVTspcOU43nQeSY46ix4s23sDVVMm-dRSV5-1lLLTFwf4kIUOFy2Z7kjP9-VvDzGRWhH-gmrrbERf6WKEUGJz49XV0kCWP_1Je5cBC1z0WW1eHLS9esil7twzNWx_jWF0OfhyH1Gk4xu4zyZM9Vdsb4GgjBG-t5y0ZNJkmZP2Wjjj0vpgT--5_32oEc-rvp_nYAk9i8KvKjFkY1_-wMDlK7kLf_Nf7AGDpLkItBLPN3-dpySdZqAT0jy7gXPatmGNvel9OtJxew8kjD8GhtMsrGzTu5uiBy8ZYknAyzLg9guW7vfTwZkY6NQ6C6lJ5AdqBc9VvLG63cK-_EfCAQR2n1MlOhviQt_k76im_kPwbZiqr0CwogC-dae3ZnjrP09yC2L_BGew6DRDNJdU7rVdVQ6h6fTVhMAHKg4WCL_g9lY2x-OaU9BmLd6-1JRmD3CavPJ-1od9xndBnyheqdAjzBLMqcGOAVIoKzCkAkC2ax50FWTziFssFQ223htK0HdxaFtYvA6hb42gECZ9QpcSBcdGZAT9Zkn2mfpeAaoSNtBHHAouPgsNXSLeazuksg5ozFromghs8rMkFgaeSv9LJnRDPnbRAmRE2uvbp6GMkDx4VLkvSGkk4hKoJXkz2aLc2B4Z1rgYxlMH0mlTM42I6TCxBaMALFYcAXVMRGb4sccKMBPXDlMP9sivmZq4ryT2RyI5TrnbDEGoT1DWLaoTol3lykOrY4UZnHeayO2m8ABJ-SkTKemHFIgb0E-fBj_enFep4-S-MAEFP7JBBIEFbWaFYtGlR8wQXfHDEjV98nvbuAm404AuyDvc47X9evLS6ziz_IleNmLSOpvSqwAIpGDD1P0biotXtAujWi2gffrg-h4n6yIHpwYRngEO6a4Ezby6BRTHxPWWti0vfEoVbaRGEbHI0rK4HKgiAl1QPR607F4LvlwTjGV6cnOa5jGEUqwm4r2GLTmIkH7tByPZdraH0JBbY_BouWqVB47GTZBUb0YZhEZlqP3ZRGp2XnvNcelr5YpTfLFsmlY0YbK47sNZ9UVTwlRtUegxZ6u8v9iAQsox5iy2keCHkd61t_FOyRpxXT-so_gueDdreOaubhlEbv5al15YtGa0Yucyi0sd3X1HJ-v7QH1fUnzA-GGSNV29ReMI_ShJstYZjtJmbZlO_NGMxFXRpWpgw4fl63wCT9TS2mxvFTm4Zred3exJnNsqIT7FoTEIIyM0rLXHlK4tml4Uy2zeNL8cPCHa4j_bsGAM7TmD4TWRxWrdCLJI7abnEctxKd8DU6aZSeFS7odeE75TE4nUmu3mzJE2VHOESNh0rDXJhEL5jECvqm9p-x4VWB4Ak9sQlF1pR42MHK5uYyhZO_nwnZujmgS67jg2-oSbC66AcHKsm4NnzhfoiRqDBrmFaut-tAo7FQU-wXRd9n-V8N0SHfUiqHlnrhh8_5GKXk2StHwAlg2NTIf3KFnzeENp21FQkIlRZyjkQSg4pg6g-fZRnwxno9hUMooDtHCm0_plAs0RRETyhLAXU5YdgeZ3p9TLjgRfSf3elAsf1pZwgjptfi99Nrh6O4MPgz7IeD-0DQwWV84hONpn0UaDr4jB4xYBxr5guNFf1hX2-CPSTeTTXWpsrQTLmn3GSAAH_ThtK1rMEbU42jT6N6XbU4WXdmVcH46AnuLcyQEvJ7YO9A5dnSoo9WpmXtFbqivbFoueTGSKatldtS9aV6E7biYRyq89jeoYiiKy6akgKkPY0xEjHhQAbvWFVQgCD96S2iiS-spw-HhaLpJw0KuY121UyNyVt0UdqHZ87oGvTyjDQMUeaW2tEl-HMSS9H7wY3gjRxzCrea9sfmKHtm1o-t3RAuK-5NzuO8ScEJTERiv7Snyta2HWsxLBgnVWWN2wK04a64SjRMobL6s-NCyxWRTy6jyjkrce6NSsYE0HPIYz_uWu_APCF0yhOECccEpP_fUn7axVvojHIEFgLovcSwJe0hwW1JQROHoxGAcfUPUCKiSscTv261bihfhHdVGJPKByI91UmkN8uppFrsqEfp4UnEHFxKAOsc6Cdb-h6LbQireuLNP57SFKgFqw-mquGxhQQc1ImbaOOvGRc-dX1hePBBCc4U1SB6-zI19HlTADaRJ1BK8gemNi09kbvT2OSnNDy4GFzSjoGwOrr6WWv3onE2-oPLwdXOrSlxGUt18uYYqT3le5QmdgxoIbUk3iRbM0XcccAgehs3RLaA9xSQ3plixQ2r7wliZK6CtqCigJVp4q2r-dhLMRYz5ZgUGVHLUpn00-9gLGIc8hjQhCaLGqEgHxRNhOF4VzF-4IPMtvz99HLclu91zO01qSaiavLWGV5VAaIKUO_738Kt5dQw10kTfnChbnJPnuwdjV3U9IircPPPbEGcZ6jKGvYGQ9QXTpclFSGEKoHRMfg8UQsEhlJTZYYMTRchjaNZlCzL42gbxKtrzoD-2WDkCf9BiWEXnR2FALnYW_Z-XaZhXlgMh0gVTst9PSutzkcbN3cSzarECVP-woB8wkdor0TL1khmy7XaVWNsl2oGJ0OTALeepjQiXIuVB_7LpBcey6u2maje6kF1JCOKtE9vCC4YGUdKHzhX8AGDanbr7Sg_JoVcXSaMXRy3Fn_W-RzA42d6TnF9kCZyVugTpWOb192V7wqIM3WDeQMLbz5__vjnv5uJg7S8e67zvMYnLvk9UnRrRBV29PbyTKxKciUldGZHrLYhJ18uwo-O7tksgp3ZikrGH4et0o5SM2oKAfXFM1QwcytO5h5Pnzn9g3T53WsV4ZQUzuOXGKsTn3_zzvrnC35CjM2HgzGfSyD9JDUh9H3BZ3yotzV_2qud7r4h7NA2hEyv80ZfvPBnofWWb4gWfPJ68bufGg3qQaDDFrojxNcUr5MKBHXoBA_u07XNdCJz3dkgEF5iKRTTBNZdE8dOSKCtpN8vdPjV43LRZLWP_O0zjDZF636oHoi7LV6lxyl9ximqsErEi4biOuEkGiW4V-C9SHtkTl3QXaKuwSoYjgdFaFTgVEzLHPjqliSqz7wTukQsm9sZRknaOdrT6fAlpTb_Z0GGqb3CoqxFvLxUucOlN490QZ3zz5cyR4wHl6WFE-HXv-SLSbXURCmD8jcH5GDJjV2_A9CQJ3EX0VBfy61xK8ielIzDfkfljpF5SsSyRN4Kw-M3tg9kWAXriPVfDuEs-Buw4fMYfPWxoV4fE80YL8G3OcGJYq60uM3Szc3xBXnJf_g6iMDxS73KI9_IT_twP0BrWRCZmR5xjfl2fwx0AZn4DNruIB68QcmP_iHBU1UukF1h9mRy32QXmsTM4As5DPRgnzthFu80lr6S_tqeGdhphRb5IBztpXoCjOOpSUHs_Pd_jQAyBxIX_jUJzv9b_-24c8jhh9cPlGgMCPuMtPFet-VZkT2_5n5pj6ofExQinUOGae3dT0anHWqx3C7sYHZxRNRUSU0cEA9tAzHA8VeJFmWLQmAunn0nTL0as76HyLlyOlnsgUF_WlgCxmX3zHldVnDgxtRacw9t7IXQ==",
+    "status": null
+   },
+   {
+    "id": "msg_0b7c33246402be5d016b2656fb089087d090d5ba8219029856",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 39700,\n  \"tax_amount_printed\": 2382,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 12400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 8300,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 9000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 3900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Wattle Marine Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 6100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-09-14\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"IT & Software Services\",\n      \"industry_code_printed\": \"1204\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674750.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3167,
+   "input_tokens_details": {
+    "cache_write_tokens": 3164,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3164
+    }
+   },
+   "output_tokens": 1283,
+   "output_tokens_details": {
+    "reasoning_tokens": 208
+   },
+   "total_tokens": 4450
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

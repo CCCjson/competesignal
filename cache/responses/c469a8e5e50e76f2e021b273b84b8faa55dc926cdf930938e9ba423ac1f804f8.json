@@ -1,0 +1,100 @@
+{
+ "key": "c469a8e5e50e76f2e021b273b84b8faa55dc926cdf930938e9ba423ac1f804f8",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "0fabb9d2775e04548ee417b4d2204d2f778200483f7a9b00ce84aa83aeb937e6",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "c162e9218df3"
+ },
+ "created_at": "2026-12-19T09:35:12+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 21000,\n  \"tax_amount_printed\": 2100,\n  \"previous_policy_number\": \"POL-AU-142765\",\n  \"visible_refs\": [\n    \"Section 1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Golden Phoenix Imports Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 21000.0,
+  "tax_amount_printed": 2100.0,
+  "previous_policy_number": "POL-AU-142765",
+  "visible_refs": [
+   "Section 1"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Golden Phoenix Imports Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 21000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": "Meridian Risk Solutions",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1941,
+  "cached_input_tokens": 0,
+  "output_tokens": 337,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T09:35:12Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 21000,\n  \"tax_amount_printed\": 2100,\n  \"previous_policy_number\": \"POL-AU-142765\",\n  \"visible_refs\": [\n    \"Section 1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Golden Phoenix Imports Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqMBCqABAVjVB3tQnm0r3VhkGEuqnhLnRo9E4s5btBjezh3DgYzYC9hd6csxp0Yuyyo/ZJhaRX8gShI6/3QNxuxAvC8CH/94IKxuau5W/2Rmem2ALoy0CNZQrnj6lSe7nJZyFHQsJNZHYSfaVMyOZfc2gZrNZi3NBP7zafQ7eAoi+jRXpeJkNjDzjQY0KadZSYoJkZes6nkjp7kN/s5pAcbz3zWMIA==",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 21000,\n  \"tax_amount_printed\": 2100,\n  \"previous_policy_number\": \"POL-AU-142765\",\n  \"visible_refs\": [\n    \"Section 1\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Golden Phoenix Imports Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 21000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-05-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a group of casual dining restaurants and cafes\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food & Beverage Service\",\n      \"broker_name\": \"Meridian Risk Solutions\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T09:35:12Z",
+  "usage": {
+   "initial_input_tokens": 1941,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 1941
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1941,
+   "total_output_tokens": 337,
+   "total_thought_tokens": 0,
+   "total_tokens": 2278,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

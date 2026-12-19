@@ -1,0 +1,100 @@
+{
+ "key": "9a8853b0a8f023a34e2413ce5cc919c2664f90e4c0e28714fe234ade7c150675",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "48a148d833f5784589e2d9873bc339a05a2cf573fea4dd552e9378f1572bdf9d",
+  "phase": "bakeoff",
+  "role": "candidate_rendered_degraded",
+  "doc_id": "email_555e6d2b9a4e_jpeg_q20"
+ },
+ "created_at": "2026-12-19T09:51:36+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Summit Hardware Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 9000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-11-12",
+    "date_type": "effective",
+    "raw_industry_text": "operates a group of casual dining restaurants and cafes",
+    "industry_code_printed": null,
+    "industry_label": "Food & Beverage Service",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2957,
+  "cached_input_tokens": 0,
+  "output_tokens": 638,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAstpTaiaRctrHEFMoJp",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS2QsKEAgkGAI4AUIIdGhpbmtpbmcSDJQ3LI0qdqJ+0Q9W/RoMqoxrQIwIuz7oucrbIjDiClVxUcs6+0wbXRu5ET/DparCUl6/WI/4BzSQOMLteAjuAhuVKEwLx3ab8E1+gO0q9go8Du63cRR6TnNHmqUSXzkh4SKJ7D+qxKKI47hMkXeOfWlmg2RBEtBcn7RIUbvrGJaXF1kqCvMzkIHGZEke6Q6ZASiykBBoQYUqC4KQDEaLZLd8UVsbP/r7xFb7X7s/fr8Egd3FQLEPJ1PjV6aVXOpEukaG9lfcTG+N08iyfg+UVyoa7+fUrnU8awkr8ZzaFfWdB6pNSO7yBQuwDwbwDpQ5XV29pOD11aX9ilIV4SWIYJXQhLz35dGe8wYNYpYjwUdnVx1ztfGkjcJFdFOmoR7jNUomu3umn9NGYveKoHlWxxG7S0A9Y2VIUZXNNcuAP6SRB8+NlpcdldYMH3j8yG+VRzLzMcVG283zIBxkdtDQAntrh4o/Vv8U/DSZg3YHHUApTJTjjxrab/sp2p8q0k7DFF90iNDIirZ5q5NgSqPC0bK1nl/e99Bvoru75RDXm5MJZj09vjJjtjLFtCKEmRQXgH6m7a1G0JXB2V0VaMRA2IcN0/qj9cn34O/Ugh8qkTYJ+aUwBwVv3ojKqN/HqVCVC8w4kIybiKoedhv1KWFIeQkaoO9bqzI1P3ZG6azR+IhDnAbWU4OY0Ne3c6nj/p6HT7fFGHE+9sHS2+AZKLEYAVIX8b11E6/halTEkNreUraX0GegpT4/2lhIu1dYvR+ZXetNNE5JM//snyPTJW+mJHsBgt8oNpCZOU6t5+Vb+cL//VsDyzWZtx/Gnn8qlHspdOkMayYUbJeAETbJv/neVdZnGzT8gsz+JO0YYeGnc1cQna3eGu4VN3RuXav9KD5m8o3VEmmFcG+mC6Bp37HFwQ+djABi+JGGFhHrhGr7jUfrolZ8y6VX4iUlTQcS24IT7c9+UfjQ2Sq8UIfhEc1jChN62hkA6VDEqIPQAEAcUtpaKMHpfoKuP0OFuTH2H+xvvrC0edSHFg8v8j98fZN+bERi+77IMni9FtXNZ+XdzIPtTK57nrrDny7zt8G/shtUNGZ7qI1Uf6CLJtUbHKXVFU5hUF8BzLBExYMThj3ks7t0dmfkuI3MNwz6MAyidLMforWkNiKzC7823JzrHvEDC0cblC4LckSb26UMzoDPFRRwCeMN/JUZ6Ew96slk4U1JFNkjjb7b3qSPv0dVKJupkPS3N6gR7eseszKYuwQRpkQ9ZIqC6zxjz27y3aNgNmIbVYuh9e1n5nWA7hrn8ABkc97P1eUS2MQ4j1E41IQOfZwRVDQANchhMNZJ6w/+2XWGQMaf1oZ6YRi0f2uRSpuRSIuWqKFrBLBRCHRjUyHIeBSrEXygGlZh+GJf+RQDzBTVOYCybCRlT7uhsmlaH22yluv1aBEY3TN33YPKObfIwlKmKdS5VyEhLiXKJ6XKxhngm4cY0H3Bv0QPAiIeTNEQ6AheDHgDQMacilW5CqjhARTQXfP4B1p1bFTVQaUIfZA4OUg/MVK2SH6pq9ffmJdm0ZfDe+5XscVBkKazm9/HPPYLPNhv67HSTtiG8B9NkZp7z1njN7Q+IqQudHo4SepgQeXk6r2lQ7Hc+OFHIbibl7Tb/HZSDvq7cL4xc5IGA5srmVRfkLqOWwTulqNr3sspLyR0/GjAQwR4YKTkgavJl6ahcwimAWzpjQjiWzBF3h361oJN9YFnrt5/U34eSHlcn2UMyy+i9g2T0BubfjKEDDGZmWjepR7QW/t/mIxsrm0ptq4eUA0wSmArf/KC5v9qLczsCO9lqV9OkNzofkrEqLo4xAFZ4FMC8xjOtnMxNWZIgd7FascVd24Ms2Q+NfZO0QhsD2DQxmBmFNPbm5VJHCykscopZGIojUb4lkqGbE9ulpzO34IZU+246EM2zj85E/G3eB+vym4kL3cE8/ZuhxnHCE3UScoYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Summit Hardware Holdings Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":9000,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-11-12\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a group of casual dining restaurants and cafes\",\"industry_code_printed\":\"\",\"industry_label\":\"Food & Beverage Service\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2957,
+   "output_tokens": 638,
+   "output_tokens_details": {
+    "thinking_tokens": 330
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

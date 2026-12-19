@@ -1,0 +1,100 @@
+{
+ "key": "86c2bf8ae70076b63fb84aa8b6b43178a03404d0e4544b530625be6ce0503996",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "17f2735d1e17d755b1baef59f90863c8ef67a9ee410b2032baedb42d03562195",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "e86196475cf0"
+ },
+ "created_at": "2026-12-19T09:53:04+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"旋風集團保險\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Silver Apparel Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":11600,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-06-23\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營診所及醫療服務\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "旋風集團保險",
+    "insurer_name_en": null,
+    "insured_name_raw": "Silver Apparel Holdings Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 11600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-06-23",
+    "date_type": "effective",
+    "raw_industry_text": "經營診所及醫療服務",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2903,
+  "cached_input_tokens": 0,
+  "output_tokens": 618,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1HBLeAF3YwGtdRNrY",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"旋風集團保險\",\"insurer_name_en\":\"\",\"insured_name_raw\":\"Silver Apparel Holdings Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":11600,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":1000,\"date_raw\":\"2026-06-23\",\"date_type\":\"effective\",\"raw_industry_text\":\"經營診所及醫療服務\",\"industry_code_printed\":\"\",\"industry_label\":\"Healthcare Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2903,
+   "output_tokens": 618,
+   "output_tokens_details": {
+    "thinking_tokens": 339
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

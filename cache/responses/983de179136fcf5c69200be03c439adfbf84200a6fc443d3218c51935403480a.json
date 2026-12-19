@@ -1,0 +1,100 @@
+{
+ "key": "983de179136fcf5c69200be03c439adfbf84200a6fc443d3218c51935403480a",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "941a18ba7df9d745edfcda9df32d08973fc81555da78ae3b344b0dbc6e8ac1fe",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "340e6de5e9de"
+ },
+ "created_at": "2026-12-19T09:52:52+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Uluru Sunrise Guarantee Co.\",\"insurer_name_en\":\"Uluru Sunrise Guarantee Co.\",\"insured_name_raw\":\"Ironbark Electronics Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Uluru Sunrise Guarantee Co.",
+    "insurer_name_en": "Uluru Sunrise Guarantee Co.",
+    "insured_name_raw": "Ironbark Electronics Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 7700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-27",
+    "date_type": "effective",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2904,
+  "cached_input_tokens": 0,
+  "output_tokens": 667,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszPGvgrZWmaUMcmtG8",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Uluru Sunrise Guarantee Co.\",\"insurer_name_en\":\"Uluru Sunrise Guarantee Co.\",\"insured_name_raw\":\"Ironbark Electronics Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":7700,\"tax_basis_printed\":\"not_stated\",\"limit\":500000,\"deductible\":10000,\"date_raw\":\"2026-06-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2904,
+   "output_tokens": 667,
+   "output_tokens_details": {
+    "thinking_tokens": 360
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

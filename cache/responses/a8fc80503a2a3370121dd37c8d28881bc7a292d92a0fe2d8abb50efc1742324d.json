@@ -1,0 +1,102 @@
+{
+ "key": "a8fc80503a2a3370121dd37c8d28881bc7a292d92a0fe2d8abb50efc1742324d",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "c87801bc81da460918874d7ef8d938f385bae89bed3996d6a4c8bbad264b7e0b",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "01f0ca3df314"
+ },
+ "created_at": "2026-12-19T09:53:03+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"DING DING TRAM INSURANCE\",\"insurer_name_en\":\"DING DING TRAM INSURANCE\",\"insured_name_raw\":\"Blue Ocean and Brothers Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"01/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "DING DING TRAM INSURANCE",
+    "insurer_name_en": "DING DING TRAM INSURANCE",
+    "insured_name_raw": "Blue Ocean and Brothers Ltd",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11400.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "01/08/2026",
+    "date_type": "effective",
+    "raw_industry_text": "operates a logistics and distribution network",
+    "industry_code_printed": null,
+    "industry_label": "Logistics & Transport",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2705,
+  "cached_input_tokens": 0,
+  "output_tokens": 700,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAt1Cu7giZJMMhnMGwYj",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"DING DING TRAM INSURANCE\",\"insurer_name_en\":\"DING DING TRAM INSURANCE\",\"insured_name_raw\":\"Blue Ocean and Brothers Ltd\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":11400,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"01/08/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"operates a logistics and distribution network\",\"industry_code_printed\":\"\",\"industry_label\":\"Logistics & Transport\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2705,
+   "output_tokens": 700,
+   "output_tokens_details": {
+    "thinking_tokens": 394
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

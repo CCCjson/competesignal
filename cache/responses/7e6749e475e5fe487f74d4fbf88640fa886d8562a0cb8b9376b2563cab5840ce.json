@@ -1,0 +1,386 @@
+{
+ "key": "7e6749e475e5fe487f74d4fbf88640fa886d8562a0cb8b9376b2563cab5840ce",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "15012057da89c2ab76bc36a1f1833c71800c3f0603c501d6ae8f387f79b51c5f",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "ec61b9dca49e"
+ },
+ "created_at": "2026-12-19T10:05:47+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 19800,\n  \"tax_amount_printed\": 1188,\n  \"previous_policy_number\": \"POL-MY-102581-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Silver Moon Supplies Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 11600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Silver Moon Supplies Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 8200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 19800.0,
+  "tax_amount_printed": 1188.0,
+  "previous_policy_number": "POL-MY-102581-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Silver Moon Supplies Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Property / Fire",
+    "premium": 11600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Proton Drive Assurance",
+    "insurer_name_en": "Proton Drive Assurance",
+    "insured_name_raw": "Silver Moon Supplies Holdings Sdn. Bhd.",
+    "country_printed": "MY",
+    "currency": "MYR",
+    "product_line": "Workmen's Compensation",
+    "premium": 8200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-17",
+    "date_type": "coverage_start",
+    "raw_industry_text": "Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2460,
+  "cached_input_tokens": 0,
+  "output_tokens": 716,
+  "cache_write_tokens": 2457
+ },
+ "raw": {
+  "id": "resp_09a82f5a0fbc0e75016b2656f8712c87d0b97cabcdaf8e335a",
+  "access_programs": null,
+  "created_at": 1797674744.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_09a82f5a0fbc0e75016b2656f967d087d0a913d8a17d934bad",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlb5-0mccJQuwoT0Qkhrytjt3-81G8tQVCAoaOzMKKwpEfcWmMO-z7xesBMiA02tWKy6ZYwIpxM4JOnCuFjZVX_YAQfOx5mo0bQtJxXZfex1wDPqPebQ5RCyC_AMabFSO-vzuD4Ucba9hj6FmnsY-WVCujsu-YIw6hPjH7toxNjkBcwm7T8edc49Qq5i0QCgPOChDb_rU5WRYNh7DjsuuiZGB9iaQ6WFz_mqUkjmTh9wsE32QaVsEib9vfIrVA5rVIMipNVaZee_URO3GUo9bLVY9cFHezUn-DsLuaPZA_flCCNME4L0sTvREY5HzLAuPfrWJYDi4SPzvGkjA1v4fXSLTa4FCZPo8ujizJsenIacqi0xEmap6x-3b77BjvP4bG48LEU6aYlpB6MA4Uj_2QuPf20m0FGJGWdTW3f1HktXYJH5vGQ4n-__0IkUH6Wo34d0XGZU6-hj-zIuSuEclffuiyu5cNzi1uuVvfFEcWRtx60jkYW-TUBN3b7FO2zonMxORkG-vKF8OR3j062nLR5-_Sm3AlEZLPCn6kdOsUOS9aDkSfzAF6q5Y9R9NwmDxF07LiSrIENrvCM0jiG2JED3YOMBTi-XLkKJ-Z4CJt3Nnu3a3-n6IaiDYxE7cdWLcZWisiz9IMY-1RX7U1V5YFzbKaAboEDGOjW79wiO-EcNp1G4QT9JepKAsYI3uNhpV4fm-PC9LRz1xbtXsuifxHxWplke-C62TyNDoG3knlSaIOws7fbAW3PInTq6V3NOfZgx4H9QVrobMBWTUo5coQYDCG5BdIA-O7_WfIxRJCsOzP2Us1pbITmSgqBR8Dwjzh8QgcE6wAP2yyTZHWOZKjdfgem4w4QFSxGx7q3pHlKsvtfeBwyHon6s3jYpqd1XgwYhUjJn0AKZBiEnl8dFh5dHWCCZbEz-4UDEp5LHZ1xK4PQaRuD4ZcgcKb0-RhlLDRxKo1a8_xEjoTyhXIRkpuf_HBsC08xMjQFunCliUu6ibhTpFx7bMyP8mNeY9-gli3Di7lg5EmohhLUv0KrBhDU-pKJgmi6uxBID7Ai0SgGtRD2ZFqmv5NP1-hu6s36FlOhvsBYPLoLuMjxaaz1aL6OqTVB2v-3sJRA9YKysLbFw07sWqbua7WaKnakrPo85xVAI8sCrX4tQi-KhNSbJ7SN6YZbPr2IN9tDBSofh9PO511rUdg-2A3heSrQpaLiQK6AwLRRRabjcQNVZSe34wBim72o0CqxxHiiBV41epERt3rVPUyayRgiGt34IJxHugnLdDtzBg4kFiqdZewt3KFiVjIfV3PeGXB1IXGusH5trTPeuEPU2C-cwKwC7b89SafMdOninIujydYMl7M4LnhXRKZIbex0fmpKbgWNQd_z8n-FPpkHlfBDWH62LX0OtsXIai7TCmI_ZPL8Qy7qWeMsRs2SkaqUQbhCjkSzhQmg6w-yl0Fs2h3Wuhp1iwcTPL3XhHzxv-f6QLTlIIHN9X5woAPRV63UqzyuNq9c2F6SmQpdQ3TkW0c2uXCuZfOeJHqMqq_8SvfJveSPnOqft7w2SzH0Axwg29tf2jLpbVdQByFLpdMvWX5CqKL0TR9H-kMH313yB1DVRcT8IHskNdfsVAPT-WMihrzbph23P7Yon5wTjiiKfP38uM6oBMPQjcX7LBP9B1vAg5Bee6hBBzkos7DHIYTgXp4oi4MNi-tvulO8eTVx4PL4u3RsvF2Jov2VyuyfGQm6ujf0b6OejBDilqR8YxHMdtGUL5T2KFXVTQl08ETVfWeLGQrYhPX4suEJy8D5wn_34WaQ4vj1bme1FYIpL27IZotQvhSCKCAGrNvSPcvW8NyNwlUjk2kKk5fdQjVDE6exC6gK69W5ParOdGZMvQAxVSuwk79dSYc7fshDvwZRiof06fRPQvf_hfSXgvfDyWIEoNsjkO69SXcRLo3d5rmDjkrfTc40Nd1VMmDN90Qf8NELjScCvaQU6vhcpTZYYWjkEtc3HW3V56qMnf7aRpX3QXspyLxjqzX3SoIDAFuQfzUnO6_DzzGu-bhNRm7lVV9fAMWfj7JQWLP06-YWFUu6Q10Z846oYfqUZUvqdfFFxzYZ55KAcwjnGOtGDqQn0VyXSoVnwfPHtLSWxC-MNbx5cAvBy_YZqt-0mqRj7UE7JSuH5FMNHQm3CgJLmXCxpclgN-NokDxGac1SHQB_65ODPfb83KSejqT3DWQq8TNThfHV82fYaJY8LOyUNhh8ktJBFW3CW6mCVsxeLFbYnvf5DXgl2wYNIZMOSghOPRE2pIcy_JG2OJ-eUyRYUt-b2VIfGurZtyV6H_ajwUOy3XFW1iFOX0YxaDJ6QbbCsLfTMbOs5mJHOu59nTa0QsRM60H4BpuLJbHwEeSTM4AkLNvP5wZroFRJSi5IZXpmhn18WdvYWPdVgjNU7mDOLmmNXwgCt24AjRRqgIMMETP83rq9sn8sFrjZomXcTOwpjIzb3MZtFGWb4T3knKJUOiGov72HorCexs8aoUAWKKKjqgGDkLMPDqkA_LdS4ix5mQMzIj9r96MYBZJNRs2b32PEygC9tB1Ryw280LTZmffre0QyeDF2tVbwfFaFtTXjwFsdCbU3wfqlRohV-ZqQBj10PxN1t5gW3WM663bwcWMdW4fnOkcvyucaPkr9_mOpMCtrZDTY6T3vLvev5VC0PfIio_LKYFXG_WQ8p5ZhUy1nZ-aWBBXLNnTwrrLZXmdt1tyJ2dFEHvRBMiLeN-JHlCcTFD56k5xTZg6MAUteuwFymtA1CcKFljTf2VrMMJNXhpvXNWrIM9kN8Puh7UZZn1-KRgpF11S-nECWygdaUDH3nacpEDghhblG-j2wJnTw1gCW7uZiRnLxUNZUNmQIUE9j1FiRDNtJCHZeqb2HCiplQEWIzQmLz65Nu9jgnW3NkXbO0Pq0Snn0Jtg9jVPW6G98p0FDtPPdCLa9kDPzetcqHZaoFj0Rr7pqVGbeuHyScoNbb7nOXKoccfkACPNZt0y0Za4ET6V8oleEF6O9KU5IIlh18KwZwbJgo6TG6QgEqgljBdrER5GpYb6CgUfliYapw1tzy24USK8r2Jz1K0WL6W0GmSAq8ttUuoTCfIIHP9Oj4xeXpE2EdFxIj2ZtQtQ43O22seKmsESG7c245zbFVzyXd1CkAAK5ej05Rx2EqzXqB8xvuEjnjyJFcpjAbzfQh4W1Q6cqL8Sq7mdMADYeLXzkKoRV955ZtLZ5R-OoQMi-Nj1OrTX6af4_tMurpXTPCmDDC2K7sYXTJM39A-EUBqdI42ehmuojN0SP_ZVi1XJrt8E9mZ-JyV5KH8rF3RI6nwl2rnnknVe6fyEmsNVTl3gdHDok9gzdE1_LqvFaVkUjVuXkQOPPLKJBRo4SdDHAOP8aug49K-J9ovz2z_ynMGsfwi5fyUmMkQi7aAzvlSv6ko9-Iatj0ecPtLoyHZ2kxu4iYUogqZ-YF5nwTOr3QQ7V6AND9NiJ-j_ohYG98EDJ8wB-Gnn2F36DqfRD70CBi5Dhtrnz-oEbRe8Itop4MrL5xXMTyhRaQ_FT7mLRQyaXKGuVk9qIMkd-kKUoKpP6-fo-jzOPH-yWxigaP5oB-CwlkaHW9NpxYlbzN4bfPp2Gp58hp_3aNE6-Rgj344D10J6YhXVrXYQ9xr9kNe3J1tZUa5Xmwjmz_tO7UEag7KZjTOS0YMA8j93njEw6txvq_YLJDt3zPaAQ9pb524On_od8KODm9mXFSc_LmMFvmLBR3PbmXQluqmtyPGtuHNREloZptzwiL2NFSrzev3HCsqStCCxKa41qhW8ckaDEyXYxuYHEqhWF6xfTV_bu_4izZyYNkWSmIOtUKi87FlvxWt5OTrsXnfE8C1COxuGR4AYgNDwnRfhpAH0g1fbszoYRFto1p9EP-C7f8G-766vvwT0WP8mCrqWIBilhcngTeJBgiigVRX7zBySetcncBCXUsVX71VgcE2Jh4N3-LS9P-PMXUVAE14uTsAwA3OGxKjEP9W3jaiyqJFGgJBKe6b5I3wppDZgR8bzUwhW2t6RqJQ0VTA5UIn1_JavzAD7TmFwVY2qD94zfKXHCu4wdey59Z0YPLnlJ9h_AH2E8WGBVJl27hOVGcB3NYnGiNjcNxh1zD1vBf9N_JsuaA9AzOg4Qz-cD-cWFRcgdyPIdX9jX-cIVo_0EewToAVvnYMAh0VRNg9jzINgZSW4WGVWydiBCXHcDZFI-NOlEViyCQsQK6VEEA_1ohUmfPDbJSY6xdhqD24aDnGZ_2js_CfmhtO9mZN2TyYmNCWzjmodTk053pSY9M44jHSjoWZYn_nYm4uKYBXgBlZVSGsLxYGOQqFpCdCXGa3kKGkDeQpMOT-ujbLFOyHapvNrZn68qwKhc5-gC-89TAknicpYCe28v_wrNBu-QxwMnT9JeO58qRMpVWUPNek9M2MGm2paCyF0FO7bGlWH6fMrk-PCAfbBRb15FS6dvR_G4q1T5FTh3LNrjOeT1RqCzHmkM_ICMi1Uxd2y_Wfd2d_tgPXsBPqhpJnHaOvOIdqRjik-qlHv4Ex_X30aRu7-6yzYjS4Ren2XCCM-lwGkwn6hcE5-xK00k4b6ZG_YEgUnZxApji789yNDO4LbKbylNTn-CPF37uC0XKhCQbqpBATlcvfVUpJRxGV25QjXEMJC7tJZ0swsGVe1m0eZhjzwIjN3M4jKyibKHkjxg9ub1KKFpDHuDk5PTRAQ612WmKfCNGtxHmJXZ1Hh-4VJxKyI-VYytEbcLZl_dh2whuZi_xIht0nC9ixEEeq7ztPAdYgG7fUDnecoXb3G9H84tbPnK5eO2MEUJ65QBG-ZhhsvcsilqISlRuWT8YSnKrWphLGlv2EcWbyv6TCCLo-EpTz5fFcNbG6ubULTqZWsK6nSTwi7uKZQ0jaaCEtoluyNpLY14jdqmrR3EHxTDCJsX07VJolzqjlILvW1D1gysgoZxaxdq_wUsaT62UPIRoU15iJ-cCsq2ow_xHnbuBOiXQi3fcJrczlhxYaaEJbgc0JSDkjIkXFbXHj6PDT1VOmPADSIVJb9YzS6zkwzPmmGuaQ7ylaHrNjnxgdMXRJuECZ7DbQaA8oy40WZwG",
+    "status": null
+   },
+   {
+    "id": "msg_09a82f5a0fbc0e75016b2656f9737c87d0b5a73dc8a69e4e8d",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 19800,\n  \"tax_amount_printed\": 1188,\n  \"previous_policy_number\": \"POL-MY-102581-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Silver Moon Supplies Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 11600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Proton Drive Assurance\",\n      \"insurer_name_en\": \"Proton Drive Assurance\",\n      \"insured_name_raw\": \"Silver Moon Supplies Holdings Sdn. Bhd.\",\n      \"country_printed\": \"MY\",\n      \"currency\": \"MYR\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 8200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-17\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"Menyediakan perkhidmatan pembangunan perisian dan IT / Provides software development and IT services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"IT & Software Services\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674747.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2460,
+   "input_tokens_details": {
+    "cache_write_tokens": 2457,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2457
+    }
+   },
+   "output_tokens": 716,
+   "output_tokens_details": {
+    "reasoning_tokens": 208
+   },
+   "total_tokens": 3176
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

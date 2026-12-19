@@ -1,0 +1,3 @@
+predictor,offers,out_of_fold_mape,ridge_penalty
+"ridge on country, product and industry",371,0.08089521394,0.177827941
+country x product median,371,0.1664443569,

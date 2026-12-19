@@ -1,0 +1,428 @@
+{
+ "key": "68ece9d92505dcb844286283dbb708eb2f6a92c4709bacef6ee3978f5cd0ded5",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1f3946d5917b2bb9d3494769bad052bda4df4089cdd0a4e406650ffcb8455597",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "4a7f3c5ca476"
+ },
+ "created_at": "2026-12-19T10:04:59+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 61500,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 26000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 61500.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Landmark & Sons Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 26000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Landmark & Sons Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 7700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Landmark & Sons Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 16300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-06-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Ding Ding Tram Insurance",
+    "insurer_name_en": "Ding Ding Tram Insurance",
+    "insured_name_raw": "Landmark & Sons Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-06-09",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2922,
+  "cached_input_tokens": 0,
+  "output_tokens": 1063,
+  "cache_write_tokens": 2919
+ },
+ "raw": {
+  "id": "resp_0f6aa797a31019e1016b2656c7e53c87d0b51e6d04f0d27d17",
+  "access_programs": null,
+  "created_at": 1797674696.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0f6aa797a31019e1016b2656c8dfa087d08270069d0a384038",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlbITFQgSeln_kS7HabMb3plVc-kTDdc1iiHZbZxeuPBvktmB1ELNk6uNEcusCdVlt22VQLVJ2Vrxn2ogHwrZCXZCFr2Ig-KFk_Cr2xDxM6CaAuzBUaUq6XFtQUfTW7j4lKkv0rhmHqSlsgM2T4Ss-bE2n1UGcfFOaDQ2m_dRZ8E57ku36AFXubaztWPxWYFIa_Y1gv9Gh9_l2XZZLmWrDFqu7IUPNz8HOtYMhrDMfn4YSIHfTQkA4t6ev5InxuNncGg8o4QJbdO8MpU7pTCGoKc6GhG8oePGC4VMTTpazNPvvYbbjtS7O3l7VuWK5Qy7Pli8pAd0vMEYtYuwsKbgBuvy4lvNRMrfF4Ej2DFvU9m3GlyNT_Ml1zIR-DNNLDSBOlp9nWfCHzx6y0_ZvE5mDW2JOprGa8WAGTqN1bN_DyNFoqEa-xmfEWx7Ms2ejYSq8sCxAo6y7pme3Bfk2hYXWYoAR96QzoXUvz-UkhgZtE7JIXIxBxSgosOb4XJhPmq9twb9ArO_6s4FB6OfIybYwgDOikBUkVwgrD2ahMKDhwI1GxW7iatXl_97y72PvpnqXkRv1E26R2kvJTF7Q7BOAoGpjonA3my7H7DAFL1J0vMhuzfaBQYTsG_RjBwiNavT71qRNKBH1F8mf_lLF7cVPADRMT30_jpY-B1NnJhq800XoIrZL33JfG7xPxKY12IkEYguTm2nuRl_Z0cDGDYLx1DIBkRIkg_ogl05fJKM6CQ6CJ-7UpTc2_1Nc-IRTGODvkhIGeGzBp_xerpg047D5Pv_0KjseOw00cGo528qxYGO1ED6PdIA__uxucNHbADetcse5RoumxPctunO1pEjmmdtL9O70eW3CJxK0Na0gMi9bLabrtUjU1XDFo8vmPpyw0VKwwnPXffN_X_eGAlDfORy74LNvnlhcaQ5O8M_cnS79zC7A_wEmI4WuuaC2hJW9M6yjY-pbWiVwPMM9j_w7-Kn9N_zCqFS8UT-B14yMMMbyoaQWpMCtvX7NGXqLo1DjagdA4Buaicd7n78F3RUtMqb0rG4-eswC840FeznFyJCbpwad2b3NicPK6UPUlBFKwNmJp461TO4BpH98sGkIHkN9IHYvIaEfw7xy6EpzyK2ohl3AWYo0ac_lxl7q-J1OaZP59Q8dBUMAmM1IWFrjnZwDBvbV3gNSjbFCHSrXO3FVjiTWxQ86vRVctHbQoIkn6FIxRsD2EaZKLgUjHsSSam-mGE_FR45mdUhNSToujQ2JPM5R4xnrWzHDshtT0ZIS6sbgXfeZQ4h2TvolkXKMQrmhma4743g0SrvrHjSquW-f8M3QlVyWtMoV6GU8EoMlArsXARTixzs421DoXlLKcWPj7W0yTfkpvB9CE12MMPbqGNMutWKXA8HCFOjB2_aUQLEQO36bwwQOZw4tf2XBgXW-GnCW1pmAX6DoNz8DP-4WmJxi8bqDhC9Z-4V81UKoTNroA8gsDwBaKbfmrjKuOkz0uDEPq0YJn4JTFmTcH9MTYzxU-eKVTkmdWQB47EIM3rlI9Sl_spV6fS9rrkVhVqBCp5hgMo33xZZcijoCMrMHMGzlO4dssGzXBVDSgTtytR7ZdBHwpqNe3R-QBXePOgLCB-MxFynu1_VfCcGg3wQQLBWcCOUC6TBOvmBXz27K8Oob7gYWKU9mTbLSo5TighSJzGARkVTIK2b0UEZ596Sz9EsUoLboBO1aoXSIjSDajgWz0a1RmrOtCkcxFNtwv-swMsr_6SQFChkS_9Ge8mLK-S3NhdUsTKe6AD29okGsRL_-1oEonyoquX104fC85vBeAqteYUlb0R09epnSr3cKxM8qJyN2-FFmZbQBn6gqMgLX1klS3v6iPzyh-3oj9LKF_UXlvjWoNI2hk_nQBnL8xsMiixZ9TPH0Afd_yUSgJH3lb_3M-rHAIkeTTAvBnZOohSpPW3VvTfgIOOADQtaZ4AYuinAoKOcZ52Kl6Z2mWRrm0NtIpmrP091FGKORt3NuzIcoZeNi3-0QaeF6cO6d9KI7LGCg-C32vcV9ldmfiYOLqKUr3jv6v_4KDdHOQBYJsR8ifiElZ80VU0IOggP0-on7Xz5JD33H4jA7oOgC1ElX4WXT76oN5CobmjjLpG6CjqIl4n3MYFS_IjJdDnUOJPtZa0Mn63GOa1qJnTRqSaYd4m_lnBQaVy2H_67rGDesHpjtLEVV17e4-DJZ6CzvtJXXV-cRUrUzBSE8-q1h2Vj5AkeSPHYP_8M-1AjzBSdIztWZQq6luJDaW1VirNDcOIsjxnnXhqBhInVQDgFqR9d_hRlWzJfmR4txD_Br9CG4TJLEotLSHQoD2HzpjmAE4_Q0REf0qark32HY-byHOYztuip3Gu3Lbf2-SF1YJKUrMBtWp5i2bVyeo5KSnN6RS5ZprR7Hp0hOshfxA64Hc1La6vaCt2w3NvD9zRJZqfyzpv-uoCTj7A-8CYKhCOWRhDXeBagVKc7xiU79MOIW2VWkrzYTyHCgEdb_ziKFuLYTmNGsrgs6yi1j6nf7iWWjdyiZnkl2ppBlO0J6g5n6w4x474UifLS2ZxGS0uvQfTkVyZncX-OsVYSJMUzh05KV5jTmDqnZT197paLe2JvqW0UD4omhjAfTsXpQoPz8oQ3GL2CMfhrAyt3w8pECJaFfkGi5M-JjONMW73mB6Yce6TewZdkmwJBsi7BSPZH6buIu6zolmEDRI3rE4soG0QSYmIRWDddb1FWA2ds6CeQNPJcWrOQ2wAawnJdUNEDvae0h6O14R1LVzh4UfKvptHl0FAij_CkVcUoQp1kwUVeZc-TBM8j7OKi6kGLNYjE4Tz9DhpktImqdEGozmfncxNb63ugPpFMXStY1_g3-dqBf0RgEJ2OGNYJtJ3p9Vr7WkJ9WoGq0XTiX7F4LMhchKKUDHheDsAbL7IfGeByWHcdURI2JC1oNcWbA8nUl74ysUbQIAO4dbcbudhOgFjHL7LHvK4RMCrIc3DkT6PAU028u5Psdm1W5vVuWwiRCLkCNTL1ICON5mvSZnhv1XM3GOwuD7w0vwpRM5DfkB0FCYrdLtpB4wZNTuKAuIl8bIm-iCZIi0BQcTmi1MqiZJVsYxUOIzLRP5PkFBg4XQGwOU_fL847PqJzxVA5WD3XVaS6albWiAGeKU-GKXEZ_iqO94zrMo5n1AYPqCPIkRqmKDGiJTzRu_RhmZnYHTOlc0kyLnn3n59v5PN7MydVhA6sx6Dv6aSLhG6jdM2RX8xe_VmP8qD7AzPsM4GKATBKtHpPKk2y_6i_JzybazRNKYzXn8dHN_Hrit8iUYCmJOogaMGv-__wfHJAX-jKQ_AlVmWT4qkMnLtNq0z4rOz0supp8-apou7bu0eLy04-VJZ_7IOXjBQw2qtPlL_hUQM62YTRo9qgzII5wvzFEGre1zVLuFnlKvbuk6wTDaqcuLmvwxNn82TCinPBJnqEdhFMd2ryrTs7XD5O7mCPpcgGlbbLJHIclZsDAZYgHCyCK-zToKH7Gm4j0on_jGD-ejSkfn5A3aHnupqgbjTjhyXZ6K0rJw4coCPrUReL1jm8OMOfUwMZ_qflZqosdC-TQxk7lW2t2p9fH3uapPjKxN1019GFQHgeIhjZPR_Dc1aQr3A9Vrg-g4dAtFGC-_tcKT7P9TWkZFQ4lOmIEobxIExaE2gUbPDU12P_38fe9HwjO531M8h7g2ritvE6tgz6ievVOA604ZcGPqu8ujdIvfHtfdbvNSj5EijJqKzQm5YyoB9ebcD5Khjzazbo3ccwXUR1QmaEt_WWTRYOa79voQDb2sgme-U9SkomXynr-bh80EHlLyt677QiRR2-SdSiFvYBLiUVarHub5PujrG7yHrwoF20jZmRv_vwSwxjw491uiX_l8fW_dmHPtFmY3yMMRMeJejfAR2yNZ9a79PIBdiF2SCghEIUgwirEn5UbT57ixHlysFQ9MBH3o0yJ30PLh7UBp-pk3P25M_LAgJh_8qcac5MSzDSq8t7jsYslPjTMC87kF9oiyNmpy9GMTxt3uqEWwUzbeewgfqoqp7Hk4FJ0MAoomLTSzcMavWxEiySJXZ0W2OQhRUMos7GH5DhJWd7F8_-CQRkwWWQiz8qJjsYhHCWLeZ6RN2mZhXcSMiz-ICNXof1yXQ1ETNpEdSM7FGO5QoBDmUdSYv8g4Et_9r4BK3vztWn35MyAviUwKh6dHbUK2yewWzzKFyHmARXia8t1uVTpQiEyClxQX51fLw28H37a9DRcrdcuxBffN6Q1ejqN0mrZzW2v4YBeCWWEkIzNcz-uWhXM2JvqhgU2JKsv1cKfA-Uktg7g1d2yVFlhZ-8NVI6EbPC7TwMHiEzqVPYYsvGCCL8ISVCucJyjXBU4V0OrJmXnWCOVgeAKMNubeDvO8CetfjHhd7_lF5eBl5sJ4bEPz1bkBkxFr7UkzOyCt5Nz8uLuTK2O_zd92FDA-rpKVSPRzDLaUDX9AUb_a3CyOh16r7LLCPJBl5K2vi-PhVwTBrs5nXaIBQvFFOQTQX7M8R8XqSrG_W6RZleovRw2UfnMDuAjSK4tYliex8faJM5uqr8IWSQL1hQ2y7ZxXa6-_T9_hJbv2fXqwlQfEkZEIUL-NtoInHXHkDUmrlY-9FRTVk_jBeqVOGjfgEKz0oJ7QKSIfOe0CmjQok4yYtDkRedS9uwo8cHwIPXhflPTXQkDfgsISAGPYwS4C2iZtMqK7di3JrsA80iUto4SgAibqzoemBs-ZmNWv3mz6qv4pG_MclfsZ_4RDt0xpN2XolLsBoW71xlGzv5PBv4yyRMkZUovczzRvUrwkO8T0wfg--JbO-TIEazEQpr_ZEeNePqfD6fq6oTpYlqvrEBTxjv-rCLyVs_PUw85NZG6veqogsvJw8Q-Z3Eo-z4xvIUg6N1N2ZfmBYnRLWN1iy0XQApzFJOJwsEVpeWwCUmhOfL-u9m5ncxyzyKCti70aeub06DfIWiIEhcx1PyxCm3i99uON_t-n8bbSOdJZDjurAUhwuC1UDwfbLLQqRZYlAlZ1fAzH14aU0V_o5L4epg9he6rWjMmIM3wLsZMRS8IUze1p53-SEWjJlgPNBBu5Z0Jd9h3wefQuJFjCfL5mGEBZIXVoKYZ02q7v7sN9QF2J-LVXLcbxnSQECtCglFwR_lQrT-XSRbqeK_iQjeY30QiubphPBLISTBQ==",
+    "status": null
+   },
+   {
+    "id": "msg_0f6aa797a31019e1016b2656c8e7b887d0abdfd983a6f699aa",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 61500,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\", \"Section 4\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 26000,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 16300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Ding Ding Tram Insurance\",\n      \"insurer_name_en\": \"Ding Ding Tram Insurance\",\n      \"insured_name_raw\": \"Landmark & Sons Ltd.\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11500,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-06-09\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674699.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2922,
+   "input_tokens_details": {
+    "cache_write_tokens": 2919,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2919
+    }
+   },
+   "output_tokens": 1063,
+   "output_tokens_details": {
+    "reasoning_tokens": 208
+   },
+   "total_tokens": 3985
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

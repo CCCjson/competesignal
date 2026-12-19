@@ -1,0 +1,449 @@
+{
+ "key": "e50266ffe49dba46ba61c31297692925403cd48109090bb0262de34a0ef6e642",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "42c50e9824892d3fa92d9eee98093a904d1cc056759e9a6001012ce272270d20",
+  "phase": "e2e",
+  "role": "text_reader",
+  "doc_id": "30f9486c0380"
+ },
+ "created_at": "2026-12-19T09:05:49+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 81200,\n  \"tax_amount_printed\": 8120,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 17700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 81200.0,
+  "tax_amount_printed": 8120.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 22200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13000.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 17700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 2000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Workmen's Compensation",
+    "premium": 19400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Red Lotus & Sons Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 8900.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-29",
+    "date_type": "coverage_start",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 3177,
+  "cached_input_tokens": 0,
+  "output_tokens": 1237,
+  "cache_write_tokens": 3174
+ },
+ "raw": {
+  "id": "resp_03ea84c514a6631b016b2648e79ee087d09e332911ab46d539",
+  "access_programs": null,
+  "created_at": 1797671143.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. In a document with a single offer, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. For a single offer return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_03ea84c514a6631b016b2648e94d1087d0ab472a7e5e318e07",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJkjpCfbxVgySZ4_EUacclukuSEaPxJJ28jC-3IBUblBH_yxANanzTgeEXlmJS5H3Nui3Nos-QBtWCV5L6ulVMOPNTCj5_AmSyN-nlsRa9jxlo5YK84E6uYuXdj9atpaY7OeXcTi9e0GS4Ul9TBAM0OlN90j1u_do66QAVtYgJJc_SrULrYEKLqM7LYn05eMwl3RrFmtDePQI6YZ01upKTnfe6lKK3neBYjBUhbN50S64K0pv68493C9HBVHOn_gMY8-L0O0sHbnyuMpiAqZ9XD9YmfLgMDErIwGaB8Updh6z130p4fdh0UWL_f9O5Y3VKwgB1JVNqiz85N676OUJhXAfo7xMT6mmrcMMXkg-Eyl7BDRqCJvPvbMKG99gsrb-qvYO0G_0F7UyrOGqh_Yevr_qPAxFw6fxypYC3qoULTMHMwbE6Rhcocu3cVvCkcU6SqIoyNmoyQdv44ozZa0PKxua11_aMYOMxWk05tiyX55nAJB-r3EFf7-EAfArTEs19MOmSUTOLLNM5xe0XUTfOoA0iZrQptyfQtw7INJA6qmsBPffIxJ7dMqbPB5Gvk5jHUwdLYy83O0skyZEtge6vEeujfiSWKQZV-JTDM6Erf_uUPTfnGm_Pxaf2zwRkPox5yk_oDp8OFv3i1SrCeKrHc5N0rSGYJV2vyHgKuoyihE-nXesNU7tM0kMjZPZehbGiQLzafqoosbvW4nSpt4r_eMWUSFPe2HRnGS4Tel-D9QSc_j8yJu7v8_DD52p-RBpqcQXFE1qbS_yVNmbZltkCafjeUP5Lb90SSO9Swgk7zSlg_whFX-Gb80566EYMiDY5a1XKPqSizc6nUknv4T5dz6nIIUUw7dAXeM_0y99BlObs8rpoEGA-RuqIjM7cIdDPRh8ggkHE6Xaf2r-GoQkPyH3NU918pVa1912dTa-jHAxFq79_BPzFxmwA-uJ0rceR_wO2B4BvBoyTAmdpMHpuz---IozUunG7LvgsDplenolyErQdHfehCxbvW_dCXCTXjdgffTf-nEcSRiyfD9UtZR_bvbGrEoJnfr9pV_ZjF4K6NE2kK-Ob0qPEtzTdMc2qmxg6JsCapLq_h1lepkau7Gu82eoRnV8vNag8NEvxj3WrHDrlyGbZazTKLoPFJUHIHnO_SaX7mozuaRSQIet99bP_n80gY_n3_v3bWz_bJ0gqEuEx_klGxQTMZf35S7YpOhPEvDB7-go7-zxyF-ZVApotQRoijIovJBX9HCx98gpK9g0zYRzpP6sZ-MhnXLoX-aVeRD-JVTF8LbBOecAB86eykCmIvRuQlEiblm_8k_-LMHDjwEWvjYzujlad7QVjf6dUWkvsBrUz0H22d58pvK8MsaeSaX68s4Jan5vM-Dke64BKEz7zhZgCQeHVV3qWnznZiSa6wqFtkrT34s7AFioq_794rXQ-xmcEWCU-KKVHCzC7XKMBjIe63LcQTecsPMz1IScvVAF_HZnB1QkhxLp1uZv90bqGqtzTIc91LILNFsWyvdl42F7yy6JXqEA1Ktbz89Ru6aEEqzUfhEY7Ro7SK7Rm_vg11hMM1XlyI8g4eSLxx4VozyjuJcePtjoDIsEPkcRIeelY81dBb6FS6V45RDBEgYriiRVWLtxy5mLVRc8YdRvNmyxnQJLqtlJXJ5tLiNTY4CTCOR78V10aDjmqLdBQQs5YNz0XiYWjLIxM6CGwIWbg47bxJjp1PqXt77fLkqidHIeIUM3CXTYijc3EkpGZAD_5gg9gfbspgxqI_RK0TagfF607NLX3z6zasyxsk7UAm0I_Tn_9l30CbdR7k3kYRwFnmwKbRTXjKHPmtqkr5Tsmg5a3Kl9k9gs6kc7nQojdMKDVH4Wudt1QFZshWijp0jZlPBLBvdx6rE6qKfAD7oiTPuJBzO0bMMzjfCAWzGQOTeAW6BZvwowfE-pfuBmi5zshvWv4zfzWUKo0v9Tz_dGvHPGae1buRhCONsX6HA_pAVk38EfW1Q9b4bfE4jAs31aA-fNAzjSw0j8c5tplHIuqg-xcl3a_2auVKA-Ph0lpP4B_i5BNgZAjQNSqTvHIjh4zfhvvW8Zwwq2JpA0dHQkBTBhvtGsqxXCBchhYVjSIrhPZoeOPDHJUVCg3GQ4MHQ95nuDLOi0qI2FNTIia-GJT4cUnACY0KqOZQTpw8X9G2Lj6unkeVQnMg1mNXiwlGueUXZb5hdl_QyKOQtqc8B7ScZSes7vsBNj_jFBXVFk9hbVzkWgGmu-5ic98e9axt-dBJWKOON6B1GC9WbMIxt-c366kVNsouuHZX2RJTHpZclJ4PpZcz4Wa7QMrpDHUiWjXphvIEh3M0wHJw1K8-aBh08SBgTAPfy7TC6fRlp8E8HN6F2bDvK2jtZANr7UnJ9NmZPjPVy7C6Y3qwOr5kek1Y3_CYcTitlflZQgusHetJLQ_7LnaYASbYIQOzDjbzrNdJk3_W3wDIeG_aSTRu2DAG88LqXDwuWc_EOK3hXJqNxhSvnVoQ9hbf_5bSsHxRBVeSXCg3mvkI4pwpub9xyOA0sxYG2Skt5JPGRbdSJwh_uUaC48v7bjtN6O02keDVTX4bLUxxzcxmBvSogQO4bmF2Igf1BV61ArZ0piBGM40Wl6jkfm-mrn_s91UXNrFBOxGjxzkTpG6p6nOtzygXrE4IYk-So98cc50eyYwzOFpRKUXuivzLM3vaw2OaZvJRJeZdzN9DieJzBhHlXfI1QaEiwY3ufFbvxnIra4IdBvqhNxWob6FA3juk4kHxmcG_fMjM4qWP3dY2I7kiJ7Po5RWtWn1lelZ3J68Xpem0n00YZoqGeT0bz08jB6kd6TkfnnFKU9b2yH2f5IQov3qCjcpTKFjsv68l9ClOOaJvz1HwW1iSSpU1eFRZJRIwxMNvyBq2BoMOEYKBZRf-dWwrCo0tvS8o2AEXvyOzN0EGpeprff_WXchVNeja051Kit-zurpRG7VJT2c5F2tvGzXm0VphDEHBUTLMKs8oFo2qbi3r7IVExi4Olb2M0g0Sz-AzTMOvC1PEiNTsIzRYaFh2C68GV5cmPeBezbhsHurHRZxoyKCi1fwh1JV2wmx3FE78l23_EoLfgpToNykB9yilQfDF754z8N8IP7wD29SGPSGtrpS_7-NnJIF2zk5T9CLaS8j2cge3URiSTUPkSKAVzydcncL8tDiRGM3svthTTOXzSpXeY7ymNIqMKunRoX7xkYOjsvjwYXzHqGBIvwo-9zKDPb0skI-0JnsUMBB2CXI-xkG4z7c5ZY7Mk7F-H5q1jlA7WCs5SrZb_7jblpte7fvws6Skt9mV_okBujVn5M5uEQyERKmmp4iN6uRK6mkDvC6ZmKJ7OXS3fyrt8uxXPt3gg1FZAlSltEJqfRYNGBIBtHBBGO59LndzSQBmhKPYVk94CWFsz_temile0oN7c38gWpASJ2DkGH5xjx51XFRJhw6HeltBNFEzaEmw_uyDoV5Qi6GzfF_bTGuPFiOgUI7JWx_0rZAvZseEkJMc1-fM41GBk5Lk66NBnlXFbL-rckjqG05tXyYS8V2NIfT6rYDZe6l6Ud4qggmWda_cFurCkEgc86-LZNcnTIKxQ1kmQwkTm6TeRe5Q6kBdYB8Gx5JCy35Nq538lELHCWPUVxuAE2zkBaYQshkYJIZzBDmRzL34LNUykFeATKG2K_n0wQHW-VfssmtDFD4X-kpwOE7hJUSd80K7g_1hV6CYbVzW2TUziY4I0UY6mR30spUn8CQCkWmOMwmAQC7Fb2YCqXFpCcdHXm8789tu9eMjPcbetF6M8fSdo37QTaukLwDkMc0j9WDDISq5tZOWn7ktzSaqPuuRjnQQy4KSIyXSx4OzQyiVYVx-hP-nZemlLPDQbseXh5Chaw_TTdY1w7ftMhnGQr8UDKDNFHcM9ytWLAfrwtYIZg0cfLCiYVt88FS29AersFdLiCsuCTbR72dc8TheHXF2NPbE7eOTMy9CVgNmRMLeF0lwYP5Nzc3cNq1g3RTYeWHYxRw_SsrjcnpyLUJ2QsSUQpuOcdSRW-iUFfv7sq9v14gh6uDpgrFIYVp0BTpPjozRUyrQiJvAb2KHDvp3r0XfPulX9TE15pqy3HilQXmw1oNQeY91dyzAwje8drd1u36rasTM_3UgCL1DvH9w_VLkZs6QHgz4Vco0kVceNL-R63zyLlBQlcJbuo6wfBLbZq9EC586bgfQv7dGI0uabrTl1Lvs3Nb_2SWEq_-9y6ZdGTNchwVQoDDaso16LLE7__297sAGFwNZmTJVfksv4GYXqB0HfLdD3zRXFR3ZeSb4AGd0O5YGpm_PMroq0arD1V0d4DWn1YQ8QwwMFg-0wJu8Dz47UQrPBAYY3CfQny5hawWXrnFLLuqmXrsbnXmtJB25oQyIH3f8D5L0NYlx1zsmiygAEWdxW3kzsjXGtYRv2CtDxt4GBDGN8s5nbvhG2F-5cyg4dID2NEQkDjqi3HQOv7fWiMWefCCxsLyfqH5bAKZGF_NY52PqemPNvKKHA3hD6dQ6wnH5gQ1cWM0C7pAjtMICFro7IkQ0nxYl6xEJUHbwVemKRSW4nMUPfom8xtkCMgxoCpWmBEs2IKi9Gu6wZDrtaO8iOip8yw3gMNtlRbrUN_Ff4rQkC2H07O18f4s_Uv0cbafqWzRaekbRGP3vz-O6I-SI1kIzmVGR9OArlaa8fGXeCXzR-GuGcOhoV7oYwYDMQJTnT1HHyafuMgVQAfIrGbSC0PY77kZGYoTYk4It3w04r6Ofngd_XBgKGpV4Re1QLM12U7fEuDmQedkBuMjZY2iLQExGpsmPuY2Ijf2aQNMdp0kd2zeORXr4_b3hpJtacpz--loeQ7Bqq7GuOJBxtBPW11y8aggNRlktJIVNxaT1s07nawSFC5gWb7fXCRzqDFCNivAxkfox050PdlKHhFQoGoRN4jMUJFknifWp6RR47OSp8=",
+    "status": null
+   },
+   {
+    "id": "msg_03ea84c514a6631b016b2648e957a087d09635d55ccfd6efa3",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 81200,\n  \"tax_amount_printed\": 8120,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\",\n    \"Section 5\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 22200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 13000,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 17700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 2000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 19400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 5\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Red Lotus & Sons Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 8900,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-29\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"general contractor for building construction works\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"ABC Brokers\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797671149.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 3177,
+   "input_tokens_details": {
+    "cache_write_tokens": 3174,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 3174
+    }
+   },
+   "output_tokens": 1237,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 4414
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

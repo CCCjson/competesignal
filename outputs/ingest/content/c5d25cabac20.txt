@@ -1,0 +1,145 @@
+Vegemite Shield Insurance
+POLICY SCHEDULE
+Policy No.: POL-AU-817102
+Period of Insurance: 2026-07-26 to 2027-07-26 (both dates inclusive)
+Insured: Anchor Electronics Pty. Ltd.
+Address: Melbourne, AU
+Business: general contractor for building construction works
+Schedule of Cover
+Section
+Class of Business
+Sum Insured / Limit
+Excess
+Premium
+Section 1
+Property / Fire - Buildings, contents and stock against fire and allied perils
+AUD 2,000,000
+AUD 5,000
+AUD 18,900
+Section 2
+Business Interruption - Loss of gross profit following an insured property damage event
+AUD 500,000
+AUD 5,000
+AUD 14,400
+Section 3
+Public Liability - Legal liability to third parties for bodily injury or property damage
+AUD 5,000,000
+AUD 10,000
+AUD 10,800
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 1 - Reinforced Concrete
+Item Sum Insured
+Contents and Stock AUD 1,000,000
+Building (Excluding Foundation) AUD 1,000,000
+Total AUD 2,000,000
+Excess: AUD 5,000 Annual Aggregate
+Rating:
+Basic Rate: 0.441%
+Discount: -10%
+Net Rate: 0.397%
+Premium: AUD 18,900
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit:
+Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: 10,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: AUD 500,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 6 months
+Excess: AUD 5,000 Each and Every Loss
+Rating:
+Basic Rate: 0.37%
+Loading: +5%
+Discount: -5%
+Net Rate: 0.37%
+Premium: AUD 14,400
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit:
+Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: 10,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: AUD 5,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: AUD 10,000 Per Event
+Rating:
+Basic Rate: 0.179%
+Loading: +15%
+Net Rate: 0.206%
+Premium: AUD 10,800
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit:
+Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: 10,000), R701 Riot, Strike and
+Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: AUD 44,100
+GST (10%): AUD 4,410
+Total Premium Due: AUD 48,525
+Produced by: ABC Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any
+claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: Full Policy Limit)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that
+such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable
+trade or economic sanctions law.
+P201 Communicable Disease Exclusion (Sub-Limit: 10,000)
+This Policy excludes all loss, damage, liability, cost or expense directly or indirectly caused by, contributed to
+by, or arising from a communicable disease or the fear or threat of a communicable disease.
+R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons
+taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error,
+omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any
+question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the
+Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or
+servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the
+Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details
+of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to
+the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public
+enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-AU-757135
+Debit Note No.: DN-AU-605556
+Date of Issue: 2026-07-26
+Name: Anchor Electronics Pty. Ltd.
+Address: Melbourne, AU
+Agent/Broker: ABC Brokers
+Policy No.: POL-AU-817102
+Period of Insurance: 2026-07-26 to 2027-07-26
+Description
+Amount (AUD)
+Gross Premium
+44,100
+GST (10%)
+4,410
+Document Processing Fee
+15
+Total Payable
+48,525
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method: [ ] Cheque [ ] Bank Transfer [ ] Credit Card
+Payment Reference No.: PAY-757135
+This is a computer generated document. No signature is required.

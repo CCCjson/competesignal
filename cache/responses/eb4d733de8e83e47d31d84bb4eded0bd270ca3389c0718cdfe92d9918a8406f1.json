@@ -1,0 +1,184 @@
+{
+ "key": "eb4d733de8e83e47d31d84bb4eded0bd270ca3389c0718cdfe92d9918a8406f1",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "8104b9c8ed40985ae832673c3dd47d1f85113c3ada524e7e1b3959dd49ad2ce3",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "2094c49aec84"
+ },
+ "created_at": "2026-12-19T09:52:59+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92913\",\"RQ-10952\",\"RQ-69618\",\"RQ-71198\",\"RQ-30220\"],\"rows\":[{\"source_ref\":\"RQ-92913\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-05-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-10952\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-05-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-69618\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-71198\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-08-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-30220\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-92913",
+   "RQ-10952",
+   "RQ-69618",
+   "RQ-71198",
+   "RQ-30220"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-92913",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-26",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-10952",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 12600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-28",
+    "date_type": "effective",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-69618",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 12500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-15",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-71198",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-28",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-30220",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-27",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2948,
+  "cached_input_tokens": 0,
+  "output_tokens": 1985,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszfwXvf6831cWuVpHH",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92913\",\"RQ-10952\",\"RQ-69618\",\"RQ-71198\",\"RQ-30220\"],\"rows\":[{\"source_ref\":\"RQ-92913\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-05-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-10952\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-05-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-69618\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-71198\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-08-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-30220\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2948,
+   "output_tokens": 1985,
+   "output_tokens_details": {
+    "thinking_tokens": 667
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

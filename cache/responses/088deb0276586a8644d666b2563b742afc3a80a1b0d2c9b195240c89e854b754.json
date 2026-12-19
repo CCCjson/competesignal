@@ -1,0 +1,86 @@
+{
+ "key": "088deb0276586a8644d666b2563b742afc3a80a1b0d2c9b195240c89e854b754",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "8a739069ddf79deb8946ede4a2272ca28347eff8b4acf8b38f6b48b05a16a7d5",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_06_handwriting_31dcffe63362_rotation_noise"
+ },
+ "created_at": "2026-12-19T10:02:50+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"Junk Boat Assurance - Commercial Insurance Quotation\"},{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"Deductible: HKD 10,000\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "Junk Boat Assurance - Commercial Insurance Quotation"
+   },
+   {
+    "field": "deductible",
+    "choice": "A",
+    "evidence": "Deductible: HKD 10,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1652,
+  "cached_input_tokens": 0,
+  "output_tokens": 306,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkd7bRUk4qiqCvMQtm",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS+ggKEAgkGAI4AUIIdGhpbmtpbmcSDIhzw39JxPRjCuBLKhoMIdbBNqohwCE9iNyKIjBl+M3zwvWypPA6Ulld/CbybdQxXpCrakQqS4aA2oLRGf9TIPqcoJUA+xQyWEffRHUqlwg685tnsOXyN/HWeY4x5DQNzac1TMCUGwn4VjamEEiTvxOBQrH+uFQT+Ry3QqKxPW9p2RZ0K7TG98d1WY+yaSINtAuX6LGUDuOADPh4RJyroicz6PDt0cicR9xXEb2hvy6PZzKm91PJJG8Znu66sw4DSOeh0JJtv/ttxvxsYgUbZkQRzLGJapXr6C50dsseY0B660e+LngKmCh4/Vx01Lnidg8g5FemIDU5WZVKSwmtBJ/8RMLdC5TfSrtEg0hhY8qTYzkFJ22L3kfMSRVJkWxJVRAdBKiBRbtaVG42aLFO93F9BsLLaHwSFBWAY7+yniKeRh1uprzuBS+KWh3YzmctFzAG+hw6gg/ilX8cPfBaJna6DHaYXfbZc3uz+aVJoba+IxwXS6C0Ba6CBdSWqgJJ0nVn8bu9r/YcsMhdzcjdDdgSfsYDUxmxV47aFzontZd5mNlgCr8kQ3OqqUZ2Nfcq5xNonzXB4EWhIXbubrtmsKrnz5ur6W/XfN5R3hF9bQWSc305lwp7CznNn/MPHZExAFtT3mdO6ZdaJFUBr/h6rzClLRQ5D+410LSzdVnzSy1IYxEY/kv8lRrlmNGN+y8kM4zOU2WayWOGJTewr4NmS56FhoWKXXoo7MAmEebk8IImAn/Pko2Z2KHiMuIj62BUnghWmSPsRBedudOeRJfryab6hdHdfcK/p2dS3hFCMyu3JODKlOfewRfEnQRO9xI2DIzmdCIj+oQP5Fpz6fNmPqnJ/ioDcwk/yVw8MfWXJiX3JgSg3qZvBXoiC8QCQRev8WTUnW7H5ZwsfSFv//N2CWbWkjqse79Jw/660mSv7QYJfksDOP8fNoAxZnBgOcccTKd8eeG1NlH9VGqDH4WIvsg2ESBRbA2ETtUlIVtmk46R9UOIa2u5SVNMpnXK+rZSRuWOPSVdN/BmMza1i4y6YXippm3CzhAVXdbtKc6OxEbLeYYkY2v0VPS4GubArTnDPQoJzvEQeeOWdonPxOa0j1PgVZdfwXsvBPjGpdqhyFd/PRe/rochc3iPYXn7OYv0Mw1NMiF1SxJSRFhPzhoF+gFEUCMiM02/prIXv7mGpIvzahA04URKfK4Sjbhd6OehTv01idW/OPsV1Iw0yD1uwbf+UUBTOheD7V+p42gbl4usyZYMDHAKR9uesXb5OnqyPORKWXQTC3kAzqeUoHO1gqUY8Ys4vROpabTj9qGPbjXDFwllGmfs83VH85c18++LhyPMKbQPYrNw/tM0VdFJPRL1ERc8n8wiCof3eNcrY3hh1q7pbeuHWs3KhcBjgNq+TiyuE2fTbtNVBCO2uEjt3jUv+OphrVQmgArEvxC3Oe2a4CG5k0JgGKRaVJOQzVS3dJjmdV5s8zmkhItl7k3zbt3++bMxePsYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"Junk Boat Assurance - Commercial Insurance Quotation\"},{\"field\":\"deductible\",\"choice\":\"A\",\"evidence\":\"Deductible: HKD 10,000\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1652,
+   "output_tokens": 306,
+   "output_tokens_details": {
+    "thinking_tokens": 204
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "key": "55b0f9c1e1b1589d99a10ac442a33677cc1fae9b266360085a2c3da10f6cae77",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f6eca1b1faed3895742bb77500e966f082c4106538a0957dd838af2735004b72",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "5834e6e5efda"
+ },
+ "created_at": "2026-12-19T10:04:01+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 34000,\n  \"tax_amount_printed\": 3400,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 8700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 34000.0,
+  "tax_amount_printed": 3400.0,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Fabrication Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 20100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Fabrication Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 5200.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Silver Fabrication Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 8700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-31",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates a multi-outlet retail trading business",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2453,
+  "cached_input_tokens": 0,
+  "output_tokens": 861,
+  "cache_write_tokens": 2450
+ },
+ "raw": {
+  "id": "resp_0d4b01f38594161e016b26568ccc4887d08dae40facfcec0e2",
+  "access_programs": null,
+  "created_at": 1797674636.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0d4b01f38594161e016b26568e37e087d0ac1157d67c22fe1d",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaOWjBVgZwNKIIkYkhK8Bn7Ro69NdI6jNVsa3iYIImoUpuYT8NAXJNUFRkO7plupb3GgrlGlDzVirYCMkaskqJoPzLyLq_8f2Na6iycsrBkhUe3XwCfnej-tmSMNmCDd_vXffMibHGJaEB0O0mG-YtXJgILZ90s1MvuSiKCz0HW4wXDov0feyDxCuerPWLC6YJ6V3Z7sG_nFY65_neopmO1Y1HqAq15euIodbv66-sPxrvamFmUIsdUvzJkIXz9kHLj-rKSfJ8EPN-1u9w-dqIc9Gi0WX1lSc4va2jnY6_BOhXRqi3rjC0imetCNJLDzEpUMnz8C5SCFA-bQytwNX_iSghs9yAIzhCJW04m2r7sjv9lMXKJZjGnb5BH59boWEyvl66W5JXxkiePf6gUG0NyXTJdnbKHE_w1IDKNKdDomcDIPTBOOoHnAphE5p43ivbACLKERHWN-q5qVPokJbjpzVixGl-hzAxXjQ8kbGpMmGBlpJWSZeyOo7Wlzl8zhXaM3LXap7PxOxu3ZRMac0GVl8TIm3vfRkZF_TPALSHLaItSt1_fWhLnU1IFPNWBWZU5s1GKXIW3h5K__xnbzizVA6aFvDxRAlPLXeZl_mKS5IVRCNEyIp2-KPecIZd2eGx39ixI6b15dIe6CbrhL2w6ZPAYfHKQgKQwXev8vHcTTrhl9qSIEtNM1sDeLYRRSWw7h4lupGdlHXITI6k5QRIk2TxyVg1-jZa1Vd3tmikZ26cB2R_GS3-1POi48wveZANRnLsj9g4HALzA96Pg3D5bqkk0aKUVWfsZ-TwJlnJJJ2hS_biAdKsUvGsEMXgEe2zUsiXq_1-ZlScNNscE3LplRAvsFlhnDZHsXM-dRTyG7Hxf6TP92Qp4VX9KFC2BlgSpB7NwrERuUR460q6TLwMkdNA01fP8qoHXISUM2C-FymIGFQWM9DjzaJrLoMt5t85ZmYP1Jj8th_jD9cr-yPu-VQSoyrVGlptcWsRoTCt6WuwBIDbQyhLBy0K7o6TlJDZs8cFw-1GoHPGoGLzVJBHyLKEaOC_0NNDZE6Uj_T-E7rq2Cz0zBsmogygAjRBqfBL9OhdQpzo_5OTZkB6qaE2sfTt6YyGw8YkMSHvGSlGaOhi0SgBbxTkLmXiA1rlM9E-qlkrshyxxK8TxiX16_T3Jad5S_gscfY9AUdMOnPAWpnLLezROQrTG-vTiq3glTUcUeSSHg5bxiC7ZsKNJ6LMh6wKFegTNsIZqDJdoP0X_bHpdrzMcwdgzskgnloLrmybaOTaT2CAj6LV0XPn3fDJao4SX2wNQ853S9Racp3ekQkEmdiZeBeTfM6WULzePfr-Tf9cw9UC4lszMsE1-ehjWheP27c0zk14_5IIaIbIdYV4c8LumEF9-hiWn6t070zmI3Ge7ZEhUsk3zDTlNmbq57TQ7bN2RBhL9IYo8622xWaQQvVCufnjZ11YeegtIHNcW2XmZqEnnvFrH9JTpLmnuHWDFRXJLNrMJxr1O4qgHa0wZQeo9rusjSo-2gN2aAp-zTFjO3SUisNy1qCOAEuT29eKoimF364rLfigeD5Ogwa0V3EZnQmZb2JzGVcI0smEYiV_CTJKu-kUp3JppjJ0hQowowyDVj4uClArn5tJFEiea04AUmkvrTbN-JWwEKdol-y0OvnpoLo1lf5xW2XXZyNgDclrI5KlT5F4vQGzktQ5AziTNzYHBG9FNCc-Xpri1TrJkkpiZMcHRYjWYV4APnKTiKSR9PWdm-uINIyZ1R7mYMWAv_Fa6pG71uPipkYVvnq1TfE-hrOXm5bQi7aN1Gn4x-GQAGqsXDtZVEGeVmxzc-11ZLS-BqEEBNLjESznOaf2VcMbS8XPC6IQfDJONCDrVjuGV5AoxRRUNZekut2JCe0JgSDcbgTssZMTbiJzqgq3e41OlcvH59VHfyxTXa9dWFtlwsHFhxNFHkUjHsNyI-nDYIkdwZ5V1df1iSulzlGF3ohiz6fRJzNptlMeByRW659q0uI8cDCmDQfrnzADiqePTdZooyyAShFI9qzBBo1wUS__i5KuerwAwnpJbDaX1TD5HGKYhlkQ-zYrkTsNT0BKEipponQNCcGjsjKr3dNtUq_s9T6b_FYsw0iv-aVDKcP_BjvvsqkSswX0-H6QBw2GHECJsDNMshhzJXvAdsMSmWJfVXom2RnntFX7FV5ntz1ShV2xmjZ65fvnRDHH56etKJwTRiDY2JvQxCgIlijVKOOUT22Aez-GoAEX6zixeoT3dTXolN0tM_IB92hE59f1ArYPQPwmP19w8hGTdhkXzhTWRzRoqrUmSiwdiJ0ySK8V-c5hKecl0em4g814iQ8q_2KGSDiUgDNURQKo5ARuRqLFJtTv-QEeDjjlKhT83r2owrBIftYtElDkus7NYfSaPDdE-_OV4WEQjXvfg_GDEPROk7OHesabIbA1r15Gb3ZuEuZ04BSuU2KYJTvnqYQIp4oLpFn8P3Svoxx7yipzOY7nzD45cQBfo6dk261EY8vd-KjN5WyB_gQseqCyWU4K7ZvYvO4fMdaMy8l2RL2oSHRpm9VpgExwY34x_Txp5ShdzFfdJ6XTNvd3OyoY4242GrSABZ4u0c746MKLXgZkThTssk-62DZhVoP95vNuqZRJS_5Sxlh5lRVIYLZdiP40NB1DXyhNRg1GIxaESr5Dw2bJzhCbF8jhyQdzHs5UBNIO09JA0on42udFkMlcvb2mT_EsgLdiz-SGV5O-jIcJtUuuOrFTuoFgb8c0lHOW_XkEwQtRIRvW06CvYKy4pUP7H2qy4WCj1pcujLH80dyaJ2eX6bRmlJXI0Uo6yJb0cFBFCzUW5yZ9kwR_QKP45T-XiMBuhKaEA0NlbElS645XDChLmSuoZw1D15YhGNoRTcrNWNy9gEiwzl8pbkWS4mtE0U-kOQ_EuoKaiRRKVswQLht9PQL1x1x79epwWAFcd3TNKHeVZQlj64iQXjZnmVcEafN69FSsT3tbObSbMUDjiKKJAacwnxtJ5YzKWuq1kFs_P1s03QmCeNwTfviBNVLI5osagRwVMqtGcWbhf0lsphH6lY-eIqh4RdFsgkiRQbfVng2hnm5JOxkYZGdwUpxRql4kZ--rbpB2Z8o0ATSmTnT_LPNaVPFME0ZtPUC1O48RwF0biBZZKFIbDw6YNC_13kdNm6cvMbhrYziLdx96WBCQWiZIP6q9YIYz34r0bIIrBFOzz4x0MFpMkJc4YPZIMr2nc5k-XxLE8rrbKHfVj9dZzl0qIGZy1KUroPWCFzEY3UM7RnUWTxOnGWbvLSVFzoyiNAG3VRbSeFoPSnf28EE-3jk8qPfTh2PbFHQ6s8XijJutxgIE4WM-DQzlBhKJfX-ykxHyY9RoBro9vZLWrNPHS2BJRJqCHbliO6PepwFahU0SicIYbDsLnNbcsf5YSJKDhtPYl6FLIFh_KJ6V5xRZu1P3EEpmcdl7bzXJzN7DV8-J6pCU_6S9YCKx4QXjern6iW93BtMzVdjCg5jp4KZMsfgfTBOnGhf2jxHxFeRMjPjjJWY69uZYKic-hh_we4XlGGXJKaM_pG3l0TyPetfUulDd9ehKWX5hLrNZlJVT2D3JPWOrwE9xcK1iDmrzmD-BlLxAFXlGntcoZ4EGShHXFuX0bFlVT_ZZ2hNUvGMfWxAeXOq14byCpY1VmTZ47O29slo7AKoSI_kbFJOplx03OxcJDHp8zywgquhbQjhffV2BCjEFoblP7y0DlLwltWTCI51GNEm4RgOHgmuozEjiRBbMuhXBFESe62xovKxyxaTV6r5f3dCgifVj-KBkPQaZzjZuiMTxrHAhN0_KYnxEjo9rGPiDi7PggA8qPhT2B8MURvEXuB52SbdwF-ZX6yW4_YqXaaXHMjXTLq3PN_EFnKTHPqp0jL28nx2PYyPf3Hf6Mtdu2tpfO96_IHvSCz1KliZ_rlrAdi_VLe8bcEKG-_xaBfjwBxLbBBm1KgVjS7PRF8MxZLfmvXEsbGtETnlpNvBWFdse4lQVTdNLWG8vlCHznagEdYdGD4fWSi6tT8UbFwzdrd4OrzmwxUZxD-pciXETZbiHuCGqwRL85sYB2CSpFZHqtnOuktCH5XohS0nhsq7dbuJDbkFwX6kK_VRD5LP30DbO1BOUqkm7_hO3h5QV0N4lsiykeVFK_0CqYhftdzt8vZRCvkT5zDmxvsinU2I8xJhByvZhheAkoCZe6VD1e4oe9mMiWLGhuyMXiueQq_ZKSB7FOow_wV0wXLqcFa7o-RngDr8V_Un2zqE1aDXzjTWHRMrUz_wx79O7YbiiU0a0O53sEmlxXddRjcEO9_EFMRAqQMtgcG3mvs7hiK_umXp_a5OnxwOSmDhFDa_gPU5czhYGnxxaNVQ6sbxaOqrIRyeQv85Jnv7b3xbbkHPtyPLZGe0Ct0mXdIdXa-gnukebAR8qXki5kn1Whs23jsnXbU_hbU6i0EVpGQDvnQtS26JhcT2k3daixsrZhM50WxLj4e9s4yXyy1wlVfrqGf26y_rgSIyFG8EGg4aanDQ5AC-lzD46LyHucNzauRqmA0mh2d719TQgT0AnBw2qDLMoxTiLeC0sWCkmEecgnhlVdPquGCxHASHrE1TyzURY6nLkzHY8AQ1JtVhnrAKDzUFe39UkQqTKto5YxAuiwK1Aa097OxJ9zcSrVarqyc5ORieBOjJHO3U8GX3aHQTqOCPmM4LZxILHxkfMo6EgzYZA9IXDVz9-Sfe9hN0Qc93l79B0AxSaGhH6fCjPM1juUv3g1v303sDBxF0zl6lGQueFIBy0TyWgeXLMExb5_1plbkR8zY3yKIRgHngPsLZfJUtxHvxFnWpUFH115n4Hd9CqKvNGJNjNw5B1g0oct22fhWNOpahZioW7bXPIgWCAk5_Al9voueWv_BBsBmKWS25qYPrmZL0QR_LleiLSRo9VgT98_Ucj05K4xeL55x7ZImAhuSLNnvTXRCdNv6xZkKdGNqbSqKwG1qTOp4xJRedPJPmtWf4C89nWEGHxIk1YF39PxTYoXgepy",
+    "status": null
+   },
+   {
+    "id": "msg_0d4b01f38594161e016b26568e5d0887d09c33b0e1e46a5b36",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"policy_schedule\",\n  \"total_base_premium\": 34000,\n  \"tax_amount_printed\": 3400,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\", \"Section 3\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 20100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 5200,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Outback Trail Underwriters\",\n      \"insurer_name_en\": \"Outback Trail Underwriters\",\n      \"insured_name_raw\": \"Silver Fabrication Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 8700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-31\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates a multi-outlet retail trading business\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Retail Trade\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674640.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2453,
+   "input_tokens_details": {
+    "cache_write_tokens": 2450,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2450
+    }
+   },
+   "output_tokens": 861,
+   "output_tokens_details": {
+    "reasoning_tokens": 204
+   },
+   "total_tokens": 3314
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

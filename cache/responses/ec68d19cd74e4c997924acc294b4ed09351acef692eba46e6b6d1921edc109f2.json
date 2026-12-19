@@ -1,0 +1,102 @@
+{
+ "key": "ec68d19cd74e4c997924acc294b4ed09351acef692eba46e6b6d1921edc109f2",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "b818e6f4b0559c4ceee9fa246e3dec04c4ceae0949282b50de3655d6758ad69e",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "e082d04e246c"
+ },
+ "created_at": "2026-12-19T09:35:43+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"ULURU SUNRISE GUARANTEE CO.\",\"insurer_name_en\":\"ULURU SUNRISE GUARANTEE CO.\",\"insured_name_raw\":\"Vantage Apparel Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18800,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"13/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "ULURU SUNRISE GUARANTEE CO.",
+    "insurer_name_en": "ULURU SUNRISE GUARANTEE CO.",
+    "insured_name_raw": "Vantage Apparel Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18800.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 2500.0,
+    "date_raw": "13/06/2026",
+    "date_type": "effective",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": [
+     "premium"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2450,
+  "cached_input_tokens": 0,
+  "output_tokens": 869,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgXmnCxS5wYDpEB2fH",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS3w8KEAgkGAI4AUIIdGhpbmtpbmcSDNpb/0qOd0ukf+DGJxoMupE9SnCcDCd3ezyKIjCqf4HTXisTtN4g7MYkAO8UfPBF00ty7XgBJiKcwvayUBV76j4pRKf5MWbSKXqAmDUq/A5GhqlI3NkYaIh9D7BkBClu/Pn8gB4C0jyKq9TL4t+sgNgG/NHLvLMz4JW7KHabLmKPcx99Na9i5NYncOcuHpJxIYDMwrEUsex9aOYFiq7KA9zKd8yNUkC5JdQFe0JKTKbCJ7drUQx2zyZXQD9/SUkAHIYt9JwioumT2sNQMn15+JSEoxa//4WQGWQOPF6TW63KVu7mmTroBW8OAH14nUyVPx12rDwUOFqHR1cqNyZbdL092YwM1NbaX6jU4rV1S5o4O5u4sLKuLOmxW0Qua8/eRXFvv7azP35Ryn+uqeQsA3KNSeubpPJw5dku0vT5UvawN64BkGpTq9w2UBDni5hly4SzhWQStKgjK1fEiVGjnBPxo1NsoMnoiw1zoZhBVsGLyGgcws8eyRWczoaQfvL9rVRIXXiGKb4h+hQqPgKuZ3nbrPVjTnNc5J5RsCgSerFLDwC+rEwMR8Eg183NfNIBOSB6Tgugdwu+xFEPjD3I0LnL3MmthYuyz8OA2JEciIASmEmycGe9fFEIDep8nF1+yOsRSxu7vCRIO3350ijfSri3wyUca2n0R4TXp8009ytrX3QdIEAqFvKIYEVcBaAtL+RmICEQzC+r2R4XeEZwJQlBciwdfnQeaXVkUGg0JM3MpA0igN3YmmYun9B51p4kmtDaceI1mfFPvxy3wQtuTuin5Mqp+ZEP8v09TVEJXjSmSDheCS3/m1dvX7dyeJWhkAW14Tt06ZpNfmT+FEmm3MhkowGN81Jk/jZ2dhqE4l+8pXy8usz2K9R+rJ/18rVw7LC8x+BM7FHOsoGfAI8rGm/R4p526Y9bqDsc0qShzZ8HPBQ8LhvArC/pPylnGUMs3EkrKrIFN+D7BnefEyY3DWQJitwuwmJ7l6H/e8r23MJu3l/TnTuo/TEsOXz35T/0Yc2uZ1MoPCQYTXYXshe1Vmo0r6THCUnXy31pgHkLubl5/Fnx8MvAUUuxDPDiCi+abpdgByQ6Veh1QWAunxIKyAD0Guj7Le57nM1nnOL+x4TutVlOJ7lyXHmPG41npIJRH1r9yACQEDoxzHPAw8X/EWZn+Eghj2S+tqfXPLK1sdac59lLSNyWx7QMC9zqijjfGctwl7D+GlzmAFESm0gWU+vK5xvFuLK/9y+Y2aEZ0mH+Z15XQ1JWHZxtKqhLogtAj20Y0mL4JD7L69pPnLRMfQkMiWxHJ1MLXMEAfLnq7IVL/clF2Dl5fan43s3hG3PPqR/h68JmG6RV9GiM+/AQF2aVcA1Vrbg3YczmhUZi4Kb5+LpP7Xq3JTRNBypZES4eQAqtWeVNgqYPl05Edw5cnx6sJM18NBZn6M57cO0w9IpOjFQTWsVNHUdtzF0h1otOaKMEMbrfBONLk8/comTHn/AJxGLAltXUJTKREq8lrTbm4z+bEO2pSdBnlAtjF/Qh+X61wAb3dX+F190M3iLWq5GGMrbvQ6W+YrZ8VePCs8cNNlzrGg+XbkR6py2Aw1iX+edBznfZkfJ3GZd7s/tz60qVo1R0cpjDqZZreYy1NiwSVLvbRrcXZzUVWb+vqRWKXSixcS8ZzpW5OC9ko25kk9qrMSoZ+F/tri9JNhTS1NdNJQjicogd7I3SMuhRv0KJMLTrUKa/Ac7UP4uzrp328+Zut8Ij33uiTY5yr/Ls5jX3BjOwFqQibb9vKO3jfgqbMPeE0Ca0kzgd/LiN5lzTI9GJOF3h0bXA1BkhNV9nwLyHspPfUAiPXSYMIjswKMT/Fnaq3Wh1RBaNt7eAhyGX932Ty4oNG7TzSBAYWAv+Vtw09M5g4ZZChuiK8nkO90P4StUXJ1ipSKNbDaSWQRuIsmQ8Pw5K0cBwIZulLsG1xMuRJUHGDqMDkRLUAqfmOVtTH+9RhuL6nwIz6IgSEzcjRhlMpIayQPRxV+WFzr8w9Pk8wOUCZ4E1vlXsyuzNTRMMinP4E/aUuit3Al04U8sB14va6SntDFNsXI4LvmRjkbsiG6ONqRJKU7BhbvTQJ69ryseSXCw67VQJy4bdJFpQMIyeA0Zu/BW0M5R/BLvKaiy1hr5OdeRphn+FZfcMhLkWV9wKUglnJeG5u9EhvY6wEs4RIzEjdjcKatOaz1uMx049uDW23lCfTDuLqZiloAoF1OztxjU5NqMpmZTvVJVbgIB4ULDAxSi91iWhqHXumniiiCzLdjNNnJJi43i8fF431YnSamP/8gW+/MgqK/bo45VTfK/EgyS36fO6Oz0UQCdgrLCw9SYe55stAucdXJPcU8XEF4scMuiSGNhS9GD2tWpN+IG5tEk6DY7REJatlwgAGoXq+9geINe1tEhq4kd5LqDvz5OQsYja0qzqAwWmvCpN/nnOpcNtIQ0AFxdb2GBhqHa9hpLj/bw/OxOFCrExnat7LHZz1SCCnNZScuNOukrkivzxOfqMK8iXl6i8vvzXeSO1DqRho9dMY9P+Cn6MCfIEDkBh69dCxoe5bzR5LhO9ILspYwgcsf5j+g/GOqoe0brzVWFqHXdV6A6twnkC5P2brX9DbSwO979T40ECgUtgK8/E1P1HyPEhjBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"ULURU SUNRISE GUARANTEE CO.\",\"insurer_name_en\":\"ULURU SUNRISE GUARANTEE CO.\",\"insured_name_raw\":\"Vantage Apparel Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18800,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":2500,\"date_raw\":\"13/06/2026\",\"date_type\":\"effective\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"premium\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2450,
+   "output_tokens": 869,
+   "output_tokens_details": {
+    "thinking_tokens": 548
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

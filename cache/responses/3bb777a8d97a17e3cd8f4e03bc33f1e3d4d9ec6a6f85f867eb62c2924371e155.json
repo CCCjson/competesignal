@@ -1,0 +1,100 @@
+{
+ "key": "3bb777a8d97a17e3cd8f4e03bc33f1e3d4d9ec6a6f85f867eb62c2924371e155",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "d4ebfda331f6d28aa76ffb266f44f61a1936ea1f69f7a462317f31c25c69ce2b",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "daebaa082fd4"
+ },
+ "created_at": "2026-12-19T09:52:52+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Uluru Sunrise Guarantee Co.\",\"insurer_name_en\":\"Uluru Sunrise Guarantee Co.\",\"insured_name_raw\":\"Grand Engineering Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":20500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-24\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Uluru Sunrise Guarantee Co.",
+    "insurer_name_en": "Uluru Sunrise Guarantee Co.",
+    "insured_name_raw": "Grand Engineering Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 20500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-07-24",
+    "date_type": "effective",
+    "raw_industry_text": "produces and packages food items for retail chains",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2705,
+  "cached_input_tokens": 0,
+  "output_tokens": 736,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAszP6Fxyny8PkQNsJvd",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Uluru Sunrise Guarantee Co.\",\"insurer_name_en\":\"Uluru Sunrise Guarantee Co.\",\"insured_name_raw\":\"Grand Engineering Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":20500,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-07-24\",\"date_type\":\"effective\",\"raw_industry_text\":\"produces and packages food items for retail chains\",\"industry_code_printed\":\"\",\"industry_label\":\"Food Manufacturing\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2705,
+   "output_tokens": 736,
+   "output_tokens_details": {
+    "thinking_tokens": 425
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

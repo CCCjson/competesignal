@@ -1,0 +1,122 @@
+Outback Trail Underwriters
+POLICY SCHEDULE
+Policy No.: POL-AU-425485
+Period of Insurance: 2026-06-23 to 2027-06-23 (both dates inclusive)
+Insured: Lucky Furniture Holdings Pty Ltd
+Address: Gold Coast, AU
+Business: operates a group of casual dining restaurants and cafes
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | AUD 2,000,000 | AUD 5,000 | AUD 19,800
+Section 2 | Burglary - Loss of contents or stock due to forcible and violent entry | AUD 2,000,000 | AUD 1,000 | AUD 6,700
+Section 3 | Public Liability - Legal liability to third parties for bodily injury or property damage | AUD 500,000 | AUD 2,500 | AUD 9,200
+Section 4 | Business Interruption - Loss of gross profit following an insured property damage event | AUD 1,000,000 | AUD 5,000 | AUD 11,500
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Mixed-use commercial premises
+Construction Class: Class 2 - Brick/Masonry
+Item                                  Sum Insured
+  Building (Excluding Foundation)      AUD 1,000,000
+  Contents and Stock                   AUD 1,000,000
+  Total                                AUD 2,000,000
+Excess: AUD 5,000 Per Event
+Rating:
+  Basic Rate: 0.27%
+  Discount: -10%
+  Net Rate: 0.243%
+Premium: AUD 19,800
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 10,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Warehouse/Factory premises
+Construction Class: Class 1 - Reinforced Concrete
+Item                                  Sum Insured
+  Stock in Trade                       AUD 1,000,000
+  Office Equipment                     AUD 1,000,000
+  Total                                AUD 2,000,000
+Excess: AUD 1,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.406%
+  Net Rate: 0.406%
+Premium: AUD 6,700
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 10,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: AUD 500,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: AUD 2,500 Each and Every Loss
+Rating:
+  Basic Rate: 0.52%
+  Loading: +10%
+  Discount: -10%
+  Net Rate: 0.52%
+Premium: AUD 9,200
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 10,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+SECTION 4 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: AUD 1,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 12 months
+Excess: AUD 5,000 Per Event
+Rating:
+  Basic Rate: 0.42%
+  Net Rate: 0.42%
+Premium: AUD 11,500
+Subject to the following Clauses as attached: G101 Sanctions Limitation and Exclusion Clause (Sub-Limit: 10,000), W501 Premium Payment Warranty (Sub-Limit: Full Policy Limit), E401 Extraordinary Weather Clause (Sub-Limit: 100,000), R701 Riot, Strike and Malicious Damage Clause (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: AUD 47,200
+GST (10%): AUD 4,720
+Total Premium Due: AUD 51,935
+Produced by: ABC Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+G101  Sanctions Limitation and Exclusion Clause  (Sub-Limit: 10,000)
+No insurer shall be deemed to provide cover, and no insurer shall be liable to pay any claim, to the extent that such cover or payment would expose that insurer to any sanction, prohibition or restriction under applicable trade or economic sanctions law.
+W501  Premium Payment Warranty  (Sub-Limit: Full Policy Limit)
+It is warranted that the premium shown is paid in full within the period stated herein, failing which the Company may at its discretion treat cover under this Policy as void from inception.
+E401  Extraordinary Weather Clause  (Sub-Limit: 100,000)
+Where an employee's attendance at work is required during an extraordinary weather warning, injury sustained while travelling directly to or from the place of employment is deemed to have arisen in the course of employment.
+R701  Riot, Strike and Malicious Damage Clause  (Sub-Limit: Full Policy Limit)
+This Policy is extended, subject otherwise to the terms herein, to cover loss or damage caused by persons taking part in riots, strikes or labour disturbances, or by malicious persons other than thieves.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Tax Invoice
+Invoice No.: INV-AU-186020
+Debit Note No.: DN-AU-328902
+Date of Issue: 2026-06-23
+Name: Lucky Furniture Holdings Pty Ltd
+Address: Gold Coast, AU
+Agent/Broker: ABC Brokers
+Policy No.: POL-AU-425485
+Period of Insurance: 2026-06-23 to 2027-06-23
+Description | Amount (AUD)
+Gross Premium | 47,200
+GST (10%) | 4,720
+Document Processing Fee | 15
+Total Payable | 51,935
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-186020
+This is a computer generated document. No signature is required.

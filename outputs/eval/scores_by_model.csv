@@ -1,0 +1,12 @@
+slice,vendor,tier,model,documents,distinct_source_documents,documents_without_usable_answer,documents_passing_hard_gates,expected_rows,missing_rows,extra_rows,duplicate_rows,documents_production_would_reject,field_errors_on_aligned_rows,fields_scored_on_aligned_rows,correct_fields,fields_with_row_penalty,gate_passed,cost_usd
+text,anthropic,low_cost,claude-haiku-5-5,25,25,0,25,42,0,0,0,0,0,445,445,445,True,0.021629
+text,openai,low_cost,gpt-6-luna,25,25,0,25,42,0,0,0,0,0,445,445,445,True,0.011782
+text,google,low_cost,gemini-3.5-flash-lite,25,25,0,24,42,0,0,0,0,1,445,444,445,False,0.040614
+rendered_clean,anthropic,low_cost,claude-haiku-5-5,20,17,0,20,28,0,0,0,0,0,307,307,307,True,0.014455
+rendered_clean,openai,low_cost,gpt-6-luna,20,17,0,20,28,0,0,0,0,1,307,306,307,False,0.008889
+rendered_clean,google,low_cost,gemini-3.5-flash-lite,20,17,0,20,28,0,0,0,0,1,307,306,307,False,0.031053
+rendered_clean,openai,flagship,gpt-6.3-astra,20,17,0,20,28,0,0,0,0,0,307,307,307,True,0.439316
+rendered_clean,google,flagship,gemini-4-carbon,20,17,20,0,28,28,0,0,0,0,0,0,307,False,0.0
+rendered_degraded,anthropic,low_cost,claude-haiku-5-5,16,9,0,16,24,0,0,0,0,0,262,262,262,True,0.01212
+rendered_degraded,openai,flagship,gpt-6.3-astra,16,9,0,16,24,0,0,0,0,0,262,262,262,True,0.387032
+rendered_degraded,google,low_cost,gemini-3.5-flash-lite,16,9,0,16,24,0,0,0,0,0,262,262,262,True,0.025879

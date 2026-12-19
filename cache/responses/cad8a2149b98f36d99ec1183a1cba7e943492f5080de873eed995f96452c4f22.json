@@ -1,0 +1,452 @@
+{
+ "key": "cad8a2149b98f36d99ec1183a1cba7e943492f5080de873eed995f96452c4f22",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6.3-astra",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_detail": "original"
+  },
+  "payload_sha256": "8104b9c8ed40985ae832673c3dd47d1f85113c3ada524e7e1b3959dd49ad2ce3",
+  "phase": "bakeoff",
+  "role": "candidate_real_images",
+  "doc_id": "2094c49aec84"
+ },
+ "created_at": "2026-12-19T09:53:34+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92913\",\"RQ-10952\",\"RQ-69618\",\"RQ-71198\",\"RQ-30220\"],\"rows\":[{\"source_ref\":\"RQ-92913\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-05-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-10952\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-05-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-69618\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-71198\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-08-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-30220\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "broker_comparison",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "RQ-92913",
+   "RQ-10952",
+   "RQ-69618",
+   "RQ-71198",
+   "RQ-30220"
+  ],
+  "rows": [
+   {
+    "source_ref": "RQ-92913",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13000.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-05-26",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-10952",
+    "insurer_name_raw": "Kangaroo Hop Assurance",
+    "insurer_name_en": "Kangaroo Hop Assurance",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 12600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-05-28",
+    "date_type": "effective",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-69618",
+    "insurer_name_raw": "Outback Trail Underwriters",
+    "insurer_name_en": "Outback Trail Underwriters",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 12500.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-15",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-71198",
+    "insurer_name_raw": "Boomerang Insurance Group",
+    "insurer_name_en": "Boomerang Insurance Group",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 13300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-08-28",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "ABC Brokers",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "RQ-30220",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Golden Phoenix Plastics Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 11200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-27",
+    "date_type": "effective",
+    "raw_industry_text": "general contractor for building construction works",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1618,
+  "cached_input_tokens": 0,
+  "output_tokens": 748,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "resp_0b425be6e9d20c5c016b265414a73487d094666fb43dfbc663",
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "created_at": 1797674004.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6.3-astra",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0b425be6e9d20c5c016b2654169e5487d0aeec094aa252edb2",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlQW5265BHpEJ3ZenHWO3OLuJmxoQcr1tz2u-dhIYJNLopxi-CIkzhqIJAIVpyKWFYpfhBQCMx2XmKzNqlvEA7D10mRmEJrBzKWkgxobjcqk5DcHIjRuP74W2mLSnyl3ZiowJWz7VqmXAVQ89pl5_RqC8IV-xLvOdjyF1mQ48ksoAb1_Yxa_yQgKTiyaYcex05YyAqAI5tge7JFQSeVj5Vcz8AB-4AOmajMBRcDMoTRoZSaGjnViI1kjVME_80Zk7lB_2m5OlkzZKgMcgrJXtmEK0E94iIfdCTW8MFwBOm8rwNxCzDnSoKpNtI2VNr7bs0yZOcL4sgAd_R740n82-8q_0fgePdneRAyHaK9rI1vaADFinaI4Lrn5w9SAo8tFWQzNa8vI2IieQtZXIYQSfPWcngzbnsDgpi5y4Sg-Eed7oXyMxX3McSmRC0GzggzVk2qzu4aSYy6dlOYvsTpRQalfHuD4ilekNVnhy5Qc-zA5b-JzQFH16i2ft-StaLkiwu5FE0yFkzaUrVkIzoZSt3Rdw6gkSbzUnxOFROyxjFCZ8BuiI-qc1h0OWDfE0yITDMNu5GM70102WSejXyO8Q_LrWmEH866M0DDtaZT9_XxP3M2F9WETHavy8NVVrriHpsh5mmEfUvZizJ6CF2WMpwBeU0sdoixYwxTRGJAHBT_Ek6lRiX0x2rjN9TfYnddgVtuKjTdM_HlOK4emQjy4wwUQFO1NrEdGnb5F_W-r4wbPr-al4ILJk4Pvw6CaApD2UZMrtDdnbllAYNDll3MHTGNkLRtb7UNJ77eMtAjfw3T3JHWpTr7K8z0piSR2sbxA28GxXJ_Q-l_CRhx_ckhM62VKEaBErppb7-f9_bKnB8vHBkCNmenXfJ0ECcfPm7G9Pvi08YXFvUp1pi0QrJNEtqGTMPMJmsDh4j0DJJoEWMNogtayZmjYi1cMy941NlkaN3SZI5LdGzBkybhoaQmWrz1Dr0CoawqNMhBtrInf_cM1VDG8RYvfx3dja6M8tb0FdfNAfXvPNppchol96Y_Q0Hk0Kn9zHCryMqQVhRsHZY5iqBw_zBnArjhDChHLNCvKDLPn8PeIgueud7osLVjL9-vMPRDo-RvSdqRLm0kxoYRV8STTRl9IoEKxAN-uukqjAXTLHXbkfJDq2xe3URWdsScUPI019IZS71O_od2MD1KS0oLrCmc-xoWXJZ3WturXye7NTb4UfgK1qyMELED_S-jfe2X17R5f105C_jCCj2nq3Eajg3K9FHR0rUsoXJd-MlDStTCwpam24Nl5raTMLFs_3WqLqGHkB4vBoKA0Bit0iG1D6F4TK3HqbrcsMG--FyS1DJ4cE5Wc4wHiM6TUewnlFoS7lWecw4FLvAHF1D6p2wbednq1b2OFvPZCZzb47HF-Q_f-0ls0Q4xGkHuj_0cFDxN_7F7bx2v8u1uL6GN6PyFFaAaLvmPJQBOTcC6jMYZy3uNkSXZKTdLENrhORvJOvx3gv8Fpx69896ldnfoM2FoXOHpQmkuOI64-40CuqSAtbWKLoX_EluuBXXKYn9veL9xv1o1BQsIKVTPJ8KwYbOyFOKhxrDkKOGHh1LYl8bJWfTIC_R_2iu7_mN6Vx_9A43ryK1p1Q-Mjj2q4F3d4eJHaCcqfvx2pp-7vYfFXlQDDHGP73WwvBbaXuvZMjWlg4ly42zaHA7Sw9v4s-3kig_XNl3XsQA2-NsW_hSOJPvI6gVSK_YRy8I5kmlVeISqdSbYfKVmDYA5CQBBBcqC5F9jETqqN9w4cT-J_5GIich0kmmUE7wen1diZK_Cytt8DmAfQnXDvKsBogOI9oaa6T6nN6Dv7XtVQz1ghwKWk45HjtWPC57WMoGJwAb6qJzRYQCPHDUOEAH_Yj8s4uRM_MsdXxozIf4bX3B8hJKaJnWTv-46PS_Vzzs5jqIJ-1w3J-OgLRg2N0DPBLUi4sXgfaPVxCo5XtOGhxUPNKbgV96GnphIVTBElDAqO-YNBT8IiyX24rj1T4_eVIYMpSFQsxgdmD2VaLX_1xzNy7q3adGBPDYoGeKKpn_sF_Ma7cVib2zgvSg3GFTa4ZupvNMatXJhUz55ngzke6Aw_wPRlUq6DAlO_dmohWvV-JMAOzP_kAdi2bcvw4NBzSDJMHdxFS2aMOw18StrgnYWMC6eb1nAsg7nwwVPbu5LJKscrNLcRo_fYHx7DkZkjDtJExkgA60bWVQAUZz5lXnSlaWetgts9zoy0gVO_3racAiNXJvB_SkOKVFLvrGoYowJcgAz_yp86x21g8mpCBqz9nJElhR-yfJYjA9wPKfffHwjTvZJ0K0edNglgxij8gRy3Gqj38ykjD9SPjbqbFUJbV7ZBng7e2tCa9k2R9zLAyjtMi-H-eRRMLuMnoypnmNCuaH6GMn0azrgrr6jCApjcTwEOTag1udIEwu8yXHRRzMck1sMI7TEXavZm7YjtqzsZX7pFIzEL8WjQ6z85CXdPhUqG7AOJcVs-9VhNnbNbGoIc74UTuIOSp2toYRHv97uS_OH3KVTq8VO3PTTENjwPmyWEFwTGOgpCDNzQdZN__O3E4_5RfXSl_ZKhBd9ucpD8fMAEqr4xoAZ4xbOCPEayuGUiBfuz",
+    "status": null
+   },
+   {
+    "id": "msg_0b425be6e9d20c5c016b265416b97487d0a8cc631a5e41dfb1",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"broker_comparison\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"RQ-92913\",\"RQ-10952\",\"RQ-69618\",\"RQ-71198\",\"RQ-30220\"],\"rows\":[{\"source_ref\":\"RQ-92913\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13000,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-05-26\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-10952\",\"insurer_name_raw\":\"Kangaroo Hop Assurance\",\"insurer_name_en\":\"Kangaroo Hop Assurance\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":5000,\"date_raw\":\"2026-05-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-69618\",\"insurer_name_raw\":\"Outback Trail Underwriters\",\"insurer_name_en\":\"Outback Trail Underwriters\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty Ltd\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":12500,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-12-15\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-71198\",\"insurer_name_raw\":\"Boomerang Insurance Group\",\"insurer_name_en\":\"Boomerang Insurance Group\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":13300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-08-28\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"ABC Brokers\",\"uncertain_fields\":[]},{\"source_ref\":\"RQ-30220\",\"insurer_name_raw\":\"Opera House Mutual\",\"insurer_name_en\":\"Opera House Mutual\",\"insured_name_raw\":\"Golden Phoenix Plastics Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Public Liability\",\"premium\":11200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":1000,\"date_raw\":\"2026-12-27\",\"date_type\":\"effective\",\"raw_industry_text\":\"general contractor for building construction works\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"Keystone Risk Partners\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 1.0,
+  "background": false,
+  "completed_at": 1797674014.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1618,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 748,
+   "output_tokens_details": {
+    "reasoning_tokens": 10
+   },
+   "total_tokens": 2366
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

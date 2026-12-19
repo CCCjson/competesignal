@@ -1,0 +1,91 @@
+{
+ "key": "74f68d980005ae80d99b15e283c79d0304b0efe52c29ed45f0323096007ded03",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "0ac93dbc86f3b39de8d85851221503c2801b56d742690e1b6e6d4c76942184b0",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_17_chinese_form_37f5f3f87775"
+ },
+ "created_at": "2026-12-19T10:03:04+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"A\",\n      \"evidence\": \"Workmen's Compensation\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"2,000,000\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "product_line",
+    "choice": "A",
+    "evidence": "Workmen's Compensation"
+   },
+   {
+    "field": "limit",
+    "choice": "A",
+    "evidence": "2,000,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1433,
+  "cached_input_tokens": 0,
+  "output_tokens": 104,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:03:04Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"A\",\n      \"evidence\": \"Workmen's Compensation\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"2,000,000\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3tnq3WG71LlLuUVRXs5fSUt5m7QXupxKP5OLa735/r/wyWa7MEzRTAzsGduDPHrFu0jbYYopEbrv6AeP03VNqZKHR2CCzfDPAoJnhdeNRf44w474CZ9b78ALWENdYO+ujUe0YVPKCwqud2FpEfKvbeDvRNHs5/9PoRk2xPwMbcVaBEwnS0y3i4nUBdUlT5Qw1R7oiXIXWQXfizcQBI=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"product_line\",\n      \"choice\": \"A\",\n      \"evidence\": \"Workmen's Compensation\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"A\",\n      \"evidence\": \"2,000,000\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:03:04Z",
+  "usage": {
+   "initial_input_tokens": 1433,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1050
+    },
+    {
+     "modality": "text",
+     "tokens": 383
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1433,
+   "total_output_tokens": 104,
+   "total_thought_tokens": 0,
+   "total_tokens": 1537,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

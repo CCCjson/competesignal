@@ -1,0 +1,365 @@
+{
+ "key": "ad7936fb4724121ab8ad83855850895ed195fb364599c86024c9f8a6aa7e1bba",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "smoke",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "f675725f3ee78231139d20989a0cae0cc9806f20027fceabe37d46db01ef40de",
+  "phase": "smoke",
+  "role": "smoke_text",
+  "doc_id": "5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T08:42:26+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":18200,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": 18200.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Sunrise Builders Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18200.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 5000.0,
+    "date_raw": "30 Jun 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 573,
+  "cached_input_tokens": 0,
+  "output_tokens": 303,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "resp_01a9b2362c9df064016b264370149c87d0a3a9baea7d55fde6",
+  "access_programs": null,
+  "created_at": 1797669744.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "Extract the insurance offer in this document into the given schema. Copy values as printed and do not compute anything. Return amounts as plain numbers. For anything not printed, return \"\" for text, \"not_printed\" for a choice and null for a number. Return one row per offer. If a single offer has no reference, use row_1 for source_ref and in visible_refs. Choose industry_label from the business description.",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_01a9b2362c9df064016b2643713bcc87d097d2c74b2b4bf8a2",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJkNxIvEQE3ng49wd_rikyrs0iKOfC7dHw0nlEQCqHw4RF_GwcefFKhyaz16iSrJVlzIWMNk5ZQkGBHqutnYmJkExT8m_LS2UDOTuDFqynu9fZx98bCyO4fPL1AeZ2BvjF8kZ-vcyAO5IAeZ1_kNf3D6FEG-IiTqsarw2ZkhOim6yToslPbR2NZUfAvKyYQyysGGWIPMAEdoOPzr5aJD1C2PJ0RyUeaAKlaRJgA2GV1mrHfy9AP5KWFdpuscwxqLIyCvUOgQQ3_Pm1x3OdOFE-jFQZV1kkfeJMhfNE9RfFTjQTIngOMAM7LXNVDFkn7eqzUDj0Y-AayVKJ27zHiVfHswWRu9eyFGXuiT8NECyvGypj9sLkvFmSnnBpdD4QucpLT3mvdos_w7tU0_FynK17IBj6YK9X2WJuXd4fzqoJaDr8tVz3EP1JHQ38tKbnz9OiZyn_csxiURpJ35QnVIH98hfF4JPUutG7n1EvCBJqEeK2WDB-cn8fiK2KzchkxRQnt57pkyi_-C_P2X1hUf9ZtV2iOUmY0VANDYrK68MEQ5dpzFcnxtp0V_4Kcsg2UBbJZO650Y-R4WHiTae-LjyGytEZwXm34WpukHKgYDwYLOs0tx8htDGoP1hRt5bPs6VWDUSeUOgcJupjO2KZxD9ZUU6e3ynGpQBjGrtkvtTyzX-Oe9BFz5st2Hu-sPBTj2uo5Tgdda3AYOkcrV518b6RvjemiqtUossGX3nF6HV_9YRma8g3tofkBUoM5U6nHUfRtGYqHFVeV9sx3us9ClyRJ2Io2c4TJ5Zu8Gcx0BovNdPI1cMwG6y-VijvdVaUAO5krcGkYd1_tn1_Opv4AdZM4th_ayOLpYtiyOa7uj9YpxBVBo7zKuAMBrlsEa2NeqoDQvQbdXy9oqdin9sZz670NQq8YdXsazGtrCa6M5doQiCk0L5_SrEpf2uIbtNUwbEjUNhj-Ceuve9G5qLKXyhRUFT9UiAlflhbmUkT43wiR4_DzwvP0_JwtKAd1q6KftDPrw6TFoyQjNUjgKzP0g_hk_MFbLUaFSdfRtxhDZiXjTrHrZF41M_ixm5upOeLrrYiXB5zG5agL7oSAJl-2i8eX7aZdPBp2OLFbYFC4GoULPbeKXZQYvaw9YgQWJreGogM8cZf57T9ED6SBPLmnDGcTeUH09s6SHpJqKOrAt2jGXlwX8NAKVdPgU2_AxEMlKdp5UDsBiACCrmM_tQN6kFUx7bTmt455T9dghNYUmrqi9I2atbOCFFfwvO61DnH6QGSfAO2LNTr7E8zWvRIRVz2DbU8zGb0uQ1ytNHUFQOi4GF5BNXMJr-Bx_BwT-9JhIMBpTRxh3csGMXaduEgQFpUN-krinoC0b_yEgi4twZcZPa6O2d_VcxeF9wPWXHRs8cfCmlzkSFXvp-WY2unM6g9boByp41ogupXJCxvM4cRF9nFEGmaMHrsvkRqc-JKSikHi7UoiuCDKeQ0IVkDWvthOvR-TmP7yVmGK08ocAr_Rl1z3asoIqc8Y-pCJ4PDHCApSEnJh6CvW_DGyfqjGd0oSgEbRkpFqEAlsrYMntZgSNJHLZd3LrO8Pms9WZzui_COUgMYGFgwPoEGxeEHmz0PasesPUQwVOUzvB-OiYuVLKRrHwJnBK8yrdwQNke4SbIiZ8u_MQhEnlNsH5Att9dvwjZMW2n_yJWKj_TrelIebiRsmf6vU2L4f4K2dv7vBdpmq6H2YnhFYnO9JLH5Q_fPzWMeXKsWdK6cUiU961PsTieBOs64qLSkvSNG_uhTdc6cmagu8-E2qxFRsMWEREvMpOkJu5syYL-WVD0LA7HE-30SAxyaKlAxJ_mZVGL8hJxf9Zvm6wAmGRn5NLCc8egEV1_TIKxgV9n9ypcfI24spzgfSQQLZ-btYRjxsUE-NY6fUtNhZ5BU6_L7IEZzdjMTVZJQryowyXB01AaZYZTTgCoZgsASdegOCFtAsWt4Ug5Cydnj57w6SjKJpk5eRyN_yrUzRPe0KoBEU7QTg7gH0z9hGaNh6e7h-8pTsSRyJFind_KiLma00DROOmOLcr0EjmrxLjL8hgOGUxWn4P9KwZH7g7SsOl_n_jcB2S7D5gpIwowaor7iHELjhcPsmow4vianV1ciUKM8hRO5n2SCkxb6uXdAHz7lFKfssGMmxdLlqJIATpGoua-j0iEU_QERhKnJRWdPgTM5NPCviJ6N1fVDJYphNcd3JHm0c08KIPRz_i0VcDaUBw6qnSHrDujXOrog7nshcmDPXMmCDPmOLQcnnU9MyHSMBjzcU7uLZVagv0Sl59bdL4bRSvrpt7UZ0XxpAkhhXZGZkfqgHN7Sm-89voPeYeEQBn-KaSfAcFSCgDJEhqJ5fvhria0-e4aIGFloj2Xwwwg2PF-toT5HCgRbCffMs0TTcGoptL2oUCGYGSSxNc9OZHt12ODXHDFuxsDfYvP28Yc8xFVRezoYLdG9LievFnaZXay3_bUaRiFx2Py-regTfsq-e6aq4g0Sp8L96hipy2db1A76UNInQdWcPTgf-gFShY3ZlA-E0o0HcbFFRJTSeYkfaIaLJi3qXwayUWH1ri_PlCEdLj6y8fM6uycdb3ODvCKEX7HjmE4KijKN8qxxmQwQOWWNW0kzjhlOq-7byShVWAF2wFS-IP2kEEBtD8btM1JLCCt_G9tpWWziPFjcyIOQcnJIP2NrgMAe6bYx9yPUjStIeimbZMTWe-RWbvVEgO0K5u6ZO3HuaPF7R9X6g2albTGRjJY9Y5llRrIgBoKx0ROMWdfDMwC7RolQ7IhNkVsocSmkfA2uxw_lit4i9bJ3-BFk8B3t6RJuVvuGDEv4XJRfWGIKORRbjo9C4TINgPXipwm-PVjfeF4gPv5Z9eIl41j9rb1l4Ov5UV3PcyXBU1PvD-IQyyiCxP1k_cbLPj4WSmH9cPlTimn3OHL8kg2gTY6MM_8FjjtsaziLi5IKC5xF-RjX7ypSP-ObVbiVnEXI5qXGj5o9oZpbH8NdE4-5vw9aEtFChmRaKRbz6PCXdZNakrp1nGgXW9SZOHfzflj974VxF3lp06rjz853Z50KLHwW-922ZmWh9c81-vGtMNr3JVxO37rtZ1722SK53g02tcPlSqPmnn6eoDKTMjr-4LMnhon8DV7a1f13wgl0pt6qooC89NxYATL4dwhrq_h9LmaxJimpASDDF7Z8GWSq9IHgYZNqDmQQwaCp4vvXI4kqGKR5-glDgJR0u31Tfc_cU3fdxqjZejdHfWpIPQDAZcoJJaCsXJXIIO7ySRSITcfRa9Ld16-goCFFJ9A0OfYNqv4F3ml5AsBVHKc-J-Vaacsz-lo0m7giA1bKGtDkpVye72UeF5Mp2ns0izNfv7GcoIS10Pd8NljTmnrsDmGDTPKjSd8OFeA1ndaQ6XbmfzocJ-TRbZ6XyCVT3E7dRJbTxFvP2CTF3YrT0ybWl-St8Lh-7aH97Xr_raOOCZNU_hQeK0c5AwSdGU89lzIyT5y9M1ldp-n01Mvs8PicSZPmIQCKW7xVKqsMEim1ucHhqbq4Mliib6tBNtHKH60AJxnemLKsb2cUscLZ2K4o81QVMiXb4ybHPVh1LBpuXBAg3Jatug4U5lPmvzbMAy0344WJr-PLIzl390wol0zaLGLmMmqloY1gmBNta8fCzO7Y7FvfjOTnJf0VxQx3huH2YbCKK6E16NlZbnHukLF-yEpw3s9EsYY2oPmfqCKST3i_B107h0d09WiPWqEorm3rlAQNIwhZlJyXKLcW_PsHrU27DK3sjnDc7vWbKy1hX4r1AKSMD_CmJOawydN3zJobdp0PN_fm2Q0JXV7f8FUEe0Pk_UIu035RsddRF_28Sv_JO8q4qTq75yM4iFdnhh09i_5rV2k9eokN9lJ217Scj8A0IHM7L1OsIJWDsk4n6gi3Hif4VKEx0Hytt7aFTdjPAnI_bfL0SNH6HlIvtH_QxnqwLRhLKWWZZ_6169QvfgvL8xZxY4pStE5kqC1lGa3dqnq8np1GH3EPQwaiDcazf8oMcLrt3uA2Od-lKln-ysvHEjYxxd-jmNNJdY=",
+    "status": null
+   },
+   {
+    "id": "msg_01a9b2362c9df064016b264371448887d0ada439278386f378",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":18200,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Sunrise Builders Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18200,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":5000,\"date_raw\":\"30 Jun 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"undertakes residential and commercial building construction projects\",\"industry_code_printed\":\"\",\"industry_label\":\"Construction\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797669746.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 573,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 303,
+   "output_tokens_details": {
+    "reasoning_tokens": 126
+   },
+   "total_tokens": 876
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

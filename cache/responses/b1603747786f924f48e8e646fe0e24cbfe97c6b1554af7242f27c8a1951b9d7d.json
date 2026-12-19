@@ -1,0 +1,194 @@
+{
+ "key": "b1603747786f924f48e8e646fe0e24cbfe97c6b1554af7242f27c8a1951b9d7d",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5c84f5a6bc337651a6bb0f3cdde7f242f54832cad6ec4612a4327a47ec1c9fd3",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "02b30d349031"
+ },
+ "created_at": "2026-12-19T09:36:09+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":47100,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":12100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":9600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":7100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]}]}",
+ "parsed": {
+  "doc_type": "policy_schedule",
+  "total_base_premium": 47100.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4",
+   "Section 5"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 12100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Business Interruption",
+    "premium": 9600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 5700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 12600.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   },
+   {
+    "source_ref": "Section 5",
+    "insurer_name_raw": "Bauhinia Mutual Insurance",
+    "insurer_name_en": "Bauhinia Mutual Insurance",
+    "insured_name_raw": "Meridian Produce Company Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 7100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-11-26",
+    "date_type": "coverage_start",
+    "raw_industry_text": "offers financial advisory and wealth management services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": "Horizon Insurance Brokers",
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 6111,
+  "cached_input_tokens": 0,
+  "output_tokens": 2404,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAri5yJiSfoacXH5UXSQ",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"policy_schedule\",\"total_base_premium\":47100,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"Section 1\",\"Section 2\",\"Section 3\",\"Section 4\",\"Section 5\"],\"rows\":[{\"source_ref\":\"Section 1\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Property / Fire\",\"premium\":12100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 2\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Business Interruption\",\"premium\":9600,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 3\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Burglary\",\"premium\":5700,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":2500,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 4\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":12600,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]},{\"source_ref\":\"Section 5\",\"insurer_name_raw\":\"Bauhinia Mutual Insurance\",\"insurer_name_en\":\"Bauhinia Mutual Insurance\",\"insured_name_raw\":\"Meridian Produce Company Limited\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Public Liability\",\"premium\":7100,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"2026-11-26\",\"date_type\":\"coverage_start\",\"raw_industry_text\":\"offers financial advisory and wealth management services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"Horizon Insurance Brokers\",\"uncertain_fields\":[\"industry_label\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 6111,
+   "output_tokens": 2404,
+   "output_tokens_details": {
+    "thinking_tokens": 1039
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

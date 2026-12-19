@@ -1,0 +1,10 @@
+Field | Value
+Underwriter | Ding Ding Tram Insurance
+Insured | Diamond Contractors Co. Ltd.
+Product | Burglary
+Nature of Business | operates a group of casual dining restaurants and cafes
+Territory | HK
+Annual Premium | HKD 6,700
+Limit of Liability | HKD 1,000,000
+Excess | HKD 5,000
+Effective From | 2026-07-18

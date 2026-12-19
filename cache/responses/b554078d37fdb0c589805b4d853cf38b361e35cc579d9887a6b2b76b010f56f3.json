@@ -1,0 +1,100 @@
+{
+ "key": "b554078d37fdb0c589805b4d853cf38b361e35cc579d9887a6b2b76b010f56f3",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "12a2ad6b78e5f82510c4aa4e0f02ceed70df4af605840faa245eb1f0781e0daf",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "37f5f3f87775"
+ },
+ "created_at": "2026-12-19T09:35:54+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"26 Sep 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Lion Rock Underwriters",
+    "insurer_name_en": "Lion Rock Underwriters",
+    "insured_name_raw": "Highland and Brothers Co. Ltd.",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 1000.0,
+    "date_raw": "26 Sep 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "builds and maintains enterprise software systems",
+    "industry_code_printed": null,
+    "industry_label": "IT & Software Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2461,
+  "cached_input_tokens": 0,
+  "output_tokens": 776,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArhKze4krkAv8YzKiPa",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSkA8KEAgkGAI4AUIIdGhpbmtpbmcSDMjeNtlEXuTdAtZhERoMoEEcr31o2i5q0apcIjCXSshFIiV8c75NteUtHn+2RLUwcuL5WDwUEWVs1zKrXwsg90XXmYku7jPuE56519QqrQ5ZeEOi4qh9pGrG9UKP7RI9Jgo/al4uY6KkklfOH9mOsnjYWT+eeYpoVjdkXjUAIf0/+IqLzIFiMnqmAU1HWPxxMWktnlYQIGpxxXAX7RXJOF11oiigSU4Jqo+A7GTgCSJkaBD09/ATdeoewYRksqwxbAhqzWQr0vToBEH9dhxyxrh4x+c5hvNDaOp2T+CTnkCLENihvofr7/ZkZ2zhi+L2a9gpcnp9dIiTtl27uWqgh9U3c421hImdsbU023S/Q8eH7uPlIkxq8tQqBLrP+ICzp0dw+5QtWjGJCR8GvJSCgomqTKMY2pEvj5gKQNxcoBdRnoRzZ9SaDsdB4pf438CEzXqyPaObB87OAU+WExveAJu3gOtR8amsUiec/0fuz0rhODdhE8Qj0q3Dc3AkhK38zPdQAn3tc1P/L0ke8tmJAWT4So09HND+XfI/xPJsi+b2JjADB2Jh2Zi3oOGrCrl9P0blLtj1bWwH0Cr1yuCKXbgJOekxOk6vZQVMiP06zFkEJ1RQh8WO6lTLvtaHOvTulkfh0k4ypiNTrtOGjEcKlE2KHWqHAUJXmk+yQ/LPdzhHhflR6A2dTspkWAj3PEogksSVjMu+u6jYfvDkwq+CRQhWBug4uqtTj2BaNwdiYDFchPou/myj8CSQLwOv/BVuWm8j6wSTd/jgcyGUUjwE/ra7EU7p8/JPdsw/nIF9Ot+QP5ENdQPXw5Kq1jcw4BYbwAsb9BnAEybxgYt1PlDXFfPdKyjEAwjFZ/N+dMcjNXvZs0rvkjeBDDZLCm+0fnGzxOHmjYu/eUYcHkuLxUKNcTLrq3FZPA8p0OTUuCJOremwZO3ZHHqCza2Fr32OgDUkOrhGmuj776q8nchewqIaoDiE1VCiYtWrTfNxjDB0iDmL6vVlAyJW2vDZPsgFlpYr1d7W8U+F46LBuvX+UZJWFsjrF7AQZtmCtmzRdaNpmXwWND2hse9DzD65HWSMbTuZnY7Kf68p8Y/gsnXAaLSC6LCELYQ9/Kwdt7uGNekDlfB5Bb1HMCFj2laGijMvTQWvv0FRNIayjdZDWRPATqRjnsemLL9z+axCkxQ+uJnIdFUJfntncA6PtJRomgjb7dGrIoI9ztGqlzM8Ti5OWyAnwQjRMQ/j8vUjXPtXD+MC2ruBwARsBzAjB3XSRRtZvOW5ZAX4dy7foSiGbDNXVnr1BVq4Nj/lzydAZTIa+rwF+PoQ6qx+B+ZIBL6R/jkmHrEJCf3avXigiHmjXe95KT7omoZSTREJSJoT/C6KF6XdOW/q8BQCxpLzKW+ZY9MWV4dK/p0BXqdojLYmq2LtkC3BRQf1U/S2fAHX4J+h3A16ePsaCWgRWPZEXDFYeTXNhJ4gq/BFjM3vBs8cQwTaJPE8NtgWbKHHqTb6RM6ZIIjio/KkalVl7K0Fdnw165u6LJefd0TYFy1eqKGNuT78LO+piqRpg9P6qHNsFYRRE0DJ6E9jQM06n3A8hvjIOMPPshIYFUgvotNu9QsW1oLKT3jF+pTgx8xF1mluxWaKaOKGArtp44C3gzeUMubzuq0LwTA7GFbZUJRpAXObnJcXaLPjXcs6XT7QDp2D7SOORof6u0w1Aq+dyLfPunmBh5g89mszHcQKAQXAZghee7vkI0wpkdzkERM2uLqCWt68sqpJLYJw1gGkATJROTvSFveWjzixrXNR1XK1svXFLtnCE7Uw6wcfPigmSwaBm3PdE9oF8peDNMA/VyFRtTr9df/de2swhkB4DbKROKfSn8mddcZTZUC3SHDweQ0Fyg3kz8xaVAu0OIvdCyYkySEhLTMMkUoJSXgENPF8uHlK7gp/fD+YFycS6AVDRY7R6m6y/L/TZEk5Yo08mNbtalFkzNM5wUjEuXxdfH6KC3LN8omiGseTtI1+6Pu5KvMRJRB5f8rPeRuq0sFLKGXhiFFHkZw5W4BJbrh53irlZiCQ8jBrUlKvTrblj5uJ3rjSQNR+PG5OkanAEYpz1AiGGyTKSQ85pQ6XooKqJ0pssam89JepOmXAfvkP46RuZd15pyrKLH+79YQ7zaOHa1ISdb89LN1PljH0t6m3jn4clmwb3iIsmAf/e+0WNYHT9b4WknLcFIme5jg5rMK03yIjSMbfpKJy1/7VdEbr+wHZw4IHPq2bQrMC4Kjmr0Wp4vW3TB+Zeub4uYaBHS+CIwgIefPAOCSI6E2l3R61v7Az3zqWlwzYSFZntBeeWHidKS3Tpwxqi6C6uQMz9AmxyG7RZZhWuSK9imqzIl9vVzAZexQOHy6W6mfFZG9XVfdfTJLt+UyUlcQ3SDSksiHI0MqSpCTaaYmXWqPWCpto10KyOkWtznmwyIuCM+xUUDgRhdIAClUvSFHu2P/bU2N77U4W1UNQf9yXQQC7ThclyE3rEuvNZc6zFEGHeDUJfBnrn3e30tOcLKnxhS4YutzqWmAJESPCbvvIGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Lion Rock Underwriters\",\"insurer_name_en\":\"Lion Rock Underwriters\",\"insured_name_raw\":\"Highland and Brothers Co. Ltd.\",\"country_printed\":\"HK\",\"currency\":\"HKD\",\"product_line\":\"Workmen's Compensation\",\"premium\":11300,\"tax_basis_printed\":\"not_stated\",\"limit\":2000000,\"deductible\":1000,\"date_raw\":\"26 Sep 2026\",\"date_type\":\"valid_from\",\"raw_industry_text\":\"builds and maintains enterprise software systems\",\"industry_code_printed\":\"\",\"industry_label\":\"IT & Software Services\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2461,
+   "output_tokens": 776,
+   "output_tokens_details": {
+    "thinking_tokens": 470
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

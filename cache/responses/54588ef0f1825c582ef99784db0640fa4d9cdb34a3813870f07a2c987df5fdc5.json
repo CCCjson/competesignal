@@ -1,0 +1,100 @@
+{
+ "key": "54588ef0f1825c582ef99784db0640fa4d9cdb34a3813870f07a2c987df5fdc5",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "4feab7240de3450a778a906c18ca9736e3fbec5e6f1fe9e56d6542f4d8e4cffc",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "748f5191ae1a"
+ },
+ "created_at": "2026-12-19T09:35:42+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs a chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Northern Produce Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6900.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-09-19",
+    "date_type": "effective",
+    "raw_industry_text": "runs a chain of general merchandise retail stores",
+    "industry_code_printed": null,
+    "industry_label": "Retail Trade",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2450,
+  "cached_input_tokens": 0,
+  "output_tokens": 601,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArgXe6VW8T3cMKL4rEu",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS/QoKEAgkGAI4AUIIdGhpbmtpbmcSDKmGBRyBNtGERP8UMRoMd8K2457EjuGcYZuOIjDPn8Eh418nxjXf9wnse7gHd3y9tG7A0/8blmz47jbMFxGgUE5p6wiT2Ldjg+nE3BsqmgpXiO3dg3qWYWFdvFv7AWCILrTkZr7l8TIMRtIAM8ZO6ee2ArLS6J/LPUX0gx6B7j0bOy9Sxy5wb+DUxTK0aWgvW36SMO8SVyYi1mHeMI+cCo/ew4bR9MdCLEfuTxH9P0GXeV2JC1JIWk3JY5FWY7avbylkeYKqHy7Ol+qPav9LDzzcO2VqeTlf2jwRyp/lj6h4gUno5iA2whGurpU/650EeSbQtWB6O3SJTm2qzlfa6ZjJO43D8DV3RDs0zvuc/Z2dL3oFT0CImxD73200KbATS68UBmIAvXaECKmFpraNGjj5fMATbiLDfC8Dma04RvwL0YuHJVoBSeLua3lErUQfI0RiIDT6GC/lN4wmtFK9SL1GIIgxS8pUTmPnVGLZOyN9nT1ZLcImmLy1msHEDHLsn1AgXUp0OQ4uzR/L/kpIfiuEzxQxEahNSMabQsTaca49AB1FV8fjmMQI7TB3/qwCz91/1EbzMMmUvfE4VKCNt0gx1dbgc9UoXdJvhu5mtgyJuD5B4viQxgmQdh1OK6+TzaY5WHb+jJR3dhKXvk+fVuQ0YLoIQ8wglTyF6Q5Tyffm/pldC7HQj2s6ee15LEKeJASEHsnRHvh2Nof3SuWkBhNEv6vmQPhEfR1rNNdprNCFUW0GoQJao0tDh7LWVqtWC1g0CtdlCbx0SsNbZvOrm9MYNCfMnNGnCS1cnzI6GNb7pvfbegjcF/wfYrcz5MNDPJXe7Xxl/0mdDWpP8guTvAYqPPmgGEQUxCQkZ2iPzSHkdHO2ntsCsnazkdCQ94IVjCBjVXup8JuZzCyv6IDMr6ss9y0FyBxBx9Nupflj978rLXb8ajlTpSyxLjVGSqrYrLjURalCvFmDNuMiaxVzjqhLEsYUBkA8+q0Ihwkzur04J8/dVZZMihTL63wstJeI0TMlvPbF4zE/EDazdmQTqV2eNASyP88Ngqhgye4vWVEICP9YvURQjmf+OxqmOHuvB2EPlU6ZGv0gDU9ycpG1I8X1Ne1MmNmNm2XPrEDr7skc52eFLbMVJdZfRh1HkNC9kXjohruNIPs3Mw4xVjZVkmS9yYLyIMGxMyIlUjWhMKQYdzqB/e3RMr0TuTUqNihDetN9RcFrwwexrmMRFcHJNEZc2TEHFAPrkwy1KXQ2W54jLMixup/WoxBaX/tjhmh4M5svgnAXntbPh6y+Eev2L8UrEsfddVPdOGSxyNb/Je8vSiWoOdqmbmT9Cn/KHMtlrcdJZUUR59xj9Ds79oH5MSfHQCZy1DDR0Wn964V4Yrb7hGaWUx/QG01awrDxTYzQZk5B/aHFrSoAi6l1YQUTlo6VG3J+sZW5MAC0lFbsWlK0tNnrXHKQC0jxISHEf9UfwMA3Azjws5HimivVa7fpRTufGZWpZPx1BIfG2P+IVgP/42Ee6+LsJ92S5tbUFHTBSrM90aD1Gn5Xxw0ALsvgs9gMetToMVtfyODkqgLZOmiR8pM+zS51rTTRqBJmTfSIpDArTD0BYE71PtVeQS15UyQmUbyvrXtBqUKFxvsRaD6o06WaZQgNsGFknSE6LXK2lSQzknTduzrxUqhf0F6OQe0yZ6s7sdYDWLRSv4ClTpBXZ1KTW7uwLy/Prl86M5+F/+NFrJRol30FYfk8wsVRArFFPSs8dnXGR2yLQYXzw/CwOs43WzDmXV/+9wTeKpl3OYz+jP9uNb2w7lefKs9Pnu05otO6V/cRBsV0njN70ocE7jHkj203DCr7GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Barrier Reef Mutual Assurance\",\"insurer_name_en\":\"Barrier Reef Mutual Assurance\",\"insured_name_raw\":\"Northern Produce Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Burglary\",\"premium\":6900,\"tax_basis_printed\":\"not_stated\",\"limit\":1000000,\"deductible\":10000,\"date_raw\":\"2026-09-19\",\"date_type\":\"effective\",\"raw_industry_text\":\"runs a chain of general merchandise retail stores\",\"industry_code_printed\":\"\",\"industry_label\":\"Retail Trade\",\"broker_name\":\"\",\"uncertain_fields\":[]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2450,
+   "output_tokens": 601,
+   "output_tokens_details": {
+    "thinking_tokens": 296
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

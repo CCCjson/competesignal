@@ -1,0 +1,95 @@
+{
+ "key": "b2ad3507e293eeae6f2198757a67a9854ba305fccba43e3c0b1a3cba36cb7e32",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "a66dcd8334adda34f8d98f9718455f53afba4e138e9bdfef9f1cf67bd0e473dc",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_09_comparison_1_rotation_noise"
+ },
+ "created_at": "2026-12-19T10:02:58+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"B\",\n      \"evidence\": \"1,000,000\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "RQ-32315",
+   "RQ-95276",
+   "RQ-58959",
+   "RQ-58233",
+   "RQ-11516"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "Barrier Reef Mutual Assurance"
+   },
+   {
+    "field": "limit",
+    "choice": "B",
+    "evidence": "1,000,000"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1481,
+  "cached_input_tokens": 0,
+  "output_tokens": 149,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:58Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"B\",\n      \"evidence\": \"1,000,000\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3ssIcTE08Ne917DKKrtIOVeK2TbYil+Dl9r+ToyyJOums6MbAdMnQBGIhIFsUmWoGwp9t+DxN4etV88ja1+shHcapurej/Wqrcbp+ap+B1afk/c3tnTFE/jT7rsEAe86fwiUlaoBVRQrRSUbL7B2xb7q/ToAFOgJcrNEw/mSePycNtzeNDUkhAd1x5AkTiP/TMuvlI7k/vv35/JZYY=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"RQ-32315\",\n    \"RQ-95276\",\n    \"RQ-58959\",\n    \"RQ-58233\",\n    \"RQ-11516\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Barrier Reef Mutual Assurance\"\n    },\n    {\n      \"field\": \"limit\",\n      \"choice\": \"B\",\n      \"evidence\": \"1,000,000\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:58Z",
+  "usage": {
+   "initial_input_tokens": 1481,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1095
+    },
+    {
+     "modality": "text",
+     "tokens": 386
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1481,
+   "total_output_tokens": 149,
+   "total_thought_tokens": 0,
+   "total_tokens": 1630,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

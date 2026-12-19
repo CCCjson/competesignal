@@ -1,0 +1,366 @@
+{
+ "key": "9994f4484bb3871d003678e9fd30caef496385feab1317be3058f5132ca83fd7",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "smoke",
+  "prompt_version": "1",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_detail": "original"
+  },
+  "payload_sha256": "f32fc52a04aeaa4285df5c7df99800f8035d8924ccf8a34492aabeab9afd6d25",
+  "phase": "smoke",
+  "role": "smoke_vision",
+  "doc_id": "c2e68827c11f"
+ },
+ "created_at": "2026-12-19T08:42:26+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": 7100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"row_1\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Pioneer & Partners Holdings Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"05 Nov 2026\",\n      \"date_type\": \"valid_from\",\n      \"raw_industry_text\": \"runs a network of private medical clinics\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": 7100.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Opera House Mutual",
+    "insurer_name_en": "Opera House Mutual",
+    "insured_name_raw": "Pioneer & Partners Holdings Pty Ltd",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 7100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 10000.0,
+    "date_raw": "05 Nov 2026",
+    "date_type": "valid_from",
+    "raw_industry_text": "runs a network of private medical clinics",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": null,
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 987,
+  "cached_input_tokens": 0,
+  "output_tokens": 372,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "resp_02fe58fcdf4e8b99016b264370373887d0b9e11c85a0fc547e",
+  "access_programs": null,
+  "created_at": 1797669744.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "Extract the insurance offer in this document into the given schema. Copy values as printed and do not compute anything. Return amounts as plain numbers. For anything not printed, return \"\" for text, \"not_printed\" for a choice and null for a number. Return one row per offer. If a single offer has no reference, use row_1 for source_ref and in visible_refs. Choose industry_label from the business description.",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_02fe58fcdf4e8b99016b2643715c1887d096234d342f3285dd",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJkNxXLMiTAG6m3fDiKHbrb2-ujTXnaOoaS6FHIJt9GaBx1R_5vRu4-VTNYysv9Ts37jG8lb_aThrdFYXKukJ20UJyuqjaEB2pa6z4FYENYZnD56SC9dAWlQ4j2E0H0MPmyJt8qMVp_TO3HkZVP9Jx-30KBnHJYGQrl7xug8fUR1mmAnZbKYQqOiE_oxC4IBlueNK7_kPYiqUeQhGFnj0KneBBMS7Pu8EvUWBQmXrAeK8j5RbWLsev-HUQS2eaBzL_WaRm5VCA5xtsZ4bnZIGuxiBx_22xYJGSLexg_8XM5Z2kbavYxM2cflkoJsG1GkmZSiqeZbf3BvXRnbybh4C4qx8OWa4y4brTL3QB6JcdpWLCvkKDumK7k4oOcmQR3bqUeav66bnWoktGi052UxWkoXqvO6CUdv-81YcJj3tCFD-R8jFJT7NrIkfdaHPIglsgsuMXN_ICHUcHR9NlhoMu3zZPJY692u6iaKuihNVhgQ0pyoZC329_IXQwifWZJ661CGfeoCnqV5lCuJPRSRg4Amxx3URLcnUp5psHNqPC6MBfdCFEKK-qu_RlrOYrO1QL-5e59NJQpoOpzfH3hLiWv3jvVYXbQRb9TJf0oaewIpYvIcCA0M0M4LPNaZqp3q15BNgpZpm_p01vSHlsylzhlIW2yAkA6wvXZRSaepUGIi5yaXrc5CpJnCJ2I3yQOSsfI0uygEQm94yYTj9--NHmd19YXnHAy0VBqZF6zbbviHpqw-9eDEkwqXkPlpHKWI8i2SeOSzex84qLmCIlvjJvog_Twnu5RLdaQHBaqLgKfAcxEh-lj3ZNdmXxS8TGEH2P7A-3zPS0GCKfpWVcGdiEhPYM1OvVXkXs10wsICBv5XkVqtqs6gQJKjW4L6FdrlD3kZOqT-LW2uPAwGUSi_zOfOtYlVFcGuqMLJUVgqsrzLHc7gzuhDTer4Xxl5uceDrUq-P_N5edMG8A5D5_w4eEXdKtZcY1jBsW7VBhOeGK1gLW7BVbXLHrrta2upe7bw0n9MOIKJI44EcoJJPfu55qJP-jjzWTUyFkydUPUiecIfB5wMnYnqDCrbFfWwD99XdNYvFcB4Yx8N-2_pXFgOtTQv_x5xg2X808p_zc33K1LkrCsZMUwiV2GO12SdpAC1RpwvrH0OhDIqkXdQYzEXI0pE9laijACs4KuOIAzHu4OW6LrCvWZjIc9jn3LVZPumYh5NWZcjlv-ePGl7AzU5jQTx93BZzPIMqXUw6forPozhvNv2uPmiOFrU32z0mnu237NR31Ixlu8EspoF0ZNn0JMxkqwaJv-ygu6epU9UdoHj7b23syNUAS78nsgygcExvUq2ZMHOZs5t5-Dhl77tWWNKny2tmoLO0hFk66J77pEcSaFtGKby6reSezF7Hms7A8wKU7YadY4C-kR4_Vm0j3i04blAi2fTr-c094f4ggFRxy8Xqt7ebTijgvTbj2vSwkdM1W_Zzt4oq2jSLPmS6akM2PvhtPwXXRn3qgzHQNj9SymJEDTlz40JVatMloUhMrRQnFbOu1_i7jZQjMA31qtiWPh1dsSryoqS1l-fUHenLnEVgSarHwuj4IWzuukIf7M06NchgvtJ1G_Nz0ZBJDstM1_w2u1u4Aba2Rr26QO2KYGRvjsFfe7C5sWZJSLWbcoh4vL79YwODNxjTkxLJM2dZkLrUTxzUlb2YaSL1w-xoFmaQYwZg48n4MDwjiynN94AN_mjFpMn5ELTGKJW0f4hgv2FNDmBRWXsuAioXfC64r3ZHkKcdZCfn9UephafM7bHLgdWBVi8VCTIuIS2YBaj3MaEguaiqM_imAxv8L0afKI2SSP3x6k4H4tIGgvLtKSGr5rcMjFMkU-SJiGTNBJ91iCpVHoL0iDxZlMlbavhRQFXXZ8CUKk0iyV1HllHA28segMxRCrqBYLBojQXyEi_i9RS5dpmIlc1sRjf-jk0NI4kIFx43t24X121FrM_G8LNe2hvDWV67NwTQ08P5McF6bytb8zyA5TTMZrfBVB8PXBq4CF4Uotn0CqqNpbP-zxIW2YEBgQvIJsIlKAdKDgV-SZjh9agornnmVscNChTDALfkKcX2bDfZoFSjtzlFiYMNkwHm3cB-nfHMihBJHJLR6ZsCMb_Y1bmig1aba3Mpm6W9g_4SkDSxIHqAQSQMbTxDgvQnv9yANtcr6IlGB8Pl_N-W1Z30d3PFteEzczZwY36OLsEjwQkfw-5hZxvfuy4KvQAGYlNi8ACC0Xq3KECv4A_Rd5bAqTaVmVPTI9OF_QzdtNBIytBCkjDpaXmRcGh3F9INPMTbBjFhRQezaTpSHC3YOE0tlfK8RzMeaDo2eTraUkX84p5mIdufjfAXzDN5csDsfsc4NwpVnzLAail7lITC6FS69YfXi1lU0vcygNF6HmxO-jbFe4xW-yMah5OD-TF_FByl437qGjUs46HAN33yxyuYRTVwvKkIQ5DnotORmLix0x-eIoDunYeqK_QkSpJjgCfVuDwOGj4AvvzncdRFIqizeh-RVCjgkNtONvAeoMspaKb2sfL-16Aa5mttuQSbmwj9lR1gc7FPNyNt9xCUG8KA3ALpEnxukt2AWY8v-dWwIrev2esISNqrp2GeEbHnQ5qfxVU4lCvw-uZ-yej5At2Cjl2gvfBXsCYCOryZZ0qLkVRIIzvWwIICdwxuv3XIfkFpg8BjAzud-_gCOlEUgxCaur3Ucu5Wv_J2JI2dm5-U2zAEl19P6Dy6-vBr6GRizWDZ6kQWrl4P6YxmCleLsToxTEiHVdPsVmbiivnJQOtnAQAY3k47w5bxLww6JCNsaleUxhlDY5UuFlTEF_yoO_uELn92lZOa2QEBB9-0VpR1SaREScNyOryKvF25NFCpiAF5geDG9QNxGjCQAvrr5WrUqZ4rVE523ldghfNY2IaCxAhtTulT5bmyheoBZUXQi0PZYngsW0wdFE8vlaTe2mUVJTwgWFcWZ4GqJlQj1jv2D8G0Exvb5KUJgT_oa51jDxRUR316HmI4AYBJ4sXct5tYZY5MVAP2stAAVjBX_7Dc4bMJ8QJiGFjwTjcrOfS8HHsBFYG-fBtHtQ_JqDy_wBgKgFVFAbCc1YsyGhCbcVJiHMBsJh5ZTHBK5B6JsPTCQCKqvg0-LtxB1qgQrIOZQgEtIs4DvWBXnHbDOagHuY74MoD628sVWykqsIRRWnmLY-mrHoz8fGYQAiV7qGvn_GfFM9VFLiweVyP1PXS5knGix09WwoARJN1RTZcIq7W2nrXbKyOarJ2-WnRbsWtsI2x0l52-DUFuIWpNHw7BWDDo521rj7M8DWW_ttC2UHBRJPxZhW-BVjGWBjz_jKROIHHDubM2evH8UdPMZVafMGnYJI8jvozChz8A1Do2vkghGB56BCwLoQgMZEM3NA_jD5RRt8ZvMocr5TiifNR2jN-990F7U3-vyBx-L_3iNyDVkKPEpJ4Ci2tjsXDoZRRcA-orfXnZI7sjG-zRyFwlCz9Om9QHzvAvppfU8qRVQkL9tkYEBuIhpyBedlGCdH0lksHLrlMS5v62k2_lw3vJfnqG2GC8dosv-_fyY1-KOp5SRrwmwAS4JAVZARtA65TFIM7OoW3A89h8ZVThPLJWPFDzF_AjIe9g-sresYflB8s8HXoFa3wJFXm-bdMuaEfRYAm3B7qSqEdjpoCjH0mFHLYc3QWszuR0nD3JE-eb2qOEB3TGfCxbzGt2ha-Uq707YM8nKRKswG82t08PPgctbhM9uKnpUfL39b5gTjxkRvIi5hp-5g7vO7jxPthBDyWTpjjUSRaj2WW_o3l4VtapjGhCP5dE1OySQOhsLXfcoLPZTuEJ-UlImgxG9ynVntBL1JNHe89KGtXj-SkVAh8e1378zaL1-SbqUoDUY5g0O5_KOpffjc4jAZX_WQ9BS4HtVIQQE6w0RgVDlri6ZGf2ZsuXWPYkqk7pyEpSkoUavxreu9gQcy36ZvHo591qq7Ce9g028NYdxqq5m0p5RtldXeETal3_UB2jkO402r99UMRcy8EHbq7oYIBbp4DyIA==",
+    "status": null
+   },
+   {
+    "id": "msg_02fe58fcdf4e8b99016b264371652c87d0a55a6f712e469766",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"quotation\",\n  \"total_base_premium\": 7100,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"\",\n  \"visible_refs\": [\"row_1\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"row_1\",\n      \"insurer_name_raw\": \"Opera House Mutual\",\n      \"insurer_name_en\": \"Opera House Mutual\",\n      \"insured_name_raw\": \"Pioneer & Partners Holdings Pty Ltd\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 7100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"05 Nov 2026\",\n      \"date_type\": \"valid_from\",\n      \"raw_industry_text\": \"runs a network of private medical clinics\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797669746.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 987,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    }
+   },
+   "output_tokens": 372,
+   "output_tokens_details": {
+    "reasoning_tokens": 123
+   },
+   "total_tokens": 1359
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

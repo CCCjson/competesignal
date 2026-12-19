@@ -1,0 +1,102 @@
+{
+ "key": "15d2ecb630842fe59cb4c5e64fcbd6b9fa6022fa3857ca4f2f64a43fe439ebaa",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "17b5ad725f6492be633c55cb7af9cfe3d3aa7963f43977090a480b0390a2e42e",
+  "phase": "bakeoff",
+  "role": "candidate_text",
+  "doc_id": "f7df5ffb02f9"
+ },
+ "created_at": "2026-12-19T09:35:50+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Pacific Produce Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18100,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-10-04\",\"date_type\":\"effective\",\"raw_industry_text\":\"provides corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"industry_label\"]}]}",
+ "parsed": {
+  "doc_type": "quotation",
+  "total_base_premium": null,
+  "tax_amount_printed": null,
+  "previous_policy_number": null,
+  "visible_refs": [
+   "row_1"
+  ],
+  "rows": [
+   {
+    "source_ref": "row_1",
+    "insurer_name_raw": "Koala Comfort Insurance",
+    "insurer_name_en": "Koala Comfort Insurance",
+    "insured_name_raw": "Pacific Produce Group Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 18100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-04",
+    "date_type": "effective",
+    "raw_industry_text": "provides corporate financial and advisory services",
+    "industry_code_printed": null,
+    "industry_label": "Financial Services",
+    "broker_name": null,
+    "uncertain_fields": [
+     "industry_label"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2460,
+  "cached_input_tokens": 0,
+  "output_tokens": 812,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiArh2uUzpzi51ZDL6WET",
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"doc_type\":\"quotation\",\"total_base_premium\":null,\"tax_amount_printed\":null,\"previous_policy_number\":\"\",\"visible_refs\":[\"row_1\"],\"rows\":[{\"source_ref\":\"row_1\",\"insurer_name_raw\":\"Koala Comfort Insurance\",\"insurer_name_en\":\"Koala Comfort Insurance\",\"insured_name_raw\":\"Pacific Produce Group Pty. Ltd.\",\"country_printed\":\"AU\",\"currency\":\"AUD\",\"product_line\":\"Property / Fire\",\"premium\":18100,\"tax_basis_printed\":\"not_stated\",\"limit\":5000000,\"deductible\":5000,\"date_raw\":\"2026-10-04\",\"date_type\":\"effective\",\"raw_industry_text\":\"provides corporate financial and advisory services\",\"industry_code_printed\":\"\",\"industry_label\":\"Financial Services\",\"broker_name\":\"\",\"uncertain_fields\":[\"industry_label\"]}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 2460,
+   "output_tokens": 812,
+   "output_tokens_details": {
+    "thinking_tokens": 509
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

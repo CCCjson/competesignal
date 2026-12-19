@@ -1,0 +1,86 @@
+{
+ "key": "94e4eddb4306e274299f69137dfbf04649de0464ae588c18f4c98e2094a91aba",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "79361dadc40c94a150497523946cfc56c30742c815a58963fbedbf358870aff2",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_10_printed_c326fbf4bd26"
+ },
+ "created_at": "2026-12-19T10:02:50+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"Premium Tahunan / Annual Premium: MYR 13,800\"},{\"field\":\"deductible\",\"choice\":\"B\",\"evidence\":\"Potongan / Deductible: MYR 2,500\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "Premium Tahunan / Annual Premium: MYR 13,800"
+   },
+   {
+    "field": "deductible",
+    "choice": "B",
+    "evidence": "Potongan / Deductible: MYR 2,500"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1310,
+  "cached_input_tokens": 0,
+  "output_tokens": 240,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkfxzfhUq4qhZWvoCP",
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqwcKEAgkGAI4AUIIdGhpbmtpbmcSDD74jMCgwFMOfDnGERoM+HhAU7Mtb5kSW3n+IjAD1FKIoJR54ySeW1wnF1wJW6QHUiAPKK9Qi6wkpN//0oIH419wBUbgCdCBkMabixsqyAaAs7bPWZarBmLD4chFgqKhxzXYrFiHzR60pFIl23WbUJhNTNSalfu3DUEv7DIarCeu/E6wJkK9BBGq52+CflvjGhKZSGAOiZr3V+wxXwW4ojlR/twgSGv5EX489wUi1Z3AVYIhjd6KGaFmJjYSZzNpa7PWviuA+MVuDJTLM7UnO6Q8XIq2JX7peU1GG2FPilSbJ84nxT65etjVLFlR+q7rGVHEzKATG+93ej2OH8qyJ6Ye8EtpN0Tpy+UWJns4aXlu1ab2m7IPmmTOzvhTo4YRliiHFO43uEQbYmp+KTZnOJRQQdDg9kH2AJNjjIpdlAXkZfSzytsiTeXhsRHJ3yB2qPO0b/I5VE8xyFoDpQEshxa2JGnuehSvpNe6S7S69+G7SlGmBNd3/PG8DEY9XY5iCdqfTrCXHQLU3zH9ltKGRmHylu4ywMPcEFAnYYBUHSGDGNTJZ2oAqvM8yF9qFbtunBE6IGZhUe/PKtWZxxc7nYEttBzQQZdLwXuHqMJTM8wfJm8O2PzRuT96KxljwTOZNu6mpuc63nRw2pORdI1tKF+eVdsoXxO12OoeZ+9z/Uv4sOFqClc+zU4gKQr/fcrUEyn63u0KqWS0+fb4ElU/jSfG0N0iX9pi55VHogW2UDYcumNwfR8cPOoP2L1t6CkXFxsE5NTuclcWp6urLkGjXXvvRwj1XYAnq3QyC0kWGUJCJGty/q4TEc3Riqzh05XSDQxDXxGGi5AMdSAmwdwu/ZnpK0eNA70ROPDcDFg18Bgi+gQOMs8skPNQ/t5MAtMBrIzkFn1LijBCgkmynbasabr6f4psGxsM079RLH5JR9PEV+XZ+idqH1u03i9DCzM56sWaCYp482R/IAZFU6Ytab/Gn7KL8sVsao72NFWZYksi3cYRc0E9JriKNL2oDkhAhOU4/0Uv9iCoNZbouJ+/+Bemg9wfOTX6zQAenh0vhSRiLwon0QZemI4yL1gQaedj+FuGk2g1nO1GqeIgDwbU90AY14sHoYn5bqa1Py8oDvaQDhQy701eBJ9MpOjLErY/1+zQ/AEc+zdgZwftBOegLtSKbf74t+rtixvjhQelxdAFvF5njT8LBr6mXiI2ITEh0Yp0Kde5bNgYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"Premium Tahunan / Annual Premium: MYR 13,800\"},{\"field\":\"deductible\",\"choice\":\"B\",\"evidence\":\"Potongan / Deductible: MYR 2,500\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1310,
+   "output_tokens": 240,
+   "output_tokens_details": {
+    "thinking_tokens": 134
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

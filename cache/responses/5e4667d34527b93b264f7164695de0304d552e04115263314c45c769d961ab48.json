@@ -1,0 +1,93 @@
+{
+ "key": "5e4667d34527b93b264f7164695de0304d552e04115263314c45c769d961ab48",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "d1a507bdef573f00b363bca17a7ca8588f598a109093858706652d05230116a1",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_01_comparison_3"
+ },
+ "created_at": "2026-12-19T10:02:54+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"RQ-92872\",\n    \"RQ-63203\",\n    \"RQ-36764\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"B\",\n      \"evidence\": \"12,700\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "RQ-92872",
+   "RQ-63203",
+   "RQ-36764"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "Nasi Lemak Mutual"
+   },
+   {
+    "field": "premium",
+    "choice": "B",
+    "evidence": "12,700"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1381,
+  "cached_input_tokens": 0,
+  "output_tokens": 125,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:54Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"RQ-92872\",\n    \"RQ-63203\",\n    \"RQ-36764\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"B\",\n      \"evidence\": \"12,700\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3sin9MILTJTUUwk0hX6o7hXz+8mT8nca0w6fXqUPNUSbjJjZuSrWG3w3Jr2G5hOo31QhVkAtpyXaN298Sm/16c0+HPov3fSrdLJVs5owoTreukZdlxrlfQRMjXA15pp0R0oJumT23aWNU7VPMi34/D+ypUIAKEUEfa8ItB66ukQSCT/UPn+ZeABLJw4prrGGhB4Rxq+zw5gEl5nkh0=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"RQ-92872\",\n    \"RQ-63203\",\n    \"RQ-36764\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"insurer\",\n      \"choice\": \"B\",\n      \"evidence\": \"Nasi Lemak Mutual\"\n    },\n    {\n      \"field\": \"premium\",\n      \"choice\": \"B\",\n      \"evidence\": \"12,700\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:54Z",
+  "usage": {
+   "initial_input_tokens": 1381,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 381
+    },
+    {
+     "modality": "image",
+     "tokens": 1000
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1381,
+   "total_output_tokens": 125,
+   "total_thought_tokens": 0,
+   "total_tokens": 1506,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

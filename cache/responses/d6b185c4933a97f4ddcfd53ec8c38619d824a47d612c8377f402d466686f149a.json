@@ -1,0 +1,91 @@
+{
+ "key": "d6b185c4933a97f4ddcfd53ec8c38619d824a47d612c8377f402d466686f149a",
+ "request": {
+  "vendor": "google",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null,
+   "image_resolution": "high"
+  },
+  "payload_sha256": "5ac6c972bbf5b38964473f4e2b4fdb0eb42fa638c086546286ec39ee04201e48",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_05_email_555e6d2b9a4e_jpeg_q20"
+ },
+ "created_at": "2026-12-19T10:02:55+00:00",
+ "outcome": "ok",
+ "detail": "status=completed",
+ "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD10,000\"\n    },\n    {\n      \"field\": \"effective_date\",\n      \"choice\": \"A\",\n      \"evidence\": \"2026-11-12\"\n    }\n  ]\n}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "deductible",
+    "choice": "A",
+    "evidence": "AUD10,000"
+   },
+   {
+    "field": "effective_date",
+    "choice": "A",
+    "evidence": "2026-11-12"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1474,
+  "cached_input_tokens": 0,
+  "output_tokens": 109,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "status": "completed",
+  "created": "2026-12-19T10:02:55Z",
+  "id": "",
+  "model": "gemini-3.5-flash-lite",
+  "output_text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD10,000\"\n    },\n    {\n      \"field\": \"effective_date\",\n      \"choice\": \"A\",\n      \"evidence\": \"2026-11-12\"\n    }\n  ]\n}",
+  "service_tier": "standard",
+  "steps": [
+   {
+    "signature": "EqQBCqEBAVjVB3uLrT2cXapiPhY1jsqWk9pyNLUKYOpi3npyq0VGQX9rqMrnpOpsxKt2AmPwuUc64dmkyEf/RuiJHFcGqeQPROED4IMYGGOo/9+yxdud3R4t14arKVLdCyh/ldNSgr4y0oglj8nXxcSM0dCqTgs/yaI+vgwwPA1V8QCCXPiasuIPDf26PvL8cOkebJgbp3PGeSgW5/Xk6LLLd5GAOfg=",
+    "type": "thought"
+   },
+   {
+    "content": [
+     {
+      "text": "{\n  \"visible_refs\": [\n    \"row_1\"\n  ],\n  \"fields\": [\n    {\n      \"field\": \"deductible\",\n      \"choice\": \"A\",\n      \"evidence\": \"AUD10,000\"\n    },\n    {\n      \"field\": \"effective_date\",\n      \"choice\": \"A\",\n      \"evidence\": \"2026-11-12\"\n    }\n  ]\n}",
+      "type": "text"
+     }
+    ],
+    "type": "model_output"
+   }
+  ],
+  "updated": "2026-12-19T10:02:55Z",
+  "usage": {
+   "initial_input_tokens": 1474,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 393
+    },
+    {
+     "modality": "image",
+     "tokens": 1081
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1474,
+   "total_output_tokens": 109,
+   "total_thought_tokens": 0,
+   "total_tokens": 1583,
+   "total_tool_use_tokens": 0
+  },
+  "object": "interaction"
+ }
+}

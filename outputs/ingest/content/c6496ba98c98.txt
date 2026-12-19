@@ -1,0 +1,140 @@
+Lion Rock Underwriters
+POLICY SCHEDULE
+Policy No.: POL-HK-416751
+Period of Insurance: 2026-05-19 to 2027-05-19 (both dates inclusive)
+Insured: Silver Wholesale Holdings Ltd
+Address: Central, HK
+Business: operates a multi-outlet retail trading business
+Schedule of Cover
+Section | Class of Business | Sum Insured / Limit | Excess | Premium
+Section 1 | Property / Fire - Buildings, contents and stock against fire and allied perils | HKD 2,000,000 | HKD 10,000 | HKD 17,100
+Section 2 | Business Interruption - Loss of gross profit following an insured property damage event | HKD 1,000,000 | HKD 1,000 | HKD 12,500
+Section 3 | Public Liability - Legal liability to third parties for bodily injury or property damage | HKD 500,000 | HKD 1,000 | HKD 9,800
+Section 4 | Workmen's Compensation - Statutory compensation for injury to employees arising from employment | HKD 500,000 | HKD 5,000 | HKD 12,900
+Section 5 | Burglary - Loss of contents or stock due to forcible and violent entry | HKD 500,000 | HKD 5,000 | HKD 5,700
+
+SECTION 1 - PROPERTY / FIRE
+Buildings, contents and stock against fire and allied perils
+Occupation: Warehouse/Factory premises
+Construction Class: Class 1 - Reinforced Concrete
+Item                                  Sum Insured
+  Building (Excluding Foundation)      HKD 1,000,000
+  Contents and Stock                   HKD 1,000,000
+  Total                                HKD 2,000,000
+Excess: HKD 10,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.421%
+  Loading: +10%
+  Net Rate: 0.463%
+Premium: HKD 17,100
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit)
+
+SECTION 2 - BUSINESS INTERRUPTION
+Loss of gross profit following an insured property damage event
+Limit of Liability: HKD 1,000,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Indemnity Period: 24 months
+Excess: HKD 1,000 Per Event
+Rating:
+  Basic Rate: 0.587%
+  Discount: -5%
+  Net Rate: 0.558%
+Premium: HKD 12,500
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit)
+
+SECTION 3 - PUBLIC LIABILITY
+Legal liability to third parties for bodily injury or property damage
+Limit of Liability: HKD 500,000 Any One Accident
+Territorial Limit: At the Insured's premises and elsewhere as applicable
+Excess: HKD 1,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.428%
+  Net Rate: 0.428%
+Premium: HKD 9,800
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit)
+
+SECTION 4 - WORKMEN'S COMPENSATION
+Statutory compensation for injury to employees arising from employment
+Occupation            No. of Employees      Total Earnings
+  Clerk                13                   HKD 1,201,070
+  Cleaner              20                   HKD 806,820
+  Security Guard       10                   HKD 507,930
+  Manager              16                   HKD 1,038,896
+  Total                59                   HKD 3,554,716
+Policy Limit of Liability: HKD 500,000 Any One Event
+Excess: HKD 5,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.283%
+  Discount: -5%
+  Net Rate: 0.269%
+Premium: HKD 12,900
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit)
+
+SECTION 5 - BURGLARY
+Loss of contents or stock due to forcible and violent entry
+Occupation: Retail premises
+Construction Class: Class 3 - Steel Frame
+Item                                  Sum Insured
+  Office Equipment                     HKD 166,700
+  Stock in Trade                       HKD 166,700
+  Contents and Fixtures                HKD 166,600
+  Total                                HKD 500,000
+Excess: HKD 5,000 Each and Every Loss
+Rating:
+  Basic Rate: 0.297%
+  Loading: +15%
+  Discount: -5%
+  Net Rate: 0.327%
+Premium: HKD 5,700
+Subject to the following Clauses as attached: P202 Cyber and Data Exclusion (Sub-Limit: Full Policy Limit), C602 Unvalued Policy Clause (Sub-Limit: Full Policy Limit), Z301 Date Recognition Exception (Sub-Limit: Full Policy Limit), P201 Communicable Disease Exclusion (Sub-Limit: Full Policy Limit)
+
+Premium Summary
+Total Base Premium: HKD 58,000
+Total Premium Due: HKD 58,050
+Produced by: ABC Brokers
+Signed for and on behalf of the Company
+Authorised Signature
+General Reminder
+- For claims assistance, please contact our Claims Service Hotline during business hours.
+- Please review this Schedule to ensure the sums insured remain adequate; under-insurance may affect any claim payment.
+- To update your contact details, please notify your broker or our Customer Service team in writing.
+
+Clauses Attached
+P202  Cyber and Data Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes any loss, damage, liability, cost or expense arising from a cyber act or cyber incident, including loss of use, reduction in functionality, repair, replacement, restoration or reproduction of any data.
+C602  Unvalued Policy Clause  (Sub-Limit: Full Policy Limit)
+The sum insured under this Policy shall not be taken as evidence of the value of the property insured, and this Policy shall not be treated as a valued policy.
+Z301  Date Recognition Exception  (Sub-Limit: Full Policy Limit)
+This Policy excludes any claim arising from the failure or inability of any computer, data processing equipment, or similar device or system to correctly recognise, interpret, process or transmit any date.
+P201  Communicable Disease Exclusion  (Sub-Limit: Full Policy Limit)
+This Policy excludes all loss, damage, liability, cost or expense directly or indirectly caused by, contributed to by, or arising from a communicable disease or the fear or threat of a communicable disease.
+
+Important Notice
+1. The Insured should read this Schedule carefully and immediately advise the Company of any error, omission, or if the cover shown does not meet the Insured's requirements.
+2. It is the duty of the Insured to take reasonable care not to make a misrepresentation when answering any question relevant to the Company's decision to accept this risk.
+3. Any change in the information provided must be notified to the Company promptly, failing which the Company may decline liability for any resulting claim.
+4. In the event of an occurrence that may give rise to a claim, notice should be given to the Company or servicing broker as soon as reasonably possible.
+5. Should the Insured be dissatisfied with the Company's decision, recourse may be sought through the Company's Complaints Unit or the relevant industry ombudsman service.
+Complaints & Regulatory Contact
+- In the first instance, complaints should be directed to the Company's own Complaints Handling Unit, details of which are available on request from your broker or the Company.
+- If a complaint remains unresolved after the Company's internal process has concluded, it may be referred to the independent Insurance Complaints Bureau for review.
+- Further escalation, where applicable, may be made to the relevant financial services regulator's public enquiry channel.
+
+Debit Note
+Invoice No.: INV-HK-505224
+Debit Note No.: DN-HK-571902
+Date of Issue: 2026-05-19
+Name: Silver Wholesale Holdings Ltd
+Address: Central, HK
+Agent/Broker: ABC Brokers
+Policy No.: POL-HK-416751
+Period of Insurance: 2026-05-19 to 2027-05-19
+Description | Amount (HKD)
+Gross Premium | 58,000
+Document Processing Fee | 50
+Total Payable | 58,050
+[ DOCUMENT PROCESSING FEE PAID ]
+Payment Remittance
+Payment Method:  [ ] Cheque   [ ] Bank Transfer   [ ] Credit Card
+Payment Reference No.: PAY-505224
+This is a computer generated document. No signature is required.

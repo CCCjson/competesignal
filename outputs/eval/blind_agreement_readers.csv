@@ -1,0 +1,12 @@
+field,rows_seen_by_all_three,all_three_agree,two_agree,none_agree
+insurer,43,43,0,0
+insured,43,43,0,0
+product_line,43,43,0,0
+currency,43,43,0,0
+country,43,43,0,0
+premium,43,43,0,0
+limit,43,43,0,0
+deductible,43,43,0,0
+effective_date,43,43,0,0
+industry_label,43,43,0,0
+tax_basis,43,43,0,0

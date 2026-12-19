@@ -1,0 +1,428 @@
+{
+ "key": "d1d376159da067088af998233b82f51b2b83886793482c0fa17b46619bd0167e",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "6304107a9e20a94f20f6a0f5256a8a502bbd884ff527413004470f94bb3487e5",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "3829edf4ad2b"
+ },
+ "created_at": "2026-12-19T10:05:31+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 53400,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-731668-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 53400.0,
+  "tax_amount_printed": null,
+  "previous_policy_number": "POL-HK-731668-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3",
+   "Section 4"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Grand & Sons Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Property / Fire",
+    "premium": 18300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Grand & Sons Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Workmen's Compensation",
+    "premium": 17100.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 2000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Grand & Sons Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Burglary",
+    "premium": 6700.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 5000000.0,
+    "deductible": 5000.0,
+    "date_raw": "2026-10-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 4",
+    "insurer_name_raw": "Victoria Harbour Mutual",
+    "insurer_name_en": "Victoria Harbour Mutual",
+    "insured_name_raw": "Grand & Sons Limited",
+    "country_printed": "HK",
+    "currency": "HKD",
+    "product_line": "Public Liability",
+    "premium": 11300.0,
+    "tax_basis_printed": "not_stated",
+    "limit": 1000000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-10-02",
+    "date_type": "coverage_start",
+    "raw_industry_text": "manufactures packaged food products for wholesale distribution",
+    "industry_code_printed": null,
+    "industry_label": "Food Manufacturing",
+    "broker_name": "Keystone Risk Partners",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2890,
+  "cached_input_tokens": 0,
+  "output_tokens": 1055,
+  "cache_write_tokens": 2887
+ },
+ "raw": {
+  "id": "resp_0aa932e6e7dbf490016b2656e6d25487d0b4cec0f01ad0a6d4",
+  "access_programs": null,
+  "created_at": 1797674726.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_0aa932e6e7dbf490016b2656e85d8487d0bff20874ac8c0663",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlboUgEGiM0HfXm4W_tasvfl8NIrnXkHbqKyg3eYHtzUFUV776KawAPJ32W9t9fjQdaPefS7sAzoAJWAlfdz15r-vQx4jR_7k7RqOoYoK1V7R3ggsguT3IsT-o0TP4rwxbi-e_kRCYoj_kA4RSMGFttmRVQUA_-PMrsJNBAq0MfomlK5ZusxOQxeo27R97v2yS4dZNB5n6ehlz5FuJ3WLbcLa8r_QYbfmmhFlnwGq1hqMqCSiNPmwk1HnYeURQijqgNPBBwlJQrxr0pF_NW5ZPkSSNjqrgWPndzbv4EmPKuKCAkqVQpLWyewQbrQesWsVpCoHXxpYIuaWGbXLg0D_kAv3N2QMzrqCSriu96jb3uWtHCvY74jFjzsI5PXFfzqjsdUUQB2X1N27YQxGYn6Vrz4xwQhV4QANGvMK5uxkjSGh1LaCELyx-_fYXmPi1IomSRjyu2QNViaMFFMhfQCooAdu167qGBhsFq0DcTeRQagofzg57ft5wVtk1PaqQtGWHZfOFSn8RD0lsuS558VIjFVKu0s0x8mouk1FTX6rhxuXcufGAixRBNamRORjzYrFQDae53GjBrFnX00itqMJpkO3OMMkOs_v3tLc1PSR63xPy_RUbKyFbmUw0VKdM9SO5lxfoluaP7P0nVquwnX0Wbaa-IWtIEjInD48P5pJWpuvJUKemeLfYgw-wSvWzsYDHUjALS7q227M7NSGtzzcd9bPEeb0Y6TQtsXDKZAIR7Sy-xAwt9CXLmK6-1lzDSBZLVKVcl8vetOZIEqZ5_IYOJZSiDurgaXn09eqyqyrDsdpJ2Xkqa9PpcVA236De7LfS2MJWh5fFF3YCTmlHEWIu3J2yoaB49AweGRf2-k3VWBMRGXiIA17aMKgV4w_E8Jb-774IgJifRswACzOTCvakxCygdryLmLI-VBodUIZrC7udMIzNCq3OAxwFB5kuuhCgJS_oRp4iigTModv5L7K_MxXVfwDgwAcoStynoiGisXZvrqetchds7_cz5KchIwszDB0Z3ok1Y-pjvvwvXxNn55RElekT637HL18NXYF3-DLukgIt7HuSI3P-ASG4NdGeRo9caFS4S-voNsMSti3fz-bFTg7kC78_gw1s9KGUo19M1tn7_MK9dzvEg9f8HiStwK7XfZXAFJEIXkISx1PeRLU5GJsRjC-LbJGbpPZMQjz5We5xd5p_4SyHsRKjrSoqNBb1QJPyRmkabO7SiRU3ag_ePqupUebLCZJLYrsvfhR6_r6M4iQyhi4MA9kM91NjV50zWsC57UDNoYks7BD8x9oFGr20k8J58Yl8f0qp6T1IMbRdwoexWU8IBd6iPCU2J7JljzhvH-U285TWgC9BOzHa5zYvSb7tXxeR9S5XahXkrHz-8V10M97oTV4RkibnlQCE-mTt0pv3dGllFMqO4x87t9VDnvWsDziwvJiPpvKu92JMzvrcbBRfM9A4TC6rT_QPhXfIerd6x7Fwc4ir01nuwtkoGk-JCy2cgzUN7ZUXnmRP_5hEFukx0kc7TfVFHXzb0S17Berb7Rrd72r4-hu1VaRbXDUz5QDSgsNlEJKmcQ2yjF52PwKMiB84_ACElN17-iisY_y1iMpp27fbEIXhReX8idGDL8H4_IvbwA5rNWaQ63OKYLl8rxU2C_jfmJn1Uuu4pNGj_3NpvqlYms7tdoJECAkuLHLYfHbZHmIl2U-7tQF9fJUF3hGcd2QQ3KNb17Y_hS-mjS5gNZOaA6L5vUKCEO5O8LRo2d_cYSn62R2AoY5jiYo3ViaCBgsc6cC7G5aVxEYGQGKhOMYqDFK5lvZRMZKiVwWT2FyCcd-SVeT5snEZOmoYd6TrWzkFvogORsW0WbtN33rOuGlnvADsB089duWULsDd5jl8aIRG2rI_ub33Pn17ebqPLWgsybhIUbNLog6-f5Gbla240D74PLYzSO0hfuvbF3APE4DPbodsgK3bvdhQvI9jz7dyvRH5s3GQGBRlIv_iFjUnHdzQenUDtzny6XM3IIfKGqlZA9_5YCHUQ3Z1Tze62TI-HGLgcO9hrXUX9no03YKccI1sqBzxkReJPCxdfdyTySXPISl__LwkYfS7AhQENKaas6mvl0PT_h3r66WRfk8geLDZA2eJ1uKGtrLz_KyoS3fdEtcyUjA06I8t8Xoj87nOmmwu_1tF-5AUS0cmLYe2mRik_Uy1MVv-gXWNKFv2YcgOjmbqguZw_RP0sYQHBM98Ei4YhAowRqQpLuILHd2p-8kfwKVf6iywY0ZqXHugCKUXgR0kBZaXwjIhqC2DYL3PMKS0vAkWJI_f-uvzht86pu9ZZjVY-l97-eHWJjtZ1OdOibAjqAHcYtKQVv5tqILLLq9X1H2PxS4dw0U70mgG9BS9fYATMky5DGdpvl8WQ6gf1D93WpzDBHSW0E3PyZv74Ab0arZMIRL3ObAZafkTkyBhGhU266Mw1X-ET9TGreNjTjazb6djTFhaq9prNJkr07tITBMPp8uTTvHTHxxC-c8tHr73RfsLMcI3-3MX443sX0V5DTexAPe9x4RRYoLElyW_o-kzqsgNWfr4sMLCDONQu5IITvFHf32PuzME08Ef7f0JQYUPZSVQw8zLVU_JCGOWYi1HcjWxUv5J2UtRngxVnCTFwdFD1feIa-S-YrVb3-awLvx5qSg2Ov1kr5ho71MAy-QAYOR9RlmeImrdm4IER5UsE1lBkAaURZgxy-0OG8HqDxS2HTsHo_Er9HijGka409s_Um4CbcTnRzpOvOnFdUXIDWsfxdmIGi5ouGggcw1m042KhHB0RsQNGJGK01S6KacWfoenEqNkkS4_6-RchT5uqlGfeT29mkGOtCFMlk5_b8sNhvzUiV9tRRUMiivwUuo5SDouRh3Ez706ArSeI_mFKmZ9Sl71VapmZVMwEEWbSVMNqP9nZjj9FQwXRW2-GZiKUENm5GqntJTx8CDORVofxY3byAIPEbZP3uN2xXtXpXxY661lfIJged9tFTDvJcKnTPZxDQPNho--h5GmmUA7vnDRARoh2yChNFtssc6yMg5c8SZXo8K487wX4vpSvmKZkSsMmZo2k4KTo-b3tR8PWSC2p6J_pZeplMP5EfHAnFcDQ4t5AVTX-aUK7CSXiW68NL1BnYVpTmy8CZFLsBBcFA8HRiJwDAZH_IrzZ0aHVAPpoEMV5oD38gHXNWg_OLw1vKqWKGSwlLa3Z0dLfUu3roRcLGi3umBvRuAd8coAr99HT9g3nJYI1q6jmFAVLQURJvkBiKRLbOs74WlcXG5XIrp9VS1SFCIiOzCUL3ClOPQWjWQvsplfI8RmPMJxxeJAXNcL20amcTMFl6mK-n1WJ7NdD5T6X3tgNi_5I2V-jCWstJAi-jwSgV7czPm2aak65iGDMf_NG1d_uZsCcj0gHe5B6zfhJAyDoIwhkHvVptFD4rl9q1TCmAeDaUWKZsPEPzFT0tlCNcHSbFvjAnvlZlG7MMWIryUtMs4m7762q_MjYO8mc_StLSNLAnPdb4jq1sIWc7qRVUWykzKE2awHeI6ILvC-haBQu4FCHGumxNR4HyExiBXi0C163cCjQ8fDQc6uLlyqRe1p76kAQ8g6RXQlfu1iv2jpPQpGCMRl5OprjYAm4TO6x06yfBGeXgF1FIsYiSFen9tSuVxlwWdz2R_HkULb83kHESvOMzFT6XzRiqscwKPLHovOP-9dDSOr-ZCRJBmlyMykEZWxF3bH3MiOblGTRYFkIX1hTsgIeI4MPNFlfzMEpf_lg70jsXJnroCcjCqiF3Dos2XH4808Owzv3giDN3G7FpJBWjwx_CFmu8gWPe4t9qaM5MrYJYkXPXti2n_HQYi90papi_qIULLBAdMfFfsskFwy9ZVUFMNa0WpcpSOeEAy3NIyCu2w264zwKc-DQBzXbll3yg1kokW00dbw3PEaPBkMbsW_sgmnYVwNOQEBwgXqbkMOSP1A2NiOWfHE7147F7H-KxPLhX8__C6MoLTKR9WjUkxcjHreMndiprH4GyzqQscXBFTd9z5htonRdr2PCpeMtP2HYphe2HtWKTd4rl_YrCTLMvhzRTHAHjqOJX8WoqJlnGH2HDOZLtqBKnF63U1qajM24wYRELWT27Cwe6l6UT_hMlZOetI7cvQ6_E7uBXexHoEmYop2ydpUgc9T9d6PFOnl7ZO1tcky0jOdH-jT9gmrpKphqlYYCfsXanj_EIwINekUXk3zuGpM5ZgAT7a61TuvpBAnYdhgi6zghqeCuV--1AxISfRlV_MbKIXKcuT0DSIcmJIOB36bCRDHGRklPCp-O_Y3cwApWs6FyogO6V0Rym4lxt7FBHgxtq0lSh23KQ1PjKkip0A49jRi6Lof8f1Vh4MsdP9_Zp27_QkdCNcaCrXxkmGTSjdqU3voynIcnzTNEQz56ci1TULHFGSdVByhJolCV4y6TYTNY_F-ZNCrVBEAV9ODjBg6-4z7MtOlD6oo5HxxE7nDDzLX0Zw56LTkXd7F-fjwUHfevgaC9MndX4DdrkFPjOJ8jh2RxaCsn1QNsXfjGw9MnrVbUNsIz-sVf6KjW1kfzMZaGCMNy_2ikRmtaIKdOqwv29rk-lk_duNqRh1b0bVaE4L7QW7bhzzzQlYeCniqJbUmHqPdEEslH66CTbUv2OajzojM7bbiP8bSrBTJys2fKrdeyHi-FY_AyC8y_q2BwNu_HWkWblqO0-jRxkjrC7qxYb5HsYpIHVwSdZLtDJTcpE7mg6VY3cjWeTEAcFIlm2Qdf6fJrp2PpdcvkBe-56uJ-kIHYaHwYzJbARXdq8-A96n4F2nR0n0CP2lSpYr9Ymnm6i_tU=",
+    "status": null
+   },
+   {
+    "id": "msg_0aa932e6e7dbf490016b2656e87d5487d0a0bf4ab95f0c31fd",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 53400,\n  \"tax_amount_printed\": null,\n  \"previous_policy_number\": \"POL-HK-731668-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\",\n    \"Section 4\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 18300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Workmen's Compensation\",\n      \"premium\": 17100,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 2000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6700,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 5000000,\n      \"deductible\": 5000,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 4\",\n      \"insurer_name_raw\": \"Victoria Harbour Mutual\",\n      \"insurer_name_en\": \"Victoria Harbour Mutual\",\n      \"insured_name_raw\": \"Grand & Sons Limited\",\n      \"country_printed\": \"HK\",\n      \"currency\": \"HKD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 11300,\n      \"tax_basis_printed\": \"not_stated\",\n      \"limit\": 1000000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-10-02\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"manufactures packaged food products for wholesale distribution\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Food Manufacturing\",\n      \"broker_name\": \"Keystone Risk Partners\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674731.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2890,
+   "input_tokens_details": {
+    "cache_write_tokens": 2887,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2887
+    }
+   },
+   "output_tokens": 1055,
+   "output_tokens_details": {
+    "reasoning_tokens": 198
+   },
+   "total_tokens": 3945
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

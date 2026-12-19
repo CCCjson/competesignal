@@ -1,0 +1,48 @@
+{
+  "extraction": {
+    "audit_prompt_version": "1",
+    "extract_prompt_version": "2",
+    "input_sha256": {
+      "documents_manifest": "1f737912c6be0e07682694b5f9cd5b9eb97f7cd628d495cb7a396d32ae7af88d",
+      "workbook": "32cdb15336642cdee7471c034d6d31f7d22b9bef9f1be598e9ea117c1ff8a962"
+    },
+    "request": {
+      "backoff_base_seconds": 10.0,
+      "backoff_max_seconds": 60.0,
+      "budget_usd": 12.0,
+      "concurrency": 4,
+      "google_image_resolution": "high",
+      "max_attempts": 3,
+      "max_output_tokens": 16000,
+      "openai_image_detail": "original",
+      "timeout_seconds": 300.0
+    },
+    "schema_version": "1",
+    "seed": 20261219
+  },
+  "provisional_auditor": {
+    "model": "claude-haiku-5-5",
+    "vendor": "anthropic"
+  },
+  "roles": {
+    "auditor": {
+      "model": "gpt-6.3-astra",
+      "vendor": "openai"
+    },
+    "text_reader": {
+      "model": "gpt-6-luna",
+      "vendor": "openai"
+    },
+    "vision_readers": {
+      "anthropic": "claude-haiku-5-5",
+      "google": "gemini-3.5-flash-lite",
+      "openai": "gpt-6.3-astra"
+    }
+  },
+  "winmodel": {
+    "fold_assignment_sha256": "5af03b87ad83d547a56630e3c38d69561c2aefba954cab68d5c33ee62d8b75d9",
+    "folds": 5,
+    "grouped_by": "quote_id",
+    "seed": 20261219
+  }
+}

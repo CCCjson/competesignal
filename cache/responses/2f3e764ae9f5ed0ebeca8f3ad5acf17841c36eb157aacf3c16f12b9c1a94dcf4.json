@@ -1,0 +1,386 @@
+{
+ "key": "2f3e764ae9f5ed0ebeca8f3ad5acf17841c36eb157aacf3c16f12b9c1a94dcf4",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "1014a30a4893998d28956a3696c560509869f640ad1d565f6e5c43971b2f276e",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "f60d4d990c32"
+ },
+ "created_at": "2026-12-19T10:04:08+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 26000,\n  \"tax_amount_printed\": 2600,\n  \"previous_policy_number\": \"POL-AU-181182-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 26000.0,
+  "tax_amount_printed": 2600.0,
+  "previous_policy_number": "POL-AU-181182-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Summit Electronics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 19600.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Barrier Reef Mutual Assurance",
+    "insurer_name_en": "Barrier Reef Mutual Assurance",
+    "insured_name_raw": "Summit Electronics Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Burglary",
+    "premium": 6400.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 2500.0,
+    "date_raw": "2026-12-06",
+    "date_type": "coverage_start",
+    "raw_industry_text": "operates outpatient clinics and allied health services",
+    "industry_code_printed": null,
+    "industry_label": "Healthcare Services",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2418,
+  "cached_input_tokens": 0,
+  "output_tokens": 654,
+  "cache_write_tokens": 2415
+ },
+ "raw": {
+  "id": "resp_017f9fbd65129060016b265694e1f087d09a5e9bcccc091f28",
+  "access_programs": null,
+  "created_at": 1797674644.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_017f9fbd65129060016b26569653c487d0ba8d59ed824edea0",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJlaWLMCHR78FgoPaymCZcTBTtNr-hzDbPtQt9w4KimIHExs9jJNXi0oMJilUCZLPDwM9jl2R9IHAPzk8GDHosjHPjdk_IiiObBx_YNDXUSBrsD3gEVICoZAYYIEXaiAkX9ktG-efb0hGnsACISK92gTiAaSqkdsnlYgbmlqED2OkOMEGQiwwgJ5j3RRz5bBFhIxus1Dc5PfBYNBaXJryCQYeoILGw4r5UOEwoSc3AC4pyTeRX8Qqj3vltLIQimqmSqhspcz--xIqwy7Oq33PZoFmtGN-UAm1-bU_454rE8p8iBxq0AcTsf48D7IJrywgHviDzq-s9Ss9rguZkmMAlfDJUV4O06TmZPl0TBD0TcjZxvQxMO_Aj2nt2C0o5X50S8_w85WylOduM8jAZMMtEqy_jMKSzcZCdFaeygMiNQymE4VBJwLXGiZUrE6reCdoWHaU3mpBU9ovB0fpE2WW8a4GQ5UhPibELaKmP97vtDkbRkI0wk78cU6XxhAZdJ8ZW-1751n0_PqzEGDFyga_Cs7AANdaNLISl2szR13oTE_Lu1b_Dmi6Gf2LlP5UBmya6JqWKWI29uPJ6i-RpYDQbKoWZL8m0knDEgVYgq_bFc3oVVzQ5KsOhEaxyEGJxV5TkkbnTRGauE7qwyUztWTCzoUpyzyW5acJ9pg5OmWT5YFLQVUCVu2WDYeoygs4CFujGlHAWLKv64rkow-HYIInF1SHUpdHPWMh0-SGSIDpADllwfIQE4boUgI5E522cbPhCXORuHVthWCr7vbre9FnAfRoV4U046IWSY2rNSlC12_t9FcDoEA678lsCnnhvVkFbVsCJVMNCIyQW-YyUuffLlNrQdqh7hSD9exgkxW_LB0UhaECNbkMrRaYToZXqO50Ir_CQmsA0lMtD4QaejgH2tkKnc8PHvQgmWCQ6hnJYQYCRCpbt_fAFIeH7-bbegNtnE4s_t6RzFCIn-GIV48KSspBafXFKfwub6UCjzGuxk9kiHx-OLBQqoMIJJ0C1soHx_5YfL-YLWtFy5tFNM5OT-P_XWXRsdNWMkdYj4d9bPJ3XlDlsEq4I5rSCxBovGpHgQCCMuCgBeky_RMzgsfDcjHK2_uXVbFhmskYx47fPx9QnGxF9Y5-XQCI7gpQRmwMuLkJZYyTSgZWxgyH2FvuVvcKuh_P3bhqG6R0srf-yWursYQmzZuG__FlmjI_Awd8UEeo7F2NdNZ1dv0c0OWJX9RwDPy-AtPY1futgx3pL7our95xWoFd6SZUmVB8ZoV_K8YuM1Od-M4wsOlc0EIumUVoxK2jmK__qjMESm3CKQTmitzwyetGZHPgNee4HNfMSDGJy__Exnw0QSW4xDM703jqzZ8uBU-YxbmB2FKKrGYTB6Jma2U_IqQYoVng0T7h8lBlMOOjK9nu-tf2ZeEgzBhHjAw-fMRyuUkq7v3bYVpJa5hvUw8JcC6UgVd01VtF-PVrxQT4GNiaf55B1wHThR09G668BBte2gg3i3DdOJB58RuM-jqXRR3ulrWvVYne0SO3L7c8zgnvYxmfeOMMeLXeDGcoBzdSbw1d30CPCZ0YFP9vMZt12LO64Xf7jcGH4aoGb7wkyViLh7mOZJWpdIHO9UBfsa0rzBWUO0dJOrnqnv1kigwylIlvC7iwOsXYyOIb8aMVvd4dXvxFzD9FjHNWZU7yPuZDXKzTazuMSYI_Y03XjfTf5PsCCmpyIgmGoGZUZkIk6LJQqxc1Fk52PmnjlUzpUiaqvINJL0Qp6xwHu6Y43CHysaeL6thGK5ivXw308xyzYyf3fpPOtNkl43sFbRk65nqzQvGTox9J1_5mjC8E2ju6ZfeT04u5iByxv-LEDvZ5UfT5oXVh0PSQTA9LNzL6fK5rodLUeCnNE5VNQT4fuYz4cTgAafyNmwL6jntki-xOaxdTzWMNArrUBMDK34jhwP4Y9-LWxOlNgprkap-xK6zXGkfsuLyV44UYJYyNwRGFrowI9HnoMQX608IPMeHBPKRGmGb5elqNDJd48wcVFoLwBKHz0vL55KiTBnf512iVdGqhg4i_9_UbaUYrwqOyjkkD-xK3tWcWdqeLPygrAf1cW1NCigu1D8cx95p5XVrhyS3-y7_xoIh-6aiLcTLJ5EzNMhoMahpq-Vv_P_Ze0R2wXyewsWLY7F2oMQ5vmenRoZ36lnXfT_k698WYMJs2AL4riDTjdx_4dDtJDFnINjDKKmuD-8Z3oHG-8jRmANb28kxaxr9lVUvePWlBHnyMGzqgSxzUBPDUOiCNXAiJsYzD4ECGAY71znsGh_18XVh5PPTwJwn6mdsRSviDum-D2zou9Keb7vxsz4PAbZfRDwyPSMlr4BpUBQM4JVFN0d4QA_BglTgpEpeD8i4uT7XZLUuNOxA7xFG6gUmuC-885APbh24cQLaxQsoZoDAvOUS9y96Cr7Dmo4GJSE5RY_LLkNWX8IfWNZ9qDigbTrVwDXWCEOTw8Bu7F7TBB-sBJZbb6wncHnHkcZBEsZihJDfn4aLDLI-TNqTCdyuF8ehc-SP9KMdGeY-8E1SLb09ni_jphPKxwDI_6x7ZQ7x6nLFw2EQANfjtrYfR540WRl1zD7N1Gr00aCsObLZeWcCARSQuOZ4xCvvNTrH1RLhIuqtTGfZVrI2lHjhoYyl_-mPbYaoR8kicDX5sjvvoEeUXWYgGszuW94kthi8ARruWPcf3aoWB-46M492lAPjolDU26bX3BHD5Y3sbX9yp19oarduAY88L0GzuZucSd0VRqcXf7GChnL0LUYBGiKxX-O079HExTvyrPmC8Unypb9YeO35QF4ImxxLkKxo0OzLW12mVtiPGFkuTp9oSdB00gPObjZvgMF_BeTd0cd9BvtfRcWRNI158YrW--r_3OWRc06qzG6HJu5kkwDzrK2slUV4xUiJhQBwc6EHCH68GK8txjv_WaxQkhXyxZC9n8zYn57_xG088YSE5997LnzEXoikfYyfdtR87vlbOG4ZUNMaMMvHKMXhhbH-wDnUY3q0VysQbptUWxD-XKVYD6k3883hLeyA7NEQzsRtwNZ01u4rO_cSrDvH0gi9p6KTpABDzeFvnGc8Up93NHxoQBFqAzS5gMQ99zJQrj0GKb8rMDJm3Z-ZRMg_zpUEJDv2NLK2mF3cFtNCtSBFxA_uGOQ0b6aJ9BE8MzVSmZD4VYhA_pIS1-gr2CL2D5f4bwkK6CumzPjJXFzs3l5YNckmR40eT6a00ewBZZsmTaLF8_zFlmceHXhjjhG3igNzk0DB-p2IrwNbXrxDvrta5OKXAeZv5gRBtBwnJqucx954bAoEZk0cjNGHrxywPvXtb1Za3khiWqn041aU2IAEuVXGFPCNCclMY34JrA254Cw8Ok0qXRpwESyjpqPyFWhAGN4T3H3vphqjn8S4o8H4_np6MxFd5zhnNju7p83ZlTHLQcvX0CvI_8J7QlA4MD-VCyvcDlEh5uzpJcfKltWxtqz6FBGdcemk7sY2hiCz8LKHMF6YQlY8SLpqGo9ZgTNv5SZrKfeQ26AwQ649lm4Nef9MnO4QkCAoG3McRSZigq5015GDZQ2wjtLmd-18iMseRE0wgtEbQxKSjXPNIOSuvDqPhpaij9cJ6Q3ChhrQNjS7uR_y2K8KlZoVRRd-1Zx3F8BqEOntCV_d0lEWOb1WwE48O_uJF0IBe3AYwQrsUyw5iYtpmKXbCvJ1Xd0aLtp2qpiVMNWCAYXmpS21hwVFWQwV4WDMIG1p7cEIL0em8McCkPS2c_dFtnz4-aMgD4qe1v8J02Lf1knVNpVrfXNW2jJtUxehFSaUOj627XiLW4BDqAg-Ap2p-XoHXwOfMDs7vAPwT2LFnwLDPmwwppPXKJx6P4sd4is6eQV_w_8SzOjbUX4Lnr0WMHVvaMaFncR_7Wy1y1kFE5ZckNEVRgMmVqbHA5Z_fJw8YfN2w4QCp4T1DohdLsU7HtfxodmavBuplQooZyJ2vYJUP97BN8vesekDdEZrnYQ5CnYklvT7K32MRs3iMC3vJZpkCvEVOW_pa3GQcO8grlsAtbmNu7lHiPlM4dOocZkum8wB5CroaUGTlruElCSmEmQiTbjuBaIU4ZtVSBtNm18uOVn2q3HSUVetvQyVPOpHGGMBFP2Q1gtVfkGtxK5NZeji0JJRc7XcoCjQDjBI9OouympaZnkXDxqKWIhaE5SP_h-56uJfr7RTjENtmu9j9VdyLH_3FJbWAdc23id-7fQikaj9K5lVa7rciKAbD51criPz3HMyp5jTuFC9YeIulER345-NatsGMiRjs2aMebD801AJL1oA3U-NoE6U5RYdpj_SpD2k8Hc452SxN9pH9xuIBKDrXVOCzEiSNEu_D8iC9MTHevUMYYAHOkhpzuJNHp2tJKPiI-ebmBQ0w2XUJm6U6EqFCYKKNXCnQsxTu7VQeT3rHSDxUrnl2PIM5Kz3dADTj5_hkSWfi1uXg-3tZad_8TYfYQnQVUzeuUXRPmm5B2HMLHOrTIaMqQCq7dyeBnsfmVb0VajTz9gtr5HHqY7xOYnNbv50sWTsG1WIJEhq_OAnT2ZWSQEyZ5xDy1Gkwgrd1b8n3ug_NoldvOQTxb_OYOZnqgCyYCoaHK3qWP8xllxdD3spZOnSJ8ugvbsOm65lvW7nrJyePQ31xX8PQSdQVT5XnEtw0TwcQcaFoI-Bb5SG6HZO2txIbp9v30p9WF45iRcf2iQz0KVRYSTql0ApTipEXzfqNq43dYsNaNC8kxFTU-lSY_iKduy3JheEMv2Zbos7xUywLIpKriNFadUQ88vSSYTak7qNF15varQJbuJt_xZ_R5DmurDdm62FL7TALKCInFRnjA7D4UDAiXLpJZMbQngW46L7JU6ryNjWI6bfk3ezqWYHeed3ad4k=",
+    "status": null
+   },
+   {
+    "id": "msg_017f9fbd65129060016b26569673d087d08e84008cb0db3cc1",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 26000,\n  \"tax_amount_printed\": 2600,\n  \"previous_policy_number\": \"POL-AU-181182-PY\",\n  \"visible_refs\": [\"Section 1\", \"Section 2\"],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 19600,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Barrier Reef Mutual Assurance\",\n      \"insurer_name_en\": \"Barrier Reef Mutual Assurance\",\n      \"insured_name_raw\": \"Summit Electronics Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Burglary\",\n      \"premium\": 6400,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 2500,\n      \"date_raw\": \"2026-12-06\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"operates outpatient clinics and allied health services\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Healthcare Services\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674648.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2418,
+   "input_tokens_details": {
+    "cache_write_tokens": 2415,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2415
+    }
+   },
+   "output_tokens": 654,
+   "output_tokens_details": {
+    "reasoning_tokens": 189
+   },
+   "total_tokens": 3072
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}

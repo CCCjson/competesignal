@@ -1,0 +1,81 @@
+{
+ "key": "4de3701e2e642a245e37a02f0df5c464f33848e125d8f5983bdf59a9a1a861c7",
+ "request": {
+  "vendor": "anthropic",
+  "model": "claude-haiku-5-5",
+  "prompt_id": "audit",
+  "prompt_version": "1",
+  "schema_name": "AuditAnswer",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "ec856e79571afb677376f65c30dc339e223c670d31230f83324af6db55f9ce2d",
+  "phase": "calibration",
+  "role": "auditor",
+  "doc_id": "case_13_chinese_form_5e2cc60add0f"
+ },
+ "created_at": "2026-12-19T10:02:51+00:00",
+ "outcome": "ok",
+ "detail": "stop_reason=end_turn",
+ "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"保險公司：Barrier Reef Mutual Assurance\"},{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"年保費：AUD 18,200\"}]}",
+ "parsed": {
+  "visible_refs": [
+   "row_1"
+  ],
+  "fields": [
+   {
+    "field": "insurer",
+    "choice": "B",
+    "evidence": "保險公司：Barrier Reef Mutual Assurance"
+   },
+   {
+    "field": "premium",
+    "choice": "A",
+    "evidence": "年保費：AUD 18,200"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1431,
+  "cached_input_tokens": 0,
+  "output_tokens": 97,
+  "cache_write_tokens": 0
+ },
+ "raw": {
+  "id": "msg_011CiAtkngKTgE7REf7aPGgD",
+  "container": null,
+  "content": [
+   {
+    "citations": null,
+    "text": "{\"visible_refs\":[\"row_1\"],\"fields\":[{\"field\":\"insurer\",\"choice\":\"B\",\"evidence\":\"保險公司：Barrier Reef Mutual Assurance\"},{\"field\":\"premium\",\"choice\":\"A\",\"evidence\":\"年保費：AUD 18,200\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1431,
+   "output_tokens": 97,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ }
+}

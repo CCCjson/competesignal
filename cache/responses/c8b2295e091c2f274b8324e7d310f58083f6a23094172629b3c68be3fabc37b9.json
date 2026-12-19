@@ -1,0 +1,407 @@
+{
+ "key": "c8b2295e091c2f274b8324e7d310f58083f6a23094172629b3c68be3fabc37b9",
+ "request": {
+  "vendor": "openai",
+  "model": "gpt-6-luna",
+  "prompt_id": "extract",
+  "prompt_version": "2",
+  "schema_name": "DocumentObject",
+  "schema_version": "1",
+  "settings": {
+   "max_output_tokens": 16000,
+   "reasoning_effort": null
+  },
+  "payload_sha256": "5e51f4dc8b1953fc7333816a4875f16698e5cbcd2690fb5fa4a9b333bcd676ca",
+  "phase": "production",
+  "role": "text_reader",
+  "doc_id": "a69a87346832"
+ },
+ "created_at": "2026-12-19T10:04:46+00:00",
+ "outcome": "ok",
+ "detail": "status=completed reason=None",
+ "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 49900,\n  \"tax_amount_printed\": 4990,\n  \"previous_policy_number\": \"POL-AU-510099-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 24100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+ "parsed": {
+  "doc_type": "renewal_notice",
+  "total_base_premium": 49900.0,
+  "tax_amount_printed": 4990.0,
+  "previous_policy_number": "POL-AU-510099-PY",
+  "visible_refs": [
+   "Section 1",
+   "Section 2",
+   "Section 3"
+  ],
+  "rows": [
+   {
+    "source_ref": "Section 1",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Coastal and Brothers Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Property / Fire",
+    "premium": 24100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 1000.0,
+    "date_raw": "2026-12-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 2",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Coastal and Brothers Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Business Interruption",
+    "premium": 15700.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 5000000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   },
+   {
+    "source_ref": "Section 3",
+    "insurer_name_raw": "Vegemite Shield Insurance",
+    "insurer_name_en": "Vegemite Shield Insurance",
+    "insured_name_raw": "Coastal and Brothers Holdings Pty. Ltd.",
+    "country_printed": "AU",
+    "currency": "AUD",
+    "product_line": "Public Liability",
+    "premium": 10100.0,
+    "tax_basis_printed": "pre_tax",
+    "limit": 500000.0,
+    "deductible": 10000.0,
+    "date_raw": "2026-12-30",
+    "date_type": "coverage_start",
+    "raw_industry_text": "undertakes residential and commercial building construction projects",
+    "industry_code_printed": null,
+    "industry_label": "Construction",
+    "broker_name": "Trident Broking",
+    "uncertain_fields": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2697,
+  "cached_input_tokens": 0,
+  "output_tokens": 869,
+  "cache_write_tokens": 2694
+ },
+ "raw": {
+  "id": "resp_009e158d88f7cdde016b2656b9e3f887d0821a8d480b384e06",
+  "access_programs": null,
+  "created_at": 1797674681.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": "You read one insurance document uploaded by a broker and return every offer in it using the given schema. An offer is one insurer's price for one line of cover.\n\nGeneral rules\n1. Copy values as printed. Do not compute, convert, translate or correct anything. The only exceptions are the choice fields and rule 2.\n2. Return amounts as plain numbers without currency signs or thousands separators.\n3. If a value is absent or unreadable, return null for a number, \"\" for text and \"not_printed\" for a choice. Never guess.\n4. List a field name in uncertain_fields only when its evidence is unclear or conflicting, not when it is simply absent.\n5. Labels may be in English, Malay or Traditional Chinese. Map the product to the closest of the five product lines.\n\nRows\n6. In a document with numbered sections, even if there is only one, return one row per section with that section's own premium, its total sum insured or limit, and its excess. Set source_ref to \"Section N\".\n7. In a comparison table, return every row in the printed order, including two rows from the same insurer. Set source_ref to the printed quote reference.\n8. Only if an offer has neither a section number nor a quote reference in a table, set source_ref to \"row_1\".\n9. List in visible_refs every section number or quote reference you can see, in the same form as source_ref and in order. If there is none, return [\"row_1\"].\n10. Ignore item breakdowns, clause sub-limits, employee earnings tables, tax lines, fees, document totals, the debit note, the payment remittance, the renewal due date and the date of issue. None of these is an offer.\n\nFields\n11. doc_type: renewal_notice, policy_schedule, broker_comparison for a table of several insurers' quotes, or quotation for a single quote.\n12. total_base_premium: only the total of section premiums before tax and fees, and only if the document prints such a total. A single offer's annual premium is not a total. tax_amount_printed: only a printed tax amount.\n13. insurer_name_raw: the insurer as printed, in its original script. insurer_name_en: the English name, only if one is printed.\n14. country_printed: only if a country or territory is printed. Do not infer it from the currency, a name or an address.\n15. tax_basis_printed: pre_tax if the document adds tax after this premium, tax_inclusive if it says tax is included, otherwise not_stated.\n16. date_raw: the date exactly as printed. Use the start of the insurance period, or the quote's effective or valid-from date, and say which in date_type.\n17. raw_industry_text: the business description or industry as printed, without any code. industry_code_printed: an industry code, only if printed.\n18. industry_label: choose from the business description, never from the insured's name.\n",
+  "metadata": {},
+  "model": "gpt-6-luna",
+  "object": "response",
+  "output": [
+   {
+    "id": "rs_009e158d88f7cdde016b2656bb5dd087d0a5ff9f09712954a4",
+    "summary": [],
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABrJla7p_qb1g2FwPNOvOpqqcib-bwN7LYjFaTbJNd0_FhRe5pyfWCyGRRadn391bZ687l_YJ-onxfIQc4EJ6bgcOfpzxEcgWGSQw-2763RWyVz36NmA6UEgfJjVb7xXmAb9piySU_Ch5z4Ec0dQHaDM0PkUybcONHkuVhDU9p7VEd_-DEJ_V3_bkaE6JMjf1DxCIyg6a8KfRjrE-3imnRbSIoAZFZAY6vsT3gEwl-FJyNM9Pk9ke81AacbPqP0A-q9wXDDgt3Lw6I4V9W4DlfmJ7vgeWcHAsTQemsMn0IIa0r2l2DZ2giErUbmXLNVKST_ATnysitueRF8gAeW-uYpSVOD0cvKOdX8GjCafzWCVekVljDFhYBH07fMrmcfsfTEWNvD_XvqjfLYst_156kwnX9ejFlEcYT1NdOh3r5DwoMnV69wLChqRLfmSgiXYb8ej5SqRrw83tJ6q84HToPVMB5RnrYDgf6iFtv2YQodqof0oTqslIny9Kg3_LAInGNaEWgkY17kd95h-dPqkvpREgJj3-3c4QxxdcvTjEA3Ta1dB5Ebgz1-bMNZ1EeOScaoan_uscW0NWhD90mrR0Hd7nnwUam0gAvVGvzEXHGxDbaoyiHKmqZ2onnVlLuEteqFzOL_mZUFXb4ecL8HVytFZpk6mTd62gmCdeWz9PyQZhPqIDSoJw9Ce-9DHKcWOCDM6FrhpqStfv7p1v7kvh7ssdqUSXvTfTjiSxEuBFOvyEi5FlYUe4AfObT52e4lD9VDFyLZoMVEFlrZ8ZhR6x_Cqo86-Z7iA8538IdUtk2ikQ9Vk5GJwyUKbmMuB4uR6nqEmZ0xhZ9Px3GR7iWrdTPpMFjkls2ZQYpb2ClvTY4twhh1SKiox4BBjq0pHuUxUD-wJ6_XcUpn2oNSl-8nycJLYdf_oL-mzrlK3e0urDq2DNUrMjg_wcylIcEOtmVRFLLz-2B-t9NWEj0IEqHgRrzsrtzeFwW14qmWgzGSE4kywGX3SD7O4pcgI-EC3a9u5N-P06914JjUOStesTW-fIOSd33QlVKdM5JQTmZMv27zIy1uijbUcXgiZWBaq6XyqIXYxxIkvTBVpo0pTCv40dzZGmOxQwtLo4f_fMXjVMywS2fv7pOS3UbXejriGDLfmMCgVkaIYWXqEMJ1lB7qfzqcYmuL9qMUTltKfe3irHtTrE091ibXIbeGjYJsIkU9YW9eB-jgi-fQ-OuE7kiXrHfkAv29Blq4gT-dvS2-HiEJZJuEzmJmNchPG69GV6P92wcxuqXJdF-ajMVhbtfjFzZKhNpelhP0iHv0mazCZl1qAi02Q9YGSSls8fUikTl4oithR7O5AmygbiHrS85_Z6GJltPas04al4iAuiZGye2gQ1iXWI45R0u2XnxGK9LvvJ6PHGMVauVLelzuZdiojmyKKyTdGiuRIBrnkM5bPrILv9IbITcpSoVIkaG_nXR-LqIrxM4uerQQC9j8Y8L9IWIw4bLWDGFIZOEjgJdmLXe2n3IR8i-SdmLvS2OK4P4_N_ABKf9KK-SvgE578t19akaNzHLTqnnBIqvLi2wEJxem3rRcywVjblYQF5j_iikrpmh3c13gHWEsEWBvFy8eLE2y85LDU2WJ7DDdbUDMoBaK09ZdOHX0MFl-BCeEygngwJ4SFDM1G5c-v5krTEv7EK7VC7WtskmRiWDcArdniY96JAL7tOUEHofXsnRtMMOGHRBRY_wyyhhQoawi83Y1J8oEGJNb803xqvHSNdaFibJanN6Aouiws7wAO3EK8Q376kgavaXgkxcmjD938DnW0SmP4pnuMn8YSkZfLmNZtqRyhDk2u5HoEHmQA_3k9ggCuBbUYBW-JHGGQRPbrno91x15VD_j4GASL0Ge-hNLK2vtKElAfbAeZLcXRXm9d0NzuiGWyy0bq-RbIgLBAxeiBY-AQ1xhYhLYSJfb0-2TflUvJ1YdYtSfrC1YWwCrY7rc70p1nK2-HgYtIo6KzeSRjl7gi_lsHOVYqgY6-LWg15TxZJtH4nBZ8dzjmua4yJYeAeYX47w9tbSrcwXfDq1VThqTsJZOgH4VD6Ct7rPWIcF_4Ky6_4wzjcbLCVHPxhsd4FaYrssPy1S_16soo0D3vmby7eeeGjVHx_VNUyBpaZNIKXKg4dUsbhfbwDeLRMrqmD3O9RQRJp55uMneVL2FojJ3UB6NmkjBogB3MCILTkaFSc8q2wVKAQ3N_6ca8X6LktR38zZXo1b33fXhNgEr4SL23ZVYFxq8kpQrkpToNHRF2MBgf5zyWDNJzNlbgpgxigFvWHBpHBSK4PfV-s3K84k2xXhkQQRGZjpVfdcpZF9jl_taw9lWkKUXjyGgFiByEzvV-_B9R87pqLWav2dL3ZrEKahABnZyb7CHoQu0oGAx7xG3BXCh8j9-n2iiltXqlxApneXqrCUDBtXPbLKw8tK_EAdE4-HuFoIqXIKCWonri0blSkH4Hyuvh1QmUAGxfDmsKFjz_G5aTUOqkkc98YWSq4nRf0-YU7gg_9oleD0guCp4quWr8YZ6byTlSX5-PzbsfrbJv_benhrW657wael5erIwn-KDrfDfZetUV0-FAOwjkcU5qBDpgWEPCGu8I0SfxvuutVjj_S9SrlWW6lKFCBqIrxO7U196p9MsAd4EqYyrme5YQdELaORP_ikdu6j1vXjAB6rCWOtWuoCtSODy9bcSEP1BBrFoAo6-5GyEdoVFPbFeffQmWWogcJND1wETTZTO16K6mcYgZEfARC5yDDhv4otwteRwgEO9JgYstH7RUbVYC4ApRZesbRcCpJG78uTWowdlqM6sJd6_NtkmIPTXl1UGQeYhvHhecRIYqgccBUNfCalfWiZOjClZQuOkzKJ7RZTTP6kgef9H2Q45T4OZCYKjb9bx3RyrHdDVwfOS9pQ4qibXNV8xhSgVW6BaEOGMBDkHQVTraQuBtqs56wyU4Mo0mHLTXJCGBv0PX_0oBFSKqvrXwBnEM2JgzbNnlPdzLXCtbShMT_0WM3HZct1a7o7XJ9a-qT0Jy46hut-jMUdtZZr6sVnCjwCvBGlO2mXCjs-YM-RNlgMQa16WSvYnAAYL1X7Cqb4ErXS6CQVtOkg9yvfkRDhqh_2KRJlDi_1dcKyPSoG0paSpKmzF-dUSt9_yVXIH8Vc4o58_Zo2KgZnaGBORPA3yWElXPXwzvXw7fcGdnW1tGVYzUykuUeocPscFVomAKA_lq4PbSdKmGi3jdmXt7UmUQTctXOxA3duy2rNNpQzyIwpUMbj4Qv2bNKXBYyoszq6wmY6olg6RSfShXqeCK5Q5BpmgN34s_jhmpZuo4m8BKy9kBCAPquBr14lYo_aTvqI92IXmIXUnG9t2SyzEBr5jBqI9qtDFrD9xNd3Y62L7ANa25jExQttLN5jkEPofz7OsCOsxXQL9q6DYPOqwknp-gYTg6849R_M9r8YcSDFEq1IdFZSsTgupjdmeNSteU_qzumgiHeBFyEoKaq6lrn9k-KA877nhuMg-lmm6r2iSL-zbEaJ_ihXTK49tQmPYIzYzsjZr2jx9HuyLoJ-AgBWAnk0LHB6S-tFkXhZrEQuxB5TwGpBTCwcjvd51y5hnlzcYC4d22etsCELPB_Edx-rGtlCt_OIJEULDNChfNzdmesAsw_dy_8ktW3OnUT259BtX4EbUF4wQI-spxciOHawbnKB8EvIfFRQTRcthMIK7iCOjyaLBBlWziInyILjznM-Ecd8wOi8pVoW6Rl6OQince5BNih9Eh2CGdkwRPMn09amAOErPABrvvYiizFE2MxuZA5Mso8RdUqOnKOS6wHYFTqt7ez6cxJO5QB_V6lSfLpmr8OFol7jjqKZuLxtD4Dr7Tt-esBTbc3epFMOhuJDlekOL81XMo5nj5LrZ6aABh32r5hq9vylSev3iy1n7HDWOmPSc-VayU39IDMqzeUHwBVxp3nCNytNyfRGJl_IEXjUZducYOqay7j9HIEe-GC4nFZ7_xyr4x_Q2tWWHAkW--mH4sNWZzXzQck5mXR6IYMSK6bwV98qTUrgxP6Ynm22G3rUltNecVMkY_ljee4ZcTtO_Ksves-DvAjTY-nPUyBqmdjYqLic-OxuTHWTD_p_cbwooQf3lN0AgkFw1QLYzZxor-gC3lbDFx7RNj_FsR4lmS16H5B-YMjRf1HW-2U4lHnx5AUseQnsc47zUbefuVYdhSG5AiawPi2rwjrlG7GTRKS0X85zC-9CKG3ygsqtDmthljTiUUip1OcksUEIA6We_-f9JRcfsBhmAlZOtxBhv5a9YWqyDcvWSGiWzYlsjOd9STswykUhdFZx5kNHdQ0RfDWbMEwXZGcO4qHyo1c6tN-tov4gaV-rHA-5WQClHU4kPD9WJPepdHvCwIAHuQGipeTLECTTgdhlZv3Y4rbvRHuwsmFK5sW7zowSko273lv96zrEXqgk7DNCsoocp3VoNPu4YJT0-g9NG0aR_1fCWFMzArIhHh0Xk1yZtm1vFGLQKfUtVK821G8YqPDWY2bFe1lhbb-McNFPchjAF6k9jCXPvf0IrOkNK-Li_Q8dU2A0tRC_6wpGBoeDoNdEZ96YMVgHK2anOueDNsQdGU-VQC7Jl7GuiyLARsnaVS7WmgFlxCYV8h-CJtJfo7CAB_7oFaG8Kf9nBaN-guyUd6cc2GYmoVLfPmhz2OtBPDlHpZsBtW9rXfvqoycWRuyDNjua89Hc62XtrtwFugZ-oYhbhsVG-0wG6PZuD2HpDzIcR9fG7UXVWp6d_W91NvhmrjLQNTubl3qKkM1LlNJVxLzmNyHIwKaILLptNg4bnsmi1_2MynQQs_mY=",
+    "status": null
+   },
+   {
+    "id": "msg_009e158d88f7cdde016b2656bb76c487d0a3b5c1ba1d10659f",
+    "content": [
+     {
+      "annotations": [],
+      "text": "{\n  \"doc_type\": \"renewal_notice\",\n  \"total_base_premium\": 49900,\n  \"tax_amount_printed\": 4990,\n  \"previous_policy_number\": \"POL-AU-510099-PY\",\n  \"visible_refs\": [\n    \"Section 1\",\n    \"Section 2\",\n    \"Section 3\"\n  ],\n  \"rows\": [\n    {\n      \"source_ref\": \"Section 1\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Property / Fire\",\n      \"premium\": 24100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 1000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 2\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Business Interruption\",\n      \"premium\": 15700,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 5000000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    },\n    {\n      \"source_ref\": \"Section 3\",\n      \"insurer_name_raw\": \"Vegemite Shield Insurance\",\n      \"insurer_name_en\": \"Vegemite Shield Insurance\",\n      \"insured_name_raw\": \"Coastal and Brothers Holdings Pty. Ltd.\",\n      \"country_printed\": \"AU\",\n      \"currency\": \"AUD\",\n      \"product_line\": \"Public Liability\",\n      \"premium\": 10100,\n      \"tax_basis_printed\": \"pre_tax\",\n      \"limit\": 500000,\n      \"deductible\": 10000,\n      \"date_raw\": \"2026-12-30\",\n      \"date_type\": \"coverage_start\",\n      \"raw_industry_text\": \"undertakes residential and commercial building construction projects\",\n      \"industry_code_printed\": \"\",\n      \"industry_label\": \"Construction\",\n      \"broker_name\": \"Trident Broking\",\n      \"uncertain_fields\": []\n    }\n  ]\n}",
+      "type": "output_text",
+      "logprobs": []
+     }
+    ],
+    "role": "assistant",
+    "status": "completed",
+    "type": "message",
+    "phase": "final_answer"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1797674686.0,
+  "conversation": null,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": 16000,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "medium",
+   "experimental": null,
+   "generate_summary": null,
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+   "format": {
+    "name": "DocumentObject",
+    "schema_": {
+     "type": "object",
+     "properties": {
+      "doc_type": {
+       "type": "string",
+       "enum": [
+        "renewal_notice",
+        "policy_schedule",
+        "quotation",
+        "broker_comparison",
+        "not_printed"
+       ]
+      },
+      "total_base_premium": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "tax_amount_printed": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "previous_policy_number": {
+       "type": "string"
+      },
+      "visible_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source_ref": {
+          "type": "string"
+         },
+         "insurer_name_raw": {
+          "type": "string"
+         },
+         "insurer_name_en": {
+          "type": "string"
+         },
+         "insured_name_raw": {
+          "type": "string"
+         },
+         "country_printed": {
+          "type": "string",
+          "enum": [
+           "HK",
+           "MY",
+           "AU",
+           "not_printed"
+          ]
+         },
+         "currency": {
+          "type": "string",
+          "enum": [
+           "HKD",
+           "MYR",
+           "AUD",
+           "not_printed"
+          ]
+         },
+         "product_line": {
+          "type": "string",
+          "enum": [
+           "Property / Fire",
+           "Workmen's Compensation",
+           "Public Liability",
+           "Business Interruption",
+           "Burglary",
+           "not_printed"
+          ]
+         },
+         "premium": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "tax_basis_printed": {
+          "type": "string",
+          "enum": [
+           "pre_tax",
+           "tax_inclusive",
+           "not_stated",
+           "not_printed"
+          ]
+         },
+         "limit": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "deductible": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "date_raw": {
+          "type": "string"
+         },
+         "date_type": {
+          "type": "string",
+          "enum": [
+           "coverage_start",
+           "effective",
+           "valid_from",
+           "not_printed"
+          ]
+         },
+         "raw_industry_text": {
+          "type": "string"
+         },
+         "industry_code_printed": {
+          "type": "string"
+         },
+         "industry_label": {
+          "type": "string",
+          "enum": [
+           "Construction",
+           "Financial Services",
+           "Food & Beverage Service",
+           "Food Manufacturing",
+           "Healthcare Services",
+           "IT & Software Services",
+           "Logistics & Transport",
+           "Retail Trade",
+           "not_printed"
+          ]
+         },
+         "broker_name": {
+          "type": "string"
+         },
+         "uncertain_fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "source_ref",
+         "insurer_name_raw",
+         "insurer_name_en",
+         "insured_name_raw",
+         "country_printed",
+         "currency",
+         "product_line",
+         "premium",
+         "tax_basis_printed",
+         "limit",
+         "deductible",
+         "date_raw",
+         "date_type",
+         "raw_industry_text",
+         "industry_code_printed",
+         "industry_label",
+         "broker_name",
+         "uncertain_fields"
+        ],
+        "additionalProperties": false
+       }
+      }
+     },
+     "required": [
+      "doc_type",
+      "total_base_premium",
+      "tax_amount_printed",
+      "previous_policy_number",
+      "visible_refs",
+      "rows"
+     ],
+     "additionalProperties": false
+    },
+    "type": "json_schema",
+    "description": null,
+    "strict": true
+   },
+   "verbosity": "medium"
+  },
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "cached_tokens": null,
+    "cached_tokens_details": null,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    }
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 2697,
+   "input_tokens_details": {
+    "cache_write_tokens": 2694,
+    "cached_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 2694
+    }
+   },
+   "output_tokens": 869,
+   "output_tokens_details": {
+    "reasoning_tokens": 194
+   },
+   "total_tokens": 3566
+  },
+  "user": null,
+  "billing": {
+   "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": false
+ }
+}
