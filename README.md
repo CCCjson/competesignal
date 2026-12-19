@@ -2,7 +2,7 @@
 
 How can we improve our quote-to-bind rate, using 200 competitor documents uploaded by brokers and our own quote data?
 
-This repository reads the documents with language models, turns them into a market price reference, and tests how our price against that reference relates to binding. One command reproduces the extraction, the findings and the costs from cached model answers, without API keys. Two more replay the model tests.
+This repository reads the documents with language models, turns them into a market price reference, and tests how our price against that reference relates to binding. One command reproduces the extraction, the model findings and the costs from cached model answers, without API keys. Two more replay the model tests.
 
 ## Findings
 
@@ -10,16 +10,19 @@ This repository reads the documents with language models, turns them into a mark
 |---|---|
 | 59.3% of quotes bind at least one line. 38.2% of coverage lines bind. | 9,188 of 15,496 quotes; 12,992 of 34,010 lines |
 | We charge medium-sized businesses more than micro businesses for the same type of risk. The competitor offers we have show no detectable difference. | Ours +13.7% (95% interval 13.3 to 14.0), 34,010 lines. Competitors +0.0% (-2.5 to +2.6), 371 offers. Ours is still +13.7% in the simpler model used for the competitors |
-| We also charge more through brokers than through web self-service. | +8.2%, same type of risk |
+| We also charge more through brokers than through web self-service, but the difference does not cover the commission. | +8.2%, same type of risk and size. Commission averages 15% of the premium. After commission we keep 9.2% less than on the web (95% interval 8.9 to 9.5) |
+| Past claims do not differ by business size. | Prior loss ratio 30.0% for medium and 30.6% for micro; 0.60 and 0.61 claims per line in three years |
 | Lines priced far above the market reference rarely bind. | Between 42% and 46% in each price band at or below the reference, 23% at 10% to 20% above it, 15% (250 of 1,620) beyond that |
 | The two loadings meet in broker-assisted quotes for medium businesses. | 42% of the 3,765 lines are more than 10% above the reference. Those 1,590 lines bind at 20%, against 48% for the 1,160 lines at or below it. The whole segment binds at 33% |
 | Two gaps remain among lines at or below the reference. | Mobile App lines bind at 39%, against 44% on the web and 51% through brokers. Property / Fire binds at 41%, other products at 45% to 48%. Both gaps hold after controlling for price, size, country and industry |
 
-"Same type of risk" means the same country, product line and industry. All findings are associations in past data.
+"Same type of risk" means the same country, product line and industry. The commission and past-claims figures are direct calculations on the `Coverages` sheet (`commission_amount`, `loss_ratio_pct_prior`, `claims_count_prior_3yrs`) and are not among the tables the pipeline writes. All findings are associations in past data.
 
 ### Proposed actions
 
-1. **Review the size and broker loadings**, starting with broker-assisted quotes for medium businesses. Stay above the technical rate and commission floor.
+1. **Review the size loading**, starting with broker-assisted quotes for medium businesses, where the price gap is widest.
+   - Ask the pricing team what the loading pays for. Past claims do not settle it: a loss ratio is relative to premium, so equal ratios do not show that the loading is too high.
+   - Do not cut the broker loading across the board. It already falls short of the commission. Use the pilot below to find the broker quotes where a lower price is worth it.
 2. **Pilot an underwriter review queue** for lines more than 10% above the reference. Start where the reference rests on three or more competitor offers: 3,452 lines in 3,016 quotes. Assign whole quotes at random to review or no review, and judge the pilot by quote conversion.
    - These lines bind at 20%.
    - The quotes that hold them convert at 53%. Quotes with no line over 10%, and the same number of lines, convert at 67%.
@@ -100,7 +103,7 @@ Some answers from model selection are reused in production, so the first two lin
 - Competitor offers cannot be linked to a specific quote of ours. They give a reference for a type of risk.
 - The document-based reference does not predict binding better than our own median prices (AUC 0.624 and 0.625). What it adds is outside evidence on the size loading. At the 10% threshold, 4,774 of the 5,209 lines are also flagged by our own medians.
 - The win model separates bound from unbound lines only modestly. Use it for price response, not for single quotes.
-- The data holds no loss cost, so nothing here measures profit. Policy clauses and sub-limits are not compared.
+- The data holds past claims counts and loss ratios, but not the expected loss cost of a quote, so nothing here measures profit. Policy clauses and sub-limits are not compared.
 - The data is synthetic, and all company names are fictional.
 
 ## Use of AI tools
