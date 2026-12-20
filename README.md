@@ -146,6 +146,7 @@ The decisions were mine, and I overrode the assistant several times. Two example
 | `cache/` | Stored model answers and the usage ledger |
 | `outputs/` | Tables, figures and evaluation reports |
 | `data/candidate_package/` | The supplied data, unchanged |
+| `slides/` | The slide deck |
 | `docs/` | `architecture.md`, the full design, and `decision_log.md`, the main decisions |
 | `config.yaml` | Models, prices, request settings and the budget |
 | `run_manifest.json` | Input hashes, versions and settings of the last run |
